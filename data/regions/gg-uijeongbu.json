@@ -1,0 +1,528 @@
+{
+ "slug": "gg-uijeongbu",
+ "name": "의정부시",
+ "fullName": "경기도 의정부시",
+ "collectedAt": "2026-12-25T10:44:29.965Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "의정부 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이안스카이자이공인중개사사무소",
+     "slug": "이안스카이자이공인중개사사무소-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "LBA센스공인중개사사무소",
+     "slug": "lba센스공인중개사사무소-gg-uijeongbu",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "우리부동산공인중개사사무소",
+     "slug": "우리부동산공인중개사사무소-gg-uijeongbu",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "의정부 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로뎀 인테리어 의정부점",
+     "slug": "로뎀-인테리어-의정부점-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "이데아건설",
+     "slug": "주식회사-이데아건설-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "잘생긴인테리어",
+     "slug": "잘생긴인테리어-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "의정부 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "호진익스프레스",
+     "slug": "호진익스프레스-gg-uijeongbu",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "대림익스프레스",
+     "slug": "대림익스프레스-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "제일익스프레스 의정부점",
+     "slug": "제일익스프레스-의정부점-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "의정부 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-gg-uijeongbu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "굿모닝크린",
+     "slug": "굿모닝크린-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "클린뷰",
+     "slug": "클린뷰-gg-uijeongbu",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "의정부 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "의정부환한미소치과의원",
+     "slug": "의정부환한미소치과의원-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "진플란트치과의원",
+     "slug": "진플란트치과의원-gg-uijeongbu",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "연세세브란스치과의원",
+     "slug": "연세세브란스치과의원-gg-uijeongbu",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "의정부 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "박승남소아청소년과의원",
+     "slug": "박승남소아청소년과의원-gg-uijeongbu",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "튼튼어린이병원",
+     "slug": "튼튼어린이병원-gg-uijeongbu",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "이보라 소아청소년과의원",
+     "slug": "이보라-소아청소년과의원-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "의정부 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아나키아",
+     "slug": "아나키아-gg-uijeongbu",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "포어레스트",
+     "slug": "포어레스트-gg-uijeongbu",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "투하츠 베이커리",
+     "slug": "투하츠-베이커리-gg-uijeongbu",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "의정부 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경민컨벤션웨딩홀",
+     "slug": "경민컨벤션웨딩홀-gg-uijeongbu",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "더 마리포사",
+     "slug": "더-마리포사-구-웨딩팰리스-의정부-gg-uijeongbu",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "웨딩더낙원 (의정부)",
+     "slug": "웨딩더낙원-의정부-gg-uijeongbu",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "의정부 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "뉴페이스스튜디오 의정부점",
+     "slug": "뉴페이스스튜디오-의정부점-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "어텐션 스튜디오 의정부점",
+     "slug": "어텐션-스튜디오-의정부점-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "황철승 스튜디오",
+     "slug": "황철승-스튜디오-gg-uijeongbu",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "의정부 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스킨데이",
+     "slug": "스킨데이-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "뷰티온리",
+     "slug": "뷰티온리-gg-uijeongbu",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "스킨뮤즈",
+     "slug": "스킨뮤즈-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "의정부 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "헤어똑닥 의정부점",
+     "slug": "헤어똑닥-의정부점-gg-uijeongbu",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "맨드살롱 의정부역점",
+     "slug": "맨드살롱-의정부역점-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "마크헤어살롱 민락점",
+     "slug": "마크헤어살롱-민락점-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "의정부 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꽃설렘",
+     "slug": "꽃설렘-gg-uijeongbu",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "제너럴플라워 의정부행복로점",
+     "slug": "제너럴플라워-의정부행복로점-gg-uijeongbu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃앓이",
+     "slug": "꽃앓이-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "의정부 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신여성병원",
+     "slug": "신여성병원-gg-uijeongbu",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "로앤산부인과의원",
+     "slug": "로앤산부인과의원-gg-uijeongbu",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "우먼피아여성병원",
+     "slug": "우먼피아여성병원-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "의정부 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "히아신스산후조리원",
+     "slug": "히아신스산후조리원-gg-uijeongbu",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "벨르마망 산후조리원",
+     "slug": "벨르마망-산후조리원-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "카렌시아 회룡점",
+     "slug": "카렌시아-회룡점-gg-uijeongbu",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "의정부 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "정안정한의원",
+     "slug": "정안정한의원-gg-uijeongbu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "미올한의원 의정부점",
+     "slug": "미올한의원-의정부점-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "민들레한의원",
+     "slug": "민들레한의원-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "의정부 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "새시대하나어린이집",
+     "slug": "새시대하나어린이집-gg-uijeongbu",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "의정부어린이집",
+     "slug": "의정부어린이집-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "어룡어린이집",
+     "slug": "어룡어린이집-gg-uijeongbu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "의정부 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해든동물의료센터 의정부점",
+     "slug": "해든동물의료센터-의정부점-gg-uijeongbu",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "의정부24시아이유동물메디컬센터",
+     "slug": "의정부24시아이유동물메디컬센터-gg-uijeongbu",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "나은동물병원",
+     "slug": "나은동물병원-gg-uijeongbu",
+     "mentions": 14,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "의정부 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "SM펫살롱",
+     "slug": "sm펫살롱-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "멍실멍실",
+     "slug": "멍실멍실-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "주노펫미용실",
+     "slug": "주노펫미용실-gg-uijeongbu",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "의정부 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "지지밍고",
+     "slug": "지지밍고-gg-uijeongbu",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "놀러오개 의정부점",
+     "slug": "놀러오개-의정부점-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "의정부애견호텔SM펫살롱",
+     "slug": "의정부애견호텔sm펫살롱-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "의정부 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시존EV스테이션",
+     "slug": "워시존ev스테이션-gg-uijeongbu",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "오토스테이 의정부호원 노터치세차",
+     "slug": "오토스테이-의정부호원-노터치세차-gg-uijeongbu",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "킹콩샤워 고산민락점",
+     "slug": "킹콩샤워-고산민락점-gg-uijeongbu",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

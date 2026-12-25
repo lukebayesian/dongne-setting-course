@@ -1,0 +1,320 @@
+{
+ "slug": "busan-seomyeon",
+ "name": "부산진구",
+ "fullName": "부산광역시 부산진구",
+ "collectedAt": "2026-12-25T10:44:29.612Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "서면 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서면부동산공인중개사무소",
+     "slug": "서면부동산공인중개사무소-busan-seomyeon",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "금빛공인중개사사무소",
+     "slug": "금빛공인중개사사무소-busan-seomyeon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "까치부동산중개사무소",
+     "slug": "까치부동산중개사무소-busan-seomyeon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "서면 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서면뉴욕치과의원",
+     "slug": "서면뉴욕치과의원-busan-seomyeon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "디지털아트치과의원 서면",
+     "slug": "디지털아트치과의원-서면-busan-seomyeon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "부산 굿윌치과병원 서면",
+     "slug": "부산-굿윌치과병원-서면-busan-seomyeon",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "서면 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "블랙업커피 서면본점",
+     "slug": "블랙업커피-서면본점-busan-seomyeon",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "카페 벽돌",
+     "slug": "카페-벽돌-busan-seomyeon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "넉아웃",
+     "slug": "넉아웃-busan-seomyeon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "서면 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "헤리움웨딩홀",
+     "slug": "헤리움웨딩홀-busan-seomyeon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "W스퀘어웨딩홀",
+     "slug": "w스퀘어웨딩홀-busan-seomyeon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "라온웨딩홀",
+     "slug": "라온웨딩홀-busan-seomyeon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "서면 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스폿라이트 부산 서면점",
+     "slug": "스폿라이트-부산-서면점-busan-seomyeon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "비비디스튜디오 부산서면점",
+     "slug": "비비디스튜디오-부산서면점-busan-seomyeon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "스튜디오CK",
+     "slug": "스튜디오ck-busan-seomyeon",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "서면 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이브뷰티센터 서면점",
+     "slug": "이브뷰티센터-서면점-busan-seomyeon",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "브릴란떼뷰티",
+     "slug": "브릴란떼뷰티-busan-seomyeon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "오하에스테틱 부산서면점",
+     "slug": "오하에스테틱-부산서면점-busan-seomyeon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "서면 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 서면역점",
+     "slug": "준오헤어-서면역점-busan-seomyeon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "준오헤어 서면1호점",
+     "slug": "준오헤어-서면1호점-busan-seomyeon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "준오헤어 서면부전점",
+     "slug": "준오헤어-서면부전점-busan-seomyeon",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "서면 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "래예플라워디자인 서면점",
+     "slug": "래예플라워디자인-서면점-busan-seomyeon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "브링미플라워",
+     "slug": "브링미플라워-busan-seomyeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "플루미에르",
+     "slug": "플루미에르-busan-seomyeon",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "서면 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "애플산부인과의원 부산서면점",
+     "slug": "애플산부인과의원-부산서면점-busan-seomyeon",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "글로리여성의원",
+     "slug": "글로리여성의원-busan-seomyeon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "리오라여성의원",
+     "slug": "리오라여성의원-busan-seomyeon",
+     "mentions": 18,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "서면 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "고든몸한의원 서면",
+     "slug": "고든몸한의원-서면-busan-seomyeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "광덕안정한의원 부산서면점",
+     "slug": "광덕안정한의원-부산서면점-busan-seomyeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "끗한의원 부산서면점",
+     "slug": "끗한의원-부산서면점-busan-seomyeon",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "서면 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서면동물병원",
+     "slug": "서면동물병원-busan-seomyeon",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 온동물의료센터",
+     "slug": "24시-온동물의료센터-busan-seomyeon",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "서면Q 외과 동물병원",
+     "slug": "서면q-외과-동물병원-busan-seomyeon",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "서면 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이바우펫 부산서면애견미용학원",
+     "slug": "이바우펫-부산서면애견미용학원-busan-seomyeon",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "미스터독 스파 도그룸",
+     "slug": "미스터독-스파-도그룸-busan-seomyeon",
+     "mentions": 7,
+     "aiCount": 5
+    },
+    {
+     "name": "맘바이",
+     "slug": "맘바이-busan-seomyeon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

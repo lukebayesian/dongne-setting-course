@@ -1,0 +1,528 @@
+{
+ "slug": "daegu",
+ "name": "대구광역시",
+ "fullName": "대구광역시",
+ "collectedAt": "2026-12-25T10:44:29.717Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "대구 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "최가네부동산공인중개사사무소",
+     "slug": "최가네부동산공인중개사사무소-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "1번지우방타운공인중개사사무소",
+     "slug": "1번지우방타운공인중개사사무소-daegu",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "뉴현대공인중개사사무소",
+     "slug": "뉴현대공인중개사사무소-daegu",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "대구 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동그라미하우스",
+     "slug": "동그라미하우스-daegu",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "GG디자인건축",
+     "slug": "gg디자인건축-daegu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "히트인테리어",
+     "slug": "히트인테리어-daegu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "대구 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대구해피무빙",
+     "slug": "대구해피무빙-daegu",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "제일코리아이사서비스",
+     "slug": "제일코리아이사서비스-daegu",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "대구 대도익스프레스 포장이사",
+     "slug": "대구-대도익스프레스-포장이사-daegu",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "대구 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "순백클린",
+     "slug": "순백클린-daegu",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "윤홈케어",
+     "slug": "윤홈케어-daegu",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "청소짱",
+     "slug": "청소짱-daegu",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "대구 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경북대학교치과병원",
+     "slug": "경북대학교치과병원-daegu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "일곱가지약속치과의원",
+     "slug": "일곱가지약속치과의원-daegu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "미르치과병원",
+     "slug": "미르치과병원-daegu",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "대구 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "한영한마음아동병원",
+     "slug": "한영한마음아동병원-daegu",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "율하연합소아청소년과의원",
+     "slug": "율하연합소아청소년과의원-daegu",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "열린아동병원",
+     "slug": "열린아동병원-daegu",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "대구 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "룰리커피 가창점",
+     "slug": "룰리커피-가창점-daegu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "슬로우벗베럴 대구점",
+     "slug": "슬로우벗베럴-대구점-daegu",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "묘운",
+     "slug": "묘운-daegu",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "대구 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "호텔 인터불고 대구",
+     "slug": "호텔-인터불고-대구-daegu",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "수성스퀘어 (호텔수성 웨딩홀)",
+     "slug": "수성스퀘어-호텔수성-웨딩홀-daegu",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "라테라스웨딩",
+     "slug": "라테라스웨딩-daegu",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "대구 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스폿라이트 동성로",
+     "slug": "스폿라이트-동성로-daegu",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "오디티모드 롯데백화점 대구점",
+     "slug": "오디티모드-롯데백화점-대구점-daegu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "오월의필름",
+     "slug": "오월의필름-daegu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "대구 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오하에스테틱 대구점",
+     "slug": "오하에스테틱-대구점-daegu",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "가꾸다 대구본점",
+     "slug": "가꾸다-대구본점-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "퀸메디컬에스테틱",
+     "slug": "퀸메디컬에스테틱-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "대구 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "단헤어 수성구점",
+     "slug": "단헤어-수성구점-daegu",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "살롱드부래미 범어점",
+     "slug": "살롱드부래미-범어점-daegu",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "정샘헤어",
+     "slug": "정샘헤어-daegu",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "대구 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제우스플라워 동성로점",
+     "slug": "제우스플라워-동성로점-daegu",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "너를담은꽃",
+     "slug": "너를담은꽃-daegu",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "대구꽃백화점",
+     "slug": "대구꽃백화점-daegu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "대구 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "효성병원",
+     "slug": "효성병원-daegu",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "여성아이병원",
+     "slug": "여성아이병원-daegu",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "W여성병원",
+     "slug": "w여성병원-daegu",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "대구 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "프로마드레 산후조리원",
+     "slug": "프로마드레-산후조리원-daegu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "엘리자벳 산후조리원",
+     "slug": "엘리자벳-산후조리원-daegu",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "본느마망",
+     "slug": "본느마망-daegu",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "대구 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "손모아한의원 대구",
+     "slug": "손모아한의원-대구-daegu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "신세계한의원 대구칠곡",
+     "slug": "신세계한의원-대구칠곡-daegu",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "대구한의대 한방병원",
+     "slug": "대구한의대-한방병원-daegu",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "대구 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "덕일어린이집",
+     "slug": "덕일어린이집-daegu",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "다사랑어린이집",
+     "slug": "다사랑어린이집-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "정화우방어린이집",
+     "slug": "정화우방어린이집-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "대구 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "본동물메디컬센터 24시수성점",
+     "slug": "본동물메디컬센터-24시수성점-daegu",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "죽전동물메디컬센터",
+     "slug": "죽전동물메디컬센터-daegu",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 범어동물의료센터",
+     "slug": "24시-범어동물의료센터-daegu",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "대구 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "버들강아지 애견미용 애견호텔",
+     "slug": "버들강아지-애견미용-애견호텔-daegu",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "미미멍 애견미용실",
+     "slug": "미미멍-애견미용실-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "훈훈 반려견미용실",
+     "slug": "훈훈-반려견미용실-daegu",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "대구 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "타임 24 황금역점",
+     "slug": "타임-24-황금역점-daegu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "멍해피 애견유치원&호텔",
+     "slug": "멍해피-애견유치원-호텔-daegu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "옐레드 신월성점",
+     "slug": "옐레드-신월성점-daegu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "대구 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더워시 상인점",
+     "slug": "더워시-상인점-daegu",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "오토스테이 서대구역점",
+     "slug": "오토스테이-서대구역점-daegu",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "차바오",
+     "slug": "차바오-daegu",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

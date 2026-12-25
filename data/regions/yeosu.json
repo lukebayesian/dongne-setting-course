@@ -1,0 +1,502 @@
+{
+ "slug": "yeosu",
+ "name": "여수시",
+ "fullName": "전라남도 여수시",
+ "collectedAt": "2026-12-25T10:44:30.416Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "여수 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "의주부동산공인중개사사무소",
+     "slug": "의주부동산공인중개사사무소-yeosu",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "기쁨공인중개사사무소",
+     "slug": "기쁨공인중개사사무소-yeosu",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "114공인중개사사무소",
+     "slug": "114공인중개사사무소-yeosu",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "여수 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "여수 폴디자인",
+     "slug": "여수-폴디자인-yeosu",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "LX지인인테리어 공간블렌딩",
+     "slug": "lx지인인테리어-공간블렌딩-yeosu",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "21세기 하우스플랜",
+     "slug": "21세기-하우스플랜-yeosu",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "여수 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대신익스프레스",
+     "slug": "대신익스프레스-yeosu",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "한양익스프레스",
+     "slug": "한양익스프레스-yeosu",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "여수프로이사",
+     "slug": "여수프로이사-yeosu",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "여수 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "깨끗한청소",
+     "slug": "깨끗한청소-yeosu",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "밤바다청소",
+     "slug": "밤바다청소-yeosu",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "청소구조대 여수",
+     "slug": "청소구조대-여수-yeosu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "여수 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "여수모아치과병원",
+     "slug": "여수모아치과병원-yeosu",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "여수 아름79치과의원",
+     "slug": "여수-아름79치과의원-yeosu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "로이스치과 여수점",
+     "slug": "로이스치과-여수점-yeosu",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "여수 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "참조은소아청소년과의원",
+     "slug": "참조은소아청소년과의원-yeosu",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "연세소아청소년과의원",
+     "slug": "연세소아청소년과의원-yeosu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "튼튼소아청소년과의원",
+     "slug": "튼튼소아청소년과의원-yeosu",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "여수 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "모이핀 오션점",
+     "slug": "모이핀-오션점-yeosu",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "낭만카페",
+     "slug": "낭만카페-yeosu",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "카페 라피끄",
+     "slug": "카페-라피끄-yeosu",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "여수 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "마리나웨딩홀",
+     "slug": "마리나웨딩홀-yeosu",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "해리스가든하우스웨딩앤파티",
+     "slug": "해리스가든하우스웨딩앤파티-yeosu",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "디오션호텔 웨딩홀",
+     "slug": "디오션호텔-웨딩홀-yeosu",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "여수 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "낭만여수사진관",
+     "slug": "낭만여수사진관-yeosu",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "여수 클릭온 셀프사진관",
+     "slug": "여수-클릭온-셀프사진관-yeosu",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "525사진관",
+     "slug": "525사진관-yeosu",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "여수 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "쉘모아 피부관리실",
+     "slug": "쉘모아-피부관리실-yeosu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "쁘띠바디앤스킨 여수점",
+     "slug": "쁘띠바디앤스킨-여수점-yeosu",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "스노우의원 여수점",
+     "slug": "스노우의원-여수점-yeosu",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "여수 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "안녕미장원",
+     "slug": "안녕미장원-yeosu",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "에노크 헤어 여수학동점",
+     "slug": "에노크-헤어-여수학동점-yeosu",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "헤어망고 여수점",
+     "slug": "헤어망고-여수점-yeosu",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "여수 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꽃을봄",
+     "slug": "꽃을봄-yeosu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "카페 로도울",
+     "slug": "카페-로도울-yeosu",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "시니에스타",
+     "slug": "시니에스타-yeosu",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "여수 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "여수문화병원",
+     "slug": "여수문화병원-yeosu",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "한마음의료재단여수제일병원",
+     "slug": "한마음의료재단여수제일병원-yeosu",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈산부인과의원",
+     "slug": "미즈산부인과의원-yeosu",
+     "mentions": 20,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "여수 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "전남공공산후조리원8호점",
+     "slug": "전남공공산후조리원8호점-yeosu",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "문화병원 산후조리원",
+     "slug": "문화병원-산후조리원-yeosu",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "한마음의료재단여수제일병원 산후조리원",
+     "slug": "한마음의료재단여수제일병원-산후조리원-yeosu",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "여수 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "365차한의원",
+     "slug": "365차한의원-yeosu",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "웅천한의원",
+     "slug": "웅천한의원-yeosu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "마리나한의원",
+     "slug": "마리나한의원-yeosu",
+     "mentions": 12,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "여수 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 더블리스 동물의료센터",
+     "slug": "24시-더블리스-동물의료센터-yeosu",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "늘사랑양한방동물병원",
+     "slug": "늘사랑양한방동물병원-yeosu",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "닥터수동물병원",
+     "slug": "닥터수동물병원-yeosu",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "여수 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에브리멍스",
+     "slug": "에브리멍스-yeosu",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "하이파이브독스",
+     "slug": "하이파이브독스-yeosu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "귀요미제작소",
+     "slug": "귀요미제작소-yeosu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "여수 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유탑마리나호텔&리조트",
+     "slug": "유탑마리나호텔-리조트-yeosu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "호야스테이",
+     "slug": "호야스테이-yeosu",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "스테이멍 애견펜션",
+     "slug": "스테이멍-애견펜션-yeosu",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "여수 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "루페스 빅풋 디테일링센터 여수점",
+     "slug": "루페스-빅풋-디테일링센터-여수점-yeosu",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "베스트워시",
+     "slug": "베스트워시-yeosu",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "샤인홀릭세차장",
+     "slug": "샤인홀릭세차장-yeosu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

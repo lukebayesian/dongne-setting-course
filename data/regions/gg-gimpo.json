@@ -1,0 +1,528 @@
+{
+ "slug": "gg-gimpo",
+ "name": "김포시",
+ "fullName": "경기도 김포시",
+ "collectedAt": "2026-12-25T10:44:29.828Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "김포 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "문수산공인중개사사무소",
+     "slug": "문수산공인중개사사무소-gg-gimpo",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "더봄공인중개사사무소",
+     "slug": "더봄공인중개사사무소-gg-gimpo",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "이탁부동산 공인중개사사무소",
+     "slug": "이탁부동산-공인중개사사무소-gg-gimpo",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "김포 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로티 인테리어디자인 김포점",
+     "slug": "로티-인테리어디자인-김포점-gg-gimpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "모던메이크 김포점",
+     "slug": "모던메이크-김포점-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "디자인무드",
+     "slug": "디자인무드-gg-gimpo",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "김포 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "친구익스프레스",
+     "slug": "친구익스프레스-gg-gimpo",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "김포익스프레스",
+     "slug": "김포익스프레스-gg-gimpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "한가람익스프레스",
+     "slug": "한가람익스프레스-gg-gimpo",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "김포 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온다클린",
+     "slug": "온다클린-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "깨끗한집사",
+     "slug": "깨끗한집사-gg-gimpo",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "김포 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "김포사과나무치과의원",
+     "slug": "김포사과나무치과의원-gg-gimpo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "김포베스트치과의원",
+     "slug": "김포베스트치과의원-gg-gimpo",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "365제로치과의원",
+     "slug": "365제로치과의원-gg-gimpo",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "김포 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "김포아이제일병원",
+     "slug": "김포아이제일병원-gg-gimpo",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "김앤오 소아청소년과",
+     "slug": "김앤오-소아청소년과-gg-gimpo",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "아름드리365소아청소년과의원",
+     "slug": "아름드리365소아청소년과의원-gg-gimpo",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "김포 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페 드 첼시",
+     "slug": "카페-드-첼시-gg-gimpo",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "포지티브스페이스 566",
+     "slug": "포지티브스페이스-566-gg-gimpo",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "아보고가",
+     "slug": "아보고가-gg-gimpo",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "김포 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "포지티브카사아우레아",
+     "slug": "포지티브카사아우레아-gg-gimpo",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "플로렌스 김포점",
+     "slug": "플로렌스-김포점-gg-gimpo",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "엔젤스데이",
+     "slug": "엔젤스데이-gg-gimpo",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "김포 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "그날스튜디오",
+     "slug": "그날스튜디오-gg-gimpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "봄바람사진관 김포구래역점",
+     "slug": "봄바람사진관-김포구래역점-gg-gimpo",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "아모끄 스튜디오",
+     "slug": "아모끄-스튜디오-gg-gimpo",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "김포 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이연에스테틱",
+     "slug": "이연에스테틱-gg-gimpo",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "라파에스떼 김포풍무점",
+     "slug": "라파에스떼-김포풍무점-gg-gimpo",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "로이나뷰티",
+     "slug": "로이나뷰티-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "김포 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이디헤어 운양점",
+     "slug": "아이디헤어-운양점-gg-gimpo",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "아이디헤어 김포장기점",
+     "slug": "아이디헤어-김포장기점-gg-gimpo",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "톤앤매너헤어 (김포 운양동)",
+     "slug": "톤앤매너헤어-김포-운양동-gg-gimpo",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "김포 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꽃이내게",
+     "slug": "꽃이내게-gg-gimpo",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "라움플라워",
+     "slug": "라움플라워-gg-gimpo",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "이레가든빌리지",
+     "slug": "이레가든빌리지-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "김포 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "조은미래산부인과 (김포)",
+     "slug": "조은미래산부인과-김포-gg-gimpo",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "모아제일산부인과의원 (김포)",
+     "slug": "모아제일산부인과의원-김포-gg-gimpo",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "나리여성병원 (김포)",
+     "slug": "나리여성병원-김포-gg-gimpo",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "김포 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "배누앙 산후조리원",
+     "slug": "배누앙-산후조리원-gg-gimpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "스위트나리산후조리원",
+     "slug": "스위트나리산후조리원-gg-gimpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "결한방산후조리원",
+     "slug": "결한방산후조리원-gg-gimpo",
+     "mentions": 18,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "김포 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "올바른경희한의원",
+     "slug": "올바른경희한의원-gg-gimpo",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "김포한강한의원",
+     "slug": "김포한강한의원-gg-gimpo",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "김포경희한의원",
+     "slug": "김포경희한의원-gg-gimpo",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "김포 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시립풍무푸르지오어린이집",
+     "slug": "시립풍무푸르지오어린이집-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "시립한강자이어린이집",
+     "slug": "시립한강자이어린이집-gg-gimpo",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "사랑뜰어린이집",
+     "slug": "사랑뜰어린이집-gg-gimpo",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "김포 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "FM동물메디컬센터 김포점",
+     "slug": "fm동물메디컬센터-김포점-gg-gimpo",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "김포24시힐동물의료센터",
+     "slug": "김포24시힐동물의료센터-gg-gimpo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "하임동물의료센터",
+     "slug": "하임동물의료센터-gg-gimpo",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "김포 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "프리티 멍",
+     "slug": "프리티-멍-gg-gimpo",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "살롱드도만",
+     "slug": "살롱드도만-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "야옹아멍멍해봐 김포운양점",
+     "slug": "야옹아멍멍해봐-김포운양점-gg-gimpo",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "김포 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "멍더쿠 (김포 반려견 호텔·유치원)",
+     "slug": "멍더쿠-김포-반려견-호텔-유치원-gg-gimpo",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "도그캠프 김포점",
+     "slug": "도그캠프-김포점-gg-gimpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "플라이투더뭉 애견호텔",
+     "slug": "플라이투더뭉-애견호텔-김포-gg-gimpo",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "김포 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시존 개러지 김포IC점",
+     "slug": "워시존-개러지-김포ic점-gg-gimpo",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "으라차차손세차장",
+     "slug": "으라차차손세차장-gg-gimpo",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "컴인워시 김포구래점",
+     "slug": "컴인워시-김포구래점-gg-gimpo",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

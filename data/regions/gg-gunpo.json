@@ -1,0 +1,398 @@
+{
+ "slug": "gg-gunpo",
+ "name": "군포시",
+ "fullName": "경기도 군포시",
+ "collectedAt": "2026-12-25T10:44:29.837Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "산본 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "중앙공인중개사사무소",
+     "slug": "중앙공인중개사사무소-gg-gunpo",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "산본21세기공인중개사사무소",
+     "slug": "산본21세기공인중개사사무소-gg-gunpo",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "에이스공인중개사사무소",
+     "slug": "에이스공인중개사사무소-gg-gunpo",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "산본 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "창대디자인",
+     "slug": "창대디자인-gg-gunpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "봄인테리어",
+     "slug": "봄인테리어-gg-gunpo",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "삼보디자인",
+     "slug": "삼보디자인-gg-gunpo",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "산본 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "산본유니드치과의원",
+     "slug": "산본유니드치과의원-gg-gunpo",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "원광대학교 치과대학 산본치과병원",
+     "slug": "원광대학교-치과대학-산본치과병원-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "365산본플란트치과의원",
+     "slug": "365산본플란트치과의원-gg-gunpo",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "산본 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "산본연세소아청소년과의원",
+     "slug": "산본연세소아청소년과의원-gg-gunpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "엘키즈의원",
+     "slug": "엘키즈의원-gg-gunpo",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "산본제일병원",
+     "slug": "산본제일병원-gg-gunpo",
+     "mentions": 15,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "산본 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페 녹던",
+     "slug": "카페-녹던-gg-gunpo",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "파피오",
+     "slug": "파피오-gg-gunpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "카페언타이",
+     "slug": "카페언타이-gg-gunpo",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "산본 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시안사진관",
+     "slug": "시안사진관-gg-gunpo",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "김감독사진관",
+     "slug": "김감독사진관-gg-gunpo",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "잇츠유 스튜디오",
+     "slug": "잇츠유-스튜디오-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "산본 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세레니끄 산본점",
+     "slug": "세레니끄-산본점-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "에스테티아 산본1호점",
+     "slug": "에스테티아-산본1호점-gg-gunpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "치유에스테틱",
+     "slug": "치유에스테틱-gg-gunpo",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "산본 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "찬란한헤어 산본점",
+     "slug": "찬란한헤어-산본점-gg-gunpo",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "에이바헤어 산본점",
+     "slug": "에이바헤어-산본점-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "어반트랜드 산본점",
+     "slug": "어반트랜드-산본점-gg-gunpo",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "산본 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라모르플라워",
+     "slug": "라모르플라워-gg-gunpo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "라미띠에플라워",
+     "slug": "라미띠에플라워-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "꽃블리 군포산본점",
+     "slug": "꽃블리-군포산본점-gg-gunpo",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "산본 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "산본제일병원",
+     "slug": "산본제일병원-gg-gunpo",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "연세이현진산부인과의원 (산본)",
+     "slug": "연세이현진산부인과의원-산본-gg-gunpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "엔젤산부인과의원",
+     "slug": "엔젤산부인과의원-gg-gunpo",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "산본 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "산본제일병원 신산본 산후조리원",
+     "slug": "산본제일병원-신산본-산후조리원-gg-gunpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "맘스포레산후조리원",
+     "slug": "맘스포레산후조리원-gg-gunpo",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "베네라산후조리원",
+     "slug": "베네라산후조리원-gg-gunpo",
+     "mentions": 20,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "산본 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하우림한의원",
+     "slug": "하우림한의원-gg-gunpo",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "몸앤장한의원",
+     "slug": "몸앤장한의원-gg-gunpo",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "산본중심한의원",
+     "slug": "산본중심한의원-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "산본 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "군포시립오금동어린이집",
+     "slug": "군포시립오금동어린이집-gg-gunpo",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "군포시립수리동어린이집",
+     "slug": "군포시립수리동어린이집-gg-gunpo",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "산본어린이집",
+     "slug": "산본어린이집-gg-gunpo",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "산본 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "솔동물의료센터",
+     "slug": "솔동물의료센터-gg-gunpo",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "산본중앙동물병원",
+     "slug": "산본중앙동물병원-gg-gunpo",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "뉴에스동물병원",
+     "slug": "뉴에스동물병원-gg-gunpo",
+     "mentions": 15,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "산본 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "킹콩샤워 안양직영점",
+     "slug": "킹콩샤워-안양직영점-gg-gunpo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "산본세차장 (군포로 777-2)",
+     "slug": "산본세차장-군포로-777-2-gg-gunpo",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "세차하는 남자",
+     "slug": "세차하는-남자-gg-gunpo",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

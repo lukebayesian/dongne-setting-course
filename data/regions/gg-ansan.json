@@ -1,0 +1,528 @@
+{
+ "slug": "gg-ansan",
+ "name": "안산시",
+ "fullName": "경기도 안산시",
+ "collectedAt": "2026-12-25T10:44:29.764Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "안산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "안산부동산공인중개사",
+     "slug": "안산부동산공인중개사-gg-ansan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "집사부동산공인중개사사무소",
+     "slug": "집사부동산공인중개사사무소-gg-ansan",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "제이공인중개사사무소",
+     "slug": "제이공인중개사사무소-gg-ansan",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "안산 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예나디자인 인테리어",
+     "slug": "예나디자인-인테리어-gg-ansan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "예원디자인 인테리어 안산점",
+     "slug": "주-예원디자인-인테리어-안산점-gg-ansan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "예원디자인",
+     "slug": "예원디자인-gg-ansan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "안산 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세종익스프레스",
+     "slug": "세종익스프레스-gg-ansan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "영구크린",
+     "slug": "영구크린-gg-ansan",
+     "mentions": 4,
+     "aiCount": 3
+    },
+    {
+     "name": "대한이사클럽 안산점",
+     "slug": "대한이사클럽-안산점-gg-ansan",
+     "mentions": 3,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "안산 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "쓱싹안산청소",
+     "slug": "쓱싹안산청소-gg-ansan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "온다클린 안산 지점",
+     "slug": "온다클린-안산-지점-gg-ansan",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "입주청소 뽀빠이클린",
+     "slug": "입주청소-뽀빠이클린-gg-ansan",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "안산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "안산 연세플란트치과의원",
+     "slug": "안산-연세플란트치과의원-gg-ansan",
+     "mentions": 11,
+     "aiCount": 6
+    },
+    {
+     "name": "바로드림치과의원 안산점",
+     "slug": "바로드림치과의원-안산점-gg-ansan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "마인드치과",
+     "slug": "마인드치과-gg-ansan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "안산 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "고잔연세소아청소년과의원",
+     "slug": "고잔연세소아청소년과의원-gg-ansan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "상록우리들소아청소년과의원",
+     "slug": "상록우리들소아청소년과의원-gg-ansan",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "고잔제일소아과의원",
+     "slug": "고잔제일소아과의원-gg-ansan",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "안산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페유일",
+     "slug": "카페유일-gg-ansan",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "젠젠 안산중앙점",
+     "slug": "젠젠-안산중앙점-gg-ansan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "카페 토프",
+     "slug": "카페-토프-gg-ansan",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "안산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "AW컨벤션",
+     "slug": "aw컨벤션-gg-ansan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "빌라드지디 안산",
+     "slug": "빌라드지디-안산-gg-ansan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "더베니르 (안산)",
+     "slug": "더베니르-안산-gg-ansan",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "안산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "휴 스튜디오 사진관",
+     "slug": "휴-스튜디오-사진관-gg-ansan",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "시안사진관 안산점",
+     "slug": "시안사진관-안산점-gg-ansan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "안산 담스튜디오",
+     "slug": "안산-담스튜디오-gg-ansan",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "안산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "데이즈피부과의원",
+     "slug": "데이즈피부과의원-gg-ansan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "뷰티공감",
+     "slug": "뷰티공감-gg-ansan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "선에스테스파 안산점",
+     "slug": "선에스테스파-안산점-gg-ansan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "안산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "살롱드로웰미 안산중앙점",
+     "slug": "살롱드로웰미-안산중앙점-gg-ansan",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "박승철헤어스투디오 안산중앙점",
+     "slug": "박승철헤어스투디오-안산중앙점-gg-ansan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 안산중앙2호점",
+     "slug": "준오헤어-안산중앙2호점-gg-ansan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "안산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "플라웜",
+     "slug": "플라웜-gg-ansan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "모닝플라워",
+     "slug": "모닝플라워-gg-ansan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃,시월",
+     "slug": "꽃-시월-gg-ansan",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "안산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로앤산부인과의원 안산점",
+     "slug": "로앤산부인과의원-안산점-gg-ansan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈피아산부인과의원",
+     "slug": "미즈피아산부인과의원-gg-ansan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "우성여성병원",
+     "slug": "우성여성병원-gg-ansan",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "안산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라움산후조리원 안산점",
+     "slug": "라움산후조리원-안산점-gg-ansan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "우성여성병원 산후조리원",
+     "slug": "우성여성병원-산후조리원-gg-ansan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "맘편한산후조리원",
+     "slug": "맘편한산후조리원-gg-ansan",
+     "mentions": 18,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "안산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해율한의원 안산점",
+     "slug": "해율한의원-안산점-gg-ansan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "사랑인한의원 안산",
+     "slug": "사랑인한의원-안산-gg-ansan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "동보한의원",
+     "slug": "동보한의원-gg-ansan",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "안산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해맑은어린이집",
+     "slug": "해맑은어린이집-gg-ansan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "근로복지공단 안산어린이집",
+     "slug": "근로복지공단-안산어린이집-gg-ansan",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "꿈이큰아이들어린이집",
+     "slug": "꿈이큰아이들어린이집-gg-ansan",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "안산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시온누리동물메디컬센터",
+     "slug": "24시온누리동물메디컬센터-gg-ansan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "조이동물의료센터",
+     "slug": "조이동물의료센터-gg-ansan",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 아프리카동물병원",
+     "slug": "24시-아프리카동물병원-gg-ansan",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "안산 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하룻강아지 (안산 애견미용실)",
+     "slug": "하룻강아지-안산-애견미용실-gg-ansan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "짱구야놀자 애견유치원 & 애견미용실",
+     "slug": "짱구야놀자-애견유치원-애견미용실-gg-ansan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "댕글몽글 (안산 애견미용샵)",
+     "slug": "댕글몽글-안산-애견미용샵-gg-ansan",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "안산 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "옐레드 애견유치원 안산고잔점",
+     "slug": "옐레드-애견유치원-안산고잔점-gg-ansan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "개스트룸 애견호텔",
+     "slug": "개스트룸-애견호텔-gg-ansan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "멍쓰홀릭 반려견 웰니스 센터",
+     "slug": "멍쓰홀릭-반려견-웰니스-센터-gg-ansan",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "안산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대복손세차장",
+     "slug": "대복손세차장-gg-ansan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "킹콩샤워 안산점",
+     "slug": "킹콩샤워-안산점-gg-ansan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "아트워시 본점",
+     "slug": "아트워시-본점-gg-ansan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

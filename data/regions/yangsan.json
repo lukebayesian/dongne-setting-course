@@ -1,0 +1,528 @@
+{
+ "slug": "yangsan",
+ "name": "양산시",
+ "fullName": "경상남도 양산시",
+ "collectedAt": "2026-12-25T10:44:30.406Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "양산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "블루밍공인중개사사무소",
+     "slug": "블루밍공인중개사사무소-yangsan",
+     "mentions": 4,
+     "aiCount": 3
+    },
+    {
+     "name": "뉴카카오부동산중개사무소",
+     "slug": "뉴카카오부동산중개사무소-yangsan",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "박시현대방7차24시공인중개사사무소",
+     "slug": "박시현대방7차24시공인중개사사무소-yangsan",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "양산 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "식군스인테리어",
+     "slug": "식군스인테리어-yangsan",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "스윗디자인",
+     "slug": "스윗디자인-yangsan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "LIV DESIGN",
+     "slug": "liv-design-yangsan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "양산 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "금호익스프레스",
+     "slug": "금호익스프레스-yangsan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "현대익스프레스 양산점",
+     "slug": "현대익스프레스-양산점-yangsan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "우리이사",
+     "slug": "우리이사-yangsan",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "양산 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "클리너스",
+     "slug": "클리너스-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "비포에프터클린 양산점",
+     "slug": "비포에프터클린-양산점-yangsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "종합청소업체 바모스",
+     "slug": "종합청소업체-바모스-yangsan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "양산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "드림화이트치과의원",
+     "slug": "드림화이트치과의원-yangsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "서울에스원치과의원 양산",
+     "slug": "서울에스원치과의원-양산-yangsan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "에이디중부치과",
+     "slug": "에이디중부치과-yangsan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "양산 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "웅상좋은아이병원",
+     "slug": "웅상좋은아이병원-yangsan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "양산아이들병원",
+     "slug": "양산아이들병원-yangsan",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "도도소아청소년과의원",
+     "slug": "도도소아청소년과의원-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "양산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "느티나무의사랑 카페",
+     "slug": "느티나무의사랑-카페-yangsan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "마고플레인 양산",
+     "slug": "마고플레인-양산-yangsan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "트리폰즈 (양산)",
+     "slug": "트리폰즈-양산-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "양산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "W웨딩홀 양산점",
+     "slug": "w웨딩홀-양산점-yangsan",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "M컨벤션 웨딩홀",
+     "slug": "m컨벤션-웨딩홀-yangsan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "더 지펠리체 웨딩",
+     "slug": "더-지펠리체-웨딩-yangsan",
+     "mentions": 20,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "양산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "사진관 너울",
+     "slug": "사진관-너울-yangsan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "빅베어스토리 양산점",
+     "slug": "빅베어스토리-양산점-yangsan",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "신기한사진관",
+     "slug": "신기한사진관-yangsan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "양산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더피어리스파",
+     "slug": "더피어리스파-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "약손명가 양산점",
+     "slug": "약손명가-양산점-yangsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "더웰에스테틱",
+     "slug": "더웰에스테틱-yangsan",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "양산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라트리헤어 스파힐 본점",
+     "slug": "라트리헤어-스파힐-본점-yangsan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "더모스트헤어 범어점",
+     "slug": "더모스트헤어-범어점-yangsan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "아무드 양산본점",
+     "slug": "아무드-양산본점-yangsan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "양산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로블랑 플레르",
+     "slug": "로블랑-플레르-yangsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "하비비",
+     "slug": "하비비-yangsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "수변꽃집",
+     "slug": "수변꽃집-yangsan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "양산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈모아여성의원",
+     "slug": "미즈모아여성의원-yangsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "에델여성의원 (양산 산부인과)",
+     "slug": "에델여성의원-양산-산부인과-yangsan",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "양산부산대학교병원",
+     "slug": "양산부산대학교병원-yangsan",
+     "mentions": 14,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "양산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈모아산후조리원",
+     "slug": "미즈모아산후조리원-yangsan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "한아름 산후조리원",
+     "slug": "한아름-산후조리원-yangsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "에델여성의원 산후조리원",
+     "slug": "에델여성의원-산후조리원-yangsan",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "양산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "마디움한의원",
+     "slug": "마디움한의원-yangsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "호랑이부부한의원 양산",
+     "slug": "호랑이부부한의원-양산-yangsan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "버드나무한의원 양산",
+     "slug": "버드나무한의원-양산-yangsan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "양산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동화숲어린이집",
+     "slug": "동화숲어린이집-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "시립양산보듬이나눔이어린이집",
+     "slug": "시립양산보듬이나눔이어린이집-yangsan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "이솔어린이집",
+     "slug": "이솔어린이집-yangsan",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "양산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "양산에스동물메디컬센터",
+     "slug": "양산에스동물메디컬센터-yangsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "신세계동물의료센터",
+     "slug": "신세계동물의료센터-yangsan",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "양산동물메디컬센터",
+     "slug": "양산동물메디컬센터-yangsan",
+     "mentions": 14,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "양산 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하트몽",
+     "slug": "하트몽-yangsan",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "도그무드",
+     "slug": "도그무드-yangsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "르네펫살롱",
+     "slug": "르네펫살롱-yangsan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "양산 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라이크어독",
+     "slug": "라이크어독-yangsan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "치즈 애견유치원&애견호텔",
+     "slug": "치즈-애견유치원-애견호텔-yangsan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "숲속댕토리애견호텔N유치원",
+     "slug": "숲속댕토리애견호텔n유치원-yangsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "양산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "양산타워셀프세차",
+     "slug": "양산타워셀프세차-yangsan",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "스마일양산셀프세차장",
+     "slug": "스마일양산셀프세차장-yangsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "ABC스팀세차 양산물금점",
+     "slug": "abc스팀세차-양산물금점-yangsan",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "seoul-eunpyeong",
+ "name": "은평구",
+ "fullName": "서울특별시 은평구",
+ "collectedAt": "2026-12-25T10:44:30.177Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "은평 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "홍선생치과교정과치과의원",
+     "slug": "홍선생치과교정과치과의원-seoul-eunpyeong",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "은평우리치과",
+     "slug": "은평우리치과-seoul-eunpyeong",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "서울바른훈치과의원",
+     "slug": "서울바른훈치과의원-seoul-eunpyeong",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "은평 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "1인1잔",
+     "slug": "1인1잔-seoul-eunpyeong",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "YM커피프로젝트",
+     "slug": "ym커피프로젝트-seoul-eunpyeong",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "스페이스헬레나",
+     "slug": "스페이스헬레나-seoul-eunpyeong",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "은평 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "채우리에스테틱 불광점",
+     "slug": "채우리에스테틱-불광점-seoul-eunpyeong",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "솔에스테틱 (은평직영점)",
+     "slug": "솔에스테틱-은평직영점-seoul-eunpyeong-2",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "스파하라 은평점",
+     "slug": "스파하라-은평점-seoul-eunpyeong",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "은평 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청추나한의원 은평",
+     "slug": "청추나한의원-은평-seoul-eunpyeong",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "청구경희한의원 은평점",
+     "slug": "청구경희한의원-은평점-seoul-eunpyeong",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "365봄한의원",
+     "slug": "365봄한의원-seoul-eunpyeong",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

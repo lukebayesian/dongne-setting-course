@@ -1,0 +1,528 @@
+{
+ "slug": "jinju",
+ "name": "진주시",
+ "fullName": "경상남도 진주시",
+ "collectedAt": "2026-12-25T10:44:30.121Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "진주 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "진주 일등 공인중개사무소",
+     "slug": "진주-일등-공인중개사무소-jinju",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "신부동산중개사무소",
+     "slug": "신부동산중개사무소-jinju",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "이노부동산공인중개사사무소",
+     "slug": "이노부동산공인중개사사무소-jinju",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "진주 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "바른건축 바른인테리어",
+     "slug": "바른건축-바른인테리어-jinju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "에코건축디자인",
+     "slug": "에코건축디자인-jinju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "재미있는인테리어 잼잼",
+     "slug": "재미있는인테리어-잼잼-jinju",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "진주 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "보금익스프레스 진주본점",
+     "slug": "보금익스프레스-진주본점-jinju",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "행복익스프레스 진주점",
+     "slug": "행복익스프레스-진주점-jinju",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "하모포장이사",
+     "slug": "하모포장이사-jinju",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "진주 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청소의신",
+     "slug": "청소의신-jinju",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "다쓸라",
+     "slug": "다쓸라-jinju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "우희 진주본점",
+     "slug": "우희-진주본점-jinju",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "진주 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청심플란트치과의원",
+     "slug": "청심플란트치과의원-jinju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "리더플란트치과의원 진주",
+     "slug": "리더플란트치과의원-진주-jinju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "진주미르치과병원",
+     "slug": "진주미르치과병원-jinju",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "진주 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예담소아청소년과병원",
+     "slug": "예담소아청소년과병원-jinju",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "튼튼소아청소년과병원",
+     "slug": "튼튼소아청소년과병원-jinju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "고운아이소아청소년과의원",
+     "slug": "고운아이소아청소년과의원-jinju",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "진주 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "은안재",
+     "slug": "은안재-jinju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "cafe AAM",
+     "slug": "cafe-aam-jinju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "로스팅웨어",
+     "slug": "로스팅웨어-jinju",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "진주 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "MBC컨벤션진주",
+     "slug": "mbc컨벤션진주-jinju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "엠컨벤션",
+     "slug": "엠컨벤션-jinju",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "더리움 웨딩홀",
+     "slug": "더리움-웨딩홀-jinju",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "진주 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우리동네사진관 진주점",
+     "slug": "우리동네사진관-진주점-jinju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "유려한스튜디오 진주점",
+     "slug": "유려한스튜디오-진주점-jinju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "솝스튜디오 진주혁신점",
+     "slug": "솝스튜디오-진주혁신점-jinju",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "진주 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "차크란 에스테틱",
+     "slug": "차크란-에스테틱-jinju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "약손명가 진주동성동점",
+     "slug": "약손명가-진주동성동점-jinju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "썸머브리즈",
+     "slug": "썸머브리즈-jinju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "진주 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "진주 퍼스트헤어 가좌점",
+     "slug": "진주-퍼스트헤어-가좌점-jinju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "라트리헤어스파힐 진주혁신점",
+     "slug": "라트리헤어스파힐-진주혁신점-jinju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "어테인헤어 진주경상대점",
+     "slug": "어테인헤어-진주경상대점-jinju",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "진주 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꽃으로물들다",
+     "slug": "꽃으로물들다-jinju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "엔블레스유",
+     "slug": "엔블레스유-jinju",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "예삐꽃방",
+     "slug": "예삐꽃방-jinju",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "진주 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "참조은산부인과의원",
+     "slug": "참조은산부인과의원-jinju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "진주미래여성병원",
+     "slug": "진주미래여성병원-jinju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "신수경산부인과의원",
+     "slug": "신수경산부인과의원-jinju",
+     "mentions": 20,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "진주 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "보람산후조리원",
+     "slug": "보람산후조리원-jinju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "미래여성산후조리원",
+     "slug": "미래여성산후조리원-jinju",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "참조은산후조리원",
+     "slug": "참조은산후조리원-jinju",
+     "mentions": 18,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "진주 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "당당한의원",
+     "slug": "당당한의원-jinju",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "진주경희한의원",
+     "slug": "진주경희한의원-jinju",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "사랑인한의원 진주",
+     "slug": "사랑인한의원-진주-jinju",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "진주 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "LH진주어린이집",
+     "slug": "lh진주어린이집-jinju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "구슬모음어린이집",
+     "slug": "구슬모음어린이집-jinju",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "가좌어린이집",
+     "slug": "가좌어린이집-jinju",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "진주 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이솝동물메디컬",
+     "slug": "이솝동물메디컬-jinju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "경상국립대학교 동물의료원",
+     "slug": "경상국립대학교-동물의료원-jinju",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "랑스종합동물병원",
+     "slug": "랑스종합동물병원-jinju",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "진주 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "몽실살롱",
+     "slug": "몽실살롱-jinju",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "엘리몽",
+     "slug": "엘리몽-jinju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "혁신 애견미용",
+     "slug": "혁신-애견미용-jinju",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "진주 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "옐레드 애견유치원&애견호텔 진주초전점",
+     "slug": "옐레드-애견유치원-애견호텔-진주초전점-jinju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "댕댕이보호구역",
+     "slug": "댕댕이보호구역-jinju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "호텔 꿀밤스테이",
+     "slug": "호텔-꿀밤스테이-jinju",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "진주 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "올댓워시 진주점",
+     "slug": "올댓워시-진주점-jinju",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "가호셀프세차장",
+     "slug": "가호셀프세차장-jinju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "남강셀프세차",
+     "slug": "남강셀프세차-jinju",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

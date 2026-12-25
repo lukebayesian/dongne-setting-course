@@ -1,0 +1,450 @@
+{
+ "slug": "incheon-bupyeong",
+ "name": "부평구",
+ "fullName": "인천광역시 부평구",
+ "collectedAt": "2026-12-25T10:44:30.050Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "부평 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미다스공인중개사사무소",
+     "slug": "미다스공인중개사사무소-incheon-bupyeong",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "도도부동산",
+     "slug": "도도부동산-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "늘봄부동산공인중개사사무소",
+     "slug": "늘봄부동산공인중개사사무소-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "부평 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "디자인큐원",
+     "slug": "주-디자인큐원-incheon-bupyeong",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "인테리어 하경",
+     "slug": "인테리어-하경-incheon-bupyeong",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "봄인테리어",
+     "slug": "봄인테리어-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "부평 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "홍클린",
+     "slug": "홍클린-incheon-bupyeong",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "유니클린텍",
+     "slug": "유니클린텍-incheon-bupyeong",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "애린클린",
+     "slug": "애린클린-incheon-bupyeong",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "부평 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부평우리치과의원 인천부평본점",
+     "slug": "부평우리치과의원-인천부평본점-incheon-bupyeong",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "라이브치과병원 인천부평",
+     "slug": "라이브치과병원-인천부평-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "부평 나우치과의원",
+     "slug": "부평-나우치과의원-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "부평 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우리소아청소년과의원",
+     "slug": "우리소아청소년과의원-incheon-bupyeong",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "부평아이들소아청소년과",
+     "slug": "부평아이들소아청소년과-incheon-bupyeong",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "연세이든소아청소년과",
+     "slug": "연세이든소아청소년과-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 6
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "부평 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "BP:D CAFE",
+     "slug": "bp-d-cafe-incheon-bupyeong",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "몰린커피로스트",
+     "slug": "몰린커피로스트-incheon-bupyeong",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "묵음",
+     "slug": "묵음-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "부평 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "빌라드마리",
+     "slug": "빌라드마리-incheon-bupyeong",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "웨스턴팰리스호텔웨딩",
+     "slug": "웨스턴팰리스호텔웨딩-incheon-bupyeong",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "더베르루미에",
+     "slug": "더베르루미에-incheon-bupyeong",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "부평 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "엔제이스튜디오",
+     "slug": "엔제이스튜디오-incheon-bupyeong",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "이렇게 좋은 날 부평점",
+     "slug": "이렇게-좋은-날-부평점-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "수상한사진관 부평점",
+     "slug": "수상한사진관-부평점-incheon-bupyeong",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "부평 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "브이메디스파",
+     "slug": "브이메디스파-incheon-bupyeong",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "에이블메디스킨 인천부평점",
+     "slug": "에이블메디스킨-인천부평점-incheon-bupyeong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "바얀스파 부평점",
+     "slug": "바얀스파-부평점-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "부평 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리안헤어 부평시장역점",
+     "slug": "리안헤어-부평시장역점-incheon-bupyeong",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "휴이엠헤어 부평점",
+     "slug": "휴이엠헤어-부평점-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "궁서채 부평점",
+     "slug": "궁서채-부평점-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "부평 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "그순간 꽃 부평점",
+     "slug": "그순간-꽃-부평점-incheon-bupyeong",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "더뮤즈플라워",
+     "slug": "더뮤즈플라워-incheon-bupyeong",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "진선미꽃 2호점",
+     "slug": "진선미꽃-2호점-incheon-bupyeong",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "부평 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "새봄여성병원",
+     "slug": "새봄여성병원-incheon-bupyeong",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원",
+     "slug": "애플산부인과의원-incheon-bupyeong",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "삼성미즈산부인과",
+     "slug": "삼성미즈산부인과-incheon-bupyeong",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "부평 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "장백한의원",
+     "slug": "장백한의원-incheon-bupyeong",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "미올한의원 인천부평점",
+     "slug": "미올한의원-인천부평점-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "인천부평 끗 한의원",
+     "slug": "인천부평-끗-한의원-incheon-bupyeong",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "부평 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시부평종합동물의료센터",
+     "slug": "24시부평종합동물의료센터-incheon-bupyeong",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "부평24시 SKY동물의료센터",
+     "slug": "부평24시-sky동물의료센터-incheon-bupyeong",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "모모동물의료센터",
+     "slug": "모모동물의료센터-incheon-bupyeong",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "부평 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "그루밍사랑",
+     "slug": "그루밍사랑-incheon-bupyeong",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "우주를줄개",
+     "slug": "우주를줄개-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "베베멍",
+     "slug": "베베멍-incheon-bupyeong",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "부평 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "메가펫애견호텔",
+     "slug": "메가펫애견호텔-incheon-bupyeong",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "슬기로운 멍생활 (부평 애견호텔)",
+     "slug": "슬기로운-멍생활-부평-애견호텔-incheon-bupyeong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "멍생멍사 애견호텔·유치원",
+     "slug": "멍생멍사-애견호텔-유치원-incheon-bupyeong",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "부평 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "디테일링하다 부평본점",
+     "slug": "디테일링하다-부평본점-incheon-bupyeong",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "킹콩샤워 셀프세차장 송내직영점",
+     "slug": "킹콩샤워-셀프세차장-송내직영점-incheon-bupyeong",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "비샤인디테일링 손세차장",
+     "slug": "비샤인디테일링-손세차장-incheon-bupyeong",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  }
+ }
+}

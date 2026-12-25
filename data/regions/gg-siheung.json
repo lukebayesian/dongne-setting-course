@@ -1,0 +1,450 @@
+{
+ "slug": "gg-siheung",
+ "name": "시흥시",
+ "fullName": "경기도 시흥시",
+ "collectedAt": "2026-12-25T10:44:29.934Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "시흥 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "배곧강남공인중개사사무소",
+     "slug": "배곧강남공인중개사사무소-gg-siheung",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "8949부동산 공인중개사사무소",
+     "slug": "8949부동산-공인중개사사무소-gg-siheung",
+     "mentions": 3,
+     "aiCount": 2
+    },
+    {
+     "name": "목감역호반써밋공인중개사사무소",
+     "slug": "목감역호반써밋공인중개사사무소-gg-siheung",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "시흥 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "모두가인테리어",
+     "slug": "모두가인테리어-gg-siheung",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "사람공간 인테리어",
+     "slug": "사람공간-인테리어-gg-siheung",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "하나디자인",
+     "slug": "하나디자인-gg-siheung",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "시흥 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유니클린텍",
+     "slug": "유니클린텍-gg-siheung",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "청소헤븐",
+     "slug": "청소헤븐-gg-siheung",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "클린캅",
+     "slug": "클린캅-gg-siheung",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "시흥 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "샤인치과의원",
+     "slug": "샤인치과의원-gg-siheung",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "올스마일치과 시흥점",
+     "slug": "올스마일치과-시흥점-gg-siheung",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "서울정성드림치과의원",
+     "slug": "서울정성드림치과의원-gg-siheung",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "시흥 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이조은행복쑥쑥소아청소년과의원",
+     "slug": "아이조은행복쑥쑥소아청소년과의원-gg-siheung",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "꾸러기소아청소년과",
+     "slug": "꾸러기소아청소년과-gg-siheung",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "아이조은365연합소아청소년과",
+     "slug": "아이조은365연합소아청소년과-gg-siheung",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "시흥 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청화공간",
+     "slug": "청화공간-gg-siheung",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "쇼어",
+     "slug": "쇼어-gg-siheung",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "레이크우드",
+     "slug": "레이크우드-gg-siheung",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "시흥 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우리동네사진관 시흥배곧점",
+     "slug": "우리동네사진관-시흥배곧점-gg-siheung",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "디온스튜디오 배곧점",
+     "slug": "디온스튜디오-배곧점-gg-siheung",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "배곧 이층사진관",
+     "slug": "배곧-이층사진관-gg-siheung",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "시흥 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더스킨",
+     "slug": "더스킨-gg-siheung",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "올에스테틱 배곧본점",
+     "slug": "올에스테틱-배곧본점-gg-siheung",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "리멤버피부과의원",
+     "slug": "리멤버피부과의원-gg-siheung",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "시흥 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "26도헤어 시흥은계점",
+     "slug": "26도헤어-시흥은계점-gg-siheung",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "준오헤어 시흥신세계점",
+     "slug": "준오헤어-시흥신세계점-gg-siheung",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "이철헤어커커 시흥은계점",
+     "slug": "이철헤어커커-시흥은계점-gg-siheung",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "시흥 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "플라소피",
+     "slug": "플라소피-gg-siheung",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "로랑의 정원",
+     "slug": "로랑의-정원-gg-siheung",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "미미드플레르",
+     "slug": "미미드플레르-gg-siheung",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "시흥 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예진산부인과의원",
+     "slug": "예진산부인과의원-gg-siheung",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "중앙산부인과의원",
+     "slug": "중앙산부인과의원-gg-siheung",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "리움산부인과",
+     "slug": "리움산부인과-gg-siheung",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "시흥 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시흥시 공공산후조리원",
+     "slug": "시흥시-공공산후조리원-gg-siheung",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "에스제일 산후조리원",
+     "slug": "에스제일-산후조리원-gg-siheung",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "라임산후조리원",
+     "slug": "라임산후조리원-gg-siheung",
+     "mentions": 18,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "시흥 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "숨쉬는한의원 시흥",
+     "slug": "숨쉬는한의원-시흥-gg-siheung",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "사랑한의원 시흥장곡",
+     "slug": "사랑한의원-시흥장곡-gg-siheung",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "능곡해나무한의원 시흥장현",
+     "slug": "능곡해나무한의원-시흥장현-gg-siheung",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "시흥 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시립시흥시청역동원어린이집",
+     "slug": "시립시흥시청역동원어린이집-gg-siheung",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "아이플러스어린이집",
+     "slug": "아이플러스어린이집-gg-siheung",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "시립대야어린이집",
+     "slug": "시립대야어린이집-gg-siheung",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "시흥 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시흥24시센트럴동물의료센터",
+     "slug": "시흥24시센트럴동물의료센터-gg-siheung",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 스마트 동물의료센터",
+     "slug": "24시-스마트-동물의료센터-gg-siheung",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "시흥탑동물의료센터",
+     "slug": "시흥탑동물의료센터-gg-siheung",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "시흥 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우주개스타",
+     "slug": "우주개스타-gg-siheung",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "메리그루밍",
+     "slug": "메리그루밍-gg-siheung",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "그루밍이즈 시흥장현지구점",
+     "slug": "그루밍이즈-시흥장현지구점-gg-siheung",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "시흥 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세차의고수 시흥시청점",
+     "slug": "세차의고수-시흥시청점-gg-siheung",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "피트인",
+     "slug": "피트인-gg-siheung",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "워시존 시흥장현점",
+     "slug": "워시존-시흥장현점-gg-siheung",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

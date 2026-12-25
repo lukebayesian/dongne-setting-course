@@ -1,0 +1,268 @@
+{
+ "slug": "seoul-dongdaemun",
+ "name": "동대문구",
+ "fullName": "서울특별시 동대문구",
+ "collectedAt": "2026-12-25T10:44:30.166Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "청량리 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "삼미공인중개사사무소",
+     "slug": "삼미공인중개사사무소-seoul-dongdaemun",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "청량리 사구이사 부동산",
+     "slug": "청량리-사구이사-부동산-seoul-dongdaemun",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "스카이(SKY)공인중개사사무소",
+     "slug": "스카이-sky-공인중개사사무소-seoul-dongdaemun",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "청량리 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청량리연세휴치과의원",
+     "slug": "청량리연세휴치과의원-seoul-dongdaemun",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "서울유플란트치과의원 청량리",
+     "slug": "서울유플란트치과의원-청량리-seoul-dongdaemun",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "연세스카이치과의원",
+     "slug": "연세스카이치과의원-seoul-dongdaemun",
+     "mentions": 14,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "청량리 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페청량",
+     "slug": "카페청량-seoul-dongdaemun",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "커피한약방 청량리점",
+     "slug": "커피한약방-청량리점-seoul-dongdaemun",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "스타벅스 경동1960점",
+     "slug": "스타벅스-경동1960점-seoul-dongdaemun",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "청량리 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "L65 호텔웨딩컨벤션",
+     "slug": "l65-호텔웨딩컨벤션-seoul-dongdaemun",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "벨라루체웨딩홀 서울점",
+     "slug": "벨라루체웨딩홀-서울점-seoul-dongdaemun",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "세종대왕기념관웨딩홀",
+     "slug": "세종대왕기념관웨딩홀-seoul-dongdaemun",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "청량리 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스튜디오 사계",
+     "slug": "스튜디오-사계-seoul-dongdaemun",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "나른 스튜디오",
+     "slug": "나른-스튜디오-seoul-dongdaemun",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "사진상점F",
+     "slug": "사진상점f-seoul-dongdaemun",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "청량리 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우브에스테틱",
+     "slug": "우브에스테틱-seoul-dongdaemun",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "피어나스킨랩",
+     "slug": "피어나스킨랩-seoul-dongdaemun",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "약손명가 청량리점",
+     "slug": "약손명가-청량리점-seoul-dongdaemun",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "청량리 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "박승철헤어스투디오 청량리점",
+     "slug": "박승철헤어스투디오-청량리점-seoul-dongdaemun",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "디어울헤어",
+     "slug": "디어울헤어-seoul-dongdaemun",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "어반트랜드 청량리점",
+     "slug": "어반트랜드-청량리점-seoul-dongdaemun",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "청량리 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제너럴플라워&카페 롯데백화점 청량리점",
+     "slug": "제너럴플라워-카페-롯데백화점-청량리점-seoul-dongdaemun",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "아이린플라워 청량리점",
+     "slug": "아이린플라워-청량리점-seoul-dongdaemun",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "리피러브",
+     "slug": "리피러브-seoul-dongdaemun",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "청량리 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈아인산부인과",
+     "slug": "미즈아인산부인과-seoul-dongdaemun",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "여자의봄산부인과",
+     "slug": "여자의봄산부인과-seoul-dongdaemun",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "김흥기산부인과의원",
+     "slug": "김흥기산부인과의원-seoul-dongdaemun",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "청량리 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청량리손한의원",
+     "slug": "청량리손한의원-seoul-dongdaemun",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "척추나한의원 청량리",
+     "slug": "척추나한의원-청량리-seoul-dongdaemun",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "청추나한의원",
+     "slug": "청추나한의원-seoul-dongdaemun",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "slug": "gg-dongtan",
+ "name": "화성시",
+ "fullName": "경기도 화성시",
+ "collectedAt": "2026-12-25T10:44:29.812Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "동탄 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "김선미 공인중개사사무소",
+     "slug": "김선미-공인중개사사무소-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "동탄부동산똑똑공인중개사사무소",
+     "slug": "동탄부동산똑똑공인중개사사무소-gg-dongtan",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "동탄부자공인중개사사무소",
+     "slug": "동탄부자공인중개사사무소-gg-dongtan",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "동탄 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동탄인테리어 디그레이디자인",
+     "slug": "동탄인테리어-디그레이디자인-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "모모랩디자인 동탄점",
+     "slug": "모모랩디자인-동탄점-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "하우스테라피",
+     "slug": "하우스테라피-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "동탄 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꼼꼼이자매들",
+     "slug": "꼼꼼이자매들-gg-dongtan",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "공감입주청소",
+     "slug": "공감입주청소-gg-dongtan",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "김팀장의홈케어 동탄점",
+     "slug": "김팀장의홈케어-동탄점-gg-dongtan",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "동탄 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동탄하나로치과의원",
+     "slug": "동탄하나로치과의원-gg-dongtan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "동탄센트럴치과병원",
+     "slug": "동탄센트럴치과병원-gg-dongtan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "동탄 이즈치과",
+     "slug": "동탄-이즈치과-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "동탄 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "베스트아이들병원",
+     "slug": "베스트아이들병원-gg-dongtan",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "동탄연세소아청소년과",
+     "slug": "동탄연세소아청소년과-gg-dongtan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "센트럴아동병원",
+     "slug": "센트럴아동병원-gg-dongtan",
+     "mentions": 13,
+     "aiCount": 6
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "동탄 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "어반리st 동탄점",
+     "slug": "어반리st-동탄점-gg-dongtan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "라크드미엘",
+     "slug": "라크드미엘-gg-dongtan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "테라로사 동탄호수점",
+     "slug": "테라로사-동탄호수점-gg-dongtan",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "동탄 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아르떼벨라웨딩컨벤션 (동탄)",
+     "slug": "아르떼벨라웨딩컨벤션-동탄-gg-dongtan",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "ICT밸리컨벤션 (용인)",
+     "slug": "ict밸리컨벤션-용인-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "라미에르 웨딩 (오산)",
+     "slug": "라미에르-웨딩-오산-gg-dongtan",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "동탄 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시안사진관 동탄점",
+     "slug": "시안사진관-동탄점-gg-dongtan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "동탄카림사진관 본점",
+     "slug": "동탄카림사진관-본점-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "스튜디오 달라",
+     "slug": "스튜디오-달라-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "동탄 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "퓨어스킨테라피",
+     "slug": "퓨어스킨테라피-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "스킨앤유 동탄점",
+     "slug": "스킨앤유-동탄점-gg-dongtan",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "수봄에스테틱 롯데백화점 동탄점",
+     "slug": "수봄에스테틱-롯데백화점-동탄점-gg-dongtan",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "동탄 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 동탄호수점",
+     "slug": "준오헤어-동탄호수점-gg-dongtan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "준오헤어 동탄SRT역점",
+     "slug": "준오헤어-동탄srt역점-gg-dongtan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "꾸밈 동탄역점",
+     "slug": "꾸밈-동탄역점-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "동탄 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에든플라워",
+     "slug": "에든플라워-gg-dongtan",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "조각의정원 동탄점",
+     "slug": "조각의정원-동탄점-gg-dongtan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "플로모네",
+     "slug": "플로모네-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "동탄 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동탄제일병원",
+     "slug": "동탄제일병원-gg-dongtan",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원",
+     "slug": "애플산부인과의원-gg-dongtan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "미즈파크산부인과의원",
+     "slug": "미즈파크산부인과의원-gg-dongtan",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "동탄 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동탄제일프리미엄산후조리원",
+     "slug": "동탄제일프리미엄산후조리원-gg-dongtan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "아이소리산후조리원",
+     "slug": "아이소리산후조리원-gg-dongtan",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "노블아이",
+     "slug": "노블아이-gg-dongtan",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "동탄 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동탄 리아한의원",
+     "slug": "동탄-리아한의원-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "동탄진맥한의원",
+     "slug": "동탄진맥한의원-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "아이조아한의원",
+     "slug": "아이조아한의원-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "동탄 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시립동탄어린이집",
+     "slug": "시립동탄어린이집-gg-dongtan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "근로복지공단 화성어린이집",
+     "slug": "근로복지공단-화성어린이집-gg-dongtan",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "시립숲속어린이집",
+     "slug": "시립숲속어린이집-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "동탄 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 동탄 리더스 동물의료원",
+     "slug": "24시-동탄-리더스-동물의료원-gg-dongtan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "24시동탄시티동물의료센터",
+     "slug": "24시동탄시티동물의료센터-gg-dongtan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 동탄 이음동물의료센터",
+     "slug": "24시-동탄-이음동물의료센터-gg-dongtan",
+     "mentions": 15,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "동탄 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "몽슈몽슈",
+     "slug": "몽슈몽슈-gg-dongtan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "쵸쵸그루밍",
+     "slug": "쵸쵸그루밍-gg-dongtan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "똑독 반려견미용실",
+     "slug": "똑독-반려견미용실-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "동탄 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "마인드몽",
+     "slug": "마인드몽-gg-dongtan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "아이조아펫파크 동탄점",
+     "slug": "아이조아펫파크-동탄점-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔 동탄점",
+     "slug": "놀러오개-애견유치원-애견호텔-동탄점-gg-dongtan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "동탄 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "컴인워시 동탄점",
+     "slug": "컴인워시-동탄점-gg-dongtan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "카앤쿡 동탄점",
+     "slug": "카앤쿡-동탄점-gg-dongtan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "컴인워시 동탄신도시점",
+     "slug": "컴인워시-동탄신도시점-gg-dongtan",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "slug": "seoul-gwangjin",
+ "name": "광진구",
+ "fullName": "서울특별시 광진구",
+ "collectedAt": "2026-12-25T10:44:30.239Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "건대 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "건대부동산공인중개사사무소",
+     "slug": "건대부동산공인중개사사무소-seoul-gwangjin",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "집토스 건대점",
+     "slug": "집토스-건대점-seoul-gwangjin",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "건대부동산",
+     "slug": "건대부동산-seoul-gwangjin",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "건대 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "건대기억치과의원",
+     "slug": "건대기억치과의원-seoul-gwangjin",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "S리더치과병원",
+     "slug": "s리더치과병원-seoul-gwangjin",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "연세휴치과건대점",
+     "slug": "연세휴치과건대점-seoul-gwangjin",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "건대 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "도우터 건대점",
+     "slug": "도우터-건대점-seoul-gwangjin",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "카페 아르무아",
+     "slug": "카페-아르무아-seoul-gwangjin",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "에스프레소바 투또톤토",
+     "slug": "에스프레소바-투또톤토-seoul-gwangjin",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "건대 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "KU컨벤션웨딩홀",
+     "slug": "ku컨벤션웨딩홀-seoul-gwangjin",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "까사그랑데 센트로",
+     "slug": "까사그랑데-센트로-seoul-gwangjin",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "스타시티아트홀",
+     "slug": "스타시티아트홀-seoul-gwangjin",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "건대 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "토담쓰담 스튜디오 건대점",
+     "slug": "토담쓰담-스튜디오-건대점-seoul-gwangjin",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "서울 건대 레코디드",
+     "slug": "서울-건대-레코디드-seoul-gwangjin",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "더앵글스튜디오",
+     "slug": "더앵글스튜디오-seoul-gwangjin",
+     "mentions": 11,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "건대 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에즈블랑 건대스타시티몰점",
+     "slug": "에즈블랑-건대스타시티몰점-seoul-gwangjin",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "벨라인에스테틱 건대점",
+     "slug": "벨라인에스테틱-건대점-seoul-gwangjin",
+     "mentions": 7,
+     "aiCount": 5
+    },
+    {
+     "name": "달리아에스테틱 건대점",
+     "slug": "달리아에스테틱-건대점-seoul-gwangjin",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "건대 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "헤어더뷰 건대점",
+     "slug": "헤어더뷰-건대점-seoul-gwangjin",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "준오헤어 건대역2호점",
+     "slug": "준오헤어-건대역2호점-seoul-gwangjin",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "헤어톡톡 건대점",
+     "slug": "헤어톡톡-건대점-seoul-gwangjin",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "건대 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "손끝에서만발하다",
+     "slug": "손끝에서만발하다-seoul-gwangjin",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "스노우폭스 플라워 건대입구점",
+     "slug": "스노우폭스-플라워-건대입구점-seoul-gwangjin",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "러브썸 건대점",
+     "slug": "러브썸-건대점-seoul-gwangjin",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "건대 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "건대 와이산부인과의원",
+     "slug": "건대-와이산부인과의원-seoul-gwangjin",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "로앤산부인과 건대점",
+     "slug": "로앤산부인과-건대점-seoul-gwangjin",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "이유여성의원",
+     "slug": "이유여성의원-seoul-gwangjin",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "건대 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청구경희한의원 건대점",
+     "slug": "청구경희한의원-건대점-seoul-gwangjin",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "건대 끗 한의원",
+     "slug": "건대-끗-한의원-seoul-gwangjin",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "건대365행복한의원",
+     "slug": "건대365행복한의원-seoul-gwangjin",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "건대 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "건국대학교 부속동물병원",
+     "slug": "건국대학교-부속동물병원-seoul-gwangjin",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "로얄도그&캣메디컬센터 스타건대점",
+     "slug": "로얄도그-캣메디컬센터-스타건대점-seoul-gwangjin",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "아이본동물병원",
+     "slug": "아이본동물병원-seoul-gwangjin",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  }
+ }
+}

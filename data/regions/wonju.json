@@ -1,0 +1,528 @@
+{
+ "slug": "wonju",
+ "name": "원주시",
+ "fullName": "강원특별자치도 원주시",
+ "collectedAt": "2026-12-25T10:44:30.385Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "원주 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부동산여기요공인중개사사무소",
+     "slug": "부동산여기요공인중개사사무소-wonju",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "반도유보라 해오름공인중개사사무소",
+     "slug": "반도유보라-해오름공인중개사사무소-wonju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "좋은날공인중개사 사무소",
+     "slug": "좋은날공인중개사-사무소-wonju",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "원주 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "공간인테리어장식",
+     "slug": "공간인테리어장식-wonju",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "원주라인인테리어",
+     "slug": "원주라인인테리어-wonju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "꾸밈인테리어",
+     "slug": "꾸밈인테리어-wonju",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "원주 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "송학익스프레스",
+     "slug": "송학익스프레스-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "대신익스프레스",
+     "slug": "대신익스프레스-wonju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "엄태용익스프레스",
+     "slug": "엄태용익스프레스-wonju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "원주 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "원클린",
+     "slug": "원클린-wonju",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "노다지청소",
+     "slug": "노다지청소-wonju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "다온클린",
+     "slug": "다온클린-wonju",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "원주 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울매일치과병원 (원주)",
+     "slug": "서울매일치과병원-원주-wonju",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "28지킴이치과의원",
+     "slug": "28지킴이치과의원-wonju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "원주치과의원",
+     "slug": "원주치과의원-wonju",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "원주 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우리들소아과의원",
+     "slug": "우리들소아과의원-wonju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "드림365소아청소년과의원",
+     "slug": "드림365소아청소년과의원-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "페런트연합소아청소년과이비인후과의원",
+     "slug": "페런트연합소아청소년과이비인후과의원-wonju",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "원주 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스톤크릭",
+     "slug": "스톤크릭-wonju",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "사니다 카페",
+     "slug": "사니다-카페-wonju",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "카페 로톤다",
+     "slug": "카페-로톤다-wonju",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "원주 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "빌라 드 아모르 원주",
+     "slug": "빌라-드-아모르-원주-wonju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "호텔인터불고 원주 웨딩홀",
+     "slug": "호텔인터불고-원주-웨딩홀-wonju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "베로나지디",
+     "slug": "베로나지디-wonju",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "원주 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "바우하우스 스튜디오",
+     "slug": "바우하우스-스튜디오-wonju",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "원주사진관 포토라임",
+     "slug": "원주사진관-포토라임-wonju",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "더플로우스튜디오",
+     "slug": "더플로우스튜디오-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "원주 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "올리다 에스테틱 원주점",
+     "slug": "올리다-에스테틱-원주점-wonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "스파머시",
+     "slug": "스파머시-wonju",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "밴스의원 원주",
+     "slug": "밴스의원-원주-wonju",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "원주 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리안헤어 원주무실점",
+     "slug": "리안헤어-원주무실점-wonju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "에이바헤어 원주혁신점",
+     "slug": "에이바헤어-원주혁신점-wonju",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "그로잉살롱 원주점",
+     "slug": "그로잉살롱-원주점-wonju",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "원주 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "벨로데이 (원주 꽃집)",
+     "slug": "벨로데이-원주-꽃집-wonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "더피어나다",
+     "slug": "더피어나다-wonju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "데이드림 플라워",
+     "slug": "데이드림-플라워-wonju",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "원주 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미래산부인과의원",
+     "slug": "미래산부인과의원-wonju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "연세순풍산부인과의원",
+     "slug": "연세순풍산부인과의원-wonju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "율산부인과의원",
+     "slug": "율산부인과의원-wonju",
+     "mentions": 15,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "원주 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈산후조리원",
+     "slug": "미즈산후조리원-wonju",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "프리티가든",
+     "slug": "프리티가든-wonju",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "연세순풍산후조리원",
+     "slug": "연세순풍산후조리원-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "원주 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "모아한의원 원주",
+     "slug": "모아한의원-원주-wonju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "바른한의원 원주",
+     "slug": "바른한의원-원주-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "무실한의원",
+     "slug": "무실한의원-wonju",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "원주 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "원주시청어린이집",
+     "slug": "원주시청어린이집-wonju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "원주더샵어린이집",
+     "slug": "원주더샵어린이집-wonju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "원주보듬이나눔이어린이집",
+     "slug": "원주보듬이나눔이어린이집-wonju",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "원주 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "원주24시스카이동물메디컬센터",
+     "slug": "원주24시스카이동물메디컬센터-wonju",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "누리종합동물병원 원주 본점",
+     "slug": "누리종합동물병원-원주-본점-wonju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "두루동물병원",
+     "slug": "두루동물병원-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "원주 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "애니펫살롱",
+     "slug": "애니펫살롱-wonju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "아이엠도그",
+     "slug": "아이엠도그-wonju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "댕댕미장원",
+     "slug": "댕댕미장원-wonju",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "원주 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "멍스테이션",
+     "slug": "멍스테이션-wonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "바나개 애견유치원 호텔",
+     "slug": "바나개-애견유치원-호텔-wonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "아이엠도그",
+     "slug": "아이엠도그-wonju",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "원주 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해바라기손세차",
+     "slug": "해바라기손세차-wonju",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "카토피아 손세차장",
+     "slug": "카토피아-손세차장-wonju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "백미터 세차장",
+     "slug": "백미터-세차장-wonju",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  }
+ }
+}

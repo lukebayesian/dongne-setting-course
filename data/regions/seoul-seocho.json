@@ -1,0 +1,320 @@
+{
+ "slug": "seoul-seocho",
+ "name": "서초구",
+ "fullName": "서울특별시 서초구",
+ "collectedAt": "2026-12-25T10:44:30.285Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "서초 부동산 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하이공인중개사사무소",
+     "slug": "하이공인중개사사무소-seoul-seocho",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "메이플자이성연공인중개사사무소",
+     "slug": "메이플자이성연공인중개사사무소-seoul-seocho",
+     "mentions": 3,
+     "aiCount": 1
+    },
+    {
+     "name": "반포큰공인중개사사무소",
+     "slug": "반포큰공인중개사사무소-seoul-seocho",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "서초 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-seoul-seocho",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "청소의신 서초점",
+     "slug": "청소의신-서초점-seoul-seocho",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "신바람입주청소",
+     "slug": "신바람입주청소-seoul-seocho",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "서초 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "강남레옹치과의원",
+     "slug": "강남레옹치과의원-seoul-seocho",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "연세굿데이치과 양재점",
+     "slug": "연세굿데이치과-양재점-seoul-seocho",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "서울탑치과병원",
+     "slug": "서울탑치과병원-seoul-seocho",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "서초 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이로 (EERO)",
+     "slug": "이로-eero-seoul-seocho",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "리플렉트커피 로스팅 랩",
+     "slug": "리플렉트커피-로스팅-랩-seoul-seocho",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "미니말레 뢰스터리&커피 바 서초교대점",
+     "slug": "미니말레-뢰스터리-커피-바-서초교대점-seoul-seocho",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "서초 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더화이트베일",
+     "slug": "더화이트베일-seoul-seocho",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "엘타워",
+     "slug": "엘타워-seoul-seocho",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "아펠가모 반포",
+     "slug": "아펠가모-반포-seoul-seocho",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "서초 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "자월에스테틱",
+     "slug": "자월에스테틱-seoul-seocho",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "선에스테스파 서초본점",
+     "slug": "선에스테스파-서초본점-seoul-seocho",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "올리다 에스테틱 강남역점",
+     "slug": "올리다-에스테틱-강남역점-seoul-seocho",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "서초 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 강남역화이트점",
+     "slug": "준오헤어-강남역화이트점-seoul-seocho",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "오즈 서초교대점",
+     "slug": "오즈-서초교대점-seoul-seocho",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "차홍룸 강남대로점",
+     "slug": "차홍룸-강남대로점-seoul-seocho",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "서초 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라포레드희아틀리에",
+     "slug": "라포레드희아틀리에-seoul-seocho",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "로플라워",
+     "slug": "로플라워-seoul-seocho",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "꽃인사",
+     "slug": "꽃인사-seoul-seocho",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "서초 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서초하나산부인과의원",
+     "slug": "서초하나산부인과의원-seoul-seocho",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "서초리한산부인과의원",
+     "slug": "서초리한산부인과의원-seoul-seocho",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "최상산부인과의원",
+     "slug": "최상산부인과의원-seoul-seocho",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "서초 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서초바른한의원",
+     "slug": "서초바른한의원-seoul-seocho",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "이비안한의원",
+     "slug": "이비안한의원-seoul-seocho",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "하늘마음한의원 서초강남점",
+     "slug": "하늘마음한의원-서초강남점-seoul-seocho",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "서초 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "푸르니서초어린이집",
+     "slug": "푸르니서초어린이집-seoul-seocho",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "서초구립하나푸르니반포어린이집",
+     "slug": "서초구립하나푸르니반포어린이집-seoul-seocho",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "서초구립 서초그랑자이어린이집",
+     "slug": "서초구립-서초그랑자이어린이집-seoul-seocho",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "서초 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "헬릭스동물메디컬센터",
+     "slug": "헬릭스동물메디컬센터-seoul-seocho",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "VIP동물의료센터 서초점",
+     "slug": "vip동물의료센터-서초점-seoul-seocho",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "서초이음동물병원",
+     "slug": "서초이음동물병원-seoul-seocho",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

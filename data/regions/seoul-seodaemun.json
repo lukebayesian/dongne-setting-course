@@ -1,0 +1,294 @@
+{
+ "slug": "seoul-seodaemun",
+ "name": "서대문구",
+ "fullName": "서울특별시 서대문구",
+ "collectedAt": "2026-12-25T10:44:30.292Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "신촌 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신촌 날개 공인중개사사무소",
+     "slug": "신촌-날개-공인중개사사무소-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "신촌 프라임 공인중개사사무소",
+     "slug": "신촌-프라임-공인중개사사무소-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "신촌우리공인중개사사무소",
+     "slug": "신촌우리공인중개사사무소-seoul-seodaemun",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "신촌 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라이크치과의원",
+     "slug": "라이크치과의원-seoul-seodaemun",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "신촌다인치과병원",
+     "slug": "신촌다인치과병원-seoul-seodaemun",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "연세고운미소치과의원 신촌1호점",
+     "slug": "연세고운미소치과의원-신촌1호점-seoul-seodaemun",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "신촌 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "파이홀",
+     "slug": "파이홀-seoul-seodaemun",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "클로리스 신촌본점",
+     "slug": "클로리스-신촌본점-seoul-seodaemun",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "렛미얼론",
+     "slug": "렛미얼론-seoul-seodaemun",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "신촌 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "포크스튜디오 이대점",
+     "slug": "포크스튜디오-이대점-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "포토페이스 사진관",
+     "slug": "포토페이스-사진관-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "블링스튜디오",
+     "slug": "블링스튜디오-seoul-seodaemun",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "신촌 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "달리아 에스테틱 신촌점",
+     "slug": "달리아-에스테틱-신촌점-seoul-seodaemun",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "피브이에스테틱",
+     "slug": "피브이에스테틱-seoul-seodaemun",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "가인미가 신촌이대역점",
+     "slug": "가인미가-신촌이대역점-seoul-seodaemun",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "신촌 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 신촌점",
+     "slug": "준오헤어-신촌점-seoul-seodaemun",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "차홍룸 신촌점",
+     "slug": "차홍룸-신촌점-seoul-seodaemun",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "헤어더뷰 신촌점",
+     "slug": "헤어더뷰-신촌점-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "신촌 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라벨플레르",
+     "slug": "라벨플레르-seoul-seodaemun",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "스노우폭스플라워 신촌점",
+     "slug": "스노우폭스플라워-신촌점-seoul-seodaemun",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "리안플라워",
+     "slug": "리안플라워-seoul-seodaemun",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "신촌 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신촌티오피산부인과의원",
+     "slug": "신촌티오피산부인과의원-seoul-seodaemun",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원 신촌점",
+     "slug": "애플산부인과의원-신촌점-seoul-seodaemun",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "그대안에산부인과의원 신촌점",
+     "slug": "그대안에산부인과의원-신촌점-seoul-seodaemun",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "신촌 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해아림한의원 신촌점",
+     "slug": "해아림한의원-신촌점-seoul-seodaemun",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "리유한의원 신촌점",
+     "slug": "리유한의원-신촌점-seoul-seodaemun",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "신촌김지영한의원",
+     "slug": "신촌김지영한의원-seoul-seodaemun",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "신촌 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신촌어린이집",
+     "slug": "신촌어린이집-seoul-seodaemun",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "신수동 신촌숲어린이집",
+     "slug": "신수동-신촌숲어린이집-seoul-seodaemun",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "연세대학교신촌캠퍼스유진어린이집",
+     "slug": "연세대학교신촌캠퍼스유진어린이집-seoul-seodaemun",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "신촌 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "웨스턴 동물의료센터 (노고산동)",
+     "slug": "웨스턴-동물의료센터-노고산동-seoul-seodaemun",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "신촌 숲 동물병원 (마포구 광성로)",
+     "slug": "신촌-숲-동물병원-마포구-광성로-seoul-seodaemun",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "동물병원 누리에뜰",
+     "slug": "동물병원-누리에뜰-seoul-seodaemun",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

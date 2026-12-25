@@ -1,0 +1,320 @@
+{
+ "slug": "seoul-gangdong",
+ "name": "강동구",
+ "fullName": "서울특별시 강동구",
+ "collectedAt": "2026-12-25T10:44:30.191Z",
+ "leaves": {
+  "services-home-cleaning": {
+   "question": "강동 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-seoul-gangdong",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "비포에프터클린",
+     "slug": "비포에프터클린-seoul-gangdong",
+     "mentions": 5,
+     "aiCount": 4
+    },
+    {
+     "name": "클린알파고",
+     "slug": "클린알파고-seoul-gangdong",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "강동 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "디어스치과",
+     "slug": "디어스치과-seoul-gangdong",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "서울더자연치과",
+     "slug": "서울더자연치과-seoul-gangdong",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "닥터재일치과",
+     "slug": "닥터재일치과-seoul-gangdong",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "강동 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우드멜로우",
+     "slug": "우드멜로우-seoul-gangdong",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "스윗솔트",
+     "slug": "스윗솔트-seoul-gangdong",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "커피몽타주 성내",
+     "slug": "커피몽타주-성내-seoul-gangdong",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "강동 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "루벨 강동점",
+     "slug": "루벨-강동점-seoul-gangdong",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "KDW웨딩 (강동구 소재)",
+     "slug": "kdw웨딩-강동구-소재-seoul-gangdong",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "라비니움 (강동권 웨딩홀)",
+     "slug": "라비니움-강동권-웨딩홀-seoul-gangdong",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "강동 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리더스사진관",
+     "slug": "리더스사진관-seoul-gangdong",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "미소 사진관",
+     "slug": "미소-사진관-seoul-gangdong",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "헤지스튜디오 강동천호잠실점",
+     "slug": "헤지스튜디오-강동천호잠실점-seoul-gangdong",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "강동 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 천호로데오점",
+     "slug": "준오헤어-천호로데오점-seoul-gangdong",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "유메즈헤어 천호점",
+     "slug": "유메즈헤어-천호점-seoul-gangdong",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "에코쟈뎅 현대백화점 천호점",
+     "slug": "에코쟈뎅-현대백화점-천호점-seoul-gangdong",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "강동 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "플라워하나 강동구청점",
+     "slug": "플라워하나-강동구청점-seoul-gangdong",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "무채화",
+     "slug": "무채화-seoul-gangdong",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "dewdew",
+     "slug": "dewdew-seoul-gangdong",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "강동 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "고은빛여성병원",
+     "slug": "고은빛여성병원-seoul-gangdong",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "서울미즈병원",
+     "slug": "서울미즈병원-seoul-gangdong",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "강동드림산부인과",
+     "slug": "강동드림산부인과-seoul-gangdong",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "강동 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "퍼스트스마일 산후조리원",
+     "slug": "퍼스트스마일-산후조리원-seoul-gangdong",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "강동드림산후조리원",
+     "slug": "강동드림산후조리원-seoul-gangdong",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "가율산후조리원",
+     "slug": "가율산후조리원-seoul-gangdong",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "강동 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "365 하늘애한의원 강동본점",
+     "slug": "365-하늘애한의원-강동본점-seoul-gangdong",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "강동경희한의원",
+     "slug": "강동경희한의원-seoul-gangdong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "도약한의원",
+     "slug": "도약한의원-seoul-gangdong",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "강동 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "구립고일어린이집",
+     "slug": "구립고일어린이집-seoul-gangdong",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "강동아이슐레어린이집",
+     "slug": "강동아이슐레어린이집-seoul-gangdong",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "강동어린이집",
+     "slug": "강동어린이집-seoul-gangdong",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "강동 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로얄동물메디컬센터 강동",
+     "slug": "로얄동물메디컬센터-강동-seoul-gangdong",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "강동24시SKY동물의료센터",
+     "slug": "강동24시sky동물의료센터-seoul-gangdong",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 더파크동물의료센터",
+     "slug": "24시-더파크동물의료센터-seoul-gangdong",
+     "mentions": 13,
+     "aiCount": 6
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "slug": "gwangju-sangmu",
+ "name": "서구",
+ "fullName": "광주광역시 서구",
+ "collectedAt": "2026-12-25T10:44:30.013Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "상무지구 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "완플란트치과의원 광주",
+     "slug": "완플란트치과의원-광주-gwangju-sangmu",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "제이엘치과의원",
+     "slug": "제이엘치과의원-gwangju-sangmu",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "미르치과병원",
+     "slug": "미르치과병원-gwangju-sangmu",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "상무지구 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "퍼니스 카페앤라운지",
+     "slug": "퍼니스-카페앤라운지-gwangju-sangmu",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "카페304 상무본점",
+     "slug": "카페304-상무본점-gwangju-sangmu",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "광주 상무지구 조용한 카페 존제의존재",
+     "slug": "광주-상무지구-조용한-카페-존제의존재-gwangju-sangmu",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "상무지구 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라붐웨딩홀",
+     "slug": "라붐웨딩홀-gwangju-sangmu",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "JS웨딩컨벤션",
+     "slug": "js웨딩컨벤션-gwangju-sangmu",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "글로리아웨딩홀",
+     "slug": "글로리아웨딩홀-gwangju-sangmu",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "상무지구 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "위트 셀프사진관 상무지구점",
+     "slug": "위트-셀프사진관-상무지구점-gwangju-sangmu",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "모노스튜디오 시청점",
+     "slug": "모노스튜디오-시청점-gwangju-sangmu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "스튜디오오늘",
+     "slug": "스튜디오오늘-gwangju-sangmu",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "상무지구 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온에스테틱",
+     "slug": "온에스테틱-gwangju-sangmu",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "끌리메 광주점",
+     "slug": "끌리메-광주점-gwangju-sangmu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "보니토에스테틱",
+     "slug": "보니토에스테틱-gwangju-sangmu",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "상무지구 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유호뷰티클래스 상무점",
+     "slug": "유호뷰티클래스-상무점-gwangju-sangmu",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "하이퍼헤어 광주상무지구점",
+     "slug": "하이퍼헤어-광주상무지구점-gwangju-sangmu",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "430헤어 상무지구점",
+     "slug": "430헤어-상무지구점-gwangju-sangmu",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "상무지구 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스마일플라워",
+     "slug": "스마일플라워-gwangju-sangmu",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 꽃집 금싸빠 상무점",
+     "slug": "24시-꽃집-금싸빠-상무점-gwangju-sangmu",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "에떼르넬플뢰르",
+     "slug": "에떼르넬플뢰르-gwangju-sangmu",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "상무지구 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈피아병원",
+     "slug": "미즈피아병원-gwangju-sangmu",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "최세미산부인과의원",
+     "slug": "최세미산부인과의원-gwangju-sangmu",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "문현주산부인과의원",
+     "slug": "문현주산부인과의원-gwangju-sangmu",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "상무지구 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "태영명가한의원 광주상무",
+     "slug": "태영명가한의원-광주상무-gwangju-sangmu",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "끗한의원 광주상무점",
+     "slug": "끗한의원-광주상무점-gwangju-sangmu",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "상무365한방병원",
+     "slug": "상무365한방병원-gwangju-sangmu",
+     "mentions": 15,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "상무지구 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "노터치 자동세차 더편한세차 상무점",
+     "slug": "노터치-자동세차-더편한세차-상무점-gwangju-sangmu",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "도도세차장 치평점",
+     "slug": "도도세차장-치평점-gwangju-sangmu",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "씻자 (CITZA) 광주 상무지구점",
+     "slug": "씻자-citza-광주-상무지구점-gwangju-sangmu",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

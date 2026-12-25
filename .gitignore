@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+.next/
+.cache/
+next-env.d.ts
+*.tsbuildinfo
+
+# 공개 저장소에는 올리지 않는 작업 파일
+/genrank_explore.py
+/genrank-explore-output.json
+/web_draft_mockup_1.png
+/web_draft_mockup_2.png

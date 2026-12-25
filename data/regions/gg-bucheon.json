@@ -1,0 +1,528 @@
+{
+ "slug": "gg-bucheon",
+ "name": "부천시",
+ "fullName": "경기도 부천시",
+ "collectedAt": "2026-12-25T10:44:29.787Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "부천 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "번영부동산공인중개사사무소",
+     "slug": "번영부동산공인중개사사무소-gg-bucheon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "일루미현대부동산 공인중개사사무소",
+     "slug": "일루미현대부동산-공인중개사사무소-gg-bucheon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "제일좋은부동산공인중개사사무소",
+     "slug": "제일좋은부동산공인중개사사무소-gg-bucheon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "부천 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미소디자인",
+     "slug": "주식회사-미소디자인-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "디엠디자인인테리어",
+     "slug": "디엠디자인인테리어-gg-bucheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "한샘리하우스 롯데 부천중동점",
+     "slug": "한샘리하우스-롯데-부천중동점-gg-bucheon",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "부천 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하나익스프레스",
+     "slug": "하나익스프레스-gg-bucheon",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "K 이사천사",
+     "slug": "k-이사천사-gg-bucheon",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "이사의달인 부천점",
+     "slug": "이사의달인-부천점-gg-bucheon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "부천 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "힘이소사클린",
+     "slug": "힘이소사클린-gg-bucheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-gg-bucheon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "비포에프터클린",
+     "slug": "비포에프터클린-gg-bucheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "부천 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "메가플란트치과의원 부천",
+     "slug": "메가플란트치과의원-부천-gg-bucheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "부천정플란트치과의원",
+     "slug": "부천정플란트치과의원-gg-bucheon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "부천사과나무치과병원",
+     "slug": "부천사과나무치과병원-gg-bucheon",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "부천 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부천서울어린이병원",
+     "slug": "부천서울어린이병원-gg-bucheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "신나라소아청소년과의원",
+     "slug": "신나라소아청소년과의원-gg-bucheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "송내연합의원",
+     "slug": "송내연합의원-gg-bucheon",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "부천 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스페이스작",
+     "slug": "스페이스작-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "더옥길 베이커리&브런치카페",
+     "slug": "더옥길-베이커리-브런치카페-gg-bucheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "크리드나인",
+     "slug": "크리드나인-gg-bucheon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "부천 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "소풍컨벤션웨딩",
+     "slug": "소풍컨벤션웨딩-gg-bucheon",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "MJ컨벤션 (부천)",
+     "slug": "mj컨벤션-부천-gg-bucheon",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "라비에벨웨딩 (부천)",
+     "slug": "라비에벨웨딩-부천-gg-bucheon",
+     "mentions": 21,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "부천 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "사랑이야기스튜디오 부천점",
+     "slug": "사랑이야기스튜디오-부천점-gg-bucheon",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "굿데이사진관",
+     "slug": "굿데이사진관-gg-bucheon",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "더좋은패밀리포토",
+     "slug": "더좋은패밀리포토-gg-bucheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "부천 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온에스테틱 부천점",
+     "slug": "온에스테틱-부천점-gg-bucheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "봄엔뷰티",
+     "slug": "봄엔뷰티-gg-bucheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "로비엘에스테틱 부천상동점",
+     "slug": "로비엘에스테틱-부천상동점-gg-bucheon",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "부천 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이엘헤어 부천상동점",
+     "slug": "아이엘헤어-부천상동점-gg-bucheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "르비아헤어 부천점",
+     "slug": "르비아헤어-부천점-gg-bucheon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "엘리아더헤어",
+     "slug": "엘리아더헤어-gg-bucheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "부천 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유토아시스",
+     "slug": "유토아시스-gg-bucheon",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "블룸메르시플라워 부천점",
+     "slug": "블룸메르시플라워-부천점-gg-bucheon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "미드나잇블룸",
+     "slug": "미드나잇블룸-gg-bucheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "부천 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울여성병원",
+     "slug": "서울여성병원-gg-bucheon",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "삼성미래산부인과",
+     "slug": "삼성미래산부인과-gg-bucheon",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "초앤유여성병원",
+     "slug": "초앤유여성병원-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "부천 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울여성 산후조리원",
+     "slug": "서울여성-산후조리원-gg-bucheon",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "삼성미래 산후조리원",
+     "slug": "삼성미래-산후조리원-gg-bucheon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "로엔 산후조리원",
+     "slug": "로엔-산후조리원-gg-bucheon",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "부천 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부천자생한방병원",
+     "slug": "부천자생한방병원-gg-bucheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "인애한의원 부천",
+     "slug": "인애한의원-부천-gg-bucheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "365백세부부한의원 부천",
+     "slug": "365백세부부한의원-부천-gg-bucheon",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "부천 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "상동어린이집",
+     "slug": "상동어린이집-gg-bucheon",
+     "mentions": 6,
+     "aiCount": 5
+    },
+    {
+     "name": "꿈이랑어린이집",
+     "slug": "꿈이랑어린이집-gg-bucheon",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "복사골문화센터어린이집",
+     "slug": "복사골문화센터어린이집-gg-bucheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "부천 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 해든동물메디컬센터",
+     "slug": "24시-해든동물메디컬센터-gg-bucheon",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 옥길아라동물의료센터",
+     "slug": "24시-옥길아라동물의료센터-gg-bucheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "비엔동물전문의료센터",
+     "slug": "비엔동물전문의료센터-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "부천 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부천 애견미용 댕댕역",
+     "slug": "부천-애견미용-댕댕역-gg-bucheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "글로시 퍼",
+     "slug": "글로시-퍼-gg-bucheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "커몽",
+     "slug": "커몽-gg-bucheon",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "부천 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "옐레드",
+     "slug": "옐레드-gg-bucheon",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "베리독하우스",
+     "slug": "베리독하우스-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "도그인포레스트",
+     "slug": "도그인포레스트-gg-bucheon",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "부천 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오토스테이 부천 엠케어점",
+     "slug": "오토스테이-부천-엠케어점-gg-bucheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "별빛카워시",
+     "slug": "별빛카워시-gg-bucheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "테라워시 개러지 부천본점",
+     "slug": "테라워시-개러지-부천본점-gg-bucheon",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  }
+ }
+}

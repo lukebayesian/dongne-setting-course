@@ -1,0 +1,502 @@
+{
+ "slug": "sejong",
+ "name": "세종특별자치시",
+ "fullName": "세종특별자치시",
+ "collectedAt": "2026-12-25T10:44:30.158Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "세종 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세종아파트 몽땅 공인중개사사무소",
+     "slug": "세종아파트-몽땅-공인중개사사무소-sejong",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "세종몽땅부동산 공인중개사사무소",
+     "slug": "세종몽땅부동산-공인중개사사무소-sejong",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "이지공인중개사사무소",
+     "slug": "이지공인중개사사무소-sejong",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "세종 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더케이컴퍼니",
+     "slug": "더케이컴퍼니-sejong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "세종에이스도배",
+     "slug": "세종에이스도배-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "한샘 세종점",
+     "slug": "한샘-세종점-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "세종 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "새집느낌",
+     "slug": "새집느낌-sejong",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "먼지도둑 세종점",
+     "slug": "먼지도둑-세종점-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "방이반짝",
+     "slug": "방이반짝-sejong",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "세종 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세종스타치과",
+     "slug": "세종스타치과-sejong",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "앨리스치과의원",
+     "slug": "앨리스치과의원-sejong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "이도치과의원",
+     "slug": "이도치과의원-sejong",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "세종 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세종성모소아청소년과의원",
+     "slug": "세종성모소아청소년과의원-sejong",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "퍼스트아이소아청소년과의원",
+     "slug": "퍼스트아이소아청소년과의원-sejong",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "웰키즈소아청소년과의원",
+     "slug": "웰키즈소아청소년과의원-sejong",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "세종 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페45",
+     "slug": "카페45-sejong",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "빈스텔라 (세종)",
+     "slug": "빈스텔라-세종-sejong",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "플레져",
+     "slug": "플레져-sejong",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "세종 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "베어트리파크 블리스가든 웨딩홀",
+     "slug": "베어트리파크-블리스가든-웨딩홀-sejong",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "코트야드 바이 메리어트 세종 웨딩홀",
+     "slug": "코트야드-바이-메리어트-세종-웨딩홀-sejong",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "오티움 웨딩컨벤션",
+     "slug": "오티움-웨딩컨벤션-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "세종 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "치즈사진관",
+     "slug": "치즈사진관-sejong",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃구름스튜디오",
+     "slug": "꽃구름스튜디오-sejong",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "시안사진관 세종점",
+     "slug": "시안사진관-세종점-sejong",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "세종 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "손길에스테틱 세종본점",
+     "slug": "손길에스테틱-세종본점-sejong",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "세종 스노우의원",
+     "slug": "세종-스노우의원-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "세종퍼스트피부과의원",
+     "slug": "세종퍼스트피부과의원-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "세종 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이디헤어 세종소담점",
+     "slug": "아이디헤어-세종소담점-sejong",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "아이디헤어 세종청사점",
+     "slug": "아이디헤어-세종청사점-sejong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "아이디헤어 세종나성점",
+     "slug": "아이디헤어-세종나성점-sejong",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "세종 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더케이플로라",
+     "slug": "더케이플로라-sejong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "플로라윤",
+     "slug": "플로라윤-sejong",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "꽃님이네",
+     "slug": "꽃님이네-sejong",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "세종 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서산부인과의원",
+     "slug": "서산부인과의원-sejong",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "세종제일산부인과의원",
+     "slug": "세종제일산부인과의원-sejong",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "트리니움여성병원",
+     "slug": "트리니움여성병원-sejong",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "세종 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "연세산후조리원",
+     "slug": "연세산후조리원-sejong",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "르보아 산후조리원",
+     "slug": "르보아-산후조리원-sejong",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "봄날산후조리원",
+     "slug": "봄날산후조리원-sejong",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "세종 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경희피어라한의원 세종",
+     "slug": "경희피어라한의원-세종-sejong",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "세종센텀한의원",
+     "slug": "세종센텀한의원-sejong",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "세종시365으랏차한의원",
+     "slug": "세종시365으랏차한의원-sejong",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "세종 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "충녕어린이집",
+     "slug": "충녕어린이집-sejong",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "참조은어린이집",
+     "slug": "참조은어린이집-sejong",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "세종다정어린이집",
+     "slug": "세종다정어린이집-sejong",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "세종 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "햇살가득동물병원",
+     "slug": "햇살가득동물병원-sejong",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "세종충북대학교동물병원",
+     "slug": "세종충북대학교동물병원-sejong",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "티어하임동물병원",
+     "slug": "티어하임동물병원-sejong",
+     "mentions": 13,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "세종 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "펫미팅",
+     "slug": "펫미팅-sejong",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "비니베니",
+     "slug": "비니베니-sejong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "댕스라지",
+     "slug": "댕스라지-sejong",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "세종 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "레인바우 (세종본점 / 연서점)",
+     "slug": "레인바우-세종본점-연서점-sejong",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "편하개놀다가냥",
+     "slug": "편하개놀다가냥-sejong",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "에브리댕댕 스테이",
+     "slug": "에브리댕댕-스테이-sejong",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "세종 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시포커스",
+     "slug": "워시포커스-sejong",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "카앤쿡 세종점",
+     "slug": "카앤쿡-세종점-sejong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "세차앤새차",
+     "slug": "세차앤새차-sejong",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

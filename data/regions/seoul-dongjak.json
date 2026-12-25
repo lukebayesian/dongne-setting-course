@@ -1,0 +1,294 @@
+{
+ "slug": "seoul-dongjak",
+ "name": "동작구",
+ "fullName": "서울특별시 동작구",
+ "collectedAt": "2026-12-25T10:44:30.173Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "사당 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스마트공인중개사사무소",
+     "slug": "스마트공인중개사사무소-seoul-dongjak",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "딩동부동산공인중개사사무소",
+     "slug": "딩동부동산공인중개사사무소-seoul-dongjak",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "사당역공인중개사사무소",
+     "slug": "사당역공인중개사사무소-seoul-dongjak",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "사당 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "단단플란트치과의원",
+     "slug": "단단플란트치과의원-seoul-dongjak",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "따뜻한치과병원",
+     "slug": "따뜻한치과병원-seoul-dongjak",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "오늘하루치과의원",
+     "slug": "오늘하루치과의원-seoul-dongjak",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "사당 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오쎄",
+     "slug": "오쎄-seoul-dongjak",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "헬무트커피로스터스",
+     "slug": "헬무트커피로스터스-seoul-dongjak",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "페니힐스 커피스테이션",
+     "slug": "페니힐스-커피스테이션-seoul-dongjak",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "사당 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세인트메리스 강남",
+     "slug": "세인트메리스-강남-seoul-dongjak",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "아르테스웨딩",
+     "slug": "아르테스웨딩-seoul-dongjak",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "더에스비웨딩컨벤션",
+     "slug": "더에스비웨딩컨벤션-seoul-dongjak",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "사당 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "사진예술원",
+     "slug": "사진예술원-seoul-dongjak",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "스튜디오147",
+     "slug": "스튜디오147-seoul-dongjak",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "포토필스튜디오",
+     "slug": "포토필스튜디오-seoul-dongjak",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "사당 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더 물오름",
+     "slug": "더-물오름-seoul-dongjak",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "스킨쓰담 사당역점",
+     "slug": "스킨쓰담-사당역점-seoul-dongjak",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "결이고은 에스테틱 사당점",
+     "slug": "결이고은-에스테틱-사당점-seoul-dongjak",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "사당 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 사당역점",
+     "slug": "준오헤어-사당역점-seoul-dongjak",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "에이바헤어 사당역점",
+     "slug": "에이바헤어-사당역점-seoul-dongjak",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "메르시모몽",
+     "slug": "메르시모몽-seoul-dongjak",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "사당 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "써니드플레르 사당역점",
+     "slug": "써니드플레르-사당역점-seoul-dongjak",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "레지에로플라워",
+     "slug": "레지에로플라워-seoul-dongjak",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "화인당",
+     "slug": "화인당-seoul-dongjak",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "사당 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "루이스산부인과의원",
+     "slug": "루이스산부인과의원-seoul-dongjak",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "사당역 이경림산부인과",
+     "slug": "사당역-이경림산부인과-seoul-dongjak",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "솜산부인과의원",
+     "slug": "솜산부인과의원-seoul-dongjak",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "사당 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "사당365한의원",
+     "slug": "사당365한의원-seoul-dongjak",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "맑은숲한의원",
+     "slug": "맑은숲한의원-seoul-dongjak",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "윤슬재한의원",
+     "slug": "윤슬재한의원-seoul-dongjak",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "사당 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 데이원 동물의료센터",
+     "slug": "24시-데이원-동물의료센터-seoul-dongjak",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "사당동물병원",
+     "slug": "사당동물병원-seoul-dongjak",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "굿파파 24시 반려동물건강검진센터",
+     "slug": "굿파파-24시-반려동물건강검진센터-seoul-dongjak",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  }
+ }
+}

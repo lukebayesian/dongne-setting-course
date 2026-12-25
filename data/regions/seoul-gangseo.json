@@ -1,0 +1,294 @@
+{
+ "slug": "seoul-gangseo",
+ "name": "강서구",
+ "fullName": "서울특별시 강서구",
+ "collectedAt": "2026-12-25T10:44:30.215Z",
+ "leaves": {
+  "services-home-cleaning": {
+   "question": "강서 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "반짝반짝클린",
+     "slug": "반짝반짝클린-seoul-gangseo",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "오다클린",
+     "slug": "오다클린-seoul-gangseo",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-seoul-gangseo",
+     "mentions": 4,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "강서 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "365서울원탑치과의원 강서본점",
+     "slug": "365서울원탑치과의원-강서본점-seoul-gangseo",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "이편한세상치과의원 화곡점",
+     "slug": "이편한세상치과의원-화곡점-seoul-gangseo",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "더와이즈치과병원",
+     "slug": "더와이즈치과병원-seoul-gangseo",
+     "mentions": 7,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "강서 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "어나더사이드",
+     "slug": "어나더사이드-seoul-gangseo",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "깅꼬서울",
+     "slug": "깅꼬서울-seoul-gangseo",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "오프레스트 로스터리",
+     "slug": "오프레스트-로스터리-seoul-gangseo",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "강서 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더뉴컨벤션웨딩",
+     "slug": "더뉴컨벤션웨딩-seoul-gangseo",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "더베뉴지서울",
+     "slug": "더베뉴지서울-seoul-gangseo",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "보타닉파크웨딩",
+     "slug": "보타닉파크웨딩-seoul-gangseo",
+     "mentions": 23,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "강서 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에이블메디스킨 강서마곡점",
+     "slug": "에이블메디스킨-강서마곡점-seoul-gangseo",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "라운지스파 마곡본점",
+     "slug": "라운지스파-마곡본점-seoul-gangseo",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "청심재스파 화곡본점",
+     "slug": "청심재스파-화곡본점-seoul-gangseo",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "강서 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "차홍룸 마곡점",
+     "slug": "차홍룸-마곡점-seoul-gangseo",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "디얼스 마곡역점",
+     "slug": "디얼스-마곡역점-seoul-gangseo",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 마곡역점",
+     "slug": "준오헤어-마곡역점-seoul-gangseo",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "강서 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유광사여성병원",
+     "slug": "유광사여성병원-seoul-gangseo",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "미즈메디병원",
+     "slug": "미즈메디병원-seoul-gangseo",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "메디엘라산부인과",
+     "slug": "메디엘라산부인과-seoul-gangseo",
+     "mentions": 16,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "강서 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리베 마곡점",
+     "slug": "리베-마곡점-seoul-gangseo",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "디어원",
+     "slug": "디어원-seoul-gangseo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "라엘르마곡",
+     "slug": "라엘르마곡-seoul-gangseo",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "강서 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "바른마음한의원 마곡발산점",
+     "slug": "바른마음한의원-마곡발산점-seoul-gangseo",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "까치한의원",
+     "slug": "까치한의원-seoul-gangseo",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "금맥한의원",
+     "slug": "금맥한의원-seoul-gangseo",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "강서 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "둥근마음어린이집",
+     "slug": "둥근마음어린이집-seoul-gangseo",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "구립아이누리어린이집",
+     "slug": "구립아이누리어린이집-seoul-gangseo",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "강서어린이집",
+     "slug": "강서어린이집-seoul-gangseo",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "강서 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "강서YD동물의료센터",
+     "slug": "강서yd동물의료센터-seoul-gangseo",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 강서 젠틀리동물의료센터",
+     "slug": "24시-강서-젠틀리동물의료센터-seoul-gangseo",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "아프리카 동물 메디컬센터",
+     "slug": "아프리카-동물-메디컬센터-seoul-gangseo",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "seoul-jung",
+ "name": "중구",
+ "fullName": "서울특별시 중구",
+ "collectedAt": "2026-12-25T10:44:30.251Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "을지로 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "명동콤비치과의원",
+     "slug": "명동콤비치과의원-seoul-jung",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "센터원서울치과의원 을지로",
+     "slug": "센터원서울치과의원-을지로-seoul-jung",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "연세본치과의원",
+     "slug": "연세본치과의원-seoul-jung",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "을지로 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "커피한약방",
+     "slug": "커피한약방-seoul-jung",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "호텔수선화",
+     "slug": "호텔수선화-seoul-jung",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "적당",
+     "slug": "적당-seoul-jung",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "을지로 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "망우삼림 (을지로점)",
+     "slug": "망우삼림-을지로점-seoul-jung",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "스튜디오 공실 (을지로)",
+     "slug": "스튜디오-공실-을지로-seoul-jung",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "모먼트을지",
+     "slug": "모먼트을지-seoul-jung",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "을지로 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "그라벨르헤어 을지로점",
+     "slug": "그라벨르헤어-을지로점-seoul-jung",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "준오헤어 명동예술극장점",
+     "slug": "준오헤어-명동예술극장점-seoul-jung",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "헤어위드동행 을지로점",
+     "slug": "헤어위드동행-을지로점-seoul-jung",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "을지로 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "비밀정원",
+     "slug": "비밀정원-seoul-jung",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃이오면 을지로3가점",
+     "slug": "꽃이오면-을지로3가점-seoul-jung",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "이슬향기플라워",
+     "slug": "이슬향기플라워-seoul-jung",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "을지로 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "애플산부인과의원 명동",
+     "slug": "애플산부인과의원-명동-seoul-jung",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "프라임여성의원",
+     "slug": "프라임여성의원-seoul-jung",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "로앤산부인과 종로점",
+     "slug": "로앤산부인과-종로점-seoul-jung",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "을지로 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "본라인한의원 을지로점",
+     "slug": "본라인한의원-을지로점-seoul-jung",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "하늘마음한의원 을지로점",
+     "slug": "하늘마음한의원-을지로점-seoul-jung",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "진심온한의원",
+     "slug": "진심온한의원-seoul-jung",
+     "mentions": 12,
+     "aiCount": 6
+    }
+   ]
+  }
+ }
+}

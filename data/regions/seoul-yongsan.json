@@ -1,0 +1,372 @@
+{
+ "slug": "seoul-yongsan",
+ "name": "용산구",
+ "fullName": "서울특별시 용산구",
+ "collectedAt": "2026-12-25T10:44:30.347Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "용산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "용산부동산카페공인중개사사무소",
+     "slug": "용산부동산카페공인중개사사무소-seoul-yongsan",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "녹스공인중개사사무소",
+     "slug": "녹스공인중개사사무소-seoul-yongsan",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "몬트레아한남공인중개사사무소",
+     "slug": "몬트레아한남공인중개사사무소-seoul-yongsan",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "용산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "인터서울치과의원",
+     "slug": "인터서울치과의원-seoul-yongsan",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "더행복한치과의원",
+     "slug": "더행복한치과의원-seoul-yongsan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "서울일미치과의원",
+     "slug": "서울일미치과의원-seoul-yongsan",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "용산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "도토리 용산점",
+     "slug": "도토리-용산점-seoul-yongsan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "하이브 플레이그라운드",
+     "slug": "하이브-플레이그라운드-seoul-yongsan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "카페슈스 용산점",
+     "slug": "카페슈스-용산점-seoul-yongsan",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "용산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "로얄파크컨벤션",
+     "slug": "로얄파크컨벤션-seoul-yongsan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "나인트리 프리미어 로카우스 호텔",
+     "slug": "나인트리-프리미어-로카우스-호텔-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "남산예술원 웨딩홀",
+     "slug": "남산예술원-웨딩홀-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "용산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "감나무 사진관",
+     "slug": "감나무-사진관-seoul-yongsan",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "오디티모드",
+     "slug": "오디티모드-seoul-yongsan",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "사진관 소회모먼트 용산점",
+     "slug": "사진관-소회모먼트-용산점-seoul-yongsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "용산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "위뷰티 용산점",
+     "slug": "위뷰티-용산점-seoul-yongsan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "에스테틱을 담은 용산본점",
+     "slug": "에스테틱을-담은-용산본점-seoul-yongsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "더트리니티스파 용산점",
+     "slug": "더트리니티스파-용산점-seoul-yongsan",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "용산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 용산아이파크몰점",
+     "slug": "준오헤어-용산아이파크몰점-seoul-yongsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "오캄 용산아이파크몰점",
+     "slug": "오캄-용산아이파크몰점-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "차홍룸 용산센트럴점",
+     "slug": "차홍룸-용산센트럴점-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "용산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "플로블랑 신용산",
+     "slug": "플로블랑-신용산-seoul-yongsan",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "블룸앤그린",
+     "slug": "블룸앤그린-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "필로시코스 플라워 (용산점)",
+     "slug": "필로시코스-플라워-용산점-seoul-yongsan",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "용산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "다이아산부인과의원",
+     "slug": "다이아산부인과의원-seoul-yongsan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "채움산부인과의원",
+     "slug": "채움산부인과의원-seoul-yongsan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "하모니여성의원",
+     "slug": "하모니여성의원-seoul-yongsan",
+     "mentions": 18,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "용산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "트리니티 산후조리원",
+     "slug": "트리니티-산후조리원-seoul-yongsan",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "와튼젤리 용산마포점",
+     "slug": "와튼젤리-용산마포점-seoul-yongsan",
+     "mentions": 11,
+     "aiCount": 6
+    },
+    {
+     "name": "더드림 산후조리원",
+     "slug": "더드림-산후조리원-seoul-yongsan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "용산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경희류한의원",
+     "slug": "경희류한의원-seoul-yongsan",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "자윤한의원 용산",
+     "slug": "자윤한의원-용산-seoul-yongsan",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "젠한의원",
+     "slug": "젠한의원-seoul-yongsan",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "용산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "동빙고어린이집",
+     "slug": "동빙고어린이집-seoul-yongsan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "꿈누리어린이집",
+     "slug": "꿈누리어린이집-seoul-yongsan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "국방부청사어린이집",
+     "slug": "국방부청사어린이집-seoul-yongsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "용산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시유동물메디컬센터",
+     "slug": "시유동물메디컬센터-seoul-yongsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "좋아서하는 동물병원",
+     "slug": "좋아서하는-동물병원-seoul-yongsan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 더힐동물의료센터",
+     "slug": "24시-더힐동물의료센터-seoul-yongsan",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "용산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더워시 24시 실내 셀프세차 서울 용산점",
+     "slug": "더워시-24시-실내-셀프세차-서울-용산점-seoul-yongsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "오리엔탈 피닉스 용산본점",
+     "slug": "오리엔탈-피닉스-용산본점-seoul-yongsan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "유워시 셀프세차장 마포용산센터",
+     "slug": "유워시-셀프세차장-마포용산센터-seoul-yongsan",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  }
+ }
+}

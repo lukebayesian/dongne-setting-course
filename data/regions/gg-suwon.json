@@ -1,0 +1,528 @@
+{
+ "slug": "gg-suwon",
+ "name": "수원시",
+ "fullName": "경기도 수원시",
+ "collectedAt": "2026-12-25T10:44:29.950Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "수원 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수원 코리아부동산",
+     "slug": "수원-코리아부동산-gg-suwon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "넘버원공인중개사",
+     "slug": "넘버원공인중개사-gg-suwon",
+     "mentions": 3,
+     "aiCount": 2
+    },
+    {
+     "name": "광교힐스테이트공인중개사사무소",
+     "slug": "광교힐스테이트공인중개사사무소-gg-suwon",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "수원 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신영인테리어",
+     "slug": "신영인테리어-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "컨셉트D 광교점",
+     "slug": "컨셉트d-광교점-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "LX하우시스 지인스퀘어 수원",
+     "slug": "lx하우시스-지인스퀘어-수원-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "수원 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24번가",
+     "slug": "24번가-gg-suwon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "쌍용익스프레스",
+     "slug": "쌍용익스프레스-gg-suwon",
+     "mentions": 3,
+     "aiCount": 1
+    },
+    {
+     "name": "이사냥",
+     "slug": "이사냥-gg-suwon",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "수원 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-gg-suwon",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "새집느낌 수원",
+     "slug": "새집느낌-수원-gg-suwon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "유니클린텍",
+     "slug": "유니클린텍-gg-suwon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "수원 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "광교365리움치과병원 수원",
+     "slug": "광교365리움치과병원-수원-gg-suwon",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "퍼스티지치과의원",
+     "slug": "퍼스티지치과의원-gg-suwon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "웃는얼굴치과의원 수원점",
+     "slug": "웃는얼굴치과의원-수원점-gg-suwon",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "수원 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수원아이편한병원",
+     "slug": "수원아이편한병원-gg-suwon",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "성모수소아청소년과의원",
+     "slug": "성모수소아청소년과의원-gg-suwon",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "아주맑은소아청소년과의원",
+     "slug": "아주맑은소아청소년과의원-gg-suwon",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "수원 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "정지영커피로스터즈 행궁본점",
+     "slug": "정지영커피로스터즈-행궁본점-gg-suwon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "경안당",
+     "slug": "경안당-gg-suwon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "카페디아즈",
+     "slug": "카페디아즈-gg-suwon",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "수원 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "파티움하우스 수원",
+     "slug": "파티움하우스-수원-gg-suwon",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "메리빌리아 더프레스티지",
+     "slug": "메리빌리아-더프레스티지-gg-suwon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "수원파티웨딩유",
+     "slug": "수원파티웨딩유-gg-suwon",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "수원 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "새로나스튜디오",
+     "slug": "새로나스튜디오-gg-suwon",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "부엉이스튜디오",
+     "slug": "부엉이스튜디오-gg-suwon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "시안사진관 수원점",
+     "slug": "시안사진관-수원점-gg-suwon",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "수원 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온에스테틱 수원점",
+     "slug": "온에스테틱-수원점-gg-suwon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "라이온미 에스테틱",
+     "slug": "라이온미-에스테틱-gg-suwon",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "올리다 에스테틱 수원본점",
+     "slug": "올리다-에스테틱-수원본점-gg-suwon",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "수원 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "헤어다이아 수원역점",
+     "slug": "헤어다이아-수원역점-gg-suwon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "위스퍼그로브 광교점",
+     "slug": "위스퍼그로브-광교점-gg-suwon",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "살롱가르마 인계점",
+     "slug": "살롱가르마-인계점-gg-suwon",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "수원 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "릴리플라워",
+     "slug": "릴리플라워-gg-suwon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "트리앤플라워",
+     "slug": "트리앤플라워-gg-suwon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "산나리플라워",
+     "slug": "산나리플라워-gg-suwon",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "수원 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시온여성병원",
+     "slug": "시온여성병원-gg-suwon",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "쉬즈메디병원",
+     "slug": "쉬즈메디병원-gg-suwon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "세인트마리여성병원",
+     "slug": "세인트마리여성병원-gg-suwon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "수원 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수원제일산후조리원",
+     "slug": "수원제일산후조리원-gg-suwon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "연세산후조리원",
+     "slug": "연세산후조리원-gg-suwon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "더케어 산후조리원",
+     "slug": "더케어-산후조리원-gg-suwon",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "수원 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "윤빛한의원 수원영통",
+     "slug": "윤빛한의원-수원영통-gg-suwon",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "해율한의원 수원점",
+     "slug": "해율한의원-수원점-gg-suwon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "수원역광장한의원",
+     "slug": "수원역광장한의원-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "수원 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경기도청어린이집",
+     "slug": "경기도청어린이집-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "시립그린어린이집",
+     "slug": "시립그린어린이집-gg-suwon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "시립세곡어린이집",
+     "slug": "시립세곡어린이집-gg-suwon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "수원 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "당신의동물의료센터",
+     "slug": "당신의동물의료센터-gg-suwon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "수원 스카이동물메디컬센터",
+     "slug": "수원-스카이동물메디컬센터-gg-suwon",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "권앤정 24시 수원동물메디컬센터",
+     "slug": "권앤정-24시-수원동물메디컬센터-gg-suwon",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "수원 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "개운하개",
+     "slug": "개운하개-gg-suwon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "플레이도그",
+     "slug": "플레이도그-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "그루메이트",
+     "slug": "그루메이트-gg-suwon",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "수원 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "멍스테이 애견호텔 애견미용 수원광교점",
+     "slug": "멍스테이-애견호텔-애견미용-수원광교점-gg-suwon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "수원 인계 아늑호텔",
+     "slug": "수원-인계-아늑호텔-gg-suwon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "멍그니엘 수원점",
+     "slug": "멍그니엘-수원점-gg-suwon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "수원 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시필드 오토버블 셀프세차장",
+     "slug": "워시필드-오토버블-셀프세차장-gg-suwon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "유워시 서수원센터",
+     "slug": "유워시-서수원센터-gg-suwon",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "컴인워시 수원 오목천점",
+     "slug": "컴인워시-수원-오목천점-gg-suwon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,528 @@
+{
+ "slug": "busan",
+ "name": "부산광역시",
+ "fullName": "부산광역시",
+ "collectedAt": "2026-12-25T10:44:29.632Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "부산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "전포세븐공인중개사사무소",
+     "slug": "전포세븐공인중개사사무소-busan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "스마일부동산 중개법인",
+     "slug": "스마일부동산-중개법인-busan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "남상복부동산",
+     "slug": "남상복부동산-busan",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "부산 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "인디언즈",
+     "slug": "인디언즈-busan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "인더스페이스",
+     "slug": "인더스페이스-busan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "필립인테리어",
+     "slug": "필립인테리어-busan",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "부산 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부산태원이삿짐",
+     "slug": "부산태원이삿짐-busan",
+     "mentions": 3,
+     "aiCount": 2
+    },
+    {
+     "name": "모두이사",
+     "slug": "모두이사-busan",
+     "mentions": 3,
+     "aiCount": 1
+    },
+    {
+     "name": "부산좋은날이삿짐센터 알쓸신잡",
+     "slug": "부산좋은날이삿짐센터-알쓸신잡-busan",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "부산 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "순클린",
+     "slug": "순클린-busan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "깨끗한가",
+     "slug": "깨끗한가-busan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "클린컴퍼니",
+     "slug": "클린컴퍼니-busan",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "부산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서면뉴욕치과의원",
+     "slug": "서면뉴욕치과의원-busan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "365드림치과병원 부산수영",
+     "slug": "365드림치과병원-부산수영-busan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "굿윌치과병원 — 하단·덕천",
+     "slug": "굿윌치과병원-하단-덕천-busan",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "부산 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "정관우리아동병원",
+     "slug": "정관우리아동병원-busan",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "99서울소아청소년과의원",
+     "slug": "99서울소아청소년과의원-busan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "에덴어린이병원",
+     "slug": "에덴어린이병원-busan",
+     "mentions": 12,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "부산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "웨이브온커피",
+     "slug": "웨이브온커피-busan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "피아크",
+     "slug": "피아크-busan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "모모스커피",
+     "slug": "모모스커피-busan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "부산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "센텀사이언스파크",
+     "slug": "센텀사이언스파크-busan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "W스퀘어웨딩홀",
+     "slug": "w스퀘어웨딩홀-busan",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "그랜드블랑",
+     "slug": "그랜드블랑-busan",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "부산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스폿라이트 부산 서면점",
+     "slug": "스폿라이트-부산-서면점-busan",
+     "mentions": 6,
+     "aiCount": 5
+    },
+    {
+     "name": "피엔스튜디오 부산서면점",
+     "slug": "피엔스튜디오-부산서면점-busan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "물빛색 스튜디오",
+     "slug": "물빛색-스튜디오-busan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "부산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "올리다 에스테틱 부산점",
+     "slug": "올리다-에스테틱-부산점-busan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "달리아에스테틱 부산서면점",
+     "slug": "달리아에스테틱-부산서면점-busan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "가봄 에스테틱 부산서면점",
+     "slug": "가봄-에스테틱-부산서면점-busan",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "부산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 서면역점",
+     "slug": "준오헤어-서면역점-busan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "마노드제이미 해운대 마린시티점",
+     "slug": "마노드제이미-해운대-마린시티점-busan",
+     "mentions": 4,
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 센텀시티역점",
+     "slug": "준오헤어-센텀시티역점-busan",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "부산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "옐로인플라워",
+     "slug": "옐로인플라워-busan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "래예플라워디자인 서면점",
+     "slug": "래예플라워디자인-서면점-busan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "포레스트진",
+     "slug": "포레스트진-busan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "부산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더미즈웰산부인과의원",
+     "slug": "더미즈웰산부인과의원-busan",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "연제일신병원",
+     "slug": "연제일신병원-busan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "좋은문화병원",
+     "slug": "좋은문화병원-busan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "부산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "엘리움산후조리원",
+     "slug": "엘리움산후조리원-busan",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "퀸즈힐",
+     "slug": "퀸즈힐-busan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "미즈웰산후조리원",
+     "slug": "미즈웰산후조리원-busan",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "부산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "해운대자생한방병원",
+     "slug": "해운대자생한방병원-busan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "부산서면 끗 한의원",
+     "slug": "부산서면-끗-한의원-busan",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "고든몸한의원 서면",
+     "slug": "고든몸한의원-서면-busan",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "부산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "부산광역시청어린이집",
+     "slug": "부산광역시청어린이집-busan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "근로복지공단 부산어린이집",
+     "slug": "근로복지공단-부산어린이집-busan",
+     "mentions": 3,
+     "aiCount": 2
+    },
+    {
+     "name": "꿈나무하나어린이집",
+     "slug": "꿈나무하나어린이집-busan",
+     "mentions": 3,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "부산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 UN동물의료센터",
+     "slug": "24시-un동물의료센터-busan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "연산동물의료센터",
+     "slug": "연산동물의료센터-busan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 더휴동물의료센터",
+     "slug": "24시-더휴동물의료센터-busan",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "부산 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이바우펫 서면점",
+     "slug": "이바우펫-서면점-busan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "이바우펫 애견미용학원 연산점",
+     "slug": "이바우펫-애견미용학원-연산점-busan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "BAM’S 강아지 미용실",
+     "slug": "bam-s-강아지-미용실-busan",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "부산 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더 펫텔",
+     "slug": "더-펫텔-busan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "영무파라드호텔",
+     "slug": "영무파라드호텔-busan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "선셋 호텔",
+     "slug": "선셋-호텔-busan",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "부산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "올댓워시 부산 사하구점",
+     "slug": "올댓워시-부산-사하구점-busan",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "더워시 부산점",
+     "slug": "더워시-부산점-busan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "사직24시 셀프세차타운",
+     "slug": "사직24시-셀프세차타운-busan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

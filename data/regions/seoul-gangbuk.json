@@ -1,0 +1,190 @@
+{
+ "slug": "seoul-gangbuk",
+ "name": "강북구",
+ "fullName": "서울특별시 강북구",
+ "collectedAt": "2026-12-25T10:44:30.182Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "수유 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "강북백상치과의원",
+     "slug": "강북백상치과의원-seoul-gangbuk",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "연세고운미소치과의원",
+     "slug": "연세고운미소치과의원-seoul-gangbuk",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "S다인치과의원",
+     "slug": "s다인치과의원-seoul-gangbuk",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "수유 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "티틸 CAFE",
+     "slug": "티틸-cafe-seoul-gangbuk",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "수유리조트",
+     "slug": "수유리조트-seoul-gangbuk",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "무너미",
+     "slug": "무너미-seoul-gangbuk",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "수유 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수유역사진관 캔디팝",
+     "slug": "수유역사진관-캔디팝-seoul-gangbuk",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "위위스튜디오",
+     "slug": "위위스튜디오-seoul-gangbuk",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "우리동네사진관 수유역(강북구청) 지점",
+     "slug": "우리동네사진관-수유역-강북구청-지점-seoul-gangbuk",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "수유 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "살롱드채 수유역점",
+     "slug": "살롱드채-수유역점-seoul-gangbuk",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "아이헤어 수유역점",
+     "slug": "아이헤어-수유역점-seoul-gangbuk",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "어반트랜드 수유역점",
+     "slug": "어반트랜드-수유역점-seoul-gangbuk",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "수유 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "하마드리아스플라워",
+     "slug": "하마드리아스플라워-seoul-gangbuk",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "월드플라워",
+     "slug": "월드플라워-seoul-gangbuk",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃사슴 수유점",
+     "slug": "꽃사슴-수유점-seoul-gangbuk",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "수유 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "제이유산부인과의원",
+     "slug": "제이유산부인과의원-seoul-gangbuk",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "미애로여성의원 수유점",
+     "slug": "미애로여성의원-수유점-seoul-gangbuk",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "아가엄마여성의원",
+     "slug": "아가엄마여성의원-seoul-gangbuk",
+     "mentions": 20,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "수유 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수유늘찬한의원",
+     "slug": "수유늘찬한의원-seoul-gangbuk",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "청풍한의원",
+     "slug": "청풍한의원-seoul-gangbuk",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "강북안정한의원",
+     "slug": "강북안정한의원-seoul-gangbuk",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

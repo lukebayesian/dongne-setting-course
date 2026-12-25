@@ -1,0 +1,528 @@
+{
+ "slug": "iksan",
+ "name": "익산시",
+ "fullName": "전북특별자치도 익산시",
+ "collectedAt": "2026-12-25T10:44:30.038Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "익산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "익산정성공인중개사사무소",
+     "slug": "익산정성공인중개사사무소-iksan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "마녀부동산중개사무소",
+     "slug": "마녀부동산중개사무소-iksan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "익산소담부동산",
+     "slug": "익산소담부동산-iksan",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "익산 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리바트 익산점 (집테리어)",
+     "slug": "리바트-익산점-집테리어-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "부흥디자인",
+     "slug": "부흥디자인-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "DK디자인",
+     "slug": "dk디자인-iksan",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "익산 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "익산익스프레스",
+     "slug": "익산익스프레스-iksan",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "강남익스프레스",
+     "slug": "강남익스프레스-iksan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "e편한이사 익산점",
+     "slug": "e편한이사-익산점-iksan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "익산 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "뉴클린에이치앤씨",
+     "slug": "뉴클린에이치앤씨-iksan",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "광내는 놈들",
+     "slug": "광내는-놈들-iksan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "빅클린",
+     "slug": "빅클린-iksan",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "익산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "원광대학교 치과병원",
+     "slug": "원광대학교-치과병원-iksan",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "익산탑플란트치과",
+     "slug": "익산탑플란트치과-iksan",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "모현삼성치과",
+     "slug": "모현삼성치과-iksan",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "익산 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이세상소아청소년과의원",
+     "slug": "아이세상소아청소년과의원-iksan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "송헌섭소아청소년과의원",
+     "slug": "송헌섭소아청소년과의원-iksan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "온누리아동병원",
+     "slug": "온누리아동병원-iksan",
+     "mentions": 19,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "익산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "금종제과",
+     "slug": "금종제과-iksan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "뭉송",
+     "slug": "뭉송-iksan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "카페덕기",
+     "slug": "카페덕기-iksan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "익산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "힐스코트",
+     "slug": "힐스코트-iksan",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "웨스턴라이프호텔 웨딩컨벤션",
+     "slug": "웨스턴라이프호텔-웨딩컨벤션-iksan",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "궁웨딩",
+     "slug": "궁웨딩-iksan",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "익산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오월의 수",
+     "slug": "오월의-수-iksan",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "스튜디오 나인",
+     "slug": "스튜디오-나인-iksan",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "라라스튜디오 익산사진관점",
+     "slug": "라라스튜디오-익산사진관점-iksan",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "익산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에르떼",
+     "slug": "에르떼-iksan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "김영진스킨테라피",
+     "slug": "김영진스킨테라피-iksan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "테라피아",
+     "slug": "테라피아-iksan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "익산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리핸즈헤어 익산 영등점",
+     "slug": "리핸즈헤어-익산-영등점-iksan",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "세종헤어 익산이마트점",
+     "slug": "세종헤어-익산이마트점-iksan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "홀릭헤어",
+     "slug": "홀릭헤어-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "익산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "수호천사플라워",
+     "slug": "수호천사플라워-iksan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "화사한날",
+     "slug": "화사한날-iksan",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "플레져플라워",
+     "slug": "플레져플라워-iksan",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "익산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈베베",
+     "slug": "미즈베베-iksan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "제일산부인과의원 (익산)",
+     "slug": "제일산부인과의원-익산-iksan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "미래와여성산부인과",
+     "slug": "미래와여성산부인과-iksan",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "익산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미즈베베 산부인과 부설 휴산후조리원",
+     "slug": "미즈베베-산부인과-부설-휴산후조리원-iksan",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "미래와여성 산후관리센터",
+     "slug": "미래와여성-산후관리센터-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "제일산부인과 부설 조리원",
+     "slug": "제일산부인과-부설-조리원-iksan",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "익산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "익산바른몸한의원",
+     "slug": "익산바른몸한의원-iksan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "익산S한의원",
+     "slug": "익산s한의원-iksan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "365바른한의원",
+     "slug": "365바른한의원-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "익산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "익산어린이집",
+     "slug": "익산어린이집-iksan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "키즈리베어린이집",
+     "slug": "키즈리베어린이집-iksan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "숲아띠어린이집",
+     "slug": "숲아띠어린이집-iksan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "익산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "모현동물병원",
+     "slug": "모현동물병원-iksan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "전북대학교 전북동물의료센터",
+     "slug": "전북대학교-전북동물의료센터-iksan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "고려동물병원",
+     "slug": "고려동물병원-iksan",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "익산 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "퍼피데이 애견미용실",
+     "slug": "퍼피데이-애견미용실-iksan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "꼬몽펫살롱",
+     "slug": "꼬몽펫살롱-iksan",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "꼬순내",
+     "slug": "꼬순내-iksan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "익산 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "애견보육센터 하늘개린이집",
+     "slug": "애견보육센터-하늘개린이집-iksan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "멍캐슬",
+     "slug": "멍캐슬-iksan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "젠독 애견유치원 & 애견호텔",
+     "slug": "젠독-애견유치원-애견호텔-iksan",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "익산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서해고속 실내셀프세차장",
+     "slug": "서해고속-실내셀프세차장-iksan",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "스파이더카워시 익산점",
+     "slug": "스파이더카워시-익산점-iksan",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "전라세차장",
+     "slug": "전라세차장-iksan",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

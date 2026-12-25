@@ -1,0 +1,372 @@
+{
+ "slug": "gg-anyang",
+ "name": "안양시 동안구",
+ "fullName": "경기도 안양시 동안구",
+ "collectedAt": "2026-12-25T10:44:29.772Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "평촌 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "범계114부동산중개법인",
+     "slug": "범계114부동산중개법인-gg-anyang",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "평촌어바인퍼스트 공인중개사사무소",
+     "slug": "평촌어바인퍼스트-공인중개사사무소-gg-anyang",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "샛별탑부동산",
+     "slug": "샛별탑부동산-gg-anyang",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "평촌 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예원디자인 인테리어 (안양평촌점)",
+     "slug": "예원디자인-인테리어-안양평촌점-gg-anyang",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "인테리어 코지",
+     "slug": "인테리어-코지-gg-anyang",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "지승아이디",
+     "slug": "지승아이디-gg-anyang",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "평촌 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "평촌이생각치과의원",
+     "slug": "평촌이생각치과의원-gg-anyang",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "굿초이스치과의원",
+     "slug": "굿초이스치과의원-gg-anyang",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "연세메인치과의원 안양",
+     "slug": "연세메인치과의원-안양-gg-anyang",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "평촌 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "평촌센트럴소아청소년과의원",
+     "slug": "평촌센트럴소아청소년과의원-gg-anyang",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "평촌M&M소아과의원",
+     "slug": "평촌m-m소아과의원-gg-anyang",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "퍼스트키즈소아청소년과의원",
+     "slug": "퍼스트키즈소아청소년과의원-gg-anyang",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "평촌 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "평촌커피",
+     "slug": "평촌커피-gg-anyang",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "M365",
+     "slug": "m365-gg-anyang",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "카페 비브라",
+     "slug": "카페-비브라-gg-anyang",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "평촌 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더파티움 안양",
+     "slug": "더파티움-안양-gg-anyang",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "파티오벨라",
+     "slug": "파티오벨라-gg-anyang",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "더블룸하우스웨딩",
+     "slug": "더블룸하우스웨딩-gg-anyang",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "평촌 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "첫인상 스튜디오",
+     "slug": "첫인상-스튜디오-gg-anyang",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "모노스튜디오",
+     "slug": "모노스튜디오-gg-anyang",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "아이엠사진관",
+     "slug": "아이엠사진관-gg-anyang",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "평촌 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에스테티아 평촌1호점",
+     "slug": "에스테티아-평촌1호점-gg-anyang",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "위뷰티 평촌점",
+     "slug": "위뷰티-평촌점-gg-anyang",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "리본스킨랩 평촌점",
+     "slug": "리본스킨랩-평촌점-gg-anyang",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "평촌 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "크라운맨즈헤어 범계점",
+     "slug": "크라운맨즈헤어-범계점-gg-anyang",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "이철헤어커커 평촌역점",
+     "slug": "이철헤어커커-평촌역점-gg-anyang",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "리안헤어 평촌역점",
+     "slug": "리안헤어-평촌역점-gg-anyang",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "평촌 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "평촌포시즌플라워",
+     "slug": "평촌포시즌플라워-gg-anyang",
+     "mentions": 16,
+     "aiCount": 4
+    },
+    {
+     "name": "향기나는꽃집 평촌점",
+     "slug": "향기나는꽃집-평촌점-gg-anyang",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "플레르희소",
+     "slug": "플레르희소-gg-anyang",
+     "mentions": 12,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "평촌 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "봄빛병원",
+     "slug": "봄빛병원-gg-anyang",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원 평촌",
+     "slug": "애플산부인과의원-평촌-gg-anyang",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "와이미즈산부인과의원",
+     "slug": "와이미즈산부인과의원-gg-anyang",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "평촌 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "평촌부부한의원",
+     "slug": "평촌부부한의원-gg-anyang",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "백승태한의원",
+     "slug": "백승태한의원-gg-anyang",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "아이누리한의원 평촌점",
+     "slug": "아이누리한의원-평촌점-gg-anyang",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "평촌 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "넬동물의료센터",
+     "slug": "넬동물의료센터-gg-anyang",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "나무동물병원",
+     "slug": "나무동물병원-gg-anyang",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 다온동물병원",
+     "slug": "24시-다온동물병원-gg-anyang",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "평촌 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "세진디테일링 평촌점",
+     "slug": "세진디테일링-평촌점-gg-anyang",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "평촌세차장",
+     "slug": "평촌세차장-gg-anyang",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "킹콩샤워 평촌직영점",
+     "slug": "킹콩샤워-평촌직영점-gg-anyang",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  }
+ }
+}

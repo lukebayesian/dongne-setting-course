@@ -1,0 +1,528 @@
+{
+ "slug": "ulsan",
+ "name": "울산광역시",
+ "fullName": "울산광역시",
+ "collectedAt": "2026-12-25T10:44:30.372Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "울산 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더원부동산공인중개사사무소",
+     "slug": "더원부동산공인중개사사무소-ulsan",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "덕신대우부동산중개사무소",
+     "slug": "덕신대우부동산중개사무소-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "덕신공인중개사사무소",
+     "slug": "덕신공인중개사사무소-ulsan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "울산 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청한홀딩스",
+     "slug": "청한홀딩스-ulsan",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "CH인테리어디자인그룹",
+     "slug": "ch인테리어디자인그룹-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "울산인테리어 예스에이디",
+     "slug": "울산인테리어-예스에이디-ulsan",
+     "mentions": 7,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "울산 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이사하기좋은날",
+     "slug": "이사하기좋은날-ulsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "대도익스프레스 포장이사·보관이사",
+     "slug": "대도익스프레스-포장이사-보관이사-ulsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "드림포장이사짐센터 남울산점",
+     "slug": "드림포장이사짐센터-남울산점-ulsan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "울산 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에코크린기업",
+     "slug": "에코크린기업-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "열정클린",
+     "slug": "열정클린-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "클린팩토리",
+     "slug": "클린팩토리-ulsan",
+     "mentions": 3,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "울산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이유치과교정과치과의원",
+     "slug": "아이유치과교정과치과의원-ulsan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "미소원치과의원 울산",
+     "slug": "미소원치과의원-울산-ulsan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "바른마음365치과의원",
+     "slug": "바른마음365치과의원-ulsan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "울산 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이마음아동병원",
+     "slug": "아이마음아동병원-ulsan",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "햇살아동병원",
+     "slug": "햇살아동병원-ulsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "울산보람병원",
+     "slug": "울산보람병원-ulsan",
+     "mentions": 7,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "울산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "호피폴라",
+     "slug": "호피폴라-ulsan",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "그릿비 서생점",
+     "slug": "그릿비-서생점-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "라 메르 판지",
+     "slug": "라-메르-판지-ulsan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "울산 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "W웨딩 W시티컨벤션",
+     "slug": "w웨딩-w시티컨벤션-ulsan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "더엠컨벤션",
+     "slug": "더엠컨벤션-ulsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "보람컨벤션센터",
+     "slug": "보람컨벤션센터-ulsan",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "울산 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "우리동네사진관 (울산성남동점)",
+     "slug": "우리동네사진관-울산성남동점-ulsan",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "코베스튜디오",
+     "slug": "코베스튜디오-ulsan",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "카메라든 오빠 사진관",
+     "slug": "카메라든-오빠-사진관-ulsan",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "울산 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "데자뷰메디스킨 울산점",
+     "slug": "데자뷰메디스킨-울산점-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "리페어에스테틱 울산점",
+     "slug": "리페어에스테틱-울산점-ulsan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "고운빛깔에스테틱 울산점",
+     "slug": "고운빛깔에스테틱-울산점-ulsan",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "울산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유아크헤어 삼산디자인거리점",
+     "slug": "유아크헤어-삼산디자인거리점-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "비반트헤어 삼산점",
+     "slug": "비반트헤어-삼산점-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "예다연탑헤어 삼산점",
+     "slug": "예다연탑헤어-삼산점-ulsan",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "울산 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "뮤렌 플라워",
+     "slug": "뮤렌-플라워-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "라라플로라",
+     "slug": "라라플로라-ulsan",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "차브플라워",
+     "slug": "차브플라워-ulsan",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "울산 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "맘스여성병원",
+     "slug": "맘스여성병원-ulsan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "마마파파&베이비 산부인과",
+     "slug": "마마파파-베이비-산부인과-ulsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "울산 미즈병원",
+     "slug": "울산-미즈병원-ulsan",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "울산 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "르보아산후조리원",
+     "slug": "르보아산후조리원-ulsan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "리안산후조리원",
+     "slug": "리안산후조리원-ulsan",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "피오레 산후조리원",
+     "slug": "피오레-산후조리원-ulsan",
+     "mentions": 18,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "울산 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "궁 한의원",
+     "slug": "궁-한의원-ulsan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "고든몸한의원 울산점",
+     "slug": "고든몸한의원-울산점-ulsan",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "인애한의원 울산",
+     "slug": "인애한의원-울산-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "울산 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "공동직장푸른들어린이집",
+     "slug": "공동직장푸른들어린이집-ulsan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "열린교실어린이집",
+     "slug": "열린교실어린이집-ulsan",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "해밀어린이집",
+     "slug": "해밀어린이집-ulsan",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "울산 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "이승진동물의료센터",
+     "slug": "이승진동물의료센터-ulsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "울산에스동물메디컬센터",
+     "slug": "울산에스동물메디컬센터-ulsan",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "강일웅동물메디컬센터",
+     "slug": "강일웅동물메디컬센터-ulsan",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "울산 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미넨떼",
+     "slug": "미넨떼-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "멍개구름",
+     "slug": "멍개구름-ulsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "미소애견미용실",
+     "slug": "미소애견미용실-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "울산 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "휴독",
+     "slug": "휴독-ulsan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "낫스탠다드호텔 울산",
+     "slug": "낫스탠다드호텔-울산-ulsan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "롯데시티호텔 울산",
+     "slug": "롯데시티호텔-울산-ulsan",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "울산 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더편한세차 울산점",
+     "slug": "더편한세차-울산점-ulsan",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "세차의고수 울산송정점",
+     "slug": "세차의고수-울산송정점-ulsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "갤럭시 베이 셀프세차장",
+     "slug": "갤럭시-베이-셀프세차장-ulsan",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

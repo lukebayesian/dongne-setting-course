@@ -1,0 +1,476 @@
+{
+ "slug": "seoul-nowon",
+ "name": "노원구",
+ "fullName": "서울특별시 노원구",
+ "collectedAt": "2026-12-25T10:44:30.276Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "노원 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "경성공인중개사사무소",
+     "slug": "경성공인중개사사무소-seoul-nowon",
+     "mentions": 5,
+     "aiCount": 4
+    },
+    {
+     "name": "서울원공인중개사사무소",
+     "slug": "서울원공인중개사사무소-seoul-nowon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "굿모닝공인중개사사무소",
+     "slug": "굿모닝공인중개사사무소-seoul-nowon",
+     "mentions": 3,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "노원 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에이치디자인",
+     "slug": "에이치디자인-seoul-nowon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "디자인끌림",
+     "slug": "디자인끌림-seoul-nowon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "선디자인인테리어",
+     "slug": "선디자인인테리어-seoul-nowon",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "노원 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온다클린",
+     "slug": "온다클린-seoul-nowon",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-seoul-nowon",
+     "mentions": 6,
+     "aiCount": 4
+    },
+    {
+     "name": "청소헤븐",
+     "slug": "청소헤븐-seoul-nowon",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "노원 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오른치과의원 노원점",
+     "slug": "오른치과의원-노원점-seoul-nowon",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "노원연세리안치과의원",
+     "slug": "노원연세리안치과의원-seoul-nowon",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "샤인 치과교정과 치과병원 노원본점",
+     "slug": "샤인-치과교정과-치과병원-노원본점-seoul-nowon",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "노원 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "연세프렌즈소아청소년과의원",
+     "slug": "연세프렌즈소아청소년과의원-seoul-nowon",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "하늘별소아청소년과의원",
+     "slug": "하늘별소아청소년과의원-seoul-nowon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "삼성드림소아청소년과의원",
+     "slug": "삼성드림소아청소년과의원-seoul-nowon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "노원 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "물레 (노원 카페)",
+     "slug": "물레-노원-카페-seoul-nowon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "카페 페페",
+     "slug": "카페-페페-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "시드누아 노원본점",
+     "slug": "시드누아-노원본점-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "노원 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "테라리움 서울",
+     "slug": "테라리움-서울-seoul-nowon",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "JW컨벤션웨딩홀",
+     "slug": "jw컨벤션웨딩홀-seoul-nowon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "비엔티 컨벤션 웨딩홀",
+     "slug": "비엔티-컨벤션-웨딩홀-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "노원 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "소금스튜디오",
+     "slug": "소금스튜디오-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "뉴페이스스튜디오 노원점",
+     "slug": "뉴페이스스튜디오-노원점-seoul-nowon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "흑백공간",
+     "slug": "흑백공간-seoul-nowon",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "노원 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "어메이징빅토리아 노원스테이",
+     "slug": "어메이징빅토리아-노원스테이-seoul-nowon",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "퍼스트메디스킨노원점",
+     "slug": "퍼스트메디스킨노원점-seoul-nowon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "윤앤윤에스테틱",
+     "slug": "윤앤윤에스테틱-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "노원 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "준오헤어 노원역점",
+     "slug": "준오헤어-노원역점-seoul-nowon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "준오헤어 노원사거리점",
+     "slug": "준오헤어-노원사거리점-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "헤어더뷰 노원점",
+     "slug": "헤어더뷰-노원점-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "노원 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "루미테일 플라워 (공릉동, 노원구)",
+     "slug": "루미테일-플라워-공릉동-노원구-seoul-nowon",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "혜령플라워 (상계동, 노원구)",
+     "slug": "혜령플라워-상계동-노원구-seoul-nowon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "화공방 현",
+     "slug": "화공방-현-seoul-nowon",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "노원 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "메디아이여성병원",
+     "slug": "메디아이여성병원-seoul-nowon",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "에비뉴여성의원",
+     "slug": "에비뉴여성의원-seoul-nowon",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "연세더블유산부인과의원 노원",
+     "slug": "연세더블유산부인과의원-노원-seoul-nowon",
+     "mentions": 15,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "노원 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더블레스산후조리원",
+     "slug": "더블레스산후조리원-seoul-nowon",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "모아드림산후조리원",
+     "slug": "모아드림산후조리원-seoul-nowon",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "제이미산후조리원",
+     "slug": "제이미산후조리원-seoul-nowon",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "노원 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "노원자생한방병원",
+     "slug": "노원자생한방병원-seoul-nowon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "인애한의원 노원",
+     "slug": "인애한의원-노원-seoul-nowon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "생기한의원 노원점",
+     "slug": "생기한의원-노원점-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "노원 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "노원어린이집",
+     "slug": "노원어린이집-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "수락한옥어린이집",
+     "slug": "수락한옥어린이집-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "노원든든어린이집",
+     "slug": "노원든든어린이집-seoul-nowon",
+     "mentions": 5,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "노원 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "N동물의료센터 노원점",
+     "slug": "n동물의료센터-노원점-seoul-nowon",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "VIP동물의료센터 노원점",
+     "slug": "vip동물의료센터-노원점-seoul-nowon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "노원온동물병원",
+     "slug": "노원온동물병원-seoul-nowon",
+     "mentions": 15,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "노원 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "견출지 애견미용 노원점",
+     "slug": "견출지-애견미용-노원점-seoul-nowon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "아르펫살롱",
+     "slug": "아르펫살롱-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "이플",
+     "slug": "이플-seoul-nowon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "노원 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "킹콩샤워 노원점",
+     "slug": "킹콩샤워-노원점-seoul-nowon",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "워시히어로",
+     "slug": "워시히어로-seoul-nowon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "프리미엄노원손세차장",
+     "slug": "프리미엄노원손세차장-seoul-nowon",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

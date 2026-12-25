@@ -1,0 +1,528 @@
+{
+ "slug": "jeonju",
+ "name": "전주시",
+ "fullName": "전북특별자치도 전주시",
+ "collectedAt": "2026-12-25T10:44:30.108Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "전주 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "혁신21세기 공인중개사 사무소",
+     "slug": "혁신21세기-공인중개사-사무소-jeonju",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "전북대VIP공인중개사사무소",
+     "slug": "전북대vip공인중개사사무소-jeonju",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "에스공인중개사사무소",
+     "slug": "에스공인중개사사무소-jeonju",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "전주 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "센텀하우스",
+     "slug": "센텀하우스-jeonju",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "힘찬인테리어",
+     "slug": "힘찬인테리어-jeonju",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "윈하트 인테리어 디자인",
+     "slug": "윈하트-인테리어-디자인-jeonju",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "전주 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "가가이삿짐센터",
+     "slug": "가가이삿짐센터-jeonju",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "전주익스프레스",
+     "slug": "전주익스프레스-jeonju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "통인익스프레스 전주점",
+     "slug": "통인익스프레스-전주점-jeonju",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "전주 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "지판단",
+     "slug": "지판단-jeonju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "청소클라쓰",
+     "slug": "청소클라쓰-jeonju",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "We클린",
+     "slug": "we클린-jeonju",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "전주 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미소심는치과의원",
+     "slug": "미소심는치과의원-jeonju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "미소아름치과의원 전주",
+     "slug": "미소아름치과의원-전주-jeonju",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "그랜드치과의원 전주",
+     "slug": "그랜드치과의원-전주-jeonju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "전주 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "전주다솔아동병원",
+     "slug": "전주다솔아동병원-jeonju",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "올키즈365소아청소년과의원",
+     "slug": "올키즈365소아청소년과의원-jeonju",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "해맑은연합소아청소년과",
+     "slug": "해맑은연합소아청소년과-jeonju",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "전주 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "카페 이르리",
+     "slug": "카페-이르리-jeonju",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "평화와평화",
+     "slug": "평화와평화-jeonju",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "전주한옥마을전망대카페",
+     "slug": "전주한옥마을전망대카페-jeonju",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "전주 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아름다운컨벤션",
+     "slug": "아름다운컨벤션-jeonju",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "전주웨딩의전당",
+     "slug": "전주웨딩의전당-jeonju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "그랜드힐스턴",
+     "slug": "그랜드힐스턴-jeonju",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "전주 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "스타일무비 스튜디오",
+     "slug": "스타일무비-스튜디오-jeonju",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "즈음사진관",
+     "slug": "즈음사진관-jeonju",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "쥬얼리스튜디오 전주점",
+     "slug": "쥬얼리스튜디오-전주점-jeonju",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "전주 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시나뷰티",
+     "slug": "시나뷰티-jeonju",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "멜리브에스테틱",
+     "slug": "멜리브에스테틱-jeonju",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "에스테티아 전주완산1호점",
+     "slug": "에스테티아-전주완산1호점-jeonju",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "전주 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "머리하는남자 본점",
+     "slug": "머리하는남자-본점-jeonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "아이디헤어 전주점",
+     "slug": "아이디헤어-전주점-jeonju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "헤어웰 서신점",
+     "slug": "헤어웰-서신점-jeonju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "전주 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더키플라워",
+     "slug": "더키플라워-jeonju",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "화니피는꽃",
+     "slug": "화니피는꽃-jeonju",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "캐빈플라워",
+     "slug": "캐빈플라워-jeonju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "전주 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미르피아여성병원",
+     "slug": "미르피아여성병원-jeonju",
+     "mentions": 20,
+     "aiCount": 5
+    },
+    {
+     "name": "정성산부인과의원",
+     "slug": "정성산부인과의원-jeonju",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "한별여성의원",
+     "slug": "한별여성의원-jeonju",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "전주 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "드팜므산후조리원 전주점",
+     "slug": "드팜므산후조리원-전주점-jeonju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "마더힐산후조리원 전주점",
+     "slug": "마더힐산후조리원-전주점-jeonju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "한나산후조리원",
+     "slug": "한나산후조리원-jeonju",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "전주 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미소로한의원 전주",
+     "slug": "미소로한의원-전주-jeonju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "본수호한의원 전주",
+     "slug": "본수호한의원-전주-jeonju",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "박달나무한의원 전주",
+     "slug": "박달나무한의원-전주-jeonju",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "전주 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서신어린이집",
+     "slug": "서신어린이집-jeonju",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "근로복지공단 전주어린이집",
+     "slug": "근로복지공단-전주어린이집-jeonju",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "더조은어린이집",
+     "slug": "더조은어린이집-jeonju",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "전주 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "메이동물병원",
+     "slug": "메이동물병원-jeonju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 코끼리동물병원",
+     "slug": "24시-코끼리동물병원-jeonju",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "slug": "24시-올리몰스-동물메디컬센터-jeonju",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "전주 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "안아줄개",
+     "slug": "안아줄개-jeonju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "사랑받개",
+     "slug": "사랑받개-jeonju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "순심이네 펫살롱",
+     "slug": "순심이네-펫살롱-jeonju",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "전주 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "메종 드 온유 호텔 전주 한옥마을점",
+     "slug": "메종-드-온유-호텔-전주-한옥마을점-jeonju",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "전주시그니처호텔",
+     "slug": "전주시그니처호텔-jeonju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "독타곤",
+     "slug": "독타곤-jeonju",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "전주 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시뱅",
+     "slug": "워시뱅-jeonju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "세차의요정 본점",
+     "slug": "세차의요정-본점-jeonju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "모던워시",
+     "slug": "모던워시-jeonju",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

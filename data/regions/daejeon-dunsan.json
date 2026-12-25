@@ -1,0 +1,86 @@
+{
+ "slug": "daejeon-dunsan",
+ "name": "서구",
+ "fullName": "대전광역시 서구",
+ "collectedAt": "2026-12-25T10:44:29.721Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "둔산 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울브라운치과의원",
+     "slug": "서울브라운치과의원-daejeon-dunsan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "청담수치과의원",
+     "slug": "청담수치과의원-daejeon-dunsan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "돌담구강악안면외과치과의원",
+     "slug": "돌담구강악안면외과치과의원-daejeon-dunsan",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "둔산 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "프랭크커핀바 대전둔산점",
+     "slug": "프랭크커핀바-대전둔산점-daejeon-dunsan",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "슬리피타운",
+     "slug": "슬리피타운-daejeon-dunsan",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "하레하레 둔산점",
+     "slug": "하레하레-둔산점-daejeon-dunsan",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "둔산 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에이티엔피 대전둔산 아트터닝포인트",
+     "slug": "에이티엔피-대전둔산-아트터닝포인트-daejeon-dunsan",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "SJ뷰티헤어 둔산본점",
+     "slug": "sj뷰티헤어-둔산본점-daejeon-dunsan",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "에이노이헤어 대전둔산점",
+     "slug": "에이노이헤어-대전둔산점-daejeon-dunsan",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

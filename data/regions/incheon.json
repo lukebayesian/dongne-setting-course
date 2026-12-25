@@ -1,0 +1,528 @@
+{
+ "slug": "incheon",
+ "name": "인천광역시",
+ "fullName": "인천광역시",
+ "collectedAt": "2026-12-25T10:44:30.076Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "인천 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미다스공인중개사",
+     "slug": "미다스공인중개사-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "보람공인중개사사무소",
+     "slug": "보람공인중개사사무소-incheon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "유림부동산개발 공인중개사사무소",
+     "slug": "유림부동산개발-공인중개사사무소-incheon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "인천 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예당인테리어",
+     "slug": "예당인테리어-incheon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "고운디자인",
+     "slug": "고운디자인-incheon",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "캄디자인",
+     "slug": "캄디자인-incheon",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "인천 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "가마익스프레스",
+     "slug": "가마익스프레스-incheon",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "좋은날이사",
+     "slug": "좋은날이사-incheon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "영구크린",
+     "slug": "영구크린-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "인천 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "자리케어",
+     "slug": "자리케어-incheon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "청소를 부탁해",
+     "slug": "청소를-부탁해-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "청소구조대",
+     "slug": "청소구조대-incheon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "인천 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라이브치과병원 인천부평",
+     "slug": "라이브치과병원-인천부평-incheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "플란치과병원 인천 부평점",
+     "slug": "플란치과병원-인천-부평점-incheon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "연세고운미소치과 (인천점)",
+     "slug": "연세고운미소치과-인천점-incheon",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "인천 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "연세소아과의원",
+     "slug": "연세소아과의원-incheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "송도우리아이병원",
+     "slug": "송도우리아이병원-incheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "VIC365소아청소년과의원",
+     "slug": "vic365소아청소년과의원-incheon",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "인천 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "포레스트아웃팅스 송도점",
+     "slug": "포레스트아웃팅스-송도점-incheon",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "메이드림",
+     "slug": "메이드림-incheon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "동양염전 베이커리카페",
+     "slug": "동양염전-베이커리카페-incheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "인천 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "송도 메리빌리아",
+     "slug": "송도-메리빌리아-incheon",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "그랜드오스티엄",
+     "slug": "그랜드오스티엄-incheon",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "부평 빌라드마리",
+     "slug": "부평-빌라드마리-incheon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "인천 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "바리스냅",
+     "slug": "바리스냅-incheon",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "우리동네사진관 인천구월점",
+     "slug": "우리동네사진관-인천구월점-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "스튜디오 뮬리",
+     "slug": "스튜디오-뮬리-incheon",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "인천 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "브이메디스파",
+     "slug": "브이메디스파-incheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "에이블메디스킨 인천부평점",
+     "slug": "에이블메디스킨-인천부평점-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "화이트위치 (구월본점)",
+     "slug": "화이트위치-구월본점-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "인천 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "리안헤어 부평시장역점",
+     "slug": "리안헤어-부평시장역점-incheon",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "준오헤어 구월동로데오점",
+     "slug": "준오헤어-구월동로데오점-incheon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 송도센트럴파크점",
+     "slug": "준오헤어-송도센트럴파크점-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "인천 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시연화다",
+     "slug": "시연화다-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "클로리스플라워",
+     "slug": "클로리스플라워-incheon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "그순간 꽃 부평점",
+     "slug": "그순간-꽃-부평점-incheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "인천 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청라여성병원",
+     "slug": "청라여성병원-incheon",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "인천W여성병원",
+     "slug": "인천w여성병원-incheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "아인병원",
+     "slug": "아인병원-incheon",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "인천 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아인병원 산후조리원",
+     "slug": "아인병원-산후조리원-incheon",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "퀸즈그로브 산후조리원",
+     "slug": "퀸즈그로브-산후조리원-incheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "더리아 산후조리원 (인천 남동구)",
+     "slug": "더리아-산후조리원-인천-남동구-incheon",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "인천 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "후한의원 인천점",
+     "slug": "후한의원-인천점-incheon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "소통부부한의원 청라",
+     "slug": "소통부부한의원-청라-incheon",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "영제한의원",
+     "slug": "영제한의원-incheon",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "인천 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "계양구 에코i숲어린이집",
+     "slug": "계양구-에코i숲어린이집-incheon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "남동구 목민어린이집",
+     "slug": "남동구-목민어린이집-incheon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "미추홀구 문학어린이집",
+     "slug": "미추홀구-문학어린이집-incheon",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "인천 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시포인트동물의료센터",
+     "slug": "24시포인트동물의료센터-incheon",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "24시 루센트동물의료센터",
+     "slug": "24시-루센트동물의료센터-incheon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "24시 송도 온 동물의료센터",
+     "slug": "24시-송도-온-동물의료센터-incheon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "인천 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "멍냥이 펫싸롱 펫호텔 애견미용",
+     "slug": "멍냥이-펫싸롱-펫호텔-애견미용-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "몽이 스튜디오 애견미용",
+     "slug": "몽이-스튜디오-애견미용-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "빠몽펫살롱",
+     "slug": "빠몽펫살롱-incheon",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "인천 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더우프앤",
+     "slug": "더우프앤-incheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "독독",
+     "slug": "독독-incheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "오크우드 프리미어 인천",
+     "slug": "오크우드-프리미어-인천-incheon",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "인천 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오토스테이 청라검단",
+     "slug": "오토스테이-청라검단-incheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "더블유카워시 영종도점",
+     "slug": "더블유카워시-영종도점-incheon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "디테일링하다 부평본점",
+     "slug": "디테일링하다-부평본점-incheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

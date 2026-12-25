@@ -1,0 +1,372 @@
+{
+ "slug": "seoul-yeongdeungpo",
+ "name": "영등포구",
+ "fullName": "서울특별시 영등포구",
+ "collectedAt": "2026-12-25T10:44:30.339Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "영등포 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "영등포자이공인중개사사무소",
+     "slug": "영등포자이공인중개사사무소-seoul-yeongdeungpo",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "믿음공인중개사사무소",
+     "slug": "믿음공인중개사사무소-seoul-yeongdeungpo",
+     "mentions": 4,
+     "aiCount": 3
+    },
+    {
+     "name": "친절한부동산중개법인",
+     "slug": "친절한부동산중개법인-주식회사-seoul-yeongdeungpo",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "영등포 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꼼꼼미소",
+     "slug": "꼼꼼미소-seoul-yeongdeungpo",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "열정클린 영등포점",
+     "slug": "열정클린-영등포점-seoul-yeongdeungpo",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "청락크린",
+     "slug": "청락크린-seoul-yeongdeungpo",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "영등포 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "연세준치과의원",
+     "slug": "연세준치과의원-seoul-yeongdeungpo",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "연세디자인치과의원 영등포",
+     "slug": "연세디자인치과의원-영등포-seoul-yeongdeungpo",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "서울센텀턱구강내과치과의원",
+     "slug": "서울센텀턱구강내과치과의원-seoul-yeongdeungpo",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "영등포 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "필그림커피",
+     "slug": "필그림커피-seoul-yeongdeungpo",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "맨홀커피",
+     "slug": "맨홀커피-seoul-yeongdeungpo",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "카페 버킷리스트",
+     "slug": "카페-버킷리스트-seoul-yeongdeungpo",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "영등포 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더컨벤션 영등포",
+     "slug": "더컨벤션-영등포-seoul-yeongdeungpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "웨딩그룹위더스 영등포",
+     "slug": "웨딩그룹위더스-영등포-seoul-yeongdeungpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "JK아트컨벤션",
+     "slug": "jk아트컨벤션-seoul-yeongdeungpo",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "영등포 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더쿠사진관",
+     "slug": "더쿠사진관-seoul-yeongdeungpo",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "바로사진관",
+     "slug": "바로사진관-seoul-yeongdeungpo",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "포토메모리즈",
+     "slug": "포토메모리즈-seoul-yeongdeungpo",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "영등포 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "린에스테틱 당산역점",
+     "slug": "린에스테틱-당산역점-seoul-yeongdeungpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "스파비알 메디스킨라운지 영등포점",
+     "slug": "스파비알-메디스킨라운지-영등포점-seoul-yeongdeungpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "영등포밴스의원",
+     "slug": "영등포밴스의원-seoul-yeongdeungpo",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "영등포 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "위닛블랙 포레나당산점",
+     "slug": "위닛블랙-포레나당산점-seoul-yeongdeungpo",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "박승철헤어스투디오 타임스퀘어점",
+     "slug": "박승철헤어스투디오-타임스퀘어점-seoul-yeongdeungpo",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "아티자노헤어 영등포역점",
+     "slug": "아티자노헤어-영등포역점-seoul-yeongdeungpo",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "영등포 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "미도파꽃집",
+     "slug": "미도파꽃집-seoul-yeongdeungpo",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "트레플",
+     "slug": "트레플-seoul-yeongdeungpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "난난플라워",
+     "slug": "난난플라워-seoul-yeongdeungpo",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "영등포 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "어니스트여성의원",
+     "slug": "어니스트여성의원-seoul-yeongdeungpo",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "아란태산부인과소아과",
+     "slug": "아란태산부인과소아과-seoul-yeongdeungpo",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원 영등포점",
+     "slug": "애플산부인과의원-영등포점-seoul-yeongdeungpo",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "영등포 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라솜산후조리원 영등포지점",
+     "slug": "라솜산후조리원-영등포지점-seoul-yeongdeungpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "더아이리스산후조리원",
+     "slug": "더아이리스산후조리원-seoul-yeongdeungpo",
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "레피리움시그니처 영등포점",
+     "slug": "레피리움시그니처-영등포점-seoul-yeongdeungpo",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "영등포 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "명성한의원",
+     "slug": "명성한의원-seoul-yeongdeungpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "안준석한의원 영등포당산",
+     "slug": "안준석한의원-영등포당산-seoul-yeongdeungpo",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "선한의원",
+     "slug": "선한의원-seoul-yeongdeungpo",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "영등포 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "24시 수 동물메디컬센터",
+     "slug": "24시-수-동물메디컬센터-seoul-yeongdeungpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "동물의료센터24인치",
+     "slug": "동물의료센터24인치-seoul-yeongdeungpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "경인동물의료센터",
+     "slug": "경인동물의료센터-seoul-yeongdeungpo",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "영등포 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "루페스 빅풋디테일링센터 영등포점",
+     "slug": "루페스-빅풋디테일링센터-영등포점-seoul-yeongdeungpo",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "굿디테일 영등포점",
+     "slug": "굿디테일-영등포점-seoul-yeongdeungpo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "문래셀프세차장",
+     "slug": "문래셀프세차장-seoul-yeongdeungpo",
+     "mentions": 11,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

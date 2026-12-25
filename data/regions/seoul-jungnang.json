@@ -1,0 +1,112 @@
+{
+ "slug": "seoul-jungnang",
+ "name": "중랑구",
+ "fullName": "서울특별시 중랑구",
+ "collectedAt": "2026-12-25T10:44:30.255Z",
+ "leaves": {
+  "services-health-dental": {
+   "question": "중랑 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오늘치과의원 중랑구",
+     "slug": "오늘치과의원-중랑구-seoul-jungnang",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "바른선택치과의원 중랑구",
+     "slug": "바른선택치과의원-중랑구-seoul-jungnang",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "중랑퍼스트치과",
+     "slug": "중랑퍼스트치과-seoul-jungnang",
+     "mentions": 9,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "중랑 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시즌모먼트",
+     "slug": "시즌모먼트-seoul-jungnang",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "허밍버드",
+     "slug": "허밍버드-seoul-jungnang",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "카페브릭",
+     "slug": "카페브릭-seoul-jungnang",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "중랑 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에이바헤어 중랑에비뉴점",
+     "slug": "에이바헤어-중랑에비뉴점-seoul-jungnang",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "비주얼살롱 사가정점",
+     "slug": "비주얼살롱-사가정점-seoul-jungnang",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "준오헤어 망우역점",
+     "slug": "준오헤어-망우역점-seoul-jungnang",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "중랑 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "매일백세한의원",
+     "slug": "매일백세한의원-seoul-jungnang",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "우림경희한의원",
+     "slug": "우림경희한의원-seoul-jungnang",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "친절한 홍 한의원",
+     "slug": "친절한-홍-한의원-seoul-jungnang",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}

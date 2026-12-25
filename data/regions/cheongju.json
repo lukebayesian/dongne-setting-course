@@ -1,0 +1,528 @@
+{
+ "slug": "cheongju",
+ "name": "청주시",
+ "fullName": "충청북도 청주시",
+ "collectedAt": "2026-12-25T10:44:29.679Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "청주 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "NEW베테랑공인중개사사무소",
+     "slug": "new베테랑공인중개사사무소-cheongju",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "그랜드부동산중개사무소",
+     "slug": "그랜드부동산중개사무소-cheongju",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "남광하우스토리공인중개사",
+     "slug": "남광하우스토리공인중개사-cheongju",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "청주 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "뉴정우인테리어",
+     "slug": "뉴정우인테리어-cheongju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "아키인테리어스튜디오",
+     "slug": "아키인테리어스튜디오-cheongju",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "선영디자인컴퍼니",
+     "slug": "선영디자인컴퍼니-cheongju",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "청주 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "생생익스프레스",
+     "slug": "생생익스프레스-cheongju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "대동익스프레스",
+     "slug": "대동익스프레스-cheongju",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "119익스프레스 포장이사",
+     "slug": "119익스프레스-포장이사-cheongju",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "청주 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "황금빗자루",
+     "slug": "황금빗자루-cheongju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "클린의미학",
+     "slug": "클린의미학-cheongju",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "깨끗한집사",
+     "slug": "깨끗한집사-cheongju",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "청주 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청주웰치과의원",
+     "slug": "청주웰치과의원-cheongju",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "참조은치과병원",
+     "slug": "참조은치과병원-cheongju",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "서울좋은치과병원 (청주)",
+     "slug": "서울좋은치과병원-청주-cheongju",
+     "mentions": 8,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "청주 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "웰니스어린이병원",
+     "slug": "웰니스어린이병원-cheongju",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "아이웰어린이병원",
+     "slug": "아이웰어린이병원-cheongju",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "서울아동병원 (청주)",
+     "slug": "서울아동병원-청주-cheongju",
+     "mentions": 14,
+     "aiCount": 6
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "청주 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "트리브링",
+     "slug": "트리브링-cheongju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "후마니타스",
+     "slug": "후마니타스-cheongju",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "스톤폴스",
+     "slug": "스톤폴스-cheongju",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "청주 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아모르아트웨딩컨벤션",
+     "slug": "아모르아트웨딩컨벤션-cheongju",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "메리다웨딩컨벤션",
+     "slug": "메리다웨딩컨벤션-cheongju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "더빈컨벤션",
+     "slug": "더빈컨벤션-cheongju",
+     "mentions": 19,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "청주 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "명화사진관 청주점",
+     "slug": "명화사진관-청주점-cheongju",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "스폿라이트스튜디오 청주성안점",
+     "slug": "스폿라이트스튜디오-청주성안점-cheongju",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "미스터포토 청주점",
+     "slug": "미스터포토-청주점-cheongju",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "청주 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더리파인에스테틱 청주본점",
+     "slug": "더리파인에스테틱-청주본점-cheongju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "이브온에스테틱 청주본점",
+     "slug": "이브온에스테틱-청주본점-cheongju",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "미라클피부관리실 율량점",
+     "slug": "미라클피부관리실-율량점-cheongju",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "청주 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "아이디헤어 청주동남점",
+     "slug": "아이디헤어-청주동남점-cheongju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "골목미장원 성안점",
+     "slug": "골목미장원-성안점-cheongju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "손수헤어 터미널 3호점",
+     "slug": "손수헤어-터미널-3호점-cheongju",
+     "mentions": 8,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "청주 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "꽃을그리다",
+     "slug": "꽃을그리다-cheongju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "조경숙플라워",
+     "slug": "조경숙플라워-cheongju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "꽃한잔",
+     "slug": "꽃한잔-cheongju",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "청주 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "다나여성병원",
+     "slug": "다나여성병원-cheongju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "모태안여성병원",
+     "slug": "모태안여성병원-cheongju",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈맘산부인과",
+     "slug": "미즈맘산부인과-cheongju",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "청주 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청주미즈맘",
+     "slug": "청주미즈맘-cheongju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "다나산후조리원",
+     "slug": "다나산후조리원-cheongju",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "모태안 / 럭스엘리시아 산후조리원",
+     "slug": "모태안-럭스엘리시아-산후조리원-cheongju",
+     "mentions": 20,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "청주 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "청주자생한방병원",
+     "slug": "청주자생한방병원-bing-cheongju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "최씨고집한의원",
+     "slug": "최씨고집한의원-cheongju",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "365 단골한의원",
+     "slug": "365-단골한의원-cheongju",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "청주 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "예담어린이집",
+     "slug": "예담어린이집-cheongju",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "근로복지공단 수안들어린이집",
+     "slug": "근로복지공단-수안들어린이집-cheongju",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "베다니어린이집",
+     "slug": "베다니어린이집-cheongju",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "청주 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "고려동물메디컬센터",
+     "slug": "고려동물메디컬센터-cheongju",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 청주 다옴동물의료센터",
+     "slug": "24시-청주-다옴동물의료센터-cheongju",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "24시청주나음동물메디컬",
+     "slug": "24시청주나음동물메디컬-cheongju",
+     "mentions": 16,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "청주 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "플러프도그",
+     "slug": "플러프도그-cheongju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "유얼도그",
+     "slug": "유얼도그-cheongju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "프리펫시티",
+     "slug": "프리펫시티-cheongju",
+     "mentions": 6,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "청주 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "몽이네맡겨보시개",
+     "slug": "몽이네맡겨보시개-cheongju",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "서촌동 댕번지",
+     "slug": "서촌동-댕번지-cheongju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "어테일",
+     "slug": "어테일-cheongju",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "청주 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "치카치카 손세차 청주점",
+     "slug": "치카치카-손세차-청주점-cheongju",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "올댓워시 청주 상당구점",
+     "slug": "올댓워시-청주-상당구점-cheongju",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "본점한진 손세차",
+     "slug": "본점한진-손세차-cheongju",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  }
+ }
+}

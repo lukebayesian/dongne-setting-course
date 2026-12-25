@@ -1,0 +1,528 @@
+{
+ "slug": "daejeon",
+ "name": "대전광역시",
+ "fullName": "대전광역시",
+ "collectedAt": "2026-12-25T10:44:29.738Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "대전 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "한눈에공인중개사사무소",
+     "slug": "한눈에공인중개사사무소-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "공간나눔공인중개사사무소",
+     "slug": "공간나눔공인중개사사무소-daejeon",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "대전 실전공인중개사사무소",
+     "slug": "대전-실전공인중개사사무소-daejeon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "대전 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "더케이컴퍼니",
+     "slug": "더케이컴퍼니-daejeon",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "명인테리어",
+     "slug": "명인테리어-daejeon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "LX하우시스 지인스퀘어 대전",
+     "slug": "lx하우시스-지인스퀘어-대전-daejeon",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "대전 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "소망익스프레스",
+     "slug": "소망익스프레스-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "원투트랜스",
+     "slug": "원투트랜스-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "대전 포장이사비교견적 아정당 이삿짐센터 구암 10호점",
+     "slug": "대전-포장이사비교견적-아정당-이삿짐센터-구암-10호점-daejeon",
+     "mentions": 3,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "대전 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "맑은청소",
+     "slug": "맑은청소-daejeon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "개미군단",
+     "slug": "개미군단-daejeon",
+     "mentions": 4,
+     "aiCount": 3
+    },
+    {
+     "name": "쓸go닦go홈케어",
+     "slug": "쓸go닦go홈케어-daejeon",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "대전 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울브라운치과의원",
+     "slug": "서울브라운치과의원-daejeon",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "청담수치과의원",
+     "slug": "청담수치과의원-daejeon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "선치과병원",
+     "slug": "선치과병원-daejeon",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "대전 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "코젤병원",
+     "slug": "코젤병원-daejeon",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "김영소아청소년과의원",
+     "slug": "김영소아청소년과의원-daejeon",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "엠블병원",
+     "slug": "엠블병원-daejeon",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "대전 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "커피인터뷰",
+     "slug": "커피인터뷰-daejeon",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "풍뉴가",
+     "slug": "풍뉴가-daejeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "에이트",
+     "slug": "에이트-daejeon",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "대전 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "에스가든웨딩 대전",
+     "slug": "에스가든웨딩-대전-daejeon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "라도무스 아트센터",
+     "slug": "라도무스-아트센터-daejeon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "호텔ICC웨딩홀",
+     "slug": "호텔icc웨딩홀-daejeon",
+     "mentions": 17,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "대전 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "고민사진관",
+     "slug": "고민사진관-daejeon",
+     "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "비사오르 둔산점",
+     "slug": "비사오르-둔산점-daejeon",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "시월의사진관",
+     "slug": "시월의사진관-daejeon",
+     "mentions": 8,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "대전 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "몽끌로아 스파 & 에스테틱",
+     "slug": "몽끌로아-스파-에스테틱-daejeon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "톤즈의원 대전둔산",
+     "slug": "톤즈의원-대전둔산-daejeon",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "끌리메 대전시청점",
+     "slug": "끌리메-대전시청점-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "대전 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "SJ뷰티헤어 롯데점",
+     "slug": "sj뷰티헤어-롯데점-daejeon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "뷰시크 대전둔산점",
+     "slug": "뷰시크-대전둔산점-daejeon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "유엘헤어 대전둔산점",
+     "slug": "유엘헤어-대전둔산점-daejeon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "대전 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "오월애플라워",
+     "slug": "오월애플라워-daejeon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "비올레뜨",
+     "slug": "비올레뜨-daejeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "꽃길",
+     "slug": "꽃길-daejeon",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "대전 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대전서울여성병원",
+     "slug": "대전서울여성병원-daejeon",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "더블유여성병원",
+     "slug": "더블유여성병원-daejeon",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈여성병원",
+     "slug": "미즈여성병원-daejeon",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "대전 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "서울여성병원 제1산후조리원 (대전)",
+     "slug": "서울여성병원-제1산후조리원-대전-daejeon",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "더블유산후조리원",
+     "slug": "더블유산후조리원-daejeon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈제일산후조리원",
+     "slug": "미즈제일산후조리원-daejeon",
+     "mentions": 15,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "대전 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대전자생한방병원",
+     "slug": "대전자생한방병원-daejeon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "대전대학교 대전한방병원",
+     "slug": "대전대학교-대전한방병원-daejeon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "필한방병원",
+     "slug": "필한방병원-daejeon",
+     "mentions": 5,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "대전 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "대전청사아람어린이집",
+     "slug": "대전청사아람어린이집-daejeon",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "친구랑어린이집",
+     "slug": "친구랑어린이집-daejeon",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "미래로어린이집",
+     "slug": "미래로어린이집-daejeon",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "대전 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "숲 동물의료센터",
+     "slug": "숲-동물의료센터-daejeon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "24아프리카동물메디컬센터",
+     "slug": "24아프리카동물메디컬센터-daejeon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 성심 동물 메디컬 센터",
+     "slug": "24시-성심-동물-메디컬-센터-daejeon",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "대전 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "도그하우스",
+     "slug": "도그하우스-daejeon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "몽개구름 애견미용실",
+     "slug": "몽개구름-애견미용실-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "몽그라미",
+     "slug": "몽그라미-daejeon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "대전 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "옐레드 애견유치원&애견호텔 대전노은점",
+     "slug": "옐레드-애견유치원-애견호텔-대전노은점-daejeon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "망고쿠로 애견호텔",
+     "slug": "망고쿠로-애견호텔-daejeon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "공간페로",
+     "slug": "공간페로-daejeon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "대전 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "워시존개러지 대전점",
+     "slug": "워시존개러지-대전점-daejeon",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "중경손세차장",
+     "slug": "중경손세차장-daejeon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "블루존",
+     "slug": "블루존-daejeon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  }
+ }
+}

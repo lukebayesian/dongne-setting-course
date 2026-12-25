@@ -1,0 +1,528 @@
+{
+ "slug": "suncheon",
+ "name": "순천시",
+ "fullName": "전라남도 순천시",
+ "collectedAt": "2026-12-25T10:44:30.359Z",
+ "leaves": {
+  "services-realestate-agents": {
+   "question": "순천 부동산 중개업소 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "조이공인중개사 사무소",
+     "slug": "조이공인중개사-사무소-suncheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "포인트부동산공인중개사사무소",
+     "slug": "포인트부동산공인중개사사무소-suncheon",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "일등공인중개사사무소",
+     "slug": "일등공인중개사사무소-suncheon",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "순천 인테리어 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "시엘홈디자인",
+     "slug": "시엘홈디자인-suncheon",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "도디인테리어",
+     "slug": "도디인테리어-suncheon",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "드림컴퍼니",
+     "slug": "주-드림컴퍼니-suncheon",
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-logistics-moving": {
+   "question": "순천 이삿짐센터 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "남도익스프레스",
+     "slug": "남도익스프레스-suncheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "제일익스프레스",
+     "slug": "제일익스프레스-suncheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "초원익스프레스",
+     "slug": "초원익스프레스-suncheon",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "순천 입주청소 업체 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "입주청소 노블레스홈케어",
+     "slug": "입주청소-노블레스홈케어-suncheon",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "우아한 청소부",
+     "slug": "우아한-청소부-suncheon",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "더조은청소줄눈",
+     "slug": "더조은청소줄눈-suncheon",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "순천 치과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "순천스마트치과의원",
+     "slug": "순천스마트치과의원-suncheon",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "365서울탑플란트치과의원 순천",
+     "slug": "365서울탑플란트치과의원-순천-suncheon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "경희탑치과의원 순천점",
+     "slug": "경희탑치과의원-순천점-suncheon",
+     "mentions": 11,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "순천 소아과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "최진수 소아청소년과의원",
+     "slug": "최진수-소아청소년과의원-suncheon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "미래로소아청소년과의원",
+     "slug": "미래로소아청소년과의원-suncheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "현대여성아동병원",
+     "slug": "현대여성아동병원-suncheon",
+     "mentions": 13,
+     "aiCount": 4
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "순천 카페 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "만대재",
+     "slug": "만대재-suncheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "브루웍스",
+     "slug": "브루웍스-suncheon",
+     "mentions": 15,
+     "aiCount": 4
+    },
+    {
+     "name": "아삐에노",
+     "slug": "아삐에노-suncheon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "순천 웨딩홀 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "파티움하우스 순천",
+     "slug": "파티움하우스-순천-suncheon",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "아모르 웨딩 컨벤션 (순천)",
+     "slug": "아모르-웨딩-컨벤션-순천-suncheon",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "더헤윰 웨딩홀 (순천)",
+     "slug": "더헤윰-웨딩홀-순천-suncheon",
+     "mentions": 16,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-photography": {
+   "question": "순천 사진관 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "순천청춘사진관",
+     "slug": "순천청춘사진관-suncheon",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "리븐패밀리 순천의정원",
+     "slug": "리븐패밀리-순천의정원-suncheon",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "순정 사진관",
+     "slug": "순정-사진관-suncheon",
+     "mentions": 11,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-skincare": {
+   "question": "순천 피부관리실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "약손명가 순천점",
+     "slug": "약손명가-순천점-suncheon",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "웨디아 순천점",
+     "slug": "웨디아-순천점-suncheon",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "아름온에스테틱",
+     "slug": "아름온에스테틱-suncheon",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "순천 미용실 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "모모제인헤어",
+     "slug": "모모제인헤어-suncheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "라포르헤어 순천중앙점",
+     "slug": "라포르헤어-순천중앙점-suncheon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "라벨르헤어 조례점",
+     "slug": "라벨르헤어-조례점-suncheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "순천 꽃집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "엘리플라워",
+     "slug": "엘리플라워-suncheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "더봄플라워",
+     "slug": "더봄플라워-suncheon",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "라라플라워",
+     "slug": "라라플라워-suncheon",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "순천 산부인과 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "현대여성아동병원",
+     "slug": "현대여성아동병원-suncheon",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈여성아동병원",
+     "slug": "미즈여성아동병원-suncheon",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "순천365여성의원",
+     "slug": "순천365여성의원-suncheon",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-care-postpartum": {
+   "question": "순천 산후조리원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "전남 공공산후조리원 5호점",
+     "slug": "전남-공공산후조리원-5호점-suncheon",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
+     "name": "마더힐산후조리원 (순천점)",
+     "slug": "마더힐산후조리원-순천점-suncheon",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "미즈여성아동병원 산후조리원",
+     "slug": "미즈여성아동병원-산후조리원-suncheon",
+     "mentions": 14,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-oriental": {
+   "question": "순천 한의원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "다우한의원",
+     "slug": "다우한의원-suncheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "바른한의원",
+     "slug": "바른한의원-suncheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "순천 지리산쌍계한의원",
+     "slug": "순천-지리산쌍계한의원-suncheon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-care-childcare": {
+   "question": "순천 어린이집 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "신대어린이집",
+     "slug": "신대어린이집-suncheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "우석어린이집",
+     "slug": "우석어린이집-suncheon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "선양어린이집",
+     "slug": "선양어린이집-suncheon",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "순천 동물병원 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "온누리동물병원",
+     "slug": "온누리동물병원-suncheon",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "본동물병원",
+     "slug": "본동물병원-suncheon",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "연향동물병원",
+     "slug": "연향동물병원-suncheon",
+     "mentions": 14,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "순천 애견미용 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "개꼬리살랑 (순천 애견 스파·미용숍)",
+     "slug": "개꼬리살랑-순천-애견-스파-미용숍-suncheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "개좋다냥 (순천 애견미용숍)",
+     "slug": "개좋다냥-순천-애견미용숍-suncheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "언니네강아지 (순천 애견미용숍)",
+     "slug": "언니네강아지-순천-애견미용숍-suncheon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-pets-boarding": {
+   "question": "순천 애견호텔 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "라온하우스",
+     "slug": "라온하우스-suncheon",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "순천 로맨스 애견동반 펜션",
+     "slug": "순천-로맨스-애견동반-펜션-suncheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "피카부",
+     "slug": "피카부-suncheon",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-auto-wash": {
+   "question": "순천 세차장 추천해 줘",
+   "week": "2026-12-20",
+   "fromWeek": "2026-11-29",
+   "toWeek": "2026-12-20",
+   "businesses": [
+    {
+     "name": "유워시 셀프세차장",
+     "slug": "유워시-셀프세차장-suncheon",
+     "mentions": 14,
+     "aiCount": 4
+    },
+    {
+     "name": "프로카세차장",
+     "slug": "프로카세차장-suncheon",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "쎄븐디테일링",
+     "slug": "쎄븐디테일링-suncheon",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  }
+ }
+}
