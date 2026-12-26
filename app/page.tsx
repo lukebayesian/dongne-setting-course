@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
 import { HomeIcon } from "@/components/Icons";
+import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { getRegions } from "@/lib/data";
 import { evidence } from "@/lib/genrank";
@@ -22,7 +23,7 @@ export default function Home() {
       name: c.name,
       intro: c.intro,
       stepCount: c.steps.length,
-      preview: c.steps.slice(0, 2).map((s) => ({
+      preview: c.steps.slice(0, 1).map((s) => ({
         label: s.label,
         candidates: s.data.businesses.map((b) => ({ name: b.name, evidence: evidence(b) })),
       })),
@@ -39,16 +40,17 @@ export default function Home() {
           <HomeIcon />
           {SITE_NAME}
         </p>
+        <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
         <h1>
           새 동네, 어디부터
           <br />
           가야 할지 모르겠다면
         </h1>
-        <p className="lead">이사, 결혼, 출산, 반려동물까지. 동네에 맞춘 단계별 체크리스트를 만들어 드립니다.</p>
+        <p className="lead">이사, 결혼, 출산, 반려동물까지. 동네에 맞춘 단계별 코스를 보여 드립니다.</p>
 
         {regions.length > 0 ? (
           <>
-            <CoursePicker regions={regions} initialRegion="gg-suwon" initialCourse="wedding" />
+            <CoursePicker regions={regions} initialRegion="gg-suwon" exampleCourse="wedding" />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
               {groupBySido(regions).map((g) => (

@@ -11,7 +11,7 @@ export default function MyCourses() {
     <>
       <main className="home">
         <h1>내 코스</h1>
-        <p className="lead">저장한 코스와 완료 표시는 이 브라우저에만 남습니다.</p>
+        <p className="lead">저장한 코스와 고른 업체는 이 브라우저에만 남습니다.</p>
         <SavedList available={available} />
       </main>
       <TabBar current="my" />

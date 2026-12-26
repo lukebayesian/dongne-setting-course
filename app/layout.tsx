@@ -10,7 +10,7 @@ const sans = IBM_Plex_Sans_KR({ weight: ["400", "600"], preload: false, variable
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} | 새 동네, 어디부터 가야 할지 모르겠다면`, template: `%s | ${SITE_NAME}` },
-  description: "이사, 결혼, 출산, 반려동물. 동네를 고르면 AI가 자주 언급하는 업체를 단계별 체크리스트로 보여 줍니다.",
+  description: "이사, 결혼, 출산, 반려동물. 동네를 고르면 AI가 자주 언급하는 업체를 단계별 코스로 보여 줍니다.",
   openGraph: { siteName: SITE_NAME, locale: "ko_KR", type: "website" },
 };
 

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { EventDrawing, PinIcon } from "./Icons";
-import { groupBySido, sidoOf } from "@/lib/regions";
+import { groupBySido, matchesRegion, sidoOf } from "@/lib/regions";
 import { SourceNote } from "./SourceNote";
 
 export type PickerRegion = {
@@ -22,36 +22,29 @@ export type PickerRegion = {
   }[];
 };
 
-type Props = { regions: PickerRegion[]; initialRegion: string; initialCourse: string };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string };
 
-export function CoursePicker({ regions, initialRegion, initialCourse }: Props) {
+export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
   const [regionSlug, setRegionSlug] = useState(initialRegion);
-  const [courseSlug, setCourseSlug] = useState(initialCourse);
   const [choosing, setChoosing] = useState(false);
+  const [query, setQuery] = useState("");
 
   const region = regions.find((r) => r.slug === regionSlug) ?? regions[0];
   const groups = groupBySido(regions);
   const [sido, setSido] = useState(sidoOf(region));
-  const course = region.courses.find((c) => c.slug === courseSlug) ?? region.courses[0];
+  const course = region.courses.find((c) => c.slug === exampleCourse) ?? region.courses[0];
+  const searching = query.trim() !== "";
+  const shown = searching ? regions.filter((r) => matchesRegion(r, query)) : (groups.find((g) => g.sido === sido)?.regions ?? []);
+
+  function choose(r: PickerRegion) {
+    setRegionSlug(r.slug);
+    setSido(sidoOf(r));
+    setQuery("");
+    setChoosing(false);
+  }
 
   return (
     <>
-      <fieldset className="block">
-        <legend>
-          <h2>인생 이벤트 선택</h2>
-        </legend>
-        <p className="hint">지금 어떤 변화를 앞두고 있나요?</p>
-        <div className="events">
-          {region.courses.map((c) => (
-            <label key={c.slug} className="event">
-              <input type="radio" name="event" checked={c === course} onChange={() => setCourseSlug(c.slug)} />
-              <span>{c.name}</span>
-              <EventDrawing course={c.slug} />
-            </label>
-          ))}
-        </div>
-      </fieldset>
-
       <section className="block">
         <h2>동네 선택</h2>
         <p className="hint">어느 동네를 세팅할까요?</p>
@@ -65,6 +58,20 @@ export function CoursePicker({ regions, initialRegion, initialCourse }: Props) {
         <div id="region-list" hidden={!choosing} className="regions">
           {regions.length === 1 && <p>지금은 {region.label}만 볼 수 있어요. 다른 동네는 데이터를 모으는 대로 열립니다.</p>}
           {regions.length > 1 && (
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && !e.nativeEvent.isComposing && searching && shown.length === 1) choose(shown[0]);
+              }}
+              placeholder="지역 이름 검색 (예: 수원, 강남)"
+              aria-label="지역 이름 검색"
+              autoComplete="off"
+              enterKeyHint="search"
+            />
+          )}
+          {regions.length > 1 && !searching && (
             <div className="sido" role="group" aria-label="시도">
               {groups.map((g) => (
                 <button key={g.sido} type="button" aria-pressed={g.sido === sido} onClick={() => setSido(g.sido)}>
@@ -74,28 +81,34 @@ export function CoursePicker({ regions, initialRegion, initialCourse }: Props) {
             </div>
           )}
           {regions.length > 1 &&
-            groups.find((g) => g.sido === sido)?.regions.map((r) => (
-              <button
-                key={r.slug}
-                type="button"
-                aria-pressed={r === region}
-                onClick={() => {
-                  setRegionSlug(r.slug);
-                  setChoosing(false);
-                }}
-              >
-                {r.name === r.fullName ? `${r.label} 전체` : r.name}
+            shown.map((r) => (
+              <button key={r.slug} type="button" aria-pressed={r === region} onClick={() => choose(r)}>
+                {r.name === r.fullName ? `${r.label} 전체` : searching ? r.label : r.name}
               </button>
             ))}
+          <p role="status">{searching && shown.length === 0 && `"${query.trim()}"에 맞는 지역이 없습니다. 아직 코스가 없는 지역일 수 있습니다.`}</p>
+        </div>
+      </section>
+
+      <section className="block">
+        <h2>인생 이벤트 선택</h2>
+        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.</p>
+        <div className="events">
+          {region.courses.map((c) => (
+            <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} aria-label={`${region.label} ${c.name} 코스`}>
+              <span>{c.name}</span>
+              <EventDrawing course={c.slug} />
+            </Link>
+          ))}
         </div>
       </section>
 
       <section className="block" aria-live="polite">
         <h2>
-          {region.label} · {course.name} 코스 미리보기
+          예시: {region.label} {course.name} 코스
         </h2>
         <p className="hint">
-          {course.intro}, {course.stepCount}단계
+          전체 {course.stepCount}단계 중 첫 단계만 보여 드립니다.
         </p>
         <div className="preview">
           <ol>
@@ -115,9 +128,6 @@ export function CoursePicker({ regions, initialRegion, initialCourse }: Props) {
               </li>
             ))}
           </ol>
-          <Link className="primary" href={`/${region.slug}/${course.slug}`}>
-            전체 코스 확인하기
-          </Link>
         </div>
         <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
       </section>

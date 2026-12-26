@@ -4,7 +4,8 @@ import { test } from "node:test";
 import { COURSES, planSteps } from "../lib/courses.ts";
 import { evidence, summarize, type ApiResult, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
-import { displayName, groupBySido } from "../lib/regions.ts";
+import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
+import { courseText, kakaoMapUrl, mapQuery, naverMapUrl } from "../lib/share.ts";
 
 const course = (slug: string) => COURSES.find((c) => c.slug === slug)!;
 const plan = (slug: string, leaves: string[]) =>
@@ -111,4 +112,26 @@ test("이름이 겹치는 구에는 도시를 붙이고 시도별로 묶는다",
     groupBySido([r("경상남도 김해시"), r("부산광역시 해운대구"), r("부산광역시"), r("서울특별시 중구")]).map((g) => [g.sido, g.regions.map((x) => x.name)]),
     [["서울", ["중구"]], ["부산", ["부산광역시", "해운대구"]], ["경남", ["김해시"]]],
   );
+});
+
+test("지도 검색어는 괄호를 빼고 이름에 없는 동네만 붙인다", () => {
+  assert.equal(mapQuery("수원시", "수원 코리아부동산"), "수원 코리아부동산");
+  assert.equal(mapQuery("강릉시", "벨리시모웨딩컨벤션 (강릉)"), "강릉시 벨리시모웨딩컨벤션");
+  assert.equal(mapQuery("광주 서구", "광주 한빛의원"), "서구 광주 한빛의원");
+  assert.equal(mapQuery("수원시", "모태안 / 럭스엘리시아 산후조리원"), "수원시 모태안");
+  assert.equal(naverMapUrl("가 나/다"), "https://map.naver.com/p/search/%EA%B0%80%20%EB%82%98%2F%EB%8B%A4");
+  assert.ok(kakaoMapUrl("가").startsWith("https://map.kakao.com/link/search/%"));
+});
+
+test("고른 업체를 번호 붙은 글로 옮긴다", () => {
+  assert.equal(
+    courseText("수원시 이사 코스", [{ label: "부동산", name: "수원 코리아부동산" }, { label: "인테리어", name: "신영인테리어" }]),
+    "수원시 이사 코스\n1. 부동산: 수원 코리아부동산\n2. 인테리어: 신영인테리어",
+  );
+});
+
+test("지역은 시도 줄임말과 띄어쓰기 없이도 찾는다", () => {
+  const suwon = { name: "수원시", fullName: "경기도 수원시" };
+  for (const q of ["수원", "경기 수원", "경기도수원시", " 수원시 "]) assert.ok(matchesRegion(suwon, q), q);
+  assert.ok(!matchesRegion(suwon, "강남"));
 });

@@ -19,6 +19,13 @@ export function displayName(region: Named): string {
   return /(특별시|광역시)$/.test(region.fullName.split(" ")[0]) ? `${sidoOf(region)} ${region.name}` : region.name;
 }
 
+/** 띄어쓰기와 상관없이 "강남", "서울 강남구", "경기 수원"으로 찾는다. */
+export function matchesRegion(region: Named, query: string): boolean {
+  const squash = (s: string) => s.replace(/\s/g, "");
+  const wanted = squash(query);
+  return [region.fullName, sidoOf(region) + region.name].some((name) => squash(name).includes(wanted));
+}
+
 /** 시도 순서대로 묶는다. 도시 전체가 있으면 그 묶음의 맨 앞에 둔다. */
 export function groupBySido<T extends Named>(regions: T[]): { sido: string; regions: T[] }[] {
   const groups = new Map<string, T[]>();

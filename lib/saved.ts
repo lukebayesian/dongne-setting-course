@@ -1,16 +1,22 @@
 "use client";
-// 저장한 코스와 완료 체크. 로그인이 없으므로 이 브라우저의 localStorage에만 남는다.
+// 고른 업체와 저장한 코스. 로그인이 없으므로 이 브라우저의 localStorage에만 남는다.
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 
 export type Pick = { slug: string; name: string; label: string };
+export type Picks = Record<string, Pick>;
 export type SavedCourse = {
   regionName: string;
   courseName: string;
   /** 코스의 단계(leaf) 목록. 진행률을 계산할 때 쓴다. */
   steps: string[];
-  done: string[];
-  /** 단계(leaf)마다 고른 업체. 매주 후보가 바뀌어도 이름이 남도록 함께 적어 둔다. */
-  picks?: Record<string, Pick>;
+  /** 단계(leaf)의 이름. 안 고른 단계를 "내 코스"에 보여 줄 때 쓴다. */
+  labels?: Record<string, string>;
+  /** 저장 버튼을 누른 시각. 최근에 저장한 코스를 먼저 보여 준다. */
+  savedAt?: number;
+  /** 단계(leaf)마다 지금 고른 업체. 매주 후보가 바뀌어도 이름이 남도록 함께 적어 둔다. */
+  picks?: Picks;
+  /** 저장 버튼을 눌렀을 때의 picks. "내 코스"에는 이 목록이 보인다. */
+  savedPicks?: Picks;
   saved: boolean;
 };
 type Store = Record<string, SavedCourse>;
@@ -33,7 +39,7 @@ function parse(raw: string): Store {
     const value: unknown = JSON.parse(raw);
     if (!value || typeof value !== "object" || Array.isArray(value)) return {};
     return Object.fromEntries(
-      Object.entries(value as Store).filter(([, c]) => Array.isArray(c?.steps) && Array.isArray(c?.done)),
+      Object.entries(value as Store).filter(([, c]) => Array.isArray(c?.steps)),
     );
   } catch {
     return {};
@@ -65,5 +71,16 @@ export function useSavedCourses() {
     listeners.forEach((notify) => notify());
     return persisted;
   }, []);
-  return { ready: raw !== null, courses, update };
+  /** 고른 업체까지 모두 지운다. */
+  const remove = useCallback((id: string) => {
+    const { [id]: _removed, ...rest } = parse(read());
+    memory = JSON.stringify(rest);
+    try {
+      localStorage.setItem(KEY, memory);
+    } catch {
+      // 저장 공간이 막혀 있으면 이 화면에서만 지워진다.
+    }
+    listeners.forEach((notify) => notify());
+  }, []);
+  return { ready: raw !== null, courses, update, remove };
 }

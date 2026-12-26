@@ -1,13 +1,21 @@
 "use client";
 import Link from "next/link";
+import { useState } from "react";
 import { useSavedCourses } from "@/lib/saved";
+import { courseText } from "@/lib/share";
+import { DeleteCourse } from "./DeleteCourse";
+import { MapLinks } from "./MapLinks";
+import { copyText } from "./send";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스") */
 export function SavedList({ available }: { available: string[] }) {
-  const { ready, courses, update } = useSavedCourses();
+  const { ready, courses } = useSavedCourses();
+  const [notice, setNotice] = useState({ id: "", text: "" });
   if (!ready) return <p className="hint">불러오는 중입니다.</p>;
 
-  const saved = Object.entries(courses).filter(([, c]) => c.saved);
+  const saved = Object.entries(courses)
+    .filter(([, c]) => c.saved)
+    .sort(([, a], [, b]) => (b.savedAt ?? 0) - (a.savedAt ?? 0));
   if (saved.length === 0) {
     return (
       <div className="empty">
@@ -22,28 +30,50 @@ export function SavedList({ available }: { available: string[] }) {
   return (
     <ul className="saved">
       {saved.map(([id, c]) => {
-        const done = c.steps.filter((s) => c.done.includes(s)).length;
-        const title = `${c.regionName} · ${c.courseName} 코스`;
+        const picks = c.savedPicks ?? c.picks ?? {};
+        const picked = c.steps.flatMap((leaf) => (picks[leaf] ? [picks[leaf]] : []));
+        const title = `${c.regionName} ${c.courseName} 코스`;
+        const canOpen = available.includes(id);
         return (
           <li key={id}>
-            {available.includes(id) ? <Link href={`/${id}`}>{title}</Link> : <strong>{title}</strong>}
+            <h2>{canOpen ? <Link href={`/${id}`}>{title}</Link> : title}</h2>
             <p>
-              {available.includes(id)
-                ? `${done} / ${c.steps.length} 단계 완료`
-                : "이번 주에는 데이터가 부족해 열 수 없습니다."}
+              {c.steps.length}단계 중 {picked.length}단계 선택
+              {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
             </p>
-            {c.picks && Object.keys(c.picks).length > 0 && (
-              <ul className="picks" aria-label={`${title}에서 고른 곳`}>
-                {c.steps.flatMap((leaf) => {
-                  const p = c.picks?.[leaf];
-                  return p ? [<li key={leaf}><small>{p.label}</small> {p.name}</li>] : [];
-                })}
-              </ul>
+            <ol className="picks" aria-label={`${title}에서 고른 업체`}>
+              {c.steps.map((leaf) => {
+                const pick = picks[leaf];
+                // 예전에 저장한 코스에는 안 고른 단계의 이름이 없다.
+                const label = pick?.label ?? c.labels?.[leaf];
+                return label ? (
+                  <li key={leaf}>
+                    <small>{label}</small>
+                    {pick ? <strong>{pick.name}</strong> : <span className="none">아직 안 고름</span>}
+                    {pick && <MapLinks regionName={c.regionName} name={pick.name} />}
+                  </li>
+                ) : null;
+              })}
+            </ol>
+            {picked.length > 0 && (
+              <button
+                type="button"
+                className="primary"
+                aria-label={`${title} 텍스트로 복사`}
+                onClick={async () => setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했습니다.") })}
+              >
+                텍스트로 복사
+              </button>
             )}
-            <progress max={c.steps.length} value={done} aria-label={`${title} 진행 상황`} />
-            <button type="button" onClick={() => update(id, { ...c, saved: false })} aria-label={`${title} 저장 취소`}>
-              저장 취소
-            </button>
+            <p role="status">{notice.id === id && notice.text}</p>
+            <div className="actions">
+              {canOpen && (
+                <Link href={`/${id}`} aria-label={`${title} ${picked.length < c.steps.length ? "이어서 고르기" : "다시 보기"}`}>
+                  {picked.length < c.steps.length ? "이어서 고르기" : "다시 보기"}
+                </Link>
+              )}
+              <DeleteCourse id={id} title={title} />
+            </div>
           </li>
         );
       })}
