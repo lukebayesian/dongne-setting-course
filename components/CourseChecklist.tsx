@@ -4,9 +4,12 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { businessUrl, evidence, type Business } from "@/lib/genrank";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { courseText } from "@/lib/share";
+import { EventPhoto } from "./EventPhoto";
 import { BackIcon, ShareIcon } from "./Icons";
+import { LeaveGuard } from "./LeaveGuard";
 import { MapLinks } from "./MapLinks";
 import { sendCourse } from "./send";
+import { TabBar } from "./TabBar";
 
 type Step = { leaf: string; label: string; task: string; question: string; businesses: Business[] };
 type Props = {
@@ -22,7 +25,7 @@ type Props = {
 
 export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, steps, children }: Props) {
   const id = `${regionSlug}/${courseSlug}`;
-  const { ready, courses, update } = useSavedCourses();
+  const { ready, courses, update, remove } = useSavedCourses();
   const [notice, setNotice] = useState("");
   // undefined: 아직 손대지 않아 첫 번째 안 고른 단계를 연다. null: 모두 접혀 있다.
   const [opened, setOpened] = useState<string | null | undefined>();
@@ -39,7 +42,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   const count = leaves.filter((leaf) => picks[leaf]).length;
   const saved = entry?.saved === true;
   const savedPicks = saved ? (entry.savedPicks ?? picks) : {};
-  const upToDate = saved && leaves.every((leaf) => picks[leaf]?.slug === savedPicks[leaf]?.slug);
+  const dirty = leaves.some((leaf) => picks[leaf]?.slug !== savedPicks[leaf]?.slug);
+  const upToDate = saved && !dirty;
   const open = opened === undefined ? (leaves.find((leaf) => !picks[leaf]) ?? null) : opened;
 
   useEffect(() => {
@@ -73,6 +77,16 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   function write(change: Partial<SavedCourse>, message = "") {
     const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, ...change });
     setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다.");
+  }
+
+  function save() {
+    write({ saved: true, savedPicks: picks, savedAt: Date.now() }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
+  }
+
+  /** 마지막으로 저장한 상태로 되돌린다. 저장한 적이 없으면 모두 지운다. */
+  function discard() {
+    if (saved) write({ picks: savedPicks });
+    else remove(id);
   }
 
   function toggle(leaf: string) {
@@ -128,12 +142,17 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
       <main className="course">
         <section className="summary">
-          <h1>
-            {regionName} {courseName} 세팅 코스
-          </h1>
-          <p>
-            {intro}, {steps.length}단계
-          </p>
+          <div>
+            <h1>
+              {regionName} {courseName} 세팅 코스
+            </h1>
+            <p>
+              {intro}, {steps.length}단계
+            </p>
+          </div>
+          <div className="photo">
+            <EventPhoto course={courseSlug} square />
+          </div>
         </section>
 
         <p className="basis">
@@ -228,13 +247,15 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             disabled={!ready || count === 0}
             onClick={() => {
               justSaved.current = true;
-              write({ saved: true, savedPicks: picks, savedAt: Date.now() }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
+              save();
             }}
           >
             {count === 0 ? "업체를 고르면 저장할 수 있습니다" : `고른 업체 ${count}곳 저장하기`}
           </button>
         )}
       </div>
+      <TabBar />
+      <LeaveGuard dirty={dirty} count={count} onSave={save} onDiscard={discard} />
     </>
   );
 }

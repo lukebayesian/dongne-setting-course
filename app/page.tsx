@@ -4,6 +4,7 @@ import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
 import { HomeIcon } from "@/components/Icons";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
+import { ThemeToggle } from "@/components/Theme";
 import { getRegions } from "@/lib/data";
 import { evidence } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
@@ -39,6 +40,7 @@ export default function Home() {
         <p className="logo">
           <HomeIcon />
           {SITE_NAME}
+          <ThemeToggle />
         </p>
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
         <h1>

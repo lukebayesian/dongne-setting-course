@@ -19,9 +19,10 @@ export function SavedList({ available }: { available: string[] }) {
   if (saved.length === 0) {
     return (
       <div className="empty">
-        <p>아직 저장한 코스가 없습니다.</p>
+        <h2>아직 저장한 코스가 없습니다</h2>
+        <p>코스에서 업체를 고르고 저장하기를 누르면 여기에 모입니다.</p>
         <Link className="primary" href="/">
-          코스 고르러 가기
+          홈에서 코스 고르기
         </Link>
       </div>
     );

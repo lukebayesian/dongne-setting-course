@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { EventDrawing, PinIcon } from "./Icons";
+import { EventPhoto } from "./EventPhoto";
+import { PinIcon } from "./Icons";
 import { groupBySido, matchesRegion, sidoOf } from "@/lib/regions";
 import { SourceNote } from "./SourceNote";
 
@@ -96,8 +97,8 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
         <div className="events">
           {region.courses.map((c) => (
             <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} aria-label={`${region.label} ${c.name} 코스`}>
+              <EventPhoto course={c.slug} />
               <span>{c.name}</span>
-              <EventDrawing course={c.slug} />
             </Link>
           ))}
         </div>

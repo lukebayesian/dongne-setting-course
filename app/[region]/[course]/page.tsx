@@ -5,7 +5,7 @@ import { CourseChecklist } from "@/components/CourseChecklist";
 import { SourceNote } from "@/components/SourceNote";
 import { getCourse, getRegions } from "@/lib/data";
 import { evidence, regionUrl } from "@/lib/genrank";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { shareImage, SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ region: string; course: string }> };
 
@@ -22,7 +22,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${region.label} ${course.name} 코스 ${course.steps.length}단계`;
   const description = `${region.fullName}에서 ${course.name} 준비하기. ${course.steps.map((s) => s.label).join(", ")} 순서로, 최근 4주 AI 답변에 자주 언급된 업체를 확인하세요.`;
   const url = `/${region.slug}/${course.slug}`;
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url } };
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    // 레이아웃의 openGraph를 통째로 덮어쓰므로 공통 값도 다시 넣는다.
+    openGraph: { title, description, url, siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [shareImage(course.slug, `${course.name} 코스`)] },
+  };
 }
 
 export default async function CoursePage({ params }: Props) {
