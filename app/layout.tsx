@@ -26,7 +26,8 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="ko" className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    // data-scroll-behavior: 다른 화면으로 갈 때는 부드러운 스크롤을 끄고 바로 맨 위에서 연다.
+    <html lang="ko" data-scroll-behavior="smooth" className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
