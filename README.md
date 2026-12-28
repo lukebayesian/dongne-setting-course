@@ -9,6 +9,14 @@
 
 출처: GenRank.com ([API 문서](https://www.genrank.com/data/api))
 
+## 화면
+
+배포된 https://dongne-setting-course.vercel.app 을 휴대폰 크기(390×844)로 연 화면입니다.
+
+| 홈 | 코스 | 내 코스 |
+| --- | --- | --- |
+| <img src="docs/screens/home.jpg" width="240" alt="홈: 동네와 인생 이벤트를 고르는 화면"> | <img src="docs/screens/course.jpg" width="240" alt="코스: 측정 주와 이 동네에서만 보이는 것이 나오는 수원시 결혼 코스"> | <img src="docs/screens/my.jpg" width="240" alt="내 코스: 예식일까지 남은 날과 고른 업체"> |
+
 ## 실행하기
 
 Node.js 22.18 이상이 필요합니다. `.env`에 `GENRANK_API_KEY`를 넣으면 코스를 열 때 GenRank.com API를 부릅니다. 키가 없어도 `data/regions`의 저장본으로 실행되고, 화면에 "저장된 측정본을 보여주고 있습니다"라고 표시합니다.
