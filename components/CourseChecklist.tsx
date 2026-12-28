@@ -91,7 +91,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     const card = document.getElementById(moveTo.current);
     moveTo.current = null;
     card?.querySelector("button")?.focus({ preventScroll: true });
-    card?.scrollIntoView({ block: "nearest" });
+    // 카드가 화면보다 길면 nearest는 아래쪽을 맞춰 제목을 가린다. 늘 제목부터 보이게 한다.
+    card?.scrollIntoView({ block: "start" });
   });
 
   // 저장 버튼이 사라지고 그 자리에 생기는 링크로 초점을 옮긴다.
