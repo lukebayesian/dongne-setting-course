@@ -3,17 +3,14 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
-import type { LeafData, RegionData } from "./genrank";
+import { benchmark, findFacts, type Benchmark, type Fact } from "./facts";
+import type { Business, LeafData, RegionData } from "./genrank";
+import { readLeaves } from "./live";
 import { displayName } from "./regions";
 
 const DIR = join(process.cwd(), "data", "regions");
 
-export type Course = {
-  slug: string;
-  name: string;
-  intro: string;
-  steps: (StepDef & { data: LeafData })[];
-};
+export type Course = Omit<CourseDef, "steps"> & { steps: (StepDef & { data: LeafData })[] };
 /** label: 화면에 쓰는 지역 이름 */
 export type RegionCourses = { region: RegionData & { label: string }; courses: Course[] };
 
@@ -22,15 +19,21 @@ function buildCourse(def: CourseDef, region: RegionData): Course | null {
   return steps && { ...def, steps: steps.map((s) => ({ ...s, data: region.leaves[s.leaf] })) };
 }
 
-/** 저장된 지역 데이터 전부. 읽을 수 없는 파일은 건너뛰어 다른 지역까지 멈추지 않게 한다. */
-export const getRegions = cache((): RegionCourses[] => {
+let stored: RegionCourses[] | undefined;
+
+/**
+ * 저장된 지역 데이터 전부. 어떤 지역과 코스가 있는지 정하고, API를 읽지 못할 때 대신 보여 준다.
+ * 배포한 뒤에는 바뀌지 않으므로 한 번만 읽는다. 읽을 수 없는 파일은 건너뛰어 다른 지역까지 멈추지 않게 한다.
+ */
+export function getRegions(): RegionCourses[] {
+  if (stored) return stored;
   let files: string[];
   try {
     files = readdirSync(DIR).filter((f) => f.endsWith(".json"));
   } catch {
     return [];
   }
-  return files
+  const regions = files
     .flatMap((file) => {
       try {
         const region = JSON.parse(readFileSync(join(DIR, file), "utf8")) as RegionData;
@@ -42,10 +45,102 @@ export const getRegions = cache((): RegionCourses[] => {
       }
     })
     .sort((a, b) => a.region.fullName.localeCompare(b.region.fullName, "ko"));
-});
+  if (process.env.NODE_ENV === "production") stored = regions;
+  return regions;
+}
 
-export function getCourse(regionSlug: string, courseSlug: string) {
+/** API를 부르지 않고 저장본의 코스만 찾는다. */
+export function findCourse(regionSlug: string, courseSlug: string) {
   const found = getRegions().find((r) => r.region.slug === regionSlug);
   const course = found?.courses.find((c) => c.slug === courseSlug);
   return found && course ? { region: found.region, course, others: found.courses.filter((c) => c !== course) } : null;
 }
+
+/** live: 이번 측정을 API에서 읽었다. previous: 저장본이 더 이전 측정일 때, 그때의 후보. */
+export type LiveStep = Course["steps"][number] & { live: boolean; previous: { week: string; slugs: string[] } | null };
+export type Status = "live" | "partial" | "stored";
+
+/** 코스에 필요한 질문만 API에서 읽고, 읽지 못한 단계는 저장본으로 채운다. */
+export const getCourse = cache(async (regionSlug: string, courseSlug: string) => {
+  const found = findCourse(regionSlug, courseSlug);
+  if (!found) return null;
+  const { region, course, others } = found;
+  const fresh = await readLeaves(regionSlug, course.steps.map((s) => s.leaf));
+  const steps: LiveStep[] = course.steps.map((s) => {
+    const data = fresh.get(s.leaf);
+    if (!data) return { ...s, live: false, previous: null };
+    const older = s.data.week < data.week;
+    return { ...s, data, live: true, previous: older ? { week: s.data.week, slugs: s.data.businesses.map((b) => b.slug) } : null };
+  });
+  const lives = steps.filter((s) => s.live).length;
+  const status: Status = lives === steps.length ? "live" : lives > 0 ? "partial" : "stored";
+  return { region, course: { ...course, steps }, others, status };
+});
+
+const benchmarks = new Map<string, Benchmark | null>();
+
+export function getFacts(regionSlug: string, steps: Course["steps"]): Fact[] {
+  return findFacts(steps, (leaf) => {
+    const id = `${regionSlug}/${leaf}`;
+    if (!benchmarks.has(id)) {
+      const others = getRegions().filter((r) => r.region.slug !== regionSlug);
+      benchmarks.set(id, benchmark(others.flatMap((r) => r.region.leaves[leaf] ?? [])));
+    }
+    return benchmarks.get(id)!;
+  });
+}
+
+type Spot = { leaf: string; label: string; course: Pick<Course, "slug" | "name"> };
+export type Place = { slug: string; name: string; region: RegionCourses["region"]; spots: Spot[] };
+
+let places: Map<string, Place> | undefined;
+
+/** 코스의 후보로 나오는 업체. 같은 업체는 한 번만 담는다. */
+export function getPlaces(): Map<string, Place> {
+  if (places) return places;
+  const all = new Map<string, Place>();
+  for (const { region, courses } of getRegions())
+    for (const course of courses)
+      for (const step of course.steps)
+        for (const b of step.data.businesses) {
+          const place = all.get(b.slug) ?? { slug: b.slug, name: b.name, region, spots: [] };
+          place.spots.push({ leaf: step.leaf, label: step.label, course: { slug: course.slug, name: course.name } });
+          all.set(b.slug, place);
+        }
+  if (process.env.NODE_ENV === "production") places = all;
+  return all;
+}
+
+export type PlaceRecord = { leaf: string; data: LeafData; business: Business; live: boolean };
+
+/**
+ * 업체 화면에 보일 기록. 코스에서 넘어오면 step에 단계가 붙어 있어, 코스가 방금 읽어 캐시에 남긴 측정을 그대로 쓴다.
+ * 주소로 바로 들어오면(검색 엔진 포함) 저장본을 보여 줘, 업체 3천여 곳이 API 한도를 쓰지 않게 한다.
+ */
+export const getPlace = cache(async (slug: string, step: string | undefined) => {
+  let place = getPlaces().get(slug);
+  const records = new Map<string, PlaceRecord>();
+  for (const { leaf } of place?.spots ?? []) {
+    const data = place!.region.leaves[leaf];
+    const business = data.businesses.find((b) => b.slug === slug);
+    if (business) records.set(leaf, { leaf, data, business, live: false });
+  }
+
+  // 이번 주에 새로 들어온 업체는 저장본에 없다. 주소 끝의 지역 이름으로 찾는다.
+  const found = place
+    ? getRegions().find((r) => r.region.slug === place!.region.slug)
+    : getRegions()
+        .filter((r) => slug.replace(/-\d+$/, "").endsWith(`-${r.region.slug}`))
+        .sort((a, b) => b.region.slug.length - a.region.slug.length)[0];
+  const spots = found?.courses.flatMap((c) => c.steps.filter((s) => s.leaf === step).map((s) => ({ leaf: s.leaf, label: s.label, course: { slug: c.slug, name: c.name } }))) ?? [];
+  if (found && step && spots.length > 0) {
+    const data = (await readLeaves(found.region.slug, [step])).get(step);
+    const business = data?.businesses.find((b) => b.slug === slug);
+    if (data && business) {
+      records.set(step, { leaf: step, data, business, live: true });
+      place ??= { slug, name: business.name, region: found.region, spots };
+      if (!place.spots.some((s) => s.leaf === step)) place = { ...place, spots: [...place.spots, ...spots] };
+    }
+  }
+  return place && records.size > 0 ? { place, records: [...records.values()], known: getPlaces().has(slug) } : null;
+});

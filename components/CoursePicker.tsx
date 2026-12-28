@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { EventPhoto } from "./EventPhoto";
 import { PinIcon } from "./Icons";
+import { Pending } from "./Pending";
 import { groupBySido, matchesRegion, sidoOf } from "@/lib/regions";
 import { SourceNote } from "./SourceNote";
 
@@ -96,9 +97,12 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
         <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.</p>
         <div className="events">
           {region.courses.map((c) => (
-            <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} aria-label={`${region.label} ${c.name} 코스`}>
+            <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>
               <EventPhoto course={c.slug} />
-              <span>{c.name}</span>
+              <span>
+                {c.name}
+                <Pending />
+              </span>
             </Link>
           ))}
         </div>
@@ -109,7 +113,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
           예시: {region.label} {course.name} 코스
         </h2>
         <p className="hint">
-          전체 {course.stepCount}단계 중 첫 단계만 보여 드립니다.
+          전체 {course.stepCount}단계 중 첫 단계만 저장된 측정본으로 보여 드립니다. 코스를 열면 이번 측정을 불러옵니다.
         </p>
         <div className="preview">
           <ol>

@@ -1,6 +1,7 @@
 "use client";
 // 고른 업체와 저장한 코스. 로그인이 없으므로 이 브라우저의 localStorage에만 남는다.
 import { useCallback, useMemo, useSyncExternalStore } from "react";
+import type { Seen } from "./changes";
 
 export type Pick = { slug: string; name: string; label: string };
 export type Picks = Record<string, Pick>;
@@ -17,6 +18,10 @@ export type SavedCourse = {
   picks?: Picks;
   /** 저장 버튼을 눌렀을 때의 picks. "내 코스"에는 이 목록이 보인다. */
   savedPicks?: Picks;
+  /** 이사일, 예식일처럼 일정을 계산하는 기준 날짜 */
+  date?: string;
+  /** 저장할 때 단계마다 어떤 업체가 후보였는지. 새로 들어온 업체를 찾을 때 비교한다. */
+  seen?: Record<string, Seen>;
   saved: boolean;
 };
 type Store = Record<string, SavedCourse>;

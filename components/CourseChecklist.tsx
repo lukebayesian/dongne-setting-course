@@ -1,29 +1,48 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { businessUrl, evidence, type Business } from "@/lib/genrank";
+import { findChanges, type Seen } from "@/lib/changes";
+import { businessUrl, dot, evidence, questionUrl, type Business } from "@/lib/genrank";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
-import { courseText } from "@/lib/share";
+import { addDays, dday, isDay, koreanDay } from "@/lib/schedule";
+import { courseText, placePath } from "@/lib/share";
 import { EventPhoto } from "./EventPhoto";
 import { BackIcon, ShareIcon } from "./Icons";
 import { LeaveGuard } from "./LeaveGuard";
 import { MapLinks } from "./MapLinks";
+import { Pending } from "./Pending";
+import { Schedule } from "./Schedule";
 import { sendCourse } from "./send";
 import { TabBar } from "./TabBar";
 
-type Step = { leaf: string; label: string; task: string; question: string; businesses: Business[] };
+type Step = {
+  leaf: string;
+  label: string;
+  task: string;
+  due: number;
+  week: string;
+  question: string;
+  businesses: Business[];
+  /** 저장본에 있는 이전 측정의 후보 */
+  previous: Seen | null;
+  /** 이 단계만 저장본일 때 그 측정 주 */
+  storedWeek: string | null;
+};
 type Props = {
   regionSlug: string;
   regionName: string;
   courseSlug: string;
   courseName: string;
   intro: string;
+  dateLabel: string;
   steps: Step[];
+  /** 측정 상태와 이 동네에서만 보이는 것 */
+  top: ReactNode;
   /** 출처와 다른 코스 링크 */
   children: ReactNode;
 };
 
-export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, steps, children }: Props) {
+export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, dateLabel, steps, top, children }: Props) {
   const id = `${regionSlug}/${courseSlug}`;
   const { ready, courses, update, remove } = useSavedCourses();
   const [notice, setNotice] = useState("");
@@ -44,6 +63,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   const savedPicks = saved ? (entry.savedPicks ?? picks) : {};
   const dirty = leaves.some((leaf) => picks[leaf]?.slug !== savedPicks[leaf]?.slug);
   const upToDate = saved && !dirty;
+  const date = isDay(entry?.date) ? entry.date : undefined;
+  const changes = saved ? findChanges(steps, entry.seen) : null;
+  const isNew = (leaf: string, slug: string) => changes?.added.some((a) => a.leaf === leaf && a.slug === slug);
   const open = opened === undefined ? (leaves.find((leaf) => !picks[leaf]) ?? null) : opened;
 
   useEffect(() => {
@@ -75,17 +97,19 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   });
 
   function write(change: Partial<SavedCourse>, message = "") {
-    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, ...change });
+    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, seen: entry?.seen, ...change });
     setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다.");
   }
 
   function save() {
-    write({ saved: true, savedPicks: picks, savedAt: Date.now() }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
+    const seen = Object.fromEntries(steps.map((s) => [s.leaf, { week: s.week, slugs: s.businesses.map((b) => b.slug) }]));
+    write({ saved: true, savedPicks: picks, savedAt: Date.now(), seen }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
   }
 
   /** 마지막으로 저장한 상태로 되돌린다. 저장한 적이 없으면 모두 지운다. */
   function discard() {
     if (saved) write({ picks: savedPicks });
+    else if (date) write({ picks: {} });
     else remove(id);
   }
 
@@ -155,6 +179,42 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
           </div>
         </section>
 
+        {top}
+
+        {changes && (
+          <section className="changes" aria-label="새로 들어온 업체">
+            <h2>저장한 뒤 새로 들어온 업체</h2>
+            {changes.added.length > 0 ? (
+              <ul>
+                {changes.added.map((a) => (
+                  <li key={`${a.leaf}/${a.slug}`}>
+                    <small>{a.label}</small> <strong>{a.name}</strong>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              changes.compared > 0 && <p>후보에 새로 들어온 업체가 없습니다.</p>
+            )}
+            <p className="hint">
+              {changes.compared > 0
+                ? `${steps.length}단계 중 ${changes.compared}단계를 ${dot(changes.since!)} 주의 후보와 비교했습니다. 단계마다 후보 3곳까지만 비교합니다.`
+                : changes.same > 0
+                  ? "저장할 때와 같은 측정 주라서 아직 비교할 새 측정이 없습니다. 측정은 매주 일요일에 새로 시작합니다."
+                  : "비교할 이전 측정이 없습니다. 지금 다시 저장하면 다음 측정부터 비교할 수 있습니다."}
+            </p>
+          </section>
+        )}
+
+        <Schedule
+          id={id}
+          title={title}
+          dateLabel={dateLabel}
+          steps={steps.map((s) => ({ ...s, picked: picks[s.leaf]?.name }))}
+          date={date}
+          ready={ready}
+          onChange={(next) => write({ date: next })}
+        />
+
         <p className="basis">
           단계마다 최근 4주 동안 AI 답변에 많이 언급된 업체를 후보로 보여 줍니다. 품질이나 만족도 순위가 아니니, 마음에 드는 곳을 골라 두세요.
         </p>
@@ -175,19 +235,40 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                       <b>{String(i + 1).padStart(2, "0")}</b> {step.label}
                     </span>
                     {picked && <span className="badge">선택 완료</span>}
+                    <span className="due">
+                      {dday(step.due)}
+                      {date && `, ${koreanDay(addDays(date, step.due))}`}
+                    </span>
                     {picked && !isOpen && <span className="picked">{picked.name}</span>}
                   </button>
                 </h2>
                 <div id={`${step.leaf}-body`} className="step-body" hidden={!isOpen}>
                   <p className="task">{step.task}</p>
+                  <p className="from">
+                    <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener">
+                      출처: GenRank.com “{step.question}”
+                    </a>
+                    {step.storedWeek && <span>저장된 측정본, 측정 주 {dot(step.storedWeek)}</span>}
+                  </p>
+                  {step.businesses.length === 0 && <p className="hint">이번 측정에서는 이 단계에 언급된 업체가 없습니다. 다음 측정을 기다리거나 다른 단계를 먼저 골라 보세요.</p>}
                   <ul className="candidates" aria-label={`${step.label} 후보`}>
                     {step.businesses.map((b) => (
                       <li key={b.slug} hidden={onlyPicked && b.slug !== picked.slug} data-picked={picked?.slug === b.slug || undefined}>
                         <button type="button" disabled={!ready} aria-pressed={picked?.slug === b.slug} onClick={() => pick(step, b)}>
                           <strong>{b.name}</strong>
                           {b.mentions === most && <span className="most">AI 최다 언급</span>}
+                          {isNew(step.leaf, b.slug) && <span className="most new">새로 들어옴</span>}
                           <small>{evidence(b)}</small>
                         </button>
+                        <span className="maps">
+                          <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
+                            업체 정보
+                            <Pending />
+                          </Link>
+                          <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener" aria-label={`${b.name}의 언급 기록이 나온 GenRank.com 질문 페이지`}>
+                            GenRank.com
+                          </a>
+                        </span>
                         <MapLinks regionName={regionName} name={b.name} />
                       </li>
                     ))}

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useSavedCourses } from "@/lib/saved";
 import { DeleteCourse } from "./DeleteCourse";
+import { Pending } from "./Pending";
 
 const MAX = 2;
 
@@ -20,11 +21,12 @@ export function SavedCards({ available }: { available: string[] }) {
         const title = `${c.regionName} ${c.courseName} 코스`;
         return (
           <div key={id} className="saved-card">
-            <Link href={`/${id}`}>
+            <Link href={`/${id}`} prefetch={false}>
               <small>저장한 코스</small>
               <strong>{title}</strong>
               <span>
                 {c.steps.length}단계 중 {c.steps.filter((leaf) => picks[leaf]).length}단계 선택
+                <Pending />
               </span>
             </Link>
             <DeleteCourse id={id} title={title} />

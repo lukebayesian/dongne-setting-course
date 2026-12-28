@@ -9,6 +9,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 48,
    "businesses": [
     {
      "name": "오늘치과의원 중랑구",
@@ -35,6 +38,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 72,
    "businesses": [
     {
      "name": "시즌모먼트",
@@ -61,6 +67,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 71,
    "businesses": [
     {
      "name": "에이바헤어 중랑에비뉴점",
@@ -87,6 +96,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 45,
    "businesses": [
     {
      "name": "매일백세한의원",

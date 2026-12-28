@@ -191,6 +191,49 @@ details[open] summary { border-color: var(--green); }
 .second:hover { background: var(--beige); }
 .savebar p:not(:empty) { margin-bottom: .5rem; text-align: center; font-size: .92rem; color: var(--green); }
 
+/* 측정 상태, 이 동네에서만 보이는 것, 일정 */
+.status { margin-top: .9rem; color: var(--muted); font-size: .92rem; }
+.status:not([data-status="live"]) { padding: .75rem .9rem; border: 1.5px solid var(--brick-line); border-radius: .7rem; background: var(--brick-soft); color: var(--ink); }
+.facts, .schedule, .changes, .record { margin-top: 1.1rem; padding: 1.1rem; border: 1.5px solid var(--beige-line); border-radius: .9rem; background: var(--card); }
+.facts { border-color: var(--green); }
+.facts h2, .schedule h2, .changes h2, .record h2 { font-size: 1.15rem; }
+.facts li { margin-top: .9rem; }
+.facts li + li { padding-top: .9rem; border-top: 1px solid var(--beige-line); }
+.facts h3 { color: var(--green); font-size: 1rem; line-height: 1.45; }
+.facts small { display: block; margin-top: .25rem; }
+.facts details { margin-top: .9rem; }
+.changes ul { margin: .5rem 0; }
+.changes .hint, .schedule .hint { margin: .4rem 0 0; font-size: .92rem; }
+.date { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; margin-top: .7rem; }
+.date input { flex: 1; min-width: 11rem; min-height: 2.9rem; padding: .3rem .9rem; border: 1.5px solid var(--green); border-radius: .7rem; background: var(--card); }
+.date .quiet { margin: 0; }
+.timeline { margin: .9rem 0 0; }
+.calendar { margin-top: .9rem; }
+.timeline li { display: flex; align-items: baseline; gap: .8rem; padding: .45rem 0; border-top: 1px solid var(--beige-line); }
+.timeline b { flex: none; width: 4.2rem; color: var(--brick); font-weight: 600; }
+.timeline small { display: block; }
+.timeline li[data-past] b { color: var(--muted); }
+.due { width: 100%; color: var(--muted); font-size: .9rem; font-weight: 400; }
+.from { display: flex; flex-wrap: wrap; gap: 0 .9rem; margin-top: .2rem; font-size: .92rem; }
+.from a { display: inline-block; padding: .35rem 0; }
+.new { border-color: var(--brick); color: var(--brick); }
+.pending { margin-left: .4rem; color: inherit; font-size: .85rem; font-style: normal; font-weight: 400; }
+.pending:not([data-on]) { display: none; }
+
+.nowrap { white-space: nowrap; }
+
+/* 업체 화면 */
+.place-page { padding-top: 1.25rem; padding-bottom: calc(var(--tabs) + 2rem); }
+.place-page h1 { font-size: clamp(1.5rem, 7vw, 2rem); }
+.place-page .lead { margin: .5rem 0 0; }
+.place-page .maps { padding: 0; }
+.record dl { display: grid; grid-template-columns: repeat(3, auto); gap: .5rem 1rem; margin: .7rem 0; }
+.record dt { color: var(--muted); font-size: .9rem; }
+.record dd { margin: 0; font-weight: 600; }
+.record dd small { display: block; font-weight: 400; }
+.record li a { display: inline-block; padding: .45rem 0; }
+.record p a { display: inline-block; padding: .3rem 0; }
+
 /* 내 코스, 빈 화면 */
 .empty { padding: 1.5rem 1.25rem; border: 1.5px dashed var(--beige-line); border-radius: .9rem; text-align: center; }
 .empty h2 { margin-bottom: .4rem; font-size: 1.1rem; }

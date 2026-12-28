@@ -51,7 +51,8 @@ export function LeaveGuard({ dirty, count, onSave, onDiscard }: Props) {
     function onClick(e: MouseEvent) {
       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const link = e.target instanceof Element ? e.target.closest("a") : null;
-      if (!link || link.target === "_blank" || link.origin !== window.location.origin || link.pathname === window.location.pathname) return;
+      // 업체 화면은 보고 돌아오는 곳이라 묻지 않는다. 고른 업체는 이 기기에 그대로 남아 있다.
+      if (!link || link.dataset.keep !== undefined || link.target === "_blank" || link.origin !== window.location.origin || link.pathname === window.location.pathname) return;
       e.preventDefault();
       e.stopPropagation();
       target.current = { href: link.pathname + link.search + link.hash };

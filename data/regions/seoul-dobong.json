@@ -9,6 +9,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 67,
    "businesses": [
     {
      "name": "쌍문동커피",
@@ -35,6 +38,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 63,
    "businesses": [
     {
      "name": "디얼스 도봉롯데캐슬점",

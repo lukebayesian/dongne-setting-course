@@ -1,14 +1,15 @@
-// GenRank 데이터를 받아 data/regions/{지역}.json 으로 저장한다. API 키를 읽는 유일한 코드다.
+// GenRank 데이터를 받아 data/regions/{지역}.json 으로 저장한다. 화면은 API를 읽지 못할 때 이 저장본을 보여 준다.
 //
 //   npm run collect                     안양시 동안구
 //   npm run collect -- busan daegu      여러 지역
 //   npm run collect -- --dry-run busan  질문 결과를 읽지 않고 필요한 호출 수만 확인
+//   npm run collect -- --from-cache     호출 없이, 받아 둔 원본으로 모든 지역의 저장본을 다시 만든다
 //
 // 원본 응답은 .cache/genrank 에 주 단위로 남기고, 같은 주에는 다시 부르지 않는다.
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { ALL_LEAVES } from "../lib/courses.ts";
-import { summarize, type ApiResult, type RegionData } from "../lib/genrank.ts";
+import { currentWeek, questionSlug, summarize, type ApiResult, type RegionData } from "../lib/genrank.ts";
 
 const API = "https://www.genrank.com/api/v2";
 const CACHE = ".cache/genrank/ko";
@@ -25,15 +26,10 @@ type Cached<T> = { week: string; fetchedAt: string; body: T };
 
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
+const fromCache = args.includes("--from-cache");
 const targets = args.filter((a) => !a.startsWith("--"));
-if (targets.length === 0) targets.push("gg-anyang");
-
-/** 한국 시간으로 이번 주 일요일. GenRank의 한 주는 일요일 0시에 시작한다. */
-function currentWeek(): string {
-  const kst = new Date(Date.now() + 9 * 60 * 60 * 1000);
-  kst.setUTCDate(kst.getUTCDate() - kst.getUTCDay());
-  return kst.toISOString().slice(0, 10);
-}
+if (targets.length === 0)
+  targets.push(...(fromCache ? (await readdir("data/regions")).map((f) => f.replace(".json", "")) : ["gg-anyang"]));
 
 async function readJson<T>(path: string): Promise<T | null> {
   try {
@@ -52,7 +48,7 @@ async function saveJson(path: string, value: unknown) {
 
 // 일요일에는 새 주가 아직 측정 중일 수 있다. 지난주 결과를 받았다면 6시간 뒤부터 다시 확인한다.
 const isFresh = (c: Cached<unknown> | null): c is Cached<unknown> =>
-  c !== null && (c.week >= currentWeek() || Date.now() - Date.parse(c.fetchedAt) < RETRY_AFTER_MS);
+  c !== null && (fromCache || c.week >= currentWeek() || Date.now() - Date.parse(c.fetchedAt) < RETRY_AFTER_MS);
 
 async function call<T>(path: string): Promise<T> {
   const key = process.env.GENRANK_API_KEY?.trim();
@@ -91,9 +87,10 @@ async function collect(region: Region, regions: Region[]) {
   }
   console.log(`${region.name_ko}: 대상 ${wanted.length}개, 캐시 ${results.size}개, 새로 읽을 질문 ${missing.length}개`);
   if (dryRun) return;
+  if (fromCache && missing.length > 0) throw new Error(`받아 둔 원본이 없습니다: ${missing.join(", ")}`);
 
   if (missing.length > 0) {
-    const slugs = missing.map((leaf) => `${leaf}--${region.slug}`).join(",");
+    const slugs = missing.map((leaf) => questionSlug(leaf, region.slug)).join(",");
     const { results: fetched } = await call<{ results: ApiResult[] }>(
       `/questions/results?slugs=${slugs}&language=ko&region_id=${region.slug}`,
     );
@@ -120,7 +117,7 @@ async function collect(region: Region, regions: Region[]) {
     slug: region.slug,
     name: region.name_ko,
     fullName: parent ? `${parent.name_ko} ${region.name_ko}` : region.name_ko,
-    collectedAt: new Date().toISOString(),
+    collectedAt: (fromCache && (await readJson<RegionData>(join("data/regions", `${region.slug}.json`)))?.collectedAt) || new Date().toISOString(),
     leaves,
   };
   await saveJson(join("data/regions", `${region.slug}.json`), data);

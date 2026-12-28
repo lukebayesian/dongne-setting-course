@@ -9,6 +9,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 46,
    "businesses": [
     {
      "name": "서울브라운치과의원",
@@ -35,6 +38,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 49,
    "businesses": [
     {
      "name": "프랭크커핀바 대전둔산점",
@@ -61,6 +67,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 39,
    "businesses": [
     {
      "name": "에이티엔피 대전둔산 아트터닝포인트",

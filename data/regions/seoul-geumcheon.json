@@ -9,6 +9,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 25,
    "businesses": [
     {
      "name": "더라인치과의원",
@@ -35,6 +38,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 51,
    "businesses": [
     {
      "name": "인크커피 가산점",
@@ -61,6 +67,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 24,
    "businesses": [
     {
      "name": "가온힐조헤어 가산역점",
@@ -87,6 +96,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 34,
    "businesses": [
     {
      "name": "더로즈",
@@ -113,6 +125,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 21,
    "businesses": [
     {
      "name": "웨일산부인과의원",
@@ -139,6 +154,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 20,
    "businesses": [
     {
      "name": "보담한의원",

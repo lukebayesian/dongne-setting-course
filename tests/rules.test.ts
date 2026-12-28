@@ -1,10 +1,13 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { COURSES, planSteps } from "../lib/courses.ts";
-import { evidence, summarize, type ApiResult, type RegionData } from "../lib/genrank.ts";
+import { findChanges } from "../lib/changes.ts";
+import { COMMON_STEPS, COURSES, planSteps } from "../lib/courses.ts";
+import { benchmark, findFacts } from "../lib/facts.ts";
+import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
+import { addDays, calendarFile, dday, daysUntil, isDay, koreanDay } from "../lib/schedule.ts";
 import { courseText, kakaoMapUrl, mapQuery, naverMapUrl } from "../lib/share.ts";
 
 const course = (slug: string) => COURSES.find((c) => c.slug === slug)!;
@@ -70,11 +73,11 @@ const result: ApiResult = {
     from_week: "2026-11-29",
     to_week: "2026-12-20",
     cells: [
-      { entity_id: "1", model_id: "a", mentions: 1 },
-      { entity_id: "1", model_id: "retired", mentions: 9 },
-      { entity_id: "2", model_id: "a", mentions: 2 },
-      { entity_id: "2", model_id: "b", mentions: 1 },
-      { entity_id: "3", model_id: "a", mentions: 0 },
+      { entity_id: "1", model_id: "a", trials: 4, mentions: 1 },
+      { entity_id: "1", model_id: "retired", trials: 9, mentions: 9 },
+      { entity_id: "2", model_id: "a", trials: 4, mentions: 2 },
+      { entity_id: "2", model_id: "b", trials: 4, mentions: 1 },
+      { entity_id: "3", model_id: "a", trials: 4, mentions: 0 },
     ],
   },
   entities: [
@@ -91,6 +94,8 @@ test("지금 측정 중인 AI의 언급만 세고 많은 순으로 고른다", (
     ["하나", 1, 1],
   ]);
   assert.equal(evidence(businesses[0]), "AI 2곳이 최근 4주에 3번 언급");
+  const { asked, panel, named } = summarize(result);
+  assert.deepEqual({ asked, panel, named }, { asked: 8, panel: 2, named: 2 });
 });
 
 test("업체가 아닌 이름은 빠지고 다음 후보가 올라온다", () => {
@@ -134,4 +139,75 @@ test("지역은 시도 줄임말과 띄어쓰기 없이도 찾는다", () => {
   const suwon = { name: "수원시", fullName: "경기도 수원시" };
   for (const q of ["수원", "경기 수원", "경기도수원시", " 수원시 "]) assert.ok(matchesRegion(suwon, q), q);
   assert.ok(!matchesRegion(suwon, "강남"));
+});
+
+const leaf = (asked: number, mentions: number[], week = "2026-12-27", aiCount = 3): LeafData => ({
+  question: "질문",
+  week,
+  fromWeek: week,
+  toWeek: week,
+  asked,
+  panel: 6,
+  named: 40,
+  businesses: mentions.map((m, i) => ({ name: `업체${i}`, slug: `s${i}`, mentions: m, aiCount })),
+});
+
+test("언급 횟수는 저장본에서도 물은 횟수를 넘지 않는다", () => {
+  for (const f of readdirSync("data/regions")) {
+    const region = JSON.parse(readFileSync(`data/regions/${f}`, "utf8")) as RegionData;
+    for (const [id, d] of Object.entries(region.leaves)) {
+      assert.ok(d.asked > 0 && d.panel > 0, `${f} ${id}`);
+      for (const b of d.businesses) assert.ok(b.mentions <= d.asked && b.aiCount <= d.panel, `${f} ${id} ${b.name}`);
+    }
+  }
+});
+
+test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () => {
+  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [10], "2026-12-20")));
+  assert.equal(benchmark([leaf(24, [10])]), null, "비교할 지역이 적으면 말하지 않는다");
+  const steps = [
+    { leaf: "a", label: "가", data: leaf(24, [23, 5], "2026-12-27", 6) },
+    { leaf: "b", label: "나", data: leaf(24, [6]) },
+    { leaf: "c", label: "다", data: leaf(24, []) },
+  ];
+  const facts = findFacts(steps, () => typical);
+  assert.deepEqual(facts.map((f) => [f.leaf, f.basis]), [
+    ["a", "언급 23번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역은 2026.12.20 주의 중간값"],
+    ["a", "AI 6곳 중 6곳 언급 · 측정 주 2026.12.27"],
+    ["b", "언급 6번 / 질문 24번 · 측정 주 2026.12.27"],
+  ]);
+  assert.match(facts[0].detail, /다른 지역 11곳.*보통 10번/);
+  assert.deepEqual(findFacts([steps[2]], () => typical), []);
+});
+
+test("새로 들어온 업체는 더 새로운 측정이 있는 단계만 비교한다", () => {
+  const step = (id: string, week: string, slugs: string[]) => ({ leaf: id, label: id, week, previous: null, businesses: slugs.map((slug) => ({ slug, name: slug, mentions: 1, aiCount: 1 })) });
+  const steps = [step("a", "2026-12-27", ["x", "y"]), step("b", "2026-12-20", ["z"]), step("c", "2026-12-27", ["w"])];
+  const found = findChanges(steps, { a: { week: "2026-12-20", slugs: ["x"] }, b: { week: "2026-12-20", slugs: [] } });
+  assert.deepEqual([found.added.map((x) => x.slug), found.compared, found.same, found.since], [["y"], 1, 1, "2026-12-20"]);
+  // 저장본으로 바뀌어 지금 보는 측정이 더 오래됐으면 비교하지 않는다.
+  assert.equal(findChanges([steps[1]], { b: { week: "2026-12-27", slugs: [] } }).compared, 0);
+});
+
+test("이벤트 날짜에서 권장 날짜를 거꾸로 계산한다", () => {
+  assert.equal(addDays("2027-03-01", -1), "2027-02-28");
+  assert.equal(addDays("2028-02-28", 1), "2028-02-29");
+  assert.deepEqual([dday(-180), dday(14), dday(0)], ["D-180", "D+14", "당일"]);
+  assert.equal(koreanDay("2027-06-12"), "2027년 6월 12일 (토)");
+  assert.equal(daysUntil("2027-01-01", "2026-12-28"), 4);
+  assert.deepEqual(["2027-02-30", "2027-2-3", "", undefined, "2027-02-28"].map(isDay), [false, false, false, false, true]);
+  for (const s of [...COURSES.flatMap((c) => c.steps), ...COMMON_STEPS]) assert.ok(Number.isInteger(s.due), s.label);
+});
+
+test("캘린더 파일은 규격의 줄 길이와 특수문자 규칙을 지킨다", () => {
+  const file = calendarFile([{ id: "a", day: "2026-12-31", title: "부케, 꽃집; " + "가".repeat(60), note: "첫 줄\n둘째 줄" }], "https://example.com", new Date("2026-12-28T00:00:00Z"));
+  for (const line of file.split("\r\n")) assert.ok(Buffer.byteLength(line) <= 75, line);
+  const plain = file.replaceAll("\r\n ", "");
+  assert.ok(plain.includes("DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270101"));
+  assert.ok(plain.includes("SUMMARY:부케\\, 꽃집\\; " + "가".repeat(60)));
+  assert.ok(plain.includes("DESCRIPTION:첫 줄\\n둘째 줄"));
+});
+
+test("단계마다 GenRank.com 질문 페이지로 이어진다", () => {
+  assert.equal(questionUrl("services-events-wedding", "gg-suwon"), "https://www.genrank.com/ko-kr/q/services-events-wedding--gg-suwon");
 });

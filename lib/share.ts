@@ -7,6 +7,9 @@ export function mapQuery(regionName: string, name: string): string {
   return [...place, plain].join(" ");
 }
 
+/** 업체 화면의 주소. step을 붙이면 그 단계의 이번 측정을 보여 준다. */
+export const placePath = (slug: string, step?: string) => `/place/${encodeURIComponent(slug)}${step ? `?step=${step}` : ""}`;
+
 export const naverMapUrl = (query: string) => `https://map.naver.com/p/search/${encodeURIComponent(query)}`;
 export const kakaoMapUrl = (query: string) => `https://map.kakao.com/link/search/${encodeURIComponent(query)}`;
 

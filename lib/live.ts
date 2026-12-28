@@ -1,0 +1,138 @@
+import "server-only";
+import { unstable_cache } from "next/cache";
+import { questionSlug, summarize, type ApiResult, type LeafData } from "./genrank";
+
+// 화면을 만들 때 서버에서 GenRank.com API를 부른다. 키는 서버 환경변수 GENRANK_API_KEY로만 읽는다.
+//
+//   GET /runs               어느 측정 주까지 끝났는지
+//   GET /questions/results  코스에 필요한 질문의 결과. 질문 하나마다 측정 주 단위로 캐시한다.
+//
+// 읽지 못하면 null을 돌려주고, 화면은 data/regions의 저장본을 보여 준다.
+
+const API = "https://www.genrank.com/api/v2";
+const RUNS_TIMEOUT = 3_000;
+const RESULTS_TIMEOUT = 7_000;
+/** 하루 한도가 이 비율만큼 남으면 더 부르지 않는다. */
+const RESERVE = 0.1;
+const MINUTE = 60_000;
+
+// 실패한 직후에는 다시 부르지 않고 저장본을 보여 준다. 서버 인스턴스마다 따로 센다.
+let pausedUntil = 0;
+const pause = (ms: number) => {
+  pausedUntil = Math.max(pausedUntil, Date.now() + ms);
+};
+
+async function call<T>(path: string, timeout: number): Promise<T> {
+  const key = process.env.GENRANK_API_KEY?.trim();
+  if (!key) throw new Error("GENRANK_API_KEY가 없습니다");
+  if (Date.now() < pausedUntil) throw new Error("잠시 호출을 쉬는 중입니다");
+
+  let res: Response;
+  try {
+    res = await fetch(`${API}${path}`, {
+      headers: { Authorization: `Bearer ${key}`, Accept: "application/json" },
+      cache: "no-store",
+      signal: AbortSignal.timeout(timeout),
+    });
+  } catch {
+    pause(MINUTE);
+    throw new Error("응답이 없거나 너무 늦습니다");
+  }
+  if (!res.ok) {
+    const wait = Number(res.headers.get("retry-after")) * 1000 || MINUTE;
+    pause(Math.min(wait, 10 * MINUTE));
+    throw new Error(`응답 ${res.status}`);
+  }
+  const left = res.headers.get("x-quota-remaining");
+  const limit = Number(res.headers.get("x-quota-limit"));
+  if (left !== null && limit > 0 && Number(left) <= limit * RESERVE) pause(10 * MINUTE);
+  try {
+    return (await res.json()) as T;
+  } catch {
+    pause(MINUTE);
+    throw new Error("응답을 읽지 못했습니다");
+  }
+}
+
+type Run = { week_start: string; scope: string; status: string };
+
+/** 끝난 측정 가운데 가장 최근 주. slot이 바뀔 때만 다시 확인한다. */
+const readLatestWeek = unstable_cache(
+  async (_slot: string): Promise<string> => {
+    const { runs } = await call<{ runs: Run[] }>("/runs?language=ko&scope=regional", RUNS_TIMEOUT);
+    const weeks = runs.filter((r) => r.scope === "regional" && r.status === "completed").map((r) => r.week_start);
+    if (weeks.length === 0) throw new Error("끝난 측정이 없습니다");
+    return weeks.sort().at(-1)!;
+  },
+  ["genrank-latest-week"],
+  { revalidate: 8 * 24 * 60 * 60 },
+);
+
+/** 새 주를 측정하는 일요일과 월요일(한국 시간)에는 두 시간마다, 다른 날에는 하루에 한 번 확인한다. */
+export function weekSlot(now = Date.now()): string {
+  const kst = new Date(now + 9 * 60 * MINUTE);
+  const day = kst.toISOString().slice(0, 10);
+  return kst.getUTCDay() <= 1 ? `${day}/${Math.floor(kst.getUTCHours() / 2)}` : day;
+}
+
+// 한 화면에 필요한 질문을 모아 요청 하나로 보낸다. 분당 한도는 요청 수로, 하루 한도는 질문 수로 센다.
+const waiting = new Map<string, { leaves: Set<string>; results: Promise<Map<string, ApiResult>> }>();
+const GATHER_MS = 40;
+
+function request(region: string, leaf: string) {
+  let batch = waiting.get(region);
+  if (!batch) {
+    const leaves = new Set<string>();
+    const results = new Promise((done) => setTimeout(done, GATHER_MS)).then(async () => {
+      waiting.delete(region);
+      const slugs = [...leaves].map((l) => questionSlug(l, region)).join(",");
+      const body = await call<{ results: ApiResult[] }>(
+        `/questions/results?slugs=${slugs}&language=ko&region_id=${region}`,
+        RESULTS_TIMEOUT,
+      );
+      return new Map(body.results.map((r) => [r.question.slug, r]));
+    });
+    batch = { leaves, results };
+    waiting.set(region, batch);
+  }
+  batch.leaves.add(leaf);
+  return batch.results;
+}
+
+/** 인자(측정 주, 지역, 업종)가 캐시 열쇠다. 새 주가 끝나면 열쇠가 바뀌어 자동으로 다시 읽는다. 실패는 캐시하지 않는다. */
+const readQuestion = unstable_cache(
+  async (_week: string, region: string, leaf: string): Promise<{ data: LeafData | null }> => {
+    const result = (await request(region, leaf)).get(questionSlug(leaf, region));
+    return { data: result ? summarize(result) : null };
+  },
+  ["genrank-question", "v1"],
+  { revalidate: 8 * 24 * 60 * 60 },
+);
+
+/** 질문마다 이번 측정을 읽는다. 읽지 못한 질문은 결과에서 빠진다. */
+export async function readLeaves(region: string, leaves: string[]): Promise<Map<string, LeafData>> {
+  const found = new Map<string, LeafData>();
+  if (!process.env.GENRANK_API_KEY?.trim()) return found;
+  let week: string;
+  try {
+    week = await readLatestWeek(weekSlot());
+  } catch (error) {
+    report(region, error);
+    return found;
+  }
+  await Promise.all(
+    leaves.map(async (leaf) => {
+      try {
+        const { data } = await readQuestion(week, region, leaf);
+        if (data) found.set(leaf, data);
+      } catch (error) {
+        report(`${region}/${leaf}`, error);
+      }
+    }),
+  );
+  return found;
+}
+
+function report(what: string, error: unknown) {
+  console.warn(`GenRank API를 읽지 못해 저장본을 씁니다 (${what}): ${error instanceof Error ? error.message : "알 수 없는 오류"}`);
+}

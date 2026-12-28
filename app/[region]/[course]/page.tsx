@@ -1,22 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { connection } from "next/server";
 import { CourseChecklist } from "@/components/CourseChecklist";
+import { Facts } from "@/components/Facts";
+import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
-import { getCourse, getRegions } from "@/lib/data";
+import { StatusNote } from "@/components/StatusNote";
+import { findCourse, getCourse, getFacts } from "@/lib/data";
 import { evidence, regionUrl } from "@/lib/genrank";
 import { shareImage, SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ region: string; course: string }> };
 
-// 데이터가 있는 코스만 미리 만든다. 나머지 주소는 안내 화면(404)으로 간다.
-export const dynamicParams = false;
-export const generateStaticParams = () =>
-  getRegions().flatMap(({ region, courses }) => courses.map((c) => ({ region: region.slug, course: c.slug })));
-
+// 제목과 설명은 매주 바뀌지 않으므로 저장본으로 바로 만든다.
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await params;
-  const found = getCourse(p.region, p.course);
+  const found = findCourse(p.region, p.course);
   if (!found) return {};
   const { region, course } = found;
   const title = `${region.label} ${course.name} 코스 ${course.steps.length}단계`;
@@ -33,11 +33,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CoursePage({ params }: Props) {
   const p = await params;
-  const found = getCourse(p.region, p.course);
+  if (!findCourse(p.region, p.course)) notFound();
+  // 빌드할 때가 아니라 요청이 올 때 만든다. API 응답은 질문마다 측정 주 단위로 캐시한다.
+  await connection();
+  const found = await getCourse(p.region, p.course);
   if (!found) notFound();
-  const { region, course, others } = found;
+  const { region, course, others, status } = found;
   const url = `${SITE_URL}/${region.slug}/${course.slug}`;
-  const { week, fromWeek, toWeek } = course.steps[0].data;
+  const { week, fromWeek, toWeek } = (course.steps.find((s) => s.live) ?? course.steps[0]).data;
+  const stored = course.steps.filter((s) => !s.live);
 
   const jsonLd = [
     {
@@ -51,7 +55,7 @@ export default async function CoursePage({ params }: Props) {
         "@type": "HowToStep",
         position: i + 1,
         name: s.label,
-        text: `${s.task}. ${s.data.businesses.map((b) => `${b.name}: ${evidence(b)}`).join(". ")}.`,
+        text: [s.task, ...s.data.businesses.map((b) => `${b.name}: ${evidence(b)}`)].map((t) => `${t}.`).join(" "),
         url: `${url}#${s.leaf}`,
       })),
     },
@@ -77,10 +81,21 @@ export default async function CoursePage({ params }: Props) {
         courseSlug={course.slug}
         courseName={course.name}
         intro={course.intro}
+        dateLabel={course.dateLabel}
+        top={
+          <>
+            <StatusNote status={status} week={(stored[0] ?? course.steps[0]).data.week} stored={stored.map((s) => s.label)} />
+            <Facts facts={getFacts(region.slug, course.steps)} region={region.slug} />
+          </>
+        }
         steps={course.steps.map((s) => ({
           leaf: s.leaf,
           label: s.label,
           task: s.task,
+          due: s.due,
+          week: s.data.week,
+          previous: s.previous,
+          storedWeek: status === "partial" && !s.live ? s.data.week : null,
           question: s.data.question,
           businesses: s.data.businesses,
         }))}
@@ -92,7 +107,10 @@ export default async function CoursePage({ params }: Props) {
             <ul>
               {others.map((c) => (
                 <li key={c.slug}>
-                  <Link href={`/${region.slug}/${c.slug}`}>{c.name}</Link>
+                  <Link href={`/${region.slug}/${c.slug}`} prefetch={false}>
+                    {c.name}
+                    <Pending />
+                  </Link>
                 </li>
               ))}
             </ul>

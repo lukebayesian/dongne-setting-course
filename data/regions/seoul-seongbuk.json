@@ -9,6 +9,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 94,
    "businesses": [
     {
      "name": "수연산방",
@@ -35,6 +38,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 51,
    "businesses": [
     {
      "name": "리온에스테틱",
@@ -61,6 +67,9 @@
    "week": "2026-12-20",
    "fromWeek": "2026-11-29",
    "toWeek": "2026-12-20",
+   "asked": 24,
+   "panel": 6,
+   "named": 63,
    "businesses": [
     {
      "name": "성북미올한방병원",
