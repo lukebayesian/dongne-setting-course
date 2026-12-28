@@ -1,44 +1,34 @@
 import type { Fact } from "@/lib/facts";
 import { questionUrl } from "@/lib/genrank";
 
-const SHOWN = 2;
-
-function Item({ fact, region }: { fact: Fact; region: string }) {
+/** 사실의 근거 숫자와, 그 숫자가 나온 GenRank.com 질문 페이지 */
+export function Basis({ fact, region }: { fact: Fact; region: string }) {
   return (
-    <li>
-      <h3>{fact.title}</h3>
-      <p>{fact.detail}</p>
-      <small>
-        근거: {fact.basis}{" "}
-        <a href={questionUrl(fact.leaf, region)} target="_blank" rel="noopener" aria-label={`${fact.title}, GenRank.com에서 확인`}>
-          GenRank.com에서 확인
+    <small className="evidence">
+      근거: {fact.basis}
+      {fact.links.map((l) => (
+        <a key={l.leaf} href={questionUrl(l.leaf, region)} target="_blank" rel="noopener">
+          GenRank.com에서 {l.label} 확인
         </a>
-      </small>
-    </li>
+      ))}
+    </small>
   );
 }
 
 export function Facts({ facts, region }: { facts: Fact[]; region: string }) {
   if (facts.length === 0) return null;
-  const rest = facts.slice(SHOWN);
   return (
     <section className="facts">
       <h2>이 동네에서만 보이는 것</h2>
       <ul>
-        {facts.slice(0, SHOWN).map((f) => (
-          <Item key={f.title} fact={f} region={region} />
+        {facts.map((f) => (
+          <li key={f.title}>
+            <h3>{f.title}</h3>
+            <p>{f.detail}</p>
+            <Basis fact={f} region={region} />
+          </li>
         ))}
       </ul>
-      {rest.length > 0 && (
-        <details>
-          <summary>{rest.length}가지 더 보기</summary>
-          <ul>
-            {rest.map((f) => (
-              <Item key={f.title} fact={f} region={region} />
-            ))}
-          </ul>
-        </details>
-      )}
     </section>
   );
 }

@@ -94,6 +94,8 @@ export default async function CoursePage({ params }: Props) {
           task: s.task,
           due: s.due,
           week: s.data.week,
+          asked: s.data.asked,
+          panel: s.data.panel,
           previous: s.previous,
           storedWeek: status === "partial" && !s.live ? s.data.week : null,
           question: s.data.question,

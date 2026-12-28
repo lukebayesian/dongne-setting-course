@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
-import { benchmark, findFacts, type Benchmark, type Fact } from "./facts";
+import { benchmark, findFacts, gapOf, headline, type Benchmark, type Fact } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import { readLeaves } from "./live";
 import { displayName } from "./regions";
@@ -79,16 +79,39 @@ export const getCourse = cache(async (regionSlug: string, courseSlug: string) =>
 
 const benchmarks = new Map<string, Benchmark | null>();
 
-export function getFacts(regionSlug: string, steps: Course["steps"]): Fact[] {
-  return findFacts(steps, (leaf) => {
-    const id = `${regionSlug}/${leaf}`;
-    if (!benchmarks.has(id)) {
-      const others = getRegions().filter((r) => r.region.slug !== regionSlug);
-      benchmarks.set(id, benchmark(others.flatMap((r) => r.region.leaves[leaf] ?? [])));
-    }
-    return benchmarks.get(id)!;
-  });
+/** 같은 질문을 한 다른 지역들의 저장본 */
+function othersOf(regionSlug: string, leaf: string): Benchmark | null {
+  const id = `${regionSlug}/${leaf}`;
+  if (!benchmarks.has(id)) {
+    const others = getRegions().filter((r) => r.region.slug !== regionSlug);
+    benchmarks.set(id, benchmark(others.flatMap((r) => r.region.leaves[leaf] ?? [])));
+  }
+  return benchmarks.get(id)!;
 }
+
+export const getFacts = (regionSlug: string, steps: LiveStep[]): Fact[] => findFacts(steps, (leaf) => othersOf(regionSlug, leaf));
+
+/** 저장본에서 다른 지역과의 차이가 가장 큰 단계를 고르고, 그 질문 하나만 이번 측정으로 다시 읽는다. */
+export async function getHeadline() {
+  let best: { found: RegionCourses; course: Course; step: Course["steps"][number]; gap: number } | undefined;
+  for (const found of getRegions())
+    for (const course of found.courses)
+      for (const step of course.steps) {
+        const gap = gapOf(step.data, othersOf(found.region.slug, step.leaf));
+        if (gap > (best?.gap ?? 0)) best = { found, course, step, gap };
+      }
+  if (!best) return null;
+  const { region } = best.found;
+  const others = othersOf(region.slug, best.step.leaf);
+  const data = (await readLeaves(region.slug, [best.step.leaf])).get(best.step.leaf);
+  // 이번 측정에서 차이가 줄었으면 저장본의 사실을 그 측정 주와 함께 보여 준다.
+  const fact = (data && headline(region.label, { ...best.step, data }, others)) ?? headline(region.label, best.step, others);
+  return fact && { fact, region: region.slug, course: { slug: best.course.slug, title: `${region.label} ${best.course.name} 코스` } };
+}
+
+/** 정한 시간 안에 끝나지 않으면 null. 늦은 응답 때문에 첫 화면이 오래 비지 않게 한다. */
+export const within = <T,>(ms: number, work: Promise<T>): Promise<T | null> =>
+  Promise.race([work, new Promise<null>((done) => setTimeout(() => done(null), ms))]);
 
 type Spot = { leaf: string; label: string; course: Pick<Course, "slug" | "name"> };
 export type Place = { slug: string; name: string; region: RegionCourses["region"]; spots: Spot[] };

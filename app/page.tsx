@@ -1,37 +1,52 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { connection } from "next/server";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
+import { Basis } from "@/components/Facts";
 import { HomeIcon } from "@/components/Icons";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
-import { getRegions } from "@/lib/data";
-import { evidence } from "@/lib/genrank";
+import { getCourse, getHeadline, getRegions, within, type Course } from "@/lib/data";
+import { evidence, questionUrl } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-export default function Home() {
+/** 첫 화면의 예시. 이 코스만 이번 측정을 API에서 읽고, 다른 동네의 예시는 저장본을 쓴다. */
+const EXAMPLE = { region: "gg-suwon", course: "wedding" };
+const PATIENCE = 4_000;
+
+export default async function Home() {
+  await connection();
+  const [top, example] = await Promise.all([within(PATIENCE, getHeadline()), within(PATIENCE, getCourse(EXAMPLE.region, EXAMPLE.course))]);
   const all = getRegions();
+  const stepsOf = (region: string, c: Course) => (region === EXAMPLE.region && c.slug === EXAMPLE.course && example ? example.course.steps : c.steps);
   const regions: PickerRegion[] = all.map(({ region, courses }) => ({
     slug: region.slug,
     name: region.name,
     fullName: region.fullName,
     label: region.label,
-    courses: courses.map((c) => ({
+    courses: courses.map((c) => {
+      const steps = stepsOf(region.slug, c);
+      const { week, fromWeek, toWeek } = steps[0].data;
+      return {
       slug: c.slug,
       name: c.name,
       intro: c.intro,
       stepCount: c.steps.length,
-      preview: c.steps.slice(0, 1).map((s) => ({
+      preview: steps.slice(0, 1).map((s) => ({
         label: s.label,
+        question: s.data.question,
+        url: questionUrl(s.leaf, region.slug),
         candidates: s.data.businesses.map((b) => ({ name: b.name, evidence: evidence(b) })),
       })),
-      week: c.steps[0].data.week,
-      fromWeek: c.steps[0].data.fromWeek,
-      toWeek: c.steps[0].data.toWeek,
-    })),
+      week,
+      fromWeek,
+      toWeek,
+      };
+    }),
   }));
 
   return (
@@ -48,11 +63,23 @@ export default function Home() {
           <br />
           가야 할지 모르겠다면
         </h1>
-        <p className="lead">이사, 결혼, 출산, 반려동물까지. 동네에 맞춘 단계별 코스를 보여 드립니다.</p>
+        <p className="lead">이사 전날 밤, 새 동네의 치과도 카페도 모를 때. 이사, 결혼, 출산, 반려동물 코스를 할 일 순서대로 보여 드립니다.</p>
+
+        {top && (
+          <section className="headline" aria-label="이 동네에서만 보이는 것">
+            <small>이 동네에서만 보이는 것</small>
+            <h2>{top.fact.title}</h2>
+            <p>{top.fact.detail}</p>
+            <Basis fact={top.fact} region={top.region} />
+            <Link href={`/${top.region}/${top.course.slug}`} prefetch={false}>
+              {top.course.title} 보기
+            </Link>
+          </section>
+        )}
 
         {regions.length > 0 ? (
           <>
-            <CoursePicker regions={regions} initialRegion="gg-suwon" exampleCourse="wedding" />
+            <CoursePicker regions={regions} initialRegion={EXAMPLE.region} exampleCourse={EXAMPLE.course} />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
               {groupBySido(regions).map((g) => (

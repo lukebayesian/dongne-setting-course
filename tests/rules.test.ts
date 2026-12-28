@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findChanges } from "../lib/changes.ts";
 import { COMMON_STEPS, COURSES, planSteps } from "../lib/courses.ts";
-import { benchmark, findFacts } from "../lib/facts.ts";
+import { benchmark, findFacts, headline } from "../lib/facts.ts";
 import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
@@ -166,18 +166,22 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
   const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [10], "2026-12-20")));
   assert.equal(benchmark([leaf(24, [10])]), null, "비교할 지역이 적으면 말하지 않는다");
   const steps = [
-    { leaf: "a", label: "가", data: leaf(24, [23, 5], "2026-12-27", 6) },
-    { leaf: "b", label: "나", data: leaf(24, [6]) },
+    { leaf: "a", label: "가", data: leaf(24, [23, 5], "2026-12-27", 6), previous: { week: "2026-12-20", slugs: ["s0"] } },
+    { leaf: "b", label: "나", data: leaf(24, [6]), previous: { week: "2026-12-27", slugs: [] } },
     { leaf: "c", label: "다", data: leaf(24, []) },
   ];
   const facts = findFacts(steps, () => typical);
-  assert.deepEqual(facts.map((f) => [f.leaf, f.basis]), [
-    ["a", "언급 23번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역은 2026.12.20 주의 중간값"],
-    ["a", "AI 6곳 중 6곳 언급 · 측정 주 2026.12.27"],
-    ["b", "언급 6번 / 질문 24번 · 측정 주 2026.12.27"],
+  assert.deepEqual(facts.map((f) => [f.links.map((l) => l.leaf).join(), f.basis]), [
+    ["a", "언급 23번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역 11곳의 중간값 10번 (2026.12.20 주)"],
+    ["b", "언급 6번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역 11곳의 중간값 10번 (2026.12.20 주)"],
+    ["a", "업체0 23번 언급 · AI 6곳 중 6곳 · 측정 주 2026.12.27"],
+    ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 측정 주 2026.12.27"],
   ]);
-  assert.match(facts[0].detail, /다른 지역 11곳.*보통 10번/);
+  assert.match(facts[0].detail, /보통 10번이라 13번 더 많습니다. AI 6곳이 모두/);
+  assert.match(facts[1].detail, /보통 10번이라 4번 적습니다/);
   assert.deepEqual(findFacts([steps[2]], () => typical), []);
+  assert.match(headline("안산시", steps[0], typical)!.title, /^안산시 가, AI에게 24번 물었더니 23번 같은 곳이 나왔습니다$/);
+  assert.equal(headline("안산시", steps[1], typical), null, "차이가 뚜렷하지 않으면 홈에 올리지 않는다");
 });
 
 test("새로 들어온 업체는 더 새로운 측정이 있는 단계만 비교한다", () => {

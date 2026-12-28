@@ -8,6 +8,7 @@ import { addDays, dday, isDay, koreanDay } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { EventPhoto } from "./EventPhoto";
 import { BackIcon, ShareIcon } from "./Icons";
+import { Compare } from "./Compare";
 import { LeaveGuard } from "./LeaveGuard";
 import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
@@ -21,6 +22,8 @@ type Step = {
   task: string;
   due: number;
   week: string;
+  asked: number;
+  panel: number;
   question: string;
   businesses: Business[];
   /** 저장본에 있는 이전 측정의 후보 */
@@ -49,6 +52,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   // undefined: 아직 손대지 않아 첫 번째 안 고른 단계를 연다. null: 모두 접혀 있다.
   const [opened, setOpened] = useState<string | null | undefined>();
   const [showAll, setShowAll] = useState(false);
+  /** 비교에 담은 업체. 단계마다 최대 3곳 */
+  const [basket, setBasket] = useState<Record<string, string[]>>({});
   const moveTo = useRef<string | null>(null);
   const justSaved = useRef(false);
 
@@ -116,6 +121,11 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   function toggle(leaf: string) {
     setShowAll(false);
     setOpened(open === leaf ? null : leaf);
+  }
+
+  function putInBasket(leaf: string, slug: string) {
+    const now = basket[leaf] ?? [];
+    setBasket({ ...basket, [leaf]: now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug].slice(0, 3) });
   }
 
   /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. 고른 곳을 다시 누르면 선택을 푼다. */
@@ -261,6 +271,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                           <small>{evidence(b)}</small>
                         </button>
                         <span className="maps">
+                          <button type="button" className="chip" aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
+                            {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
+                          </button>
                           <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
                             업체 정보
                             <Pending />
@@ -273,6 +286,13 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                       </li>
                     ))}
                   </ul>
+                  <Compare
+                    regionSlug={regionSlug}
+                    step={step}
+                    businesses={step.businesses.filter((b) => basket[step.leaf]?.includes(b.slug))}
+                    pickedSlug={picked?.slug}
+                    onPick={(b) => pick(step, b)}
+                  />
                   {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다.</p>}
                   {picked && !gone && step.businesses.length > 1 && (
                     <button type="button" className="quiet" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>

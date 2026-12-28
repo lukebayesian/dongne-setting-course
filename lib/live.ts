@@ -54,19 +54,33 @@ async function call<T>(path: string, timeout: number): Promise<T> {
   }
 }
 
+const EIGHT_DAYS = 8 * 24 * 60 * 60;
+
+/**
+ * unstable_cache는 함수의 코드를 캐시 열쇠에 넣는데, 빌드할 때마다 그 코드가 달라진다.
+ * 배포할 때마다 같은 질문을 다시 읽지 않게 이름으로 열쇠를 고정한다. 저장하는 모양을 바꾸면 이름의 번호도 올린다.
+ */
+function weekly<A extends string[], R>(name: string, read: (...args: A) => Promise<R>) {
+  read.toString = () => name;
+  return unstable_cache(read, [name], { revalidate: EIGHT_DAYS });
+}
+
 type Run = { week_start: string; scope: string; status: string };
 
 /** 끝난 측정 가운데 가장 최근 주. slot이 바뀔 때만 다시 확인한다. */
-const readLatestWeek = unstable_cache(
+const readLatestWeek = weekly(
+  "genrank-latest-week-v1",
   async (_slot: string): Promise<string> => {
     const { runs } = await call<{ runs: Run[] }>("/runs?language=ko&scope=regional", RUNS_TIMEOUT);
     const weeks = runs.filter((r) => r.scope === "regional" && r.status === "completed").map((r) => r.week_start);
     if (weeks.length === 0) throw new Error("끝난 측정이 없습니다");
     return weeks.sort().at(-1)!;
   },
-  ["genrank-latest-week"],
-  { revalidate: 8 * 24 * 60 * 60 },
 );
+
+/** 한 화면에서 여러 번 물어도 요청은 하나만 보낸다. */
+let asking: Promise<string> | null = null;
+const latestWeek = () => (asking ??= readLatestWeek(weekSlot()).finally(() => (asking = null)));
 
 /** 새 주를 측정하는 일요일과 월요일(한국 시간)에는 두 시간마다, 다른 날에는 하루에 한 번 확인한다. */
 export function weekSlot(now = Date.now()): string {
@@ -100,13 +114,12 @@ function request(region: string, leaf: string) {
 }
 
 /** 인자(측정 주, 지역, 업종)가 캐시 열쇠다. 새 주가 끝나면 열쇠가 바뀌어 자동으로 다시 읽는다. 실패는 캐시하지 않는다. */
-const readQuestion = unstable_cache(
+const readQuestion = weekly(
+  "genrank-question-v2",
   async (_week: string, region: string, leaf: string): Promise<{ data: LeafData | null }> => {
     const result = (await request(region, leaf)).get(questionSlug(leaf, region));
     return { data: result ? summarize(result) : null };
   },
-  ["genrank-question", "v1"],
-  { revalidate: 8 * 24 * 60 * 60 },
 );
 
 /** 질문마다 이번 측정을 읽는다. 읽지 못한 질문은 결과에서 빠진다. */
@@ -115,7 +128,7 @@ export async function readLeaves(region: string, leaves: string[]): Promise<Map<
   if (!process.env.GENRANK_API_KEY?.trim()) return found;
   let week: string;
   try {
-    week = await readLatestWeek(weekSlot());
+    week = await latestWeek();
   } catch (error) {
     report(region, error);
     return found;

@@ -5,10 +5,11 @@ export function MapLinks({ regionName, name }: { regionName: string; name: strin
   const query = mapQuery(regionName, name);
   return (
     <span className="maps">
-      <a href={naverMapUrl(query)} target="_blank" rel="noopener" aria-label={`${name} 네이버지도에서 찾기`}>
+      <small>전화·길찾기</small>
+      <a className="chip" href={naverMapUrl(query)} target="_blank" rel="noopener" aria-label={`${name} 전화와 길찾기, 네이버지도에서 열기`}>
         네이버지도
       </a>
-      <a href={kakaoMapUrl(query)} target="_blank" rel="noopener" aria-label={`${name} 카카오맵에서 찾기`}>
+      <a className="chip" href={kakaoMapUrl(query)} target="_blank" rel="noopener" aria-label={`${name} 전화와 길찾기, 카카오맵에서 열기`}>
         카카오맵
       </a>
     </span>
