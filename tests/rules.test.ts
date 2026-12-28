@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findChanges } from "../lib/changes.ts";
 import { COMMON_STEPS, COURSES, planSteps } from "../lib/courses.ts";
-import { benchmark, findFacts, headline } from "../lib/facts.ts";
+import { benchmark, contrast, extremes, findFacts } from "../lib/facts.ts";
 import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
@@ -180,8 +180,22 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
   assert.match(facts[0].detail, /보통 10번이라 13번 더 많습니다. AI 6곳이 모두/);
   assert.match(facts[1].detail, /보통 10번이라 4번 적습니다/);
   assert.deepEqual(findFacts([steps[2]], () => typical), []);
-  assert.match(headline("안산시", steps[0], typical)!.title, /^안산시 가, AI에게 24번 물었더니 23번 같은 곳이 나왔습니다$/);
-  assert.equal(headline("안산시", steps[1], typical), null, "차이가 뚜렷하지 않으면 홈에 올리지 않는다");
+});
+
+test("홈의 대표 사실은 같은 주에 같은 질문을 한 두 동네만 견준다", () => {
+  const at = (region: string, place: string, top: number, week = "2026-12-27", asked = 24) => ({ region, data: { ...leaf(asked, [top], week), question: `${place} 인테리어 업체 추천해 줘` } });
+  const [high, low] = [at("a", "일산", 22), at("b", "종로", 5)];
+  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [14], "2026-12-20")));
+  const found = contrast("x", high, low, typical)!;
+  assert.deepEqual(found.title, ["AI에게 인테리어 업체를 24번씩 물었더니", "일산은 22번 같은 곳,", "종로는 많아야 5번"]);
+  assert.deepEqual(found.usual, { regions: 11, mentions: 14, week: "2026-12-20" });
+  assert.equal(contrast("x", at("a", "용산", 24), low, null)!.title[1], "용산은 24번 모두 같은 곳,");
+  assert.equal(contrast("x", high, at("b", "종로", 5, "2026-12-20"), null), null, "측정 주가 다르면 견주지 않는다");
+  assert.equal(contrast("x", high, at("b", "종로", 5, "2026-12-27", 20), null), null, "물은 횟수가 다르면 견주지 않는다");
+  assert.equal(contrast("x", high, at("b", "종로", 18), null), null, "차이가 뚜렷하지 않으면 올리지 않는다");
+  const many = Array.from({ length: 11 }, (_, i) => at(`r${i}`, "곳", 5 + i));
+  assert.deepEqual([extremes(many)!.high.region, extremes(many)!.low.region], ["r10", "r0"]);
+  assert.equal(extremes(many.slice(0, 5)), null);
 });
 
 test("새로 들어온 업체는 더 새로운 측정이 있는 단계만 비교한다", () => {

@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
-import { Basis } from "@/components/Facts";
+import { Contrast } from "@/components/Contrast";
 import { HomeIcon } from "@/components/Icons";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
-import { getCourse, getHeadline, getRegions, within, type Course } from "@/lib/data";
-import { evidence, questionUrl } from "@/lib/genrank";
+import { getContrast, getCourse, getRegions, getStoredContrast, within, type Course } from "@/lib/data";
+import { businessUrl, evidence, questionUrl } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME } from "@/lib/site";
 
@@ -20,7 +20,7 @@ const PATIENCE = 4_000;
 
 export default async function Home() {
   await connection();
-  const [top, example] = await Promise.all([within(PATIENCE, getHeadline()), within(PATIENCE, getCourse(EXAMPLE.region, EXAMPLE.course))]);
+  const [top, example] = await Promise.all([within(PATIENCE, getContrast()).then((found) => found ?? getStoredContrast()), within(PATIENCE, getCourse(EXAMPLE.region, EXAMPLE.course))]);
   const all = getRegions();
   const stepsOf = (region: string, c: Course) => (region === EXAMPLE.region && c.slug === EXAMPLE.course && example ? example.course.steps : c.steps);
   const regions: PickerRegion[] = all.map(({ region, courses }) => ({
@@ -40,7 +40,7 @@ export default async function Home() {
         label: s.label,
         question: s.data.question,
         url: questionUrl(s.leaf, region.slug),
-        candidates: s.data.businesses.map((b) => ({ name: b.name, evidence: evidence(b) })),
+        candidates: s.data.businesses.map((b) => ({ name: b.name, url: businessUrl(b.slug), evidence: evidence(b) })),
       })),
       week,
       fromWeek,
@@ -58,6 +58,8 @@ export default async function Home() {
           <ThemeToggle />
         </p>
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
+        <div className="hero">
+          <div>
         <h1>
           새 동네, 어디부터
           <br />
@@ -65,17 +67,9 @@ export default async function Home() {
         </h1>
         <p className="lead">이사 전날 밤, 새 동네의 치과도 카페도 모를 때. 이사, 결혼, 출산, 반려동물 코스를 할 일 순서대로 보여 드립니다.</p>
 
-        {top && (
-          <section className="headline" aria-label="이 동네에서만 보이는 것">
-            <small>이 동네에서만 보이는 것</small>
-            <h2>{top.fact.title}</h2>
-            <p>{top.fact.detail}</p>
-            <Basis fact={top.fact} region={top.region} />
-            <Link href={`/${top.region}/${top.course.slug}`} prefetch={false}>
-              {top.course.title} 보기
-            </Link>
-          </section>
-        )}
+          </div>
+          {top && <Contrast {...top} />}
+        </div>
 
         {regions.length > 0 ? (
           <>

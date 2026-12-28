@@ -1,6 +1,6 @@
 // "이 동네에서만 보이는 것". 측정된 횟수만으로 계산하고, 없는 점수나 평가는 만들지 않는다.
 import type { Seen } from "./changes.ts";
-import { dot, type LeafData } from "./genrank.ts";
+import { dot, type Business, type LeafData } from "./genrank.ts";
 
 /** links: 근거가 된 질문. 화면에서 GenRank.com 질문 페이지로 잇는다. */
 export type Fact = { title: string; detail: string; basis: string; links: { leaf: string; label: string }[] };
@@ -22,7 +22,7 @@ export function benchmark(leaves: LeafData[]): Benchmark | null {
 }
 
 /** 가장 많이 언급된 업체의 언급 비율이 다른 지역보다 얼마나 높은지. 음수면 답이 더 갈린다. */
-export const gapOf = (data: LeafData, b: Benchmark | null) => (b && share(data) > 0 ? share(data) - b.typical : 0);
+const gapOf = (data: LeafData, b: Benchmark | null) => (b && share(data) > 0 ? share(data) - b.typical : 0);
 
 const usualOf = (data: LeafData, b: Benchmark) => Math.round(b.typical * data.asked);
 const agreement = (data: LeafData) => {
@@ -117,9 +117,47 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
   return facts.map(({ fact }) => ({ ...fact, links: fact.links.map(({ leaf, label }) => ({ leaf, label })) }));
 }
 
-/** 홈에 크게 보여 줄 한 문장. 다른 지역과의 차이가 뚜렷할 때만 만든다. */
-export function headline(place: string, step: Step, b: Benchmark | null): Fact | null {
-  if (!b || gapOf(step.data, b) < CLEAR_GAP) return null;
-  const fact = gathered(step, b);
-  return { ...fact, title: `${place} ${fact.title}이 나왔습니다`, links: [{ leaf: step.leaf, label: step.label }] };
+export type Side = { region: string; place: string; question: string; week: string; asked: number; top: Business };
+export type Contrast = { leaf: string; title: string[]; high: Side; low: Side; usual: { regions: number; mentions: number; week: string } | null };
+type Region = { region: string; data: LeafData };
+
+/** 두 동네의 답이 이만큼은 달라야 홈에 올린다. */
+const CLEAR_CONTRAST = 0.3;
+
+/** "일산 카페 추천해 줘" → ["일산", "카페"] */
+function split(question: string): [place: string, topic: string] | null {
+  const m = question.match(/^(\S+) (.+) 추천해 줘$/);
+  return m && [m[1], m[2]];
+}
+
+/** 받침이 있으면 앞의 조사, 없으면 뒤의 조사를 붙인다. */
+const josa = (word: string, closed: string, open: string) => word + ((word.charCodeAt(word.length - 1) - 0xac00) % 28 > 0 ? closed : open);
+
+export const spreadOf = (high: LeafData, low: LeafData) => share(high) - share(low);
+
+/** 같은 질문을 한 지역들 가운데 답이 가장 모인 곳과 가장 갈린 곳. 지역이 적으면 고르지 않는다. */
+export function extremes(regions: Region[]): { high: Region; low: Region } | null {
+  const measured = regions.filter((r) => share(r.data) > 0).sort((a, b) => share(b.data) - share(a.data));
+  return measured.length < MIN_REGIONS ? null : { high: measured[0], low: measured.at(-1)! };
+}
+
+/** 홈의 대표 사실. 같은 주에 같은 횟수를 물은 두 동네의 차이가 뚜렷할 때만 만든다. */
+export function contrast(leaf: string, high: Region, low: Region, b: Benchmark | null): Contrast | null {
+  const [h, l] = [split(high.data.question), split(low.data.question)];
+  if (!h || !l || h[1] !== l[1] || high.data.week !== low.data.week || high.data.asked !== low.data.asked) return null;
+  if (share(low.data) === 0 || spreadOf(high.data, low.data) < CLEAR_CONTRAST) return null;
+  const { asked, week } = high.data;
+  const side = ({ region, data }: Region, place: string): Side => ({ region, place, question: data.question, week, asked, top: data.businesses[0] });
+  const [most, least] = [high.data.businesses[0].mentions, low.data.businesses[0].mentions];
+  return {
+    leaf,
+    title: [
+      `AI에게 ${josa(h[1], "을", "를")} ${asked}번씩 물었더니`,
+      `${josa(h[0], "은", "는")} ${most === asked ? `${asked}번 모두` : `${most}번`} 같은 곳,`,
+      `${josa(l[0], "은", "는")} 많아야 ${least}번`,
+    ],
+    high: side(high, h[0]),
+    low: side(low, l[0]),
+    usual: b && { regions: b.regions, mentions: Math.round(b.typical * asked), week: b.week },
+  };
 }

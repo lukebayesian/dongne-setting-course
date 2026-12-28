@@ -18,7 +18,7 @@ export type PickerRegion = {
     name: string;
     intro: string;
     stepCount: number;
-    preview: { label: string; question: string; url: string; candidates: { name: string; evidence: string }[] }[];
+    preview: { label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
     week: string;
     fromWeek: string;
     toWeek: string;
@@ -47,7 +47,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
   }
 
   return (
-    <>
+    <div className="picker">
       <section className="block">
         <h2>동네 선택</h2>
         <p className="hint">어느 동네를 세팅할까요?</p>
@@ -114,7 +114,11 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
           예시: {region.label} {course.name} 코스
         </h2>
         <p className="hint">
-          전체 {course.stepCount}단계 중 첫 단계입니다. AI에게 “{course.preview[0].question}”라고 물은 결과이고, 코스를 열면 나머지 단계도 볼 수 있습니다.
+          전체 {course.stepCount}단계 중 첫 단계입니다. AI에게{" "}
+          <a href={course.preview[0].url} target="_blank" rel="noopener">
+            “{course.preview[0].question}”
+          </a>
+          라고 물은 결과이고, 코스를 열면 나머지 단계도 볼 수 있습니다.
         </p>
         <div className="preview">
           <ol>
@@ -130,7 +134,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
                       <small>{b.evidence}</small>
                       <small className="cite">
                         측정 주 {dot(course.week)}{" "}
-                        <a href={step.url} target="_blank" rel="noopener" aria-label={`${b.name} 언급 기록의 출처, GenRank.com 질문 페이지`}>
+                        <a href={b.url} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
                           출처: GenRank.com
                         </a>
                       </small>
@@ -143,6 +147,6 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
         </div>
         <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
       </section>
-    </>
+    </div>
   );
 }

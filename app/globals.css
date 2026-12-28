@@ -86,8 +86,22 @@ main { max-width: 34rem; margin: 0 auto; padding: 1.75rem 1.25rem 7rem; }
 
 /* 첫 화면의 대표 사실 */
 .headline { margin: 0 0 1.5rem; padding: 1.1rem 1.2rem; border-radius: .9rem; border: 1.5px solid var(--green); background: var(--card); }
-.headline h2 { margin: .2rem 0 .5rem; color: var(--green); font-family: var(--serif), "Nanum Myeongjo", serif; font-size: clamp(1.4rem, 6.4vw, 1.8rem); line-height: 1.4; text-wrap: balance; }
+.headline h2 { margin: .2rem 0 .5rem; color: var(--green); font-family: var(--serif), "Nanum Myeongjo", serif; font-size: clamp(1.45rem, 6.6vw, 1.9rem); line-height: 1.35; text-wrap: balance; }
+.headline h2 span { display: block; }
 .headline > a { display: inline-block; padding: .5rem 0 0; font-weight: 600; }
+.bars { margin: .9rem 0 .7rem; }
+.bars li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 .75rem; margin-top: .6rem; }
+.bars strong { font-weight: 600; }
+.bars b { color: var(--green); font-size: 1.15rem; font-weight: 600; }
+.bars i { display: block; height: .7rem; border-radius: 1rem; background: var(--green-fill); }
+/* 막대의 전체 길이는 물은 횟수다. */
+.bars i { grid-column: 1; grid-row: 2; }
+.bars li::after { content: ""; grid-column: 1 / -1; grid-row: 2; height: .7rem; border-radius: 1rem; background: var(--track); }
+.bars i { grid-column: 1 / -1; z-index: 1; }
+.bars li:last-child i { background: var(--brick-fill); }
+.bars li:last-child b { color: var(--brick); }
+.bars [data-usual], .bars [data-usual] b { color: var(--muted); font-size: .92rem; }
+.bars [data-usual] i { background: var(--muted); }
 
 /* 이벤트 카드 */
 .events { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
@@ -136,6 +150,7 @@ small { color: var(--muted); font-size: .9rem; }
 /* 하단 탭 */
 .tabbar { position: fixed; z-index: 2; inset: auto 0 0; display: flex; justify-content: center; align-items: center; height: var(--tabs); border-top: 1px solid var(--beige-line); background: var(--card); padding-bottom: env(safe-area-inset-bottom); }
 .tabbar a { display: grid; justify-items: center; width: 50%; max-width: 17rem; padding: .5rem 0 .4rem; color: var(--muted); font-size: .85rem; text-decoration: none; }
+.tabbar .brand { display: none; }
 .tabbar a[aria-current] { color: var(--green); font-weight: 600; }
 
 /* 코스 */
@@ -289,5 +304,55 @@ details[open] summary { border-color: var(--green); }
 .saved-card .delete { padding: 0 1rem; }
 .saved-cards strong { color: var(--brick); font-size: 1.1rem; font-weight: 600; }
 .saved-cards .all { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* 넓은 화면. 메뉴는 위로 올리고 내용은 두 단으로 나눈다. */
+@media (min-width: 64rem) {
+  :root { --tabs: 0px; --nav: 3.75rem; --edge: max(2rem, calc(50vw - 36rem)); --steps: 40rem; }
+  html { scroll-padding: calc(var(--nav) + 8rem) 0 8rem; }
+  body { padding-top: var(--nav); }
+  main { max-width: none; padding: 2.5rem var(--edge) 5rem; }
+
+  .tabbar { inset: 0 0 auto; z-index: 3; justify-content: flex-end; gap: .5rem; height: var(--nav); padding: 0 var(--edge); border-top: 0; border-bottom: 1px solid var(--beige-line); }
+  .tabbar .brand { display: block; margin-right: auto; color: var(--green); font-size: 1.1rem; font-weight: 600; }
+  .tabbar a { display: flex; align-items: center; gap: .4rem; width: auto; padding: .5rem .9rem; font-size: 1rem; }
+  .home ~ .tabbar { padding-right: calc(var(--edge) + 3.25rem); }
+  .logo { height: 0; margin: 0; font-size: 0; }
+  .logo > svg { display: none; }
+  .theme { position: fixed; z-index: 4; top: .5rem; right: var(--edge); margin: 0; }
+
+  .hero { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 3.5rem; }
+  .home h1 { font-size: clamp(2.6rem, 4.2vw, 3.5rem); }
+  .lead { max-width: 32rem; font-size: 1.15rem; }
+  .headline { margin: 0; padding: 1.75rem 2rem; }
+  .headline h2 { font-size: 2.1rem; }
+  .picker { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 0 3.5rem; margin-top: 1rem; }
+  .picker > :last-child { grid-column: 2; grid-row: 1 / 3; }
+  .event { min-height: 10rem; }
+  .all-courses { display: grid; grid-template-columns: repeat(4, 1fr); align-items: start; gap: .6rem; }
+  .all-courses h2 { grid-column: 1 / -1; }
+  .all-courses details { margin: 0; }
+  .saved-cards { grid-template-columns: 1fr 1fr; }
+  .saved-cards > :not(.saved-card) { grid-column: 1 / -1; }
+  .saved { display: grid; grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr)); align-items: start; gap: 1.25rem; }
+  .saved > li { margin: 0; }
+  .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 0 2rem; }
+  .empty { max-width: 40rem; }
+
+  .topbar { top: var(--nav); max-width: none; padding-inline: var(--edge); }
+  .course { display: grid; grid-template-columns: minmax(0, 1fr) var(--steps); align-items: start; gap: 2.5rem; padding-top: 1.75rem; padding-bottom: 9rem; }
+  .course .basis { margin-top: 0; }
+  .savebar { inset: auto var(--edge) 0 auto; width: var(--steps); max-width: none; border: 1px solid var(--beige-line); border-bottom: 0; border-radius: .9rem .9rem 0 0; }
+  .candidates li:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .candidates li > button { grid-row: 1 / 3; height: 100%; }
+  .candidates .maps { width: 19rem; padding: .3rem .9rem .3rem 0; }
+  .candidates .maps + .maps { padding-bottom: .6rem; }
+  .candidates .maps > small { width: auto; margin: 0; }
+
+  .place-page { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.1rem; padding-block: 1.75rem 4rem; }
+  .place-page > :not(.record) { grid-column: 1 / -1; margin-block: 0; }
+  .place-page .record { height: 100%; margin: 0; }
+  .place-page .record:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 64rem) and (max-width: 75rem) { :root { --steps: 34rem; } }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

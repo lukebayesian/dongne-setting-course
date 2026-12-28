@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
-import { benchmark, findFacts, gapOf, headline, type Benchmark, type Fact } from "./facts";
+import { benchmark, contrast, extremes, findFacts, spreadOf, type Benchmark, type Fact } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import { readLeaves } from "./live";
 import { displayName } from "./regions";
@@ -91,22 +91,51 @@ function othersOf(regionSlug: string, leaf: string): Benchmark | null {
 
 export const getFacts = (regionSlug: string, steps: LiveStep[]): Fact[] => findFacts(steps, (leaf) => othersOf(regionSlug, leaf));
 
-/** 저장본에서 다른 지역과의 차이가 가장 큰 단계를 고르고, 그 질문 하나만 이번 측정으로 다시 읽는다. */
-export async function getHeadline() {
-  let best: { found: RegionCourses; course: Course; step: Course["steps"][number]; gap: number } | undefined;
-  for (const found of getRegions())
-    for (const course of found.courses)
-      for (const step of course.steps) {
-        const gap = gapOf(step.data, othersOf(found.region.slug, step.leaf));
-        if (gap > (best?.gap ?? 0)) best = { found, course, step, gap };
-      }
+/** 저장본에서 고른 뒤 이번 측정으로 다시 견줄 질문의 수. 질문마다 두 동네를 읽는다. */
+const CONTENDERS = 3;
+type Pair = { leaf: string; high: { region: string; data: LeafData }; low: { region: string; data: LeafData } };
+let pairs: Pair[] | undefined;
+
+/** 동네 사이의 차이가 큰 질문부터. 부산 전체처럼 넓은 지역은 답이 갈리기 쉬워 빼고, 시·구끼리만 견준다. */
+function getPairs(): Pair[] {
+  if (pairs) return pairs;
+  const byLeaf = new Map<string, { region: string; data: LeafData }[]>();
+  for (const { region, courses } of getRegions()) {
+    if (region.name === region.fullName) continue;
+    for (const leaf of new Set(courses.flatMap((c) => c.steps.map((s) => s.leaf))))
+      byLeaf.set(leaf, [...(byLeaf.get(leaf) ?? []), { region: region.slug, data: region.leaves[leaf] }]);
+  }
+  const found = [...byLeaf].flatMap(([leaf, regions]) => {
+    const e = extremes(regions);
+    return e ? [{ leaf, ...e }] : [];
+  });
+  found.sort((a, b) => spreadOf(b.high.data, b.low.data) - spreadOf(a.high.data, a.low.data));
+  if (process.env.NODE_ENV === "production") pairs = found;
+  return found;
+}
+
+function pickContrast(list: Pair[]) {
+  const [best] = list
+    .flatMap((p) => contrast(p.leaf, p.high, p.low, othersOf(p.high.region, p.leaf)) ?? [])
+    .sort((a, b) => b.high.top.mentions / b.high.asked - b.low.top.mentions / b.low.asked - (a.high.top.mentions / a.high.asked - a.low.top.mentions / a.low.asked));
   if (!best) return null;
-  const { region } = best.found;
-  const others = othersOf(region.slug, best.step.leaf);
-  const data = (await readLeaves(region.slug, [best.step.leaf])).get(best.step.leaf);
-  // 이번 측정에서 차이가 줄었으면 저장본의 사실을 그 측정 주와 함께 보여 준다.
-  const fact = (data && headline(region.label, { ...best.step, data }, others)) ?? headline(region.label, best.step, others);
-  return fact && { fact, region: region.slug, course: { slug: best.course.slug, title: `${region.label} ${best.course.name} 코스` } };
+  const found = getRegions().find((r) => r.region.slug === best.high.region);
+  const course = found?.courses.find((c) => c.steps.some((s) => s.leaf === best.leaf));
+  return { data: best, course: found && course ? { href: `/${found.region.slug}/${course.slug}#${best.leaf}`, title: `${found.region.label} ${course.name} 코스` } : null };
+}
+
+/** 홈의 대표 사실, 저장본만으로 고른 것 */
+export const getStoredContrast = () => pickContrast(getPairs());
+
+/** 홈의 대표 사실. 저장본에서 차이가 큰 질문 몇 개를 이번 측정으로 다시 읽고, 그 가운데 차이가 가장 큰 것을 고른다. */
+export async function getContrast() {
+  const now = await Promise.all(
+    getPairs().slice(0, CONTENDERS).map(async ({ leaf, high, low }) => {
+      const [h, l] = await Promise.all([high, low].map(async (s) => (await readLeaves(s.region, [leaf])).get(leaf)));
+      return h && l ? [{ leaf, high: { ...high, data: h }, low: { ...low, data: l } }] : [];
+    }),
+  );
+  return pickContrast(now.flat()) ?? getStoredContrast();
 }
 
 /** 정한 시간 안에 끝나지 않으면 null. 늦은 응답 때문에 첫 화면이 오래 비지 않게 한다. */

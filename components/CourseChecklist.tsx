@@ -176,6 +176,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
       </header>
 
       <main className="course">
+        <div className="side">
         <section className="summary">
           <div>
             <h1>
@@ -225,7 +226,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
           ready={ready}
           onChange={(next) => write({ date: next })}
         />
+        </div>
 
+        <div>
         <p className="basis">
           단계마다 최근 4주 동안 AI 답변에 많이 언급된 업체를 후보로 보여 줍니다. 품질이나 만족도 순위가 아니니, 마음에 드는 곳을 골라 두세요.
         </p>
@@ -279,7 +282,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                             업체 정보
                             <Pending />
                           </Link>
-                          <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener" aria-label={`${b.name}의 언급 기록이 나온 GenRank.com 질문 페이지`}>
+                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
                             GenRank.com
                           </a>
                         </span>
@@ -325,6 +328,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
         </ol>
 
         {children}
+        </div>
       </main>
 
       <div className="savebar">
