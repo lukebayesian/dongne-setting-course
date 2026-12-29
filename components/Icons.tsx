@@ -26,6 +26,11 @@ export const BackIcon = () => (
     <path d="m15 5-7 7 7 7" />
   </Line>
 );
+export const CheckIcon = () => (
+  <Line size={18}>
+    <path d="m5 12.5 4.500 4.500L19 7.500" />
+  </Line>
+);
 export const ShareIcon = () => (
   <Line>
     <circle cx="6" cy="12" r="2.4" />

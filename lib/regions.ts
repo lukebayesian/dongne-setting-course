@@ -19,11 +19,35 @@ export function displayName(region: Named): string {
   return /(특별시|광역시)$/.test(region.fullName.split(" ")[0]) ? `${sidoOf(region)} ${region.name}` : region.name;
 }
 
+const squash = (s: string) => s.replace(/\s/g, "");
+const namesOf = (region: Named) => [region.fullName, sidoOf(region) + region.name].map(squash);
+
 /** 띄어쓰기와 상관없이 "강남", "서울 강남구", "경기 수원"으로 찾는다. */
 export function matchesRegion(region: Named, query: string): boolean {
-  const squash = (s: string) => s.replace(/\s/g, "");
   const wanted = squash(query);
-  return [region.fullName, sidoOf(region) + region.name].some((name) => squash(name).includes(wanted));
+  return namesOf(region).some((name) => name.includes(wanted));
+}
+
+const INITIAL = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+const VOWEL = ["ㅏ", "ㅐ", "ㅑ", "ㅒ", "ㅓ", "ㅔ", "ㅕ", "ㅖ", "ㅗ", "ㅗㅏ", "ㅗㅐ", "ㅗㅣ", "ㅛ", "ㅜ", "ㅜㅓ", "ㅜㅔ", "ㅜㅣ", "ㅠ", "ㅡ", "ㅡㅣ", "ㅣ"];
+const FINAL = ["", "ㄱ", "ㄲ", "ㄱㅅ", "ㄴ", "ㄴㅈ", "ㄴㅎ", "ㄷ", "ㄹ", "ㄹㄱ", "ㄹㅁ", "ㄹㅂ", "ㄹㅅ", "ㄹㅌ", "ㄹㅍ", "ㄹㅎ", "ㅁ", "ㅂ", "ㅂㅅ", "ㅅ", "ㅆ", "ㅇ", "ㅈ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ"];
+
+/** 자판을 누른 순서대로 푼 글자. "원" → "ㅇㅜㅓㄴ" */
+const keys = (text: string) =>
+  [...text].map((char) => {
+    const n = char.charCodeAt(0) - 0xac00;
+    return n < 0 || n > 11171 ? char : INITIAL[Math.floor(n / 588)] + VOWEL[Math.floor((n % 588) / 28)] + FINAL[n % 28];
+  }).join("");
+const initials = (text: string) => [...text].map((char) => keys(char)[0]).join("");
+
+/** 치는 대로 좁힌다. 그대로 맞는 곳이 없으면, 아직 다 치지 않은 글자("수우" → 수원)와 첫소리("ㅅㅇ")로 찾는다. */
+export function searchRegions<T extends Named>(regions: T[], query: string): T[] {
+  const wanted = squash(query);
+  if (!wanted) return [];
+  const exact = regions.filter((r) => matchesRegion(r, wanted));
+  if (exact.length > 0) return exact;
+  if (/^[ㄱ-ㅎ]+$/.test(wanted)) return regions.filter((r) => namesOf(r).some((name) => initials(name).includes(wanted)));
+  return regions.filter((r) => namesOf(r).some((name) => keys(name).includes(keys(wanted))));
 }
 
 /** 시도 순서대로 묶는다. 도시 전체가 있으면 그 묶음의 맨 앞에 둔다. */

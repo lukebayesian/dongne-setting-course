@@ -2,6 +2,7 @@
 import { useEffect, useId, useState } from "react";
 import type { Between as Data, Difference } from "@/lib/between";
 import { dot, questionUrl } from "@/lib/genrank";
+import { StepArt } from "./StepArt";
 
 type Props = { course: string; region: string; groups: { sido: string; regions: { slug: string; label: string }[] }[] };
 
@@ -99,6 +100,7 @@ function Row({ row, data }: { row: Difference; data: Data }) {
   return (
     <li>
       <h3>{row.title}</h3>
+      <StepArt leaf={row.leaf} />
       <p>{row.detail}</p>
       <small className="cites">
         {[data.from, data.to].map((side) => (

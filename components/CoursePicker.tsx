@@ -3,8 +3,10 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { EventPhoto } from "./EventPhoto";
 import { PinIcon } from "./Icons";
+import { Shared } from "./Page";
 import { Pending } from "./Pending";
-import { groupBySido, matchesRegion, sidoOf } from "@/lib/regions";
+import { nearest } from "@/lib/nearest";
+import { groupBySido, searchRegions, sidoOf } from "@/lib/regions";
 import { Preview, type PreviewCourse } from "./Preview";
 
 export type PickerRegion = {
@@ -22,19 +24,44 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
   const [regionSlug, setRegionSlug] = useState(initialRegion);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
+  const [locating, setLocating] = useState(false);
+  const [found, setFound] = useState("");
 
   const region = regions.find((r) => r.slug === regionSlug) ?? regions[0];
   const groups = groupBySido(regions);
   const [sido, setSido] = useState(sidoOf(region));
   const course = region.courses.find((c) => c.slug === exampleCourse) ?? region.courses[0];
   const searching = query.trim() !== "";
-  const shown = searching ? regions.filter((r) => matchesRegion(r, query)) : (groups.find((g) => g.sido === sido)?.regions ?? []);
+  const shown = searching ? searchRegions(regions, query) : (groups.find((g) => g.sido === sido)?.regions ?? []);
 
   function choose(r: PickerRegion) {
     setRegionSlug(r.slug);
     setSido(sidoOf(r));
     setQuery("");
     setChoosing(false);
+    setFound("");
+  }
+
+  /** 버튼을 눌렀을 때만 위치를 묻는다. 좌표는 이 함수 안에서만 쓰고 보내거나 남기지 않는다. */
+  function locate() {
+    if (!navigator.geolocation) return setFound("이 브라우저에서는 위치를 쓸 수 없습니다. 이름으로 찾아 주세요.");
+    setLocating(true);
+    setFound("");
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        setLocating(false);
+        const near = nearest(regions.map((r) => r.slug), [coords.latitude, coords.longitude]);
+        const hit = near && regions.find((r) => r.slug === near.slug);
+        if (!hit) return setFound("가까운 동네를 찾지 못했습니다. 이름으로 찾아 주세요.");
+        choose(hit);
+        setFound(`코스가 있는 동네 가운데 가장 가까운 ${hit.label}입니다.${near.km > 30 ? ` 약 ${Math.round(near.km)}km 떨어져 있습니다.` : ""} 위치는 저장하지 않았습니다.`);
+      },
+      (error) => {
+        setLocating(false);
+        setFound(error.code === error.PERMISSION_DENIED ? "위치를 허용하지 않아 찾지 못했습니다. 이름으로 찾아 주세요." : "지금 위치를 읽지 못했습니다. 이름으로 찾아 주세요.");
+      },
+      { timeout: 10_000, maximumAge: 600_000 },
+    );
   }
 
   return (
@@ -49,22 +76,26 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
             지역 변경
           </button>
         </div>
-        <div id="region-list" hidden={!choosing} className="regions">
-          {regions.length === 1 && <p>지금은 {region.label}만 볼 수 있어요. 다른 동네는 데이터를 모으는 대로 열립니다.</p>}
-          {regions.length > 1 && (
+        <div className="finder">
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === "Enter" && !e.nativeEvent.isComposing && searching && shown.length === 1) choose(shown[0]);
+                if (e.key === "Enter" && !e.nativeEvent.isComposing && searching && shown.length > 0) choose(shown[0]);
               }}
-              placeholder="지역 이름 검색 (예: 수원, 강남)"
-              aria-label="지역 이름 검색"
+              placeholder="동네 이름 검색"
+              aria-label="동네 이름 검색"
               autoComplete="off"
               enterKeyHint="search"
             />
-          )}
+          <button type="button" className="chip" disabled={locating} onClick={locate}>
+            <PinIcon />
+            {locating ? "찾는 중" : "내 위치로 찾기"}
+          </button>
+        </div>
+        {found && <p className="found" role="status">{found}</p>}
+        <div id="region-list" hidden={!choosing && !searching} className="regions">
           {regions.length > 1 && !searching && (
             <div className="sido" role="group" aria-label="시도">
               {groups.map((g) => (
@@ -90,7 +121,9 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
         <div className="events">
           {region.courses.map((c) => (
             <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>
-              <EventPhoto course={c.slug} />
+              <Shared name={`photo-${c.slug}`}>
+                <EventPhoto course={c.slug} />
+              </Shared>
               <span>
                 {c.name}
                 <Pending />

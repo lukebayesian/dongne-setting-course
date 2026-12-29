@@ -9,6 +9,8 @@ type Step = { leaf: string; label: string; data: LeafData; previous?: Seen | nul
 export type Benchmark = { regions: number; typical: number; week: string };
 
 export const share = (d: LeafData) => (d.asked > 0 && d.businesses[0] ? d.businesses[0].mentions / d.asked : 0);
+/** 물은 횟수의 절반 넘게 같은 업체가 나오면 "대체로 같은 곳을 말한다"고 쓴다. */
+export const agrees = (d: LeafData) => share(d) >= 0.5;
 /** 다른 지역과 이만큼은 달라야 "다르다"고 말한다. */
 const CLEAR_GAP = 0.1;
 const MIN_REGIONS = 10;
@@ -27,7 +29,7 @@ const gapOf = (data: LeafData, b: Benchmark | null) => (b && share(data) > 0 ? s
 const usualOf = (data: LeafData, b: Benchmark) => Math.round(b.typical * data.asked);
 const agreement = (data: LeafData) => {
   const { aiCount } = data.businesses[0];
-  return aiCount === data.panel ? `AI ${data.panel}곳이 모두 언급했습니다.` : `AI ${data.panel}곳 중 ${aiCount}곳이 언급했습니다.`;
+  return aiCount === data.panel ? `AI ${data.panel}곳이 모두 말했어요.` : `AI ${data.panel}곳 중 ${aiCount}곳이 말했어요.`;
 };
 const basisOf = (data: LeafData, b: Benchmark | null) =>
   `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번 · 측정 주 ${dot(data.week)}` +
@@ -38,10 +40,10 @@ function gathered(step: Step, b: Benchmark | null): Fact {
   const [top] = step.data.businesses;
   const more = b ? top.mentions - usualOf(step.data, b) : 0;
   return {
-    title: `${step.label}, AI에게 ${step.data.asked}번 물었더니 ${top.mentions}번 같은 곳`,
+    title: agrees(step.data) ? `${step.label}, AI들이 대체로 같은 곳을 말해요` : `${step.label}, AI에게 ${step.data.asked}번 물었더니 ${top.mentions}번 같은 곳이에요`,
     detail:
-      `${top.name}입니다. ` +
-      (b ? `다른 지역은 보통 ${usualOf(step.data, b)}번${more > 0 ? `이라 ${more}번 더 많습니다` : "입니다"}. ` : "") +
+      `${step.data.asked}번 물었을 때 ${josa(top.name, "이", "가")} ${top.mentions}번 나왔어요. ` +
+      (b ? `다른 지역은 보통 ${usualOf(step.data, b)}번${more > 0 ? `이라 ${more}번 더 많아요` : "이에요"}. ` : "") +
       agreement(step.data),
     basis: basisOf(step.data, b),
     links: [step],
@@ -53,11 +55,11 @@ function scattered(step: Step, b: Benchmark | null): Fact {
   const [top] = step.data.businesses;
   const less = b ? usualOf(step.data, b) - top.mentions : 0;
   return {
-    title: `${step.label}, AI마다 답이 갈려 이름이 ${step.data.named}곳이나 나왔습니다`,
+    title: agrees(step.data) ? `${step.label}, AI가 말한 이름이 ${step.data.named}곳이나 돼요` : `${step.label}, AI마다 다른 곳을 말해요`,
     detail:
-      `가장 많이 나온 ${top.name}도 ${step.data.asked}번 중 ${top.mentions}번입니다. ` +
-      (b && less > 0 ? `다른 지역은 보통 ${usualOf(step.data, b)}번이라 ${less}번 적습니다. ` : "") +
-      "한 곳만 보지 말고 비교해 보세요.",
+      `이름이 ${step.data.named}곳이나 나왔고, 가장 많이 나온 ${top.name}도 ${step.data.asked}번 중 ${top.mentions}번이에요. ` +
+      (b && less > 0 ? `다른 지역은 보통 ${usualOf(step.data, b)}번이라 ${less}번 적어요. ` : "") +
+      "직접 비교해 보세요.",
     basis: basisOf(step.data, b),
     links: [step],
   };

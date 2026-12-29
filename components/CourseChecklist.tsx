@@ -12,15 +12,20 @@ import { courseText, placePath } from "@/lib/share";
 import { MAX_COMPARE, type Shared } from "@/lib/together";
 import { EventPhoto } from "./EventPhoto";
 import { Guides } from "./Guides";
-import { BackIcon, ShareIcon } from "./Icons";
+import { Celebrate } from "./Celebrate";
+import { BackIcon, CheckIcon, ShareIcon } from "./Icons";
 import { Compare } from "./Compare";
 import { LeaveGuard } from "./LeaveGuard";
-import { MapAnchors } from "./MapLinks";
+import { MapLinks } from "./MapLinks";
+import { buzz } from "./motion";
+import { Page, Shared as SharedPhoto } from "./Page";
 import { Pending } from "./Pending";
 import { Schedule } from "./Schedule";
 import { sendCourse } from "./send";
+import { StepArt } from "./StepArt";
 import { TabBar } from "./TabBar";
 import { Received, TogetherButton } from "./Together";
+import { track } from "./track";
 
 type Step = {
   leaf: string;
@@ -59,8 +64,10 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   // undefined: 아직 손대지 않아 첫 번째 안 고른 단계를 연다. null: 모두 접혀 있다.
   const [opened, setOpened] = useState<string | null | undefined>();
   const [showAll, setShowAll] = useState(false);
+  const [party, setParty] = useState(false);
   const moveTo = useRef<string | null>(null);
   const justSaved = useRef(false);
+  const chosen = useRef<string | null>(null);
 
   const title = `${regionName} ${courseName} 코스`;
   const leaves = steps.map((s) => s.leaf);
@@ -86,6 +93,14 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     return () => clearTimeout(timer);
   }, [notice]);
 
+  useEffect(() => track("course_open", id), [id]);
+
+  useEffect(() => {
+    if (!party) return;
+    const timer = setTimeout(() => setParty(false), 3600);
+    return () => clearTimeout(timer);
+  }, [party]);
+
   // 검색 결과 등에서 #단계 주소로 들어오면 그 단계를 연다.
   useEffect(() => {
     const leaf = decodeURIComponent(window.location.hash.slice(1));
@@ -100,6 +115,13 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     card?.querySelector("button")?.focus({ preventScroll: true });
     // 카드가 화면보다 길면 nearest는 아래쪽을 맞춰 제목을 가린다. 늘 제목부터 보이게 한다.
     card?.scrollIntoView({ block: "start" });
+  });
+
+  // 누른 고르기 버튼이 선택됨 표시로 바뀌므로 그 표시로 초점을 옮긴다.
+  useEffect(() => {
+    if (!chosen.current) return;
+    document.getElementById(`${chosen.current}-chosen`)?.focus({ preventScroll: true });
+    chosen.current = null;
   });
 
   // 저장 버튼이 사라지고 그 자리에 생기는 링크로 초점을 옮긴다.
@@ -139,19 +161,28 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     write({ compare: { ...basket, [leaf]: now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug].slice(0, MAX_COMPARE) } });
   }
 
-  /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. 고른 곳을 다시 누르면 선택을 푼다. */
+  function unpick(leaf: string) {
+    const { [leaf]: _removed, ...rest } = picks;
+    setShowAll(false);
+    setOpened(leaf);
+    write({ picks: rest });
+    moveTo.current = leaf;
+  }
+
+  /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. */
   function pick(step: Step, b: Business) {
     const { [step.leaf]: before, ...rest } = picks;
-    if (before?.slug === b.slug) {
-      setOpened(step.leaf);
-      write({ picks: rest });
-      return;
-    }
+    if (before?.slug === b.slug) return;
     const next: Picks = { ...rest, [step.leaf]: { slug: b.slug, name: b.name, label: step.label } };
     write({ picks: next });
+    track("place_pick", id, { step: step.leaf });
+    const finished = !before && leaves.every((leaf) => next[leaf]);
+    buzz(finished ? [20, 60, 40] : 12);
+    if (finished) setParty(true);
     if (before) {
       setShowAll(false);
       setOpened(step.leaf);
+      chosen.current = step.leaf;
       return;
     }
     const at = leaves.indexOf(step.leaf);
@@ -162,6 +193,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   }
 
   async function share() {
+    track("share_click", id, { kind: "link" });
     setNotice(await sendCourse({ title, url: window.location.origin + window.location.pathname }));
   }
 
@@ -205,6 +237,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
         </div>
       </header>
 
+      <Page>
       <main className="course">
         <div className="side">
         <section className="summary">
@@ -217,7 +250,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             </p>
           </div>
           <div className="photo">
-            <EventPhoto course={courseSlug} square />
+            <SharedPhoto name={`photo-${courseSlug}`}>
+              <EventPhoto course={courseSlug} square />
+            </SharedPhoto>
           </div>
         </section>
 
@@ -286,6 +321,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                   </button>
                 </h2>
                 <div id={`${step.leaf}-body`} className="step-body" hidden={!isOpen}>
+                  <StepArt leaf={step.leaf} />
                   <p className="task">{step.task}</p>
                   <Guides course={courseSlug} leaf={step.leaf} label={step.label} />
                   <p className="from">
@@ -303,24 +339,30 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                           {b.mentions === most && <span className="most">AI 최다 언급</span>}
                           {isNew(step.leaf, b.slug) && <span className="most new">새로 들어옴</span>}
                         </span>
-                        <button type="button" disabled={!ready} aria-pressed={picked?.slug === b.slug} aria-label={`${b.name} 고르기`} onClick={() => pick(step, b)}>
-                          {picked?.slug === b.slug ? "고름" : "고르기"}
-                        </button>
-                        <small className="proof">
-                          {evidence(b)}{" "}
-                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
-                            GenRank.com
-                          </a>
-                        </small>
-                        <span className="extras">
-                          <button type="button" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
+                        {picked?.slug === b.slug ? (
+                          <span className="chosen" id={`${step.leaf}-chosen`} tabIndex={-1}>
+                            <CheckIcon /> 선택됨
+                          </span>
+                        ) : (
+                          <button type="button" disabled={!ready} aria-label={`${b.name} 고르기`} onClick={() => pick(step, b)}>
+                            고르기
+                          </button>
+                        )}
+                        <small className="proof">{evidence(b)}</small>
+                        <span className="tools">
+                          <button type="button" className="chip" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
                             {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
                           </button>
+                          <MapLinks regionName={regionName} name={b.name} />
+                        </span>
+                        <span className="extras">
                           <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
                             업체 정보
                             <Pending />
                           </Link>
-                          <MapAnchors regionName={regionName} name={b.name} />
+                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
+                            GenRank.com
+                          </a>
                         </span>
                       </li>
                     ))}
@@ -331,12 +373,20 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     businesses={step.businesses.filter((b) => basket[step.leaf]?.includes(b.slug))}
                     pickedSlug={picked?.slug}
                     onPick={(b) => pick(step, b)}
+                    onRemove={(slug) => putInBasket(step.leaf, slug)}
                   />
                   {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다. <a href={businessUrl(picked.slug)} target="_blank" rel="noopener">GenRank.com에서 보기</a></p>}
-                  {picked && !gone && step.businesses.length > 1 && (
-                    <button type="button" className="quiet" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>
-                      {showAll ? "다른 후보 접기" : "다른 후보 보기"}
-                    </button>
+                  {picked && (
+                    <div className="after">
+                      {!gone && step.businesses.length > 1 && (
+                        <button type="button" className="quiet" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>
+                          {showAll ? "다른 후보 접기" : "다른 후보 보기"}
+                        </button>
+                      )}
+                      <button type="button" className="quiet" aria-label={`${picked.name} 선택 취소`} onClick={() => unpick(step.leaf)}>
+                        선택 취소
+                      </button>
+                    </div>
                   )}
                 </div>
               </li>
@@ -347,6 +397,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
         {children}
         </div>
       </main>
+      </Page>
+
+      <div role="status">{party && <Celebrate steps={steps.length} />}</div>
 
       <div className="savebar">
         <p role="status">{notice}</p>

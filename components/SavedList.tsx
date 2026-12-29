@@ -13,6 +13,7 @@ import { Pending } from "./Pending";
 import { Progress } from "./Progress";
 import { ShareImage } from "./ShareImage";
 import { copyText } from "./send";
+import { track } from "./track";
 import { TogetherButton } from "./Together";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
@@ -120,6 +121,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
             )}
             {picked.length > 0 && (
               <ShareImage
+                id={id}
                 course={course}
                 title={title}
                 standout={c.standout ?? standouts[id] ?? undefined}
@@ -135,7 +137,10 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                 type="button"
                 className="primary second copy"
                 aria-label={`${title} 텍스트로 복사`}
-                onClick={async () => setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했습니다.") })}
+                onClick={async () => {
+                  track("share_click", id, { kind: "text" });
+                  setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했습니다.") });
+                }}
               >
                 텍스트로 복사
               </button>

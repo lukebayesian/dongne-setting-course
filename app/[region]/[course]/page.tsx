@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { Suspense } from "react";
 import { Between } from "@/components/Between";
+import { EventPhoto } from "@/components/EventPhoto";
+import { Shared } from "@/components/Page";
 import { CourseChecklist } from "@/components/CourseChecklist";
 import { Facts } from "@/components/Facts";
 import { CourseLoading } from "@/components/Loading";
@@ -105,12 +107,17 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
         {others.length > 0 && (
           <nav className="others" aria-label="같은 동네의 다른 코스">
             <h2>{region.label}의 다른 코스</h2>
-            <ul>
+            <ul className="events">
               {others.map((c) => (
                 <li key={c.slug}>
-                  <Link href={`/${region.slug}/${c.slug}`} prefetch={false}>
-                    {c.name}
-                    <Pending />
+                  <Link className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>
+                    <Shared name={`photo-${c.slug}`}>
+                      <EventPhoto course={c.slug} />
+                    </Shared>
+                    <span>
+                      {c.name}
+                      <Pending />
+                    </span>
                   </Link>
                 </li>
               ))}

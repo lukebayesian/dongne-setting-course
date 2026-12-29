@@ -6,12 +6,14 @@ import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
+import { CENTERS, nearest } from "../lib/nearest.ts";
+import { readEvent } from "../lib/events.ts";
 import { todoOf } from "../lib/todo.ts";
 import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
-import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
+import { displayName, groupBySido, matchesRegion, searchRegions } from "../lib/regions.ts";
 import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, lastSundays } from "../lib/schedule.ts";
 import { decodeShared, encodeShared, sameShared } from "../lib/together.ts";
 import { courseJsonLd } from "../lib/structured.ts";
@@ -191,8 +193,8 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
     ["a", "업체0 23번 언급 · AI 6곳 중 6곳 · 측정 주 2026.12.27"],
     ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 측정 주 2026.12.27"],
   ]);
-  assert.match(facts[0].detail, /보통 10번이라 13번 더 많습니다. AI 6곳이 모두/);
-  assert.match(facts[1].detail, /보통 10번이라 4번 적습니다/);
+  assert.match(facts[0].detail, /보통 10번이라 13번 더 많아요. AI 6곳이 모두/);
+  assert.match(facts[1].detail, /보통 10번이라 4번 적어요/);
   assert.deepEqual(findFacts([steps[2]], () => typical), []);
 });
 
@@ -309,6 +311,34 @@ test("잘렸거나 고친 링크는 읽지 않는다", async () => {
   assert.deepEqual(await decodeShared(wrong), { picks: {}, date: undefined, compare: { a: ["1", "2", "3"] } });
 });
 
+test("이름을 치는 중에도 동네를 좁힌다", () => {
+  const list = [{ name: "수원시", fullName: "경기도 수원시" }, { name: "송파구", fullName: "서울특별시 송파구" }, { name: "강남구", fullName: "서울특별시 강남구" }];
+  const names = (q: string) => searchRegions(list, q).map((r) => r.name);
+  for (const typed of ["수", "수우", "수워", "수원", "경기 수원", "ㄱㄱㄷㅅㅇ"]) assert.deepEqual(names(typed), ["수원시"], typed);
+  assert.deepEqual(names("송ㅍ"), ["송파구"]);
+  assert.deepEqual(names("서울"), ["송파구", "강남구"]);
+  assert.deepEqual(names("없는곳"), []);
+});
+
+test("내 위치에서 가장 가까운 동네를 고른다", () => {
+  const slugs = readdirSync("data/regions").map((f) => f.replace(".json", ""));
+  assert.deepEqual(slugs.filter((s) => !CENTERS[s]), [], "좌표가 빠진 동네");
+  assert.equal(nearest(slugs, [37.5133, 127.1001])?.slug, "seoul-songpa", "잠실역");
+  assert.equal(nearest(slugs, [37.266, 127.0])?.slug, "gg-suwon", "수원역");
+  assert.equal(nearest([], [37, 127]), null);
+});
+
+test("모든 단계에 대표 그림이 있다", () => {
+  const art = readFileSync("components/StepArt.tsx", "utf8");
+  assert.deepEqual(ALL_LEAVES.filter((leaf) => !art.includes(`"${leaf}": `)), []);
+});
+
+test("사용 통계는 정해 둔 값만 받는다", () => {
+  const ok = { event: "place_pick", visit: "0b0e7a5e-1f2a-4c3d-8e9f-001122334455", region: "gg-suwon", course: "wedding", step: "places-cafes" };
+  assert.deepEqual(readEvent({ ...ok, name: "어떤 업체", memo: "메모", lat: 37.2 }), ok, "모르는 값은 버린다");
+  for (const bad of [null, "x", { ...ok, event: "login" }, { ...ok, visit: "luke" }, { ...ok, region: "수원" }, { ...ok, step: "메모" }, { ...ok, kind: "sms" }]) assert.equal(readEvent(bad), null);
+});
+
 test("두 동네의 차이를 문장으로 만든다", () => {
   const side = (place: string, name: string, mentions: number, week = "2026-12-20") => ({
     label: `${place}시`,
@@ -316,10 +346,11 @@ test("두 동네의 차이를 문장으로 만든다", () => {
   });
   const step = { leaf: "places-cafes", label: "동네 카페" };
   const scattered = difference(step, side("수원", "가", 14), side("송파", "나", 7))!;
-  assert.equal(scattered.title, "동네 카페, 송파가 더 갈립니다");
-  assert.equal(scattered.detail, "수원은 24번 중 14번 같은 곳이지만, 송파는 많아야 7번입니다. 송파에서는 여러 곳을 비교해 보세요.");
-  assert.match(difference(step, side("송파", "나", 7), side("수원", "가", 14))!.title, /수원이 한 곳으로 더 모입니다/);
+  assert.equal(scattered.title, "동네 카페, 송파에서는 AI마다 다른 곳을 말해요");
+  assert.equal(scattered.detail, "24번 물었을 때 가장 많이 나온 곳이 수원은 14번, 송파는 7번 나왔어요. 직접 비교해 보세요.");
+  assert.match(difference(step, side("송파", "나", 7), side("수원", "가", 14))!.title, /수원에서는 AI들이 대체로 같은 곳을 말해요/);
   assert.match(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.title, /같은 이름/);
+  assert.match(difference(step, side("수원", "가", 13), side("송파", "나", 11))!.title, /비슷해요/);
   assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27")), null, "측정 주가 다르면 견주지 않는다");
 });
 

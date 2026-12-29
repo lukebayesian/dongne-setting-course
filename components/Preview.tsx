@@ -1,12 +1,13 @@
 import { dot } from "@/lib/genrank";
 import { Bones, LoadingNote } from "./Loading";
+import { StepArt } from "./StepArt";
 import { SourceNote } from "./SourceNote";
 
 export type PreviewCourse = {
   slug: string;
   name: string;
   stepCount: number;
-  preview: { label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
+  preview: { leaf: string; label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
   week: string;
   fromWeek: string;
   toWeek: string;
@@ -33,6 +34,7 @@ export function Preview({ region, course }: { region: { slug: string; label: str
               <span className="step-label">
                 {i + 1}단계 <i aria-hidden="true" /> {step.label}
               </span>
+              <StepArt leaf={step.leaf} />
               <ul>
                 {step.candidates.map((b) => (
                   <li key={b.name}>

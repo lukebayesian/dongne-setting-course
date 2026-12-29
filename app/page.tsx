@@ -6,6 +6,7 @@ import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
 import { Contrast, ContrastTitle } from "@/components/Contrast";
 import { HomeIcon } from "@/components/Icons";
 import { Bones, LoadingNote } from "@/components/Loading";
+import { Page } from "@/components/Page";
 import { Preview, PreviewLoading, type PreviewCourse } from "@/components/Preview";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
@@ -28,6 +29,7 @@ function previewOf(region: string, c: Course): PreviewCourse {
     name: c.name,
     stepCount: c.steps.length,
     preview: c.steps.slice(0, 1).map((s) => ({
+      leaf: s.leaf,
       label: s.label,
       question: s.data.question,
       url: questionUrl(s.leaf, region),
@@ -94,6 +96,7 @@ export default async function Home() {
 
   return (
     <>
+      <Page>
       <main className="home">
         <p className="logo">
           <HomeIcon />
@@ -136,6 +139,7 @@ export default async function Home() {
           </div>
         )}
       </main>
+      </Page>
       <TabBar current="home" />
     </>
   );

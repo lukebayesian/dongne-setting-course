@@ -3,6 +3,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { koreanDay } from "@/lib/schedule";
 import { decodeShared, encodeShared, isEmptyShared, sameShared, SHARE_KEY, type Shared } from "@/lib/together";
 import { sendCourse } from "./send";
+import { track } from "./track";
 
 type SendProps = { id: string; title: string; text: string; shared: Shared; className: string; onNotice: (text: string) => void };
 
@@ -26,7 +27,10 @@ export function TogetherButton({ id, title, text, shared, className, onNotice }:
       type="button"
       className={className}
       aria-label={`${title} 함께 준비하기 링크 보내기`}
-      onClick={async () => onNotice(link ? await sendCourse({ title, url: link, text }, "함께 준비하기 링크를 복사했습니다.") : "이 브라우저에서는 링크를 만들 수 없습니다. 텍스트로 복사를 이용해 주세요.")}
+      onClick={async () => {
+        track("share_click", id, { kind: "together" });
+        onNotice(link ? await sendCourse({ title, url: link, text }, "함께 준비하기 링크를 복사했습니다.") : "이 브라우저에서는 링크를 만들 수 없습니다. 텍스트로 복사를 이용해 주세요.");
+      }}
     >
       함께 준비하기
     </button>

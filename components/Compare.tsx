@@ -10,17 +10,27 @@ type Props = {
   businesses: Business[];
   pickedSlug: string | undefined;
   onPick: (b: Business) => void;
+  onRemove: (slug: string) => void;
 };
 
 /** 같은 단계의 업체를 나란히 본다. 측정된 숫자만 비교하고 점수는 매기지 않는다. */
-export function Compare({ regionSlug, step, businesses, pickedSlug, onPick }: Props) {
+export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRemove }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
   if (businesses.length === 0) return null;
-  if (businesses.length === 1) return <p className="hint compare-hint">한 곳 더 담으면 나란히 비교할 수 있습니다.</p>;
   return (
-    <>
-      <button type="button" className="primary second compare-open" onClick={() => dialog.current?.showModal()}>
+    <div className="basket" role="group" aria-label={`${step.label} 비교에 담은 업체`}>
+      <ul>
+        {businesses.map((b) => (
+          <li key={b.slug}>
+            <button type="button" aria-label={`${b.name}, 비교에서 빼기`} onClick={() => onRemove(b.slug)}>
+              {b.name} <i aria-hidden="true">×</i>
+            </button>
+          </li>
+        ))}
+      </ul>
+      {businesses.length === 1 && <p className="hint">한 곳 더 담으면 나란히 비교할 수 있습니다.</p>}
+      <button type="button" className="primary compare-open" disabled={businesses.length < 2} onClick={() => dialog.current?.showModal()}>
         담은 {businesses.length}곳 비교하기
       </button>
       <dialog ref={dialog} className="confirm compare" aria-labelledby={heading}>
@@ -70,7 +80,7 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick }: Pr
               {businesses.map((b) => (
                 <td key={b.slug}>
                   {b.slug === pickedSlug ? (
-                    <span className="badge">고른 곳</span>
+                    <span className="chosen">선택됨</span>
                   ) : (
                     <button
                       type="button"
@@ -99,6 +109,6 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick }: Pr
           닫기
         </button>
       </dialog>
-    </>
+    </div>
   );
 }

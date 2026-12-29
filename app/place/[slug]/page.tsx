@@ -8,6 +8,8 @@ import { BackIcon } from "@/components/Icons";
 import { PlaceLoading } from "@/components/Loading";
 import { MapLinks } from "@/components/MapLinks";
 import { SourceNote } from "@/components/SourceNote";
+import { Page } from "@/components/Page";
+import { StepArt } from "@/components/StepArt";
 import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
 import { askText } from "@/lib/ask";
@@ -105,8 +107,10 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
           {region.label} · {label(first.leaf)}
         </span>
       </header>
+      <Page>
       <main className="place-page">
         <h1>{place.name}</h1>
+        <StepArt leaf={first.leaf} />
         <p className="lead">
           {region.fullName}에서 AI 답변에 자주 언급된 {label(first.leaf)} 업체입니다.
         </p>
@@ -177,7 +181,7 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
 
         <section className="record">
           <h2>위치와 연락처</h2>
-          <p>전화번호와 위치는 지도에서 확인해 주세요. 같은 이름의 다른 업체가 나올 수 있습니다.</p>
+          <p>연락처와 위치는 지도에서 확인해 주세요. 같은 이름의 다른 업체가 나올 수 있습니다.</p>
           <MapLinks regionName={region.label} name={place.name} />
           <p>
             <a href={businessUrl(place.slug)} target="_blank" rel="noopener">
@@ -189,6 +193,7 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
         <p className="basis">언급 횟수는 AI 답변에 이름이 나온 횟수이고, 품질이나 만족도를 뜻하지 않습니다.</p>
         <SourceNote region={region.slug} week={first.data.week} fromWeek={first.data.fromWeek} toWeek={first.data.toWeek} />
       </main>
+      </Page>
       <TabBar />
     </>
   );

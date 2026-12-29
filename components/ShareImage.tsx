@@ -3,11 +3,12 @@ import { useEffect, useId, useRef, useState } from "react";
 import { standoutText } from "@/lib/facts";
 import { drawCourse, type CourseImage } from "./drawCourse";
 import { eventPhoto } from "./EventPhoto";
+import { track } from "./track";
 
-type Props = { course: string } & Pick<CourseImage, "title" | "dateLine" | "rows" | "standout">;
+type Props = { id: string; course: string } & Pick<CourseImage, "title" | "dateLine" | "rows" | "standout">;
 
 /** 고른 업체 목록을 그림으로 만들어 미리 보여 주고, 공유하거나 저장하게 한다. */
-export function ShareImage({ course, title, dateLine, rows, standout }: Props) {
+export function ShareImage({ id, course, title, dateLine, rows, standout }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
   const [busy, setBusy] = useState(false);
@@ -21,6 +22,7 @@ export function ShareImage({ course, title, dateLine, rows, standout }: Props) {
   }, [made]);
 
   async function make() {
+    track("share_click", id, { kind: "image" });
     setBusy(true);
     setNotice("");
     try {
@@ -55,21 +57,23 @@ export function ShareImage({ course, title, dateLine, rows, standout }: Props) {
           <>
             <img src={made.url} alt={`${title}. ${rows.map((r) => `${r.label}: ${r.name}`).join(", ")}${standout ? `. ${standoutText(standout).title} ${standoutText(standout).bars.map((b) => `${b.label} ${b.mentions}번`).join(", ")}` : ""}`} />
             <p role="status">{notice}</p>
-            <div className={canShare ? "pair" : undefined}>
-              {canShare && (
-                <button type="button" className="primary" onClick={share}>
-                  공유하기
-                </button>
-              )}
-              <a className={canShare ? "primary second" : "primary"} href={made.url} download={made.file.name}>
-                이미지 저장
-              </a>
-            </div>
           </>
         )}
-        <button type="button" className="quiet" onClick={() => dialog.current?.close()}>
-          닫기
-        </button>
+        <div className="bottom-bar">
+          {made && canShare && (
+            <button type="button" className="primary" onClick={share}>
+              공유하기
+            </button>
+          )}
+          {made && (
+            <a className={canShare ? "primary second" : "primary"} href={made.url} download={made.file.name}>
+              이미지 저장
+            </a>
+          )}
+          <button type="button" className="primary second" onClick={() => dialog.current?.close()}>
+            닫기
+          </button>
+        </div>
       </dialog>
     </>
   );

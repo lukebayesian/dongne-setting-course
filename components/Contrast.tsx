@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Contrast as Data, Side } from "@/lib/facts";
 import { businessUrl, dot, questionUrl } from "@/lib/genrank";
+import { CountUp, LiveCard } from "./LiveCard";
 
 type Props = { data: Data; course: { href: string; title: string } | null };
 
@@ -8,15 +9,17 @@ type Props = { data: Data; course: { href: string; title: string } | null };
 export function Contrast({ data, course }: Props) {
   const { high, low, usual } = data;
   return (
-    <section id="contrast" className="headline">
+    <LiveCard id="contrast" className="headline">
       <h2>같은 질문, 다른 동네</h2>
-      <p>질문은 같고 동네 이름만 다릅니다. AI의 답이 한 곳으로 모이는 동네가 있고, 갈리는 동네가 있습니다.</p>
+      <p>
+        질문은 같고 동네 이름만 달라요. {high.place}에서는 AI들이 대체로 같은 곳을 말해요. {low.place}에서는 AI마다 다른 곳을 말해요.
+      </p>
       <ul className="bars">
         <Bar side={high} />
         {usual && (
           <li data-usual>
             <span>다른 지역 {usual.regions}곳의 중간값</span>
-            <b>{usual.mentions}번</b>
+            <CountUp to={usual.mentions} unit="번" />
             <i aria-hidden="true" style={{ width: `${(usual.mentions / high.asked) * 100}%` }} />
           </li>
         )}
@@ -36,7 +39,7 @@ export function Contrast({ data, course }: Props) {
           {course.title} 보기
         </Link>
       )}
-    </section>
+    </LiveCard>
   );
 }
 
@@ -66,7 +69,7 @@ function Bar({ side }: { side: Side }) {
           {side.top.name}
         </a>
       </span>
-      <b>{side.top.mentions}번</b>
+      <CountUp to={side.top.mentions} unit="번" />
       <i aria-hidden="true" style={{ width: `${(side.top.mentions / side.asked) * 100}%` }} />
     </li>
   );

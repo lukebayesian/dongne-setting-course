@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Page } from "@/components/Page";
 import { SavedList } from "@/components/SavedList";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
@@ -12,6 +13,7 @@ export default function MyCourses() {
   const standouts = Object.fromEntries(getRegions().flatMap(({ region, courses }) => courses.map((c) => [`${region.slug}/${c.slug}`, getStandout(region.slug, c.steps)])));
   return (
     <>
+      <Page>
       <main className="home">
         <div className="title">
           <h1>내 코스</h1>
@@ -20,6 +22,7 @@ export default function MyCourses() {
         <p className="lead">저장은 이 기기에만 보관돼요.</p>
         <SavedList available={available} standouts={standouts} />
       </main>
+      </Page>
       <TabBar current="my" />
     </>
   );
