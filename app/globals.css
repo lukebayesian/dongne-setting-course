@@ -243,6 +243,7 @@ progress::-moz-progress-bar { background: var(--green); }
 .picks li { padding: .6rem 0 .1rem; border-top: 1px solid var(--beige-line); }
 .picks small, .picks strong { display: block; }
 .copy { margin-top: .6rem; }
+.together + .hint { margin: .5rem 0 .9rem; }
 .confirm.share-image { width: min(26rem, calc(100% - 1.25rem)); max-height: calc(100dvh - 1.5rem); overflow-y: auto; }
 .share-image img { display: block; width: auto; max-width: 100%; max-height: 62dvh; margin: .8rem auto; border: 1px solid var(--beige-line); border-radius: .6rem; }
 .picks .by { color: var(--brick); }
@@ -303,6 +304,7 @@ details[open] summary { border-color: var(--green); }
 .record dt { color: var(--muted); font-size: .9rem; }
 .record dd { margin: 0; font-weight: 600; }
 .record dd small { display: block; font-weight: 400; }
+.record .ask { margin: .7rem 0; padding: .9rem; border-radius: .7rem; background: var(--paper); white-space: pre-line; }
 .record li a { display: inline-block; padding: .45rem 0; }
 .record p a { display: inline-block; padding: .3rem 0; }
 

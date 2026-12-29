@@ -7,6 +7,7 @@ import { businessUrl, dot, evidence, questionUrl, type Business } from "@/lib/ge
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
+import { MAX_COMPARE, type Shared } from "@/lib/together";
 import { EventPhoto } from "./EventPhoto";
 import { Guides } from "./Guides";
 import { BackIcon, ShareIcon } from "./Icons";
@@ -17,6 +18,7 @@ import { Pending } from "./Pending";
 import { Schedule } from "./Schedule";
 import { sendCourse } from "./send";
 import { TabBar } from "./TabBar";
+import { Received, TogetherButton } from "./Together";
 
 type Step = {
   leaf: string;
@@ -55,8 +57,6 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   // undefined: 아직 손대지 않아 첫 번째 안 고른 단계를 연다. null: 모두 접혀 있다.
   const [opened, setOpened] = useState<string | null | undefined>();
   const [showAll, setShowAll] = useState(false);
-  /** 비교에 담은 업체. 단계마다 최대 3곳 */
-  const [basket, setBasket] = useState<Record<string, string[]>>({});
   const moveTo = useRef<string | null>(null);
   const justSaved = useRef(false);
 
@@ -66,6 +66,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   const entry = courses[id];
   // 매주 데이터가 바뀌면 단계도 달라질 수 있어, 지금 코스에 있는 단계만 센다.
   const picks = entry?.picks ?? {};
+  /** 비교에 담은 업체. 단계마다 최대 3곳 */
+  const basket = entry?.compare ?? {};
   const count = leaves.filter((leaf) => picks[leaf]).length;
   const saved = entry?.saved === true;
   const savedPicks = saved ? (entry.savedPicks ?? picks) : {};
@@ -106,19 +108,20 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   });
 
   function write(change: Partial<SavedCourse>, message = "") {
-    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, seen: entry?.seen, standout: entry?.standout, ...change });
+    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, compare: basket, seen: entry?.seen, standout: entry?.standout, ...change });
     setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다.");
   }
 
+  const seenNow = () => Object.fromEntries(steps.map((s) => [s.leaf, { week: s.week, slugs: s.businesses.map((b) => b.slug) }]));
+
   function save() {
-    const seen = Object.fromEntries(steps.map((s) => [s.leaf, { week: s.week, slugs: s.businesses.map((b) => b.slug) }]));
-    write({ saved: true, savedPicks: picks, savedAt: Date.now(), seen, standout }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
+    write({ saved: true, savedPicks: picks, savedAt: Date.now(), seen: seenNow(), standout }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
   }
 
   /** 마지막으로 저장한 상태로 되돌린다. 저장한 적이 없으면 모두 지운다. */
   function discard() {
     if (saved) write({ picks: savedPicks });
-    else if (date) write({ picks: {} });
+    else if (date) write({ picks: {}, compare: {} });
     else remove(id);
   }
 
@@ -128,8 +131,10 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   }
 
   function putInBasket(leaf: string, slug: string) {
-    const now = basket[leaf] ?? [];
-    setBasket({ ...basket, [leaf]: now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug].slice(0, 3) });
+    // 이번 후보에 없는 업체가 자리를 차지하지 않게 뺀다.
+    const shown = steps.find((s) => s.leaf === leaf)?.businesses ?? [];
+    const now = (basket[leaf] ?? []).filter((s) => shown.some((b) => b.slug === s));
+    write({ compare: { ...basket, [leaf]: now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug].slice(0, MAX_COMPARE) } });
   }
 
   /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. 고른 곳을 다시 누르면 선택을 푼다. */
@@ -154,8 +159,28 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     moveTo.current = target ?? step.leaf;
   }
 
-  async function share(text?: string) {
-    setNotice(await sendCourse({ title, url: window.location.origin + window.location.pathname, text }));
+  async function share() {
+    setNotice(await sendCourse({ title, url: window.location.origin + window.location.pathname }));
+  }
+
+  /** 함께 준비하기 링크의 상태를 그대로 되살린다. 업체 이름은 지금 후보에 있으면 측정 데이터의 이름을 쓴다. */
+  function restore(shared: Shared) {
+    const next: Picks = {};
+    const compare: Record<string, string[]> = {};
+    for (const s of steps) {
+      const got = shared.picks[s.leaf];
+      if (got) next[s.leaf] = { slug: got.slug, name: s.businesses.find((b) => b.slug === got.slug)?.name ?? got.name, label: s.label };
+      if (shared.compare[s.leaf]?.length) compare[s.leaf] = shared.compare[s.leaf];
+    }
+    const n = Object.keys(next).length;
+    const lost = Object.keys(shared.picks).length - n;
+    setShowAll(false);
+    // 비교에 담은 업체가 있으면 그 단계를 열어 바로 보이게 한다.
+    setOpened(leaves.find((leaf) => compare[leaf]));
+    write(
+      { picks: next, savedPicks: next, compare, date: shared.date, saved: n > 0, savedAt: Date.now(), seen: seenNow(), standout },
+      (n > 0 ? `공유받은 코스를 되살려 내 코스에 저장했습니다. 고른 업체 ${n}곳입니다.` : "공유받은 코스를 되살렸습니다.") + (lost > 0 ? ` 지금 코스에 없는 ${lost}단계는 빠졌습니다.` : ""),
+    );
   }
 
   return (
@@ -279,7 +304,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                           <small>{evidence(b)}</small>
                         </button>
                         <span className="maps">
-                          <button type="button" className="chip" aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
+                          <button type="button" className="chip" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
                             {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
                           </button>
                           <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
@@ -342,13 +367,14 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             <Link id="go-my" className="primary" href="/my">
               내 코스 보기
             </Link>
-            <button
-              type="button"
+            <TogetherButton
+              id={id}
+              title={title}
               className="primary second"
-              onClick={() => share(courseText(title, leaves.flatMap((leaf) => (picks[leaf] ? [picks[leaf]] : []))))}
-            >
-              공유하기
-            </button>
+              text={courseText(title, leaves.flatMap((leaf) => (picks[leaf] ? [picks[leaf]] : [])))}
+              shared={{ picks, date, compare: basket }}
+              onNotice={setNotice}
+            />
           </div>
         ) : (
           <button
@@ -365,6 +391,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
         )}
       </div>
       <TabBar />
+      <Received ready={ready} mine={{ picks, date, compare: basket }} saved={saved} onApply={restore} onNotice={setNotice} />
       <LeaveGuard dirty={dirty} count={count} onSave={save} onDiscard={discard} />
     </>
   );

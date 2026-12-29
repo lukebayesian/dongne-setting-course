@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef } from "react";
+import { SHARE_KEY } from "@/lib/together";
 
 type Props = {
   /** 저장하지 않은 선택이 있는지 */
@@ -32,6 +33,8 @@ export function LeaveGuard({ dirty, count, onSave, onDiscard }: Props) {
     function onPopState() {
       const was = guarded.current;
       guarded.current = onGuardEntry();
+      // 보던 화면에서 함께 준비하기 링크를 연 것이라 나가려는 것이 아니다.
+      if (window.location.hash.startsWith(SHARE_KEY)) return;
       if (!was || guarded.current || window.location.pathname !== path) return;
       if (dialog.current?.dataset.dirty) {
         target.current = "back";

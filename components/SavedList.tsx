@@ -11,6 +11,7 @@ import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
 import { ShareImage } from "./ShareImage";
 import { copyText } from "./send";
+import { TogetherButton } from "./Together";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
 export function SavedList({ available, standouts }: { available: string[]; standouts: Record<string, Standout | null> }) {
@@ -90,6 +91,19 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                 ) : null;
               })}
             </ol>
+            {picked.length > 0 && canOpen && (
+              <>
+                <TogetherButton
+                  id={id}
+                  title={title}
+                  className="primary together"
+                  text={courseText(title, picked)}
+                  shared={{ picks, date, compare: c.compare ?? {} }}
+                  onNotice={(text) => setNotice({ id, text })}
+                />
+                <p className="hint">고른 업체{date ? ", 날짜" : ""}, 비교에 담은 업체가 링크에 들어갑니다. 받은 사람이 열면 같은 상태로 보이고, 그 뒤에 바꾼 내용은 링크를 다시 보내야 합니다.</p>
+              </>
+            )}
             {picked.length > 0 && (
               <ShareImage
                 course={course}

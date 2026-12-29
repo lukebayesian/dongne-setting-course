@@ -10,11 +10,11 @@ export async function copyText(text: string, done: string): Promise<string> {
 }
 
 /** text가 없으면 주소만 보낸다. 공유 창을 지원하지 않으면 복사한다. */
-export async function sendCourse(data: { title: string; url: string; text?: string }): Promise<string> {
+export async function sendCourse(data: { title: string; url: string; text?: string }, done?: string): Promise<string> {
   if (!navigator.share) {
     return data.text
-      ? copyText(`${data.text}\n${data.url}`, "고른 업체와 주소를 복사했습니다.")
-      : copyText(data.url, "주소를 복사했습니다.");
+      ? copyText(`${data.text}\n${data.url}`, done ?? "고른 업체와 주소를 복사했습니다.")
+      : copyText(data.url, done ?? "주소를 복사했습니다.");
   }
   try {
     await navigator.share(data);

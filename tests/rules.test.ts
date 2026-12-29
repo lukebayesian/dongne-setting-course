@@ -1,15 +1,18 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
+import { askText } from "../lib/ask.ts";
 import { findChanges } from "../lib/changes.ts";
-import { COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
+import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { todoOf } from "../lib/todo.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
-import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
+import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
 import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay } from "../lib/schedule.ts";
+import { decodeShared, encodeShared, sameShared } from "../lib/together.ts";
+import { courseJsonLd } from "../lib/structured.ts";
 import { courseText, kakaoMapUrl, mapQuery, naverMapUrl, wrapText } from "../lib/share.ts";
 
 const course = (slug: string) => COURSES.find((c) => c.slug === slug)!;
@@ -253,6 +256,50 @@ test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
   assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05")]], "2026-12-29").soon), ["services-events-photography"]);
   assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05", { "services-events-wedding": {} })]], "2027-01-05").past), [], "고른 단계는 할 일에서 빠진다");
   assert.equal(todoOf([["gg-suwon/wedding", course("2026-01-01")]], "2027-01-05").past.length, 0, "오래 지난 코스는 알리지 않는다");
+});
+
+test("문의 질문은 모든 단계에 있고 업체 이름으로 시작한다", () => {
+  for (const leaf of ALL_LEAVES) {
+    const lines = askText("파티움하우스 수원", leaf)?.split("\n") ?? [];
+    assert.equal(lines[0], "안녕하세요. 파티움하우스 수원에 문의드립니다.", leaf);
+    assert.equal(lines.filter((l) => /^\d\. .+\?$/.test(l) || /^\d\. .+\? .+\?$/.test(l)).length, 3, leaf);
+  }
+  assert.equal(askText("업체", "없는-단계"), null);
+});
+
+test("코스의 구조화 데이터에 HowTo와 ItemList가 있다", () => {
+  const b = (slug: string) => ({ slug, name: slug.toUpperCase(), mentions: 5, aiCount: 2 }) as Business;
+  const steps = [["s1", "a", "b"], ["s2", "a", "c"]].map(([leaf, ...slugs]) => ({ leaf, label: leaf, task: "할 일", data: { businesses: slugs.map(b) } }));
+  const input = { siteName: "사이트", siteUrl: "https://x.test", region: { slug: "gg-suwon", label: "수원시" }, isKnown: (slug: string) => slug !== "c" };
+  const [howTo, list] = courseJsonLd({ ...input, course: { slug: "wedding", name: "결혼", steps } }) as Record<string, any>[];
+  assert.deepEqual([howTo["@type"], howTo.step.length, howTo.step[1].url], ["HowTo", 2, "https://x.test/gg-suwon/wedding#s2"]);
+  assert.deepEqual([list["@type"], list.numberOfItems], ["ItemList", 3]);
+  assert.deepEqual(list.itemListElement.map((i: any) => [i.position, i.url]), [[1, "https://x.test/place/a"], [2, "https://x.test/place/b"], [3, "https://x.test/place/c?step=s2"]]);
+  const empty = courseJsonLd({ ...input, course: { slug: "wedding", name: "결혼", steps: steps.map((s) => ({ ...s, data: { businesses: [] } })) } });
+  assert.deepEqual(empty.map((x) => x["@type"]), ["HowTo", "BreadcrumbList"], "후보가 없으면 빈 목록을 만들지 않는다");
+});
+
+test("함께 준비하기 링크는 고른 업체, 날짜, 비교 목록을 그대로 되살린다", async () => {
+  const region: RegionData = JSON.parse(readFileSync("data/regions/gg-suwon.json", "utf8"));
+  const steps = course("wedding").steps.filter((s) => region.leaves[s.leaf]);
+  const shared = {
+    date: "2027-04-02",
+    picks: Object.fromEntries(steps.map((s) => [s.leaf, { slug: region.leaves[s.leaf].businesses[0].slug, name: region.leaves[s.leaf].businesses[0].name }])),
+    compare: Object.fromEntries(steps.map((s) => [s.leaf, region.leaves[s.leaf].businesses.map((b) => b.slug)])),
+  };
+  const code = await encodeShared(shared);
+  assert.match(code, /^[\w-]+$/);
+  assert.ok(code.length < 2000, `모든 단계를 채워도 짧아야 한다: ${code.length}`);
+  assert.deepEqual(await decodeShared(code), shared);
+  assert.ok(sameShared(shared, { ...shared, picks: Object.fromEntries(Object.entries(shared.picks).reverse()) }), "고른 순서는 상관없다");
+  assert.deepEqual(await decodeShared(await encodeShared({ picks: {}, compare: { a: [] } })), { picks: {}, date: undefined, compare: {} });
+});
+
+test("잘렸거나 고친 링크는 읽지 않는다", async () => {
+  const code = await encodeShared({ date: "2027-04-02", picks: { a: { slug: "s", name: "이름" } }, compare: {} });
+  for (const bad of ["", "가나다", code.slice(0, -6), "A".repeat(20_000), "AAAA"]) assert.equal(await decodeShared(bad), null, bad.slice(0, 20));
+  const wrong = await encodeShared({ date: "0002-13-40", picks: { a: { slug: "", name: "이름" } }, compare: { a: ["1", "2", "3", "4"] } });
+  assert.deepEqual(await decodeShared(wrong), { picks: {}, date: undefined, compare: { a: ["1", "2", "3"] } });
 });
 
 test("모든 단계에 업체를 고르기 전에 볼 영상이나 검색 링크가 있다", () => {

@@ -45,7 +45,7 @@ export function ShareImage({ course, title, dateLine, rows, standout }: Props) {
   const canShare = made !== null && typeof navigator.canShare === "function" && navigator.canShare({ files: [made.file] });
   return (
     <>
-      <button type="button" className="primary" disabled={busy} aria-label={`${title} 이미지로 공유`} onClick={make}>
+      <button type="button" className="primary second" disabled={busy} aria-label={`${title} 이미지로 공유`} onClick={make}>
         {busy ? "이미지를 만드는 중입니다" : "이미지로 공유"}
       </button>
       {!made && <p role="status">{notice}</p>}

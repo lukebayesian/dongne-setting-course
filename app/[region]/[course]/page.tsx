@@ -9,9 +9,9 @@ import { CourseLoading } from "@/components/Loading";
 import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
-import { findCourse, getCourse, getFacts, getStandout, quickly } from "@/lib/data";
-import { evidence, regionUrl } from "@/lib/genrank";
+import { findCourse, getCourse, getFacts, getPlaces, getStandout, quickly } from "@/lib/data";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { courseJsonLd } from "@/lib/structured";
 
 type Props = { params: Promise<{ region: string; course: string }> };
 
@@ -54,35 +54,10 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
   const found = await reading;
   if (!found) return null;
   const { region, course, others, status } = found;
-  const url = `${SITE_URL}/${region.slug}/${course.slug}`;
   const { week, fromWeek, toWeek } = (course.steps.find((s) => s.live) ?? course.steps[0]).data;
   const stored = course.steps.filter((s) => !s.live);
 
-  const jsonLd = [
-    {
-      "@context": "https://schema.org",
-      "@type": "HowTo",
-      name: `${region.label} ${course.name} 세팅 코스`,
-      inLanguage: "ko",
-      url,
-      isBasedOn: regionUrl(region.slug),
-      step: course.steps.map((s, i) => ({
-        "@type": "HowToStep",
-        position: i + 1,
-        name: s.label,
-        text: [s.task, ...s.data.businesses.map((b) => `${b.name}: ${evidence(b)}`)].map((t) => `${t}.`).join(" "),
-        url: `${url}#${s.leaf}`,
-      })),
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: SITE_NAME, item: SITE_URL },
-        { "@type": "ListItem", position: 2, name: `${region.label} ${course.name} 코스`, item: url },
-      ],
-    },
-  ];
+  const jsonLd = courseJsonLd({ siteName: SITE_NAME, siteUrl: SITE_URL, region, course, isKnown: (slug) => getPlaces().has(slug) });
 
   return (
     <>

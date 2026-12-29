@@ -3,12 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { Suspense } from "react";
+import { AskCopy } from "@/components/AskCopy";
 import { BackIcon } from "@/components/Icons";
 import { PlaceLoading } from "@/components/Loading";
 import { MapLinks } from "@/components/MapLinks";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
+import { askText } from "@/lib/ask";
 import { getPlace, getPlaces, quickly } from "@/lib/data";
 import { businessUrl, dot, evidence, questionUrl } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
@@ -77,6 +79,11 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
   const label = (leaf: string) => place.spots.find((s) => s.leaf === leaf)?.label ?? "";
   const back = place.spots.find((s) => s.leaf === first.leaf) ?? place.spots[0];
 
+  const asks = records.flatMap(({ leaf }) => {
+    const text = askText(place.name, leaf);
+    return text ? [{ leaf, text }] : [];
+  });
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -144,6 +151,16 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
             </p>
           </section>
         ))}
+
+        {asks.length > 0 && (
+          <section className="record">
+            <h2>업체에 물어볼 것</h2>
+            {asks.map((a) => (
+              <AskCopy key={a.leaf} text={a.text} label={`${place.name} ${label(a.leaf)} 문의 질문 복사`} />
+            ))}
+            <p className="hint">질문은 저희가 준비한 예시이고 GenRank 데이터가 아닙니다. 필요한 내용만 고쳐서 보내세요.</p>
+          </section>
+        )}
 
         <section className="record">
           <h2>이 업체가 나오는 코스</h2>

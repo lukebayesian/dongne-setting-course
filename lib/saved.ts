@@ -21,6 +21,8 @@ export type SavedCourse = {
   savedPicks?: Picks;
   /** 이사일, 예식일처럼 일정을 계산하는 기준 날짜 */
   date?: string;
+  /** 단계(leaf)마다 비교에 담은 업체의 slug. 최대 3곳 */
+  compare?: Record<string, string[]>;
   /** 저장할 때 단계마다 어떤 업체가 후보였는지. 새로 들어온 업체를 찾을 때 비교한다. */
   seen?: Record<string, Seen>;
   /** 저장할 때 화면에 있던 다른 지역과의 비교. 공유 이미지에 넣는다. */
