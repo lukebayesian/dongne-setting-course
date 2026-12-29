@@ -2,13 +2,14 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findChanges } from "../lib/changes.ts";
-import { COMMON_STEPS, COURSES, planSteps } from "../lib/courses.ts";
+import { COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts } from "../lib/facts.ts";
+import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
-import { addDays, calendarFile, dday, daysUntil, isDay, koreanDay } from "../lib/schedule.ts";
-import { courseText, kakaoMapUrl, mapQuery, naverMapUrl } from "../lib/share.ts";
+import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay } from "../lib/schedule.ts";
+import { courseText, kakaoMapUrl, mapQuery, naverMapUrl, wrapText } from "../lib/share.ts";
 
 const course = (slug: string) => COURSES.find((c) => c.slug === slug)!;
 const plan = (slug: string, leaves: string[]) =>
@@ -135,6 +136,13 @@ test("고른 업체를 번호 붙은 글로 옮긴다", () => {
   );
 });
 
+test("공유 이미지의 긴 이름은 띄어쓰기에서 줄을 나눈다", () => {
+  const fits = (max: number) => (part: string) => part.length <= max;
+  assert.deepEqual(wrapText("수원 코리아부동산 본점", fits(8)), ["수원", "코리아부동산", "본점"]);
+  assert.deepEqual(wrapText("아주긴한낱말이름 끝", fits(5)), ["아주긴한낱", "말이름 끝"]);
+  assert.deepEqual(wrapText("짧다", fits(5)), ["짧다"]);
+});
+
 test("지역은 시도 줄임말과 띄어쓰기 없이도 찾는다", () => {
   const suwon = { name: "수원시", fullName: "경기도 수원시" };
   for (const q of ["수원", "경기 수원", "경기도수원시", " 수원시 "]) assert.ok(matchesRegion(suwon, q), q);
@@ -214,7 +222,32 @@ test("이벤트 날짜에서 권장 날짜를 거꾸로 계산한다", () => {
   assert.equal(koreanDay("2027-06-12"), "2027년 6월 12일 (토)");
   assert.equal(daysUntil("2027-01-01", "2026-12-28"), 4);
   assert.deepEqual(["2027-02-30", "2027-2-3", "", undefined, "2027-02-28"].map(isDay), [false, false, false, false, true]);
-  for (const s of [...COURSES.flatMap((c) => c.steps), ...COMMON_STEPS]) assert.ok(Number.isInteger(s.due), s.label);
+  for (const s of [...COURSES.flatMap((c) => c.steps), ...COMMON_STEPS]) assert.ok(isDay(dueDay("2027-03-31", s.due)), s.label);
+  assert.deepEqual([addMonths("2027-08-31", -6), addMonths("2027-01-31", -1), addMonths("2027-12-31", 2)], ["2027-02-28", "2026-12-31", "2028-02-29"]);
+  assert.deepEqual([{ months: -6 }, -14, 3, 49, 0].map(dueLabel), ["6개월 전", "2주 전", "3일 뒤", "7주 뒤", "당일"]);
+});
+
+test("결혼은 웨딩홀 6개월 전, 사진 3개월 전이 마감이다", () => {
+  const by = (leaf: string) => dueText("2027-10-16", findStep("wedding", leaf)!.due);
+  assert.equal(by("services-events-wedding"), "2027년 4월 16일 (금)까지");
+  assert.equal(by("services-events-photography"), "2027년 7월 16일 (금)까지");
+  assert.equal(findStep("pet", "services-auto-wash")?.label, "세차", "공통 단계도 찾는다");
+  assert.equal(dueText("2027-10-16", 14), "2027년 10월 30일 (토)");
+});
+
+test("모든 단계에 업체를 고르기 전에 볼 영상이나 검색 링크가 있다", () => {
+  for (const c of COURSES) {
+    for (const s of [...c.steps, ...COMMON_STEPS]) {
+      const guides = guidesFor(c.slug, s.leaf);
+      assert.ok(guides.length > 0, `${c.name} ${s.label}`);
+      for (const { topic, video } of guides) {
+        assert.ok(topic);
+        if (video) assert.ok(/^[\w-]{11}$/.test(video.id) && video.channel && video.minutes > 0, topic);
+      }
+    }
+  }
+  assert.equal(thumbnailUrl("b9y7HUHJ4bE"), "https://i.ytimg.com/vi/b9y7HUHJ4bE/mqdefault.jpg");
+  assert.equal(youtubeSearchUrl("부케 고르는 법"), "https://www.youtube.com/results?search_query=%EB%B6%80%EC%BC%80%20%EA%B3%A0%EB%A5%B4%EB%8A%94%20%EB%B2%95");
 });
 
 test("캘린더 파일은 규격의 줄 길이와 특수문자 규칙을 지킨다", () => {

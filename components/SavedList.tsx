@@ -1,13 +1,14 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { COURSES } from "@/lib/courses";
+import { COURSES, findStep } from "@/lib/courses";
 import { useSavedCourses } from "@/lib/saved";
-import { dday, daysUntil, isDay, koreanDay, today } from "@/lib/schedule";
+import { dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, today } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { DeleteCourse } from "./DeleteCourse";
 import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
+import { ShareImage } from "./ShareImage";
 import { copyText } from "./send";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스") */
@@ -38,7 +39,15 @@ export function SavedList({ available }: { available: string[] }) {
         const picked = c.steps.flatMap((leaf) => (picks[leaf] ? [picks[leaf]] : []));
         const title = `${c.regionName} ${c.courseName} 코스`;
         const canOpen = available.includes(id);
-        const dateLabel = COURSES.find((d) => d.slug === id.split("/")[1])?.dateLabel;
+        const course = id.split("/")[1];
+        const dateLabel = COURSES.find((d) => d.slug === course)?.dateLabel;
+        const date = isDay(c.date) ? c.date : undefined;
+        const dayOf = (leaf: string) => {
+          const step = findStep(course, leaf);
+          return date && step ? dueDay(date, step.due) : "";
+        };
+        // 날짜가 있으면 마감일이 빠른 단계부터 보여 준다.
+        const steps = date ? [...c.steps].sort((a, b) => dayOf(a).localeCompare(dayOf(b))) : c.steps;
         return (
           <li key={id}>
             <h2>{canOpen ? <Link href={`/${id}`} prefetch={false}>{title}</Link> : title}</h2>
@@ -46,19 +55,27 @@ export function SavedList({ available }: { available: string[] }) {
               {c.steps.length}단계 중 {picked.length}단계 선택
               {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
             </p>
-            {dateLabel && isDay(c.date) && (
+            {dateLabel && date && (
               <p>
-                {dateLabel} {koreanDay(c.date)}, 오늘은 <span className="nowrap">{dday(-daysUntil(c.date, today()))}</span>
+                {dateLabel} {koreanDay(date)}, 오늘은 <span className="nowrap">{dday(-daysUntil(date, today()))}</span>
               </p>
             )}
+            {dateLabel && !date && canOpen && <p>코스에서 {dateLabel}을 넣으면 단계별 마감일이 여기에 함께 보입니다.</p>}
             <ol className="picks" aria-label={`${title}에서 고른 업체`}>
-              {c.steps.map((leaf) => {
+              {steps.map((leaf) => {
                 const pick = picks[leaf];
-                // 예전에 저장한 코스에는 안 고른 단계의 이름이 없다.
-                const label = pick?.label ?? c.labels?.[leaf];
+                // 예전에 저장한 코스에는 안 고른 단계의 이름이 없어 코스 정의에서 찾는다.
+                const step = findStep(course, leaf);
+                const label = pick?.label ?? c.labels?.[leaf] ?? step?.label;
                 return label ? (
                   <li key={leaf}>
                     <small>{label}</small>
+                    {date && step && (
+                      <small className="by">
+                        {dueLabel(step.due)}, {dueText(date, step.due)}
+                        {!pick && dayOf(leaf) < today() && ", 날짜가 지났습니다"}
+                      </small>
+                    )}
                     {pick ? (
                       <strong>
                         <Link href={placePath(pick.slug, leaf)} prefetch={false}>
@@ -73,9 +90,20 @@ export function SavedList({ available }: { available: string[] }) {
               })}
             </ol>
             {picked.length > 0 && (
+              <ShareImage
+                course={course}
+                title={title}
+                dateLine={dateLabel && date ? `${dateLabel} ${koreanDay(date)}` : undefined}
+                rows={steps.flatMap((leaf) => {
+                  const step = findStep(course, leaf);
+                  return picks[leaf] ? [{ label: picks[leaf].label, name: picks[leaf].name, due: date && step ? dueText(date, step.due) : undefined }] : [];
+                })}
+              />
+            )}
+            {picked.length > 0 && (
               <button
                 type="button"
-                className="primary"
+                className="primary second copy"
                 aria-label={`${title} 텍스트로 복사`}
                 onClick={async () => setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했습니다.") })}
               >

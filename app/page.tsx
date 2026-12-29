@@ -58,22 +58,17 @@ export default async function Home() {
           <ThemeToggle />
         </p>
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
-        <div className="hero">
-          <div>
         <h1>
-          새 동네, 어디부터
+          새 동네, 어디부터{" "}
           <br />
           가야 할지 모르겠다면
         </h1>
         <p className="lead">이사 전날 밤, 새 동네의 치과도 카페도 모를 때. 이사, 결혼, 출산, 반려동물 코스를 할 일 순서대로 보여 드립니다.</p>
 
-          </div>
-          {top && <Contrast {...top} />}
-        </div>
-
         {regions.length > 0 ? (
           <>
             <CoursePicker regions={regions} initialRegion={EXAMPLE.region} exampleCourse={EXAMPLE.course} />
+            {top && <Contrast {...top} />}
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
               {groupBySido(regions).map((g) => (

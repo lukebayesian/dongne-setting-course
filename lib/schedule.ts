@@ -9,6 +9,33 @@ export function addDays(day: string, days: number): string {
   return date.toISOString().slice(0, 10);
 }
 
+/** 달을 더한다. 그 달에 없는 날이면 그 달의 마지막 날로 맞춘다. */
+export function addMonths(day: string, months: number): string {
+  const [y, m, d] = day.split("-").map(Number);
+  const last = new Date(Date.UTC(y, m + months, 0));
+  last.setUTCDate(Math.min(d, last.getUTCDate()));
+  return last.toISOString().slice(0, 10);
+}
+
+/** 이벤트 날짜에서 센 간격. 숫자는 날 수이고, 음수면 그 전이다. */
+export type Due = number | { months: number };
+const size = (due: Due) => (typeof due === "number" ? due : due.months);
+
+/** 이벤트 날짜에서 거꾸로 센 마감일 */
+export const dueDay = (date: string, due: Due) => (typeof due === "number" ? addDays(date, due) : addMonths(date, due.months));
+
+/** { months: -6 } → "6개월 전", -14 → "2주 전", 3 → "3일 뒤" */
+export function dueLabel(due: Due): string {
+  const n = size(due);
+  if (n === 0) return "당일";
+  const amount = Math.abs(n);
+  const unit = typeof due !== "number" ? `${amount}개월` : amount % 7 === 0 ? `${amount / 7}주` : `${amount}일`;
+  return `${unit} ${n < 0 ? "전" : "뒤"}`;
+}
+
+/** 이벤트보다 먼저 끝낼 일에만 "까지"를 붙인다. */
+export const dueText = (date: string, due: Due) => koreanDay(dueDay(date, due)) + (size(due) < 0 ? "까지" : "");
+
 /** 오늘부터 그날까지 남은 날. 지났으면 음수 */
 export const daysUntil = (day: string, from: string) => Math.round((Date.parse(day) - Date.parse(from)) / 86_400_000);
 

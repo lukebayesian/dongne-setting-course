@@ -4,9 +4,10 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { findChanges, type Seen } from "@/lib/changes";
 import { businessUrl, dot, evidence, questionUrl, type Business } from "@/lib/genrank";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
-import { addDays, dday, isDay, koreanDay } from "@/lib/schedule";
+import { dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { EventPhoto } from "./EventPhoto";
+import { Guides } from "./Guides";
 import { BackIcon, ShareIcon } from "./Icons";
 import { Compare } from "./Compare";
 import { LeaveGuard } from "./LeaveGuard";
@@ -20,7 +21,7 @@ type Step = {
   leaf: string;
   label: string;
   task: string;
-  due: number;
+  due: Due;
   week: string;
   asked: number;
   panel: number;
@@ -250,14 +251,15 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     </span>
                     {picked && <span className="badge">선택 완료</span>}
                     <span className="due">
-                      {dday(step.due)}
-                      {date && `, ${koreanDay(addDays(date, step.due))}`}
+                      {dueLabel(step.due)}
+                      {date && `, ${dueText(date, step.due)}`}
                     </span>
                     {picked && !isOpen && <span className="picked">{picked.name}</span>}
                   </button>
                 </h2>
                 <div id={`${step.leaf}-body`} className="step-body" hidden={!isOpen}>
                   <p className="task">{step.task}</p>
+                  <Guides course={courseSlug} leaf={step.leaf} label={step.label} />
                   <p className="from">
                     <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener">
                       출처: GenRank.com “{step.question}”
