@@ -20,7 +20,7 @@ async function loadFont(text: string): Promise<ArrayBuffer> {
 }
 
 /** text: 그림에 나오는 모든 글자. 그림을 만들지 못하면 public/og의 fallback 그림으로 보낸다. */
-export async function ogImage(request: Request, picture: ReactNode, text: string, fallback: string): Promise<Response> {
+export async function ogImage(request: Request, picture: ReactNode, text: string, fallback: string, maxAge = WEEK): Promise<Response> {
   try {
     const data = await loadFont([...new Set(text)].join(""));
     const image = new ImageResponse(<>{picture}</>, {
@@ -29,7 +29,7 @@ export async function ogImage(request: Request, picture: ReactNode, text: string
       fonts: [{ name: "Gowun", data, weight: 700, style: "normal" }],
     });
     // 그리다 실패해도 대신 보낼 그림을 고를 수 있게 끝까지 그린 뒤 보낸다.
-    return new Response(await image.arrayBuffer(), { headers: { "Content-Type": "image/png", "Cache-Control": `public, max-age=${WEEK}, s-maxage=${WEEK}` } });
+    return new Response(await image.arrayBuffer(), { headers: { "Content-Type": "image/png", "Cache-Control": `public, max-age=${maxAge}, s-maxage=${maxAge}` } });
   } catch (error) {
     console.warn("공유 그림을 만들지 못해 준비된 그림을 씁니다", error instanceof Error ? error.message : "");
     return ogFallback(request, fallback);

@@ -6,7 +6,7 @@ import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
 import { benchmark, contrast, extremes, findFacts, spreadOf, standout, type Benchmark, type Fact, type Standout } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import type { Comparable } from "./changes";
-import { peekLeaves, readLeaves } from "./live";
+import { peekLeaves, peekRecent, readLeaves } from "./live";
 import { displayName } from "./regions";
 
 const DIR = join(process.cwd(), "data", "regions");
@@ -107,9 +107,15 @@ export const getFacts = (regionSlug: string, steps: LiveStep[]): Fact[] => findF
 
 /** 공유하는 그림에 넣는 비교 */
 export const getStandout = (regionSlug: string, steps: Course["steps"]): Standout | null => standout(steps, (leaf) => othersOf(regionSlug, leaf));
-export function getStoredStandout(regionSlug: string, courseSlug: string): Standout | null {
-  const found = findCourse(regionSlug, courseSlug);
-  return found && getStandout(regionSlug, found.course.steps);
+
+/**
+ * 링크 미리보기 그림에 넣는 비교. 화면이 이미 읽어 둔 측정을 써서 화면과 측정 주가 같다. API는 부르지 않는다.
+ * complete: 모든 단계를 읽어 두었다. 아니면 빠진 단계는 저장본이라, 그림을 오래 캐시하지 않는다.
+ */
+export async function peekStandout(regionSlug: string, steps: Course["steps"]) {
+  const fresh = await peekRecent(regionSlug, steps.map((s) => s.leaf));
+  const fact = getStandout(regionSlug, steps.map((s) => ({ ...s, data: fresh.get(s.leaf) ?? s.data })));
+  return { fact, week: fact?.week ?? (fresh.get(steps[0].leaf) ?? steps[0].data).week, complete: fresh.size === steps.length };
 }
 
 /** 저장본에서 고른 뒤 이번 측정으로 다시 견줄 질문의 수. 질문마다 두 동네를 읽는다. */

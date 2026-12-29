@@ -1,6 +1,7 @@
 import "server-only";
 import { AsyncLocalStorage } from "node:async_hooks";
 import { unstable_cache } from "next/cache";
+import { lastSundays } from "./schedule";
 import { questionSlug, summarize, type ApiResult, type LeafData } from "./genrank";
 
 // 화면을 만들 때 서버에서 GenRank.com API를 부른다. 키는 서버 환경변수 GENRANK_API_KEY로만 읽는다.
@@ -155,22 +156,39 @@ export async function readLeaves(region: string, leaves: string[]): Promise<Map<
   return found;
 }
 
-/** 이미 읽어 둔 질문만 돌려준다. API 호출은 늘지 않는다. */
+/** 캐시에 남아 있는 측정 하나를 읽는다. 없으면 빠진다. */
+async function cachedLeaves(week: string, region: string, leaves: string[]) {
+  const found = new Map<string, LeafData>();
+  await Promise.all(
+    leaves.map(async (leaf) => {
+      const data = await readQuestion(week, region, leaf).then((r) => r.data, () => null);
+      if (data) found.set(leaf, data);
+    }),
+  );
+  return found;
+}
+
+/**
+ * 공유 그림에 쓸, 화면이 가장 최근에 읽어 둔 측정. API 호출은 늘지 않는다.
+ * 오늘 아직 아무도 화면을 열지 않았어도 이번 주에 읽어 둔 것을 찾게, 최근 두 주를 함께 본다.
+ */
+export function peekRecent(region: string, leaves: string[]): Promise<Map<string, LeafData>> {
+  return cacheOnly.run(true, async () => {
+    const latest = await readLatestWeek(weekSlot()).catch(() => null);
+    const kst = new Date(Date.now() + 9 * 60 * MINUTE).toISOString().slice(0, 10);
+    const weeks = [...new Set([...(latest ? [latest] : []), ...lastSundays(kst)])].sort().reverse();
+    const found = await Promise.all(weeks.map((week) => cachedLeaves(week, region, leaves)));
+    // 단계마다 주가 섞이지 않게 가장 많이 읽어 둔 주 하나를 쓴다. 같으면 최근 주다.
+    return found.reduce((best, now) => (now.size > best.size ? now : best));
+  });
+}
+
+/** 이번 주에 이미 읽어 둔 질문만 돌려준다. API 호출은 늘지 않는다. */
 export function peekLeaves(region: string, leaves: string[]): Promise<Map<string, LeafData>> {
   return cacheOnly.run(true, async () => {
-    const found = new Map<string, LeafData>();
-    try {
-      const week = await readLatestWeek(weekSlot());
-      await Promise.all(
-        leaves.map(async (leaf) => {
-          const data = await readQuestion(week, region, leaf).then((r) => r.data, () => null);
-          if (data) found.set(leaf, data);
-        }),
-      );
-    } catch {
-      // 이번 주가 언제인지도 아직 읽지 않았다.
-    }
-    return found;
+    // 이번 주가 언제인지도 아직 읽지 않았으면 빈 목록이다.
+    const week = await readLatestWeek(weekSlot()).catch(() => null);
+    return week ? cachedLeaves(week, region, leaves) : new Map<string, LeafData>();
   });
 }
 

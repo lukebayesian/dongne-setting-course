@@ -1,11 +1,14 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { findCourse, getStoredStandout } from "@/lib/data";
+import { findCourse, peekStandout } from "@/lib/data";
 import { standoutText } from "@/lib/facts";
 import { OG, ogFallback, ogImage } from "@/lib/og";
 import { SITE_NAME } from "@/lib/site";
 
-// 지역 이름, 이벤트, 다른 지역과의 비교가 들어간 코스 공유 그림. 저장본으로만 그려 API를 부르지 않는다.
+// 지역 이름, 이벤트, 다른 지역과의 비교가 들어간 코스 공유 그림. 화면이 이미 읽어 둔 측정과 저장본으로만 그려 API를 부르지 않는다.
+
+/** 아직 읽어 두지 않은 단계가 있으면 곧 다시 그린다. */
+const SOON = 5 * 60;
 
 export async function GET(request: Request, { params }: { params: Promise<{ region: string; course: string }> }) {
   const p = await params;
@@ -14,7 +17,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ regi
   const { region, course } = found;
   const photo = await readFile(join(process.cwd(), "assets", "og", `${course.slug}.jpg`)).catch(() => null);
   const title = `${course.name} 코스 ${course.steps.length}단계`;
-  const fact = getStoredStandout(region.slug, course.slug);
+  const { fact, complete } = await peekStandout(region.slug, course.steps);
   const text = fact && standoutText(fact);
 
   return ogImage(
@@ -50,5 +53,6 @@ export async function GET(request: Request, { params }: { params: Promise<{ regi
     </div>,
     region.label + title + SITE_NAME + "출처: GenRank.com0123456789번" + (text ? text.title + text.source + text.bars.map((b) => b.label).join("") : ""),
     course.slug,
+    complete ? undefined : SOON,
   );
 }

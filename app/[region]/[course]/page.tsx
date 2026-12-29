@@ -9,13 +9,13 @@ import { CourseLoading } from "@/components/Loading";
 import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
-import { findCourse, getCourse, getFacts, getPlaces, getStandout, quickly } from "@/lib/data";
+import { findCourse, getCourse, getFacts, getPlaces, getStandout, peekStandout, quickly } from "@/lib/data";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { courseJsonLd } from "@/lib/structured";
 
 type Props = { params: Promise<{ region: string; course: string }> };
 
-// 제목과 설명은 매주 바뀌지 않으므로 저장본으로 바로 만든다.
+// 제목과 설명은 매주 바뀌지 않으므로 저장본으로 바로 만든다. 그림 주소의 측정 주만 캐시에서 읽는다.
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await params;
   const found = findCourse(p.region, p.course);
@@ -24,8 +24,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${region.label} ${course.name} 코스 ${course.steps.length}단계`;
   const description = `${region.fullName}에서 ${course.name} 준비하기. ${course.steps.map((s) => s.label).join(", ")} 순서로, 최근 4주 AI 답변에 자주 언급된 업체를 확인하세요.`;
   const url = `/${region.slug}/${course.slug}`;
-  // 저장본이 바뀌면 주소도 바뀌어, 메신저가 예전 그림을 계속 쓰지 않는다.
-  const image = { url: `/og/course/${region.slug}/${course.slug}?week=${course.steps[0].data.week}`, width: 1200, height: 630, alt: `${region.label} ${course.name} 코스` };
+  // 측정 주가 바뀌면 주소도 바뀌어, 메신저가 예전 그림을 계속 쓰지 않는다.
+  const week = (await quickly(peekStandout(region.slug, course.steps)))?.week ?? course.steps[0].data.week;
+  const image = { url: `/og/course/${region.slug}/${course.slug}?week=${week}`, width: 1200, height: 630, alt: `${region.label} ${course.name} 코스` };
   return {
     title,
     description,

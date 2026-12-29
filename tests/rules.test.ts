@@ -10,7 +10,7 @@ import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion } from "../lib/regions.ts";
-import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay } from "../lib/schedule.ts";
+import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, lastSundays } from "../lib/schedule.ts";
 import { decodeShared, encodeShared, sameShared } from "../lib/together.ts";
 import { courseJsonLd } from "../lib/structured.ts";
 import { courseText, kakaoMapUrl, mapQuery, naverMapUrl, wrapText } from "../lib/share.ts";
@@ -300,6 +300,11 @@ test("잘렸거나 고친 링크는 읽지 않는다", async () => {
   for (const bad of ["", "가나다", code.slice(0, -6), "A".repeat(20_000), "AAAA"]) assert.equal(await decodeShared(bad), null, bad.slice(0, 20));
   const wrong = await encodeShared({ date: "0002-13-40", picks: { a: { slug: "", name: "이름" } }, compare: { a: ["1", "2", "3", "4"] } });
   assert.deepEqual(await decodeShared(wrong), { picks: {}, date: undefined, compare: { a: ["1", "2", "3"] } });
+});
+
+test("측정 주는 일요일로 찾는다", () => {
+  assert.deepEqual(lastSundays("2026-12-29"), ["2026-12-27", "2026-12-20"]);
+  assert.deepEqual(lastSundays("2027-01-03"), ["2027-01-03", "2026-12-27"]);
 });
 
 test("모든 단계에 업체를 고르기 전에 볼 영상이나 검색 링크가 있다", () => {

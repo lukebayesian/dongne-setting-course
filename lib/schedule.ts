@@ -9,6 +9,12 @@ export function addDays(day: string, days: number): string {
   return date.toISOString().slice(0, 10);
 }
 
+/** 그날까지의 가장 가까운 일요일과 그 전 일요일. 측정 주는 일요일에 시작한다. */
+export function lastSundays(day: string): [string, string] {
+  const sunday = addDays(day, -new Date(`${day}T00:00:00Z`).getUTCDay());
+  return [sunday, addDays(sunday, -7)];
+}
+
 /** 달을 더한다. 그 달에 없는 날이면 그 달의 마지막 날로 맞춘다. */
 export function addMonths(day: string, months: number): string {
   const [y, m, d] = day.split("-").map(Number);
