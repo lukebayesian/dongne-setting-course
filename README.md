@@ -16,6 +16,11 @@
 <td width="33%" valign="top"><img src="docs/screens/today.jpg" width="100%" alt="오늘 할 일"><br><b>오늘 할 일</b><br>예약할 때까지 남은 일과 마감이 홈 맨 위에 남습니다.</td>
 <td width="33%" valign="top"><img src="docs/screens/place.jpg" width="100%" alt="업체 화면"><br><b>업체 화면</b><br>언급 기록과 함께 보낼 문의 질문을 복사합니다.</td>
 </tr>
+<tr>
+<td width="33%" valign="top"><img src="docs/screens/planner.jpg" width="100%" alt="날짜만으로 할 일 보기"><br><b>날짜만으로 시작</b><br>홈에서 날짜를 고르면 할 일이 마감 순서로 나오고, 그대로 저장됩니다.</td>
+<td width="33%" valign="top"><img src="docs/screens/picked.jpg" width="100%" alt="다시 고르기"><br><b>다시 고르기</b><br>고른 업체 옆 버튼으로 언제든 후보를 다시 펼칩니다.</td>
+<td width="33%" valign="top"><img src="docs/screens/reward.jpg" width="100%" alt="완주 카드"><br><b>완주 카드</b><br>모두 고르면 받는 카드에서 동선과 거리를 보고 버튼 하나로 공유합니다.</td>
+</tr>
 </table>
 
 <img src="docs/screens/course-desktop.jpg" width="100%" alt="코스 화면, 데스크톱 두 단">
