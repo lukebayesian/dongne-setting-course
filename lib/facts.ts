@@ -3,7 +3,7 @@ import type { Seen } from "./changes.ts";
 import { asOf, monthDay, type Business, type LeafData } from "./genrank.ts";
 
 /** links: 근거가 된 질문. 화면에서 GenRank.com 질문 페이지로 잇는다. */
-export type Fact = { title: string; detail: string; basis: string; links: { leaf: string; label: string }[] };
+export type Fact = { title: string; detail: string; basis: string; week: string; links: { leaf: string; label: string }[] };
 type Step = { leaf: string; label: string; data: LeafData; previous?: Seen | null };
 /** 같은 질문을 한 다른 지역들. typical은 가장 많이 언급된 업체의 언급 비율 중간값이다. */
 export type Benchmark = { regions: number; typical: number; week: string };
@@ -29,7 +29,7 @@ const gapOf = (data: LeafData, b: Benchmark | null) => (b && share(data) > 0 ? s
 const usualOf = (data: LeafData, b: Benchmark) => Math.round(b.typical * data.asked);
 const agreement = (data: LeafData) => {
   const { aiCount } = data.businesses[0];
-  return aiCount === data.panel ? `AI ${data.panel}곳이 모두 말했어요.` : `AI ${data.panel}곳 중 ${aiCount}곳이 말했어요.`;
+  return aiCount === data.panel ? `AI 서비스 ${data.panel}종이 모두 말했어요.` : `AI 서비스 ${data.panel}종 중 ${aiCount}종이 말했어요.`;
 };
 const basisOf = (data: LeafData, b: Benchmark | null) =>
   `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번 · ${asOf(data.week)}` +
@@ -46,6 +46,7 @@ function gathered(step: Step, b: Benchmark | null): Fact {
       (b ? `다른 지역은 보통 ${usualOf(step.data, b)}번${more > 0 ? `이라 ${more}번 더 많아요` : "이에요"}. ` : "") +
       agreement(step.data),
     basis: basisOf(step.data, b),
+    week: step.data.week,
     links: [step],
   };
 }
@@ -61,6 +62,7 @@ function scattered(step: Step, b: Benchmark | null): Fact {
       (b && less > 0 ? `다른 지역은 보통 ${usualOf(step.data, b)}번이라 ${less}번 적어요. ` : "") +
       "직접 비교해 보세요.",
     basis: basisOf(step.data, b),
+    week: step.data.week,
     links: [step],
   };
 }
@@ -91,9 +93,10 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
     facts.push({
       weight: 0,
       fact: {
-        title: `AI ${panel}곳이 모두 언급한 후보가 있는 단계는 ${measured.length}단계 중 ${agreed.length}단계`,
-        detail: `${shown.map((a) => `${a.step.label}의 ${a.name}`).join(", ")}${agreed.length > shown.length ? " 등" : ""}입니다.${agreed.length < measured.length ? ` 나머지 단계의 후보 가운데는 ${panel}곳이 모두 언급한 업체가 없습니다.` : ""}`,
-        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI ${panel}곳 중 ${panel}곳 · ${asOf(week)}`,
+        title: `AI 서비스 ${panel}종이 모두 언급한 후보가 있는 단계는 ${measured.length}단계 중 ${agreed.length}단계`,
+        detail: `${shown.map((a) => `${a.step.label}의 ${a.name}`).join(", ")}${agreed.length > shown.length ? " 등" : ""}입니다.${agreed.length < measured.length ? ` 나머지 단계의 후보 가운데는 ${panel}종이 모두 언급한 업체가 없습니다.` : ""}`,
+        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI 서비스 ${panel}종 중 ${panel}종 · ${asOf(week)}`,
+        week,
         links: shown.map((a) => a.step),
       },
     });
@@ -112,6 +115,7 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
         title: `${monthDay(entered[0].since)}에는 없던 업체 ${entered.length}곳이 후보에 새로 들어왔습니다`,
         detail: `${shown.map((e) => `${e.step.label}의 ${e.b.name}`).join(", ")}${entered.length > shown.length ? " 등" : ""}입니다.`,
         basis: `${shown.map((e) => `${e.b.name} ${e.b.mentions}번`).join(", ")} 언급 · 단계마다 후보 3곳 비교 · ${asOf(entered[0].step.data.week)}`,
+        week: entered[0].step.data.week,
         links: [...new Map(shown.map((e) => [e.step.leaf, e.step])).values()],
       },
     });

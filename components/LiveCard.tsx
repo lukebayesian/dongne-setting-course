@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
+import { useEffect, useRef, type PointerEvent, type ReactNode } from "react";
 import { isCalm } from "./motion";
 
 /** 가장 많이 기울 때의 각도 */
@@ -28,47 +28,24 @@ export function LiveCard({ id, className, children }: { id?: string; className: 
   );
 }
 
-const TIME = 900;
-
-/** 화면에 들어올 때 한 번 0부터 세어 올라간다. 화면 낭독기에는 처음부터 끝 숫자만 읽힌다. */
-export function CountUp({ to, unit }: { to: number; unit: string }) {
+/** 화면에 들어올 때 한 번 통통 튄다. 숫자는 처음부터 끝까지 진짜 값이다. 0부터 세면 멈춘 화면에서 0번으로 보인다. */
+export function PopNumber({ value, unit }: { value: number; unit: string }) {
   const spot = useRef<HTMLElement>(null);
-  const [shown, setShown] = useState(to);
   useEffect(() => {
     const el = spot.current;
     if (!el || isCalm()) return;
-    let frame = 0;
-    const eye = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        eye.disconnect();
-        const start = performance.now();
-        const step = (now: number) => {
-          const t = Math.min(1, Math.max(0, now - start) / TIME);
-          setShown(Math.round(to * (1 - (1 - t) ** 3)));
-          if (t < 1) frame = requestAnimationFrame(step);
-        };
-        frame = requestAnimationFrame(step);
-      },
-      { threshold: 1 },
-    );
-    eye.observe(el);
-    return () => {
+    const eye = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
       eye.disconnect();
-      cancelAnimationFrame(frame);
-      setShown(to);
-    };
-  }, [to]);
+      el.animate([{ transform: "scale(1)" }, { transform: "scale(1.35)", offset: 0.4 }, { transform: "scale(1)" }], { duration: 600, easing: "ease-out" });
+    });
+    eye.observe(el);
+    return () => eye.disconnect();
+  }, []);
   return (
     <b ref={spot}>
-      <span aria-hidden="true">
-        {shown}
-        {unit}
-      </span>
-      <span className="sr-only">
-        {to}
-        {unit}
-      </span>
+      {value}
+      {unit}
     </b>
   );
 }

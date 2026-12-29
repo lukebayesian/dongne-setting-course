@@ -2,10 +2,11 @@
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { EventPhoto } from "./EventPhoto";
-import { Planner } from "./Planner";
+import { onlyText, Planner } from "./Planner";
 import { PinIcon } from "./Icons";
 import { Shared } from "./Page";
 import { Pending } from "./Pending";
+import { COURSES } from "@/lib/courses";
 import { nearest } from "@/lib/nearest";
 import { groupBySido, searchRegions, sidoOf } from "@/lib/regions";
 import { Preview, type PreviewCourse } from "./Preview";
@@ -69,7 +70,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
     <div className="picker">
       <section className="block">
         <h2>동네 선택</h2>
-        <p className="hint">어느 동네를 세팅할까요?</p>
+        <p className="hint">어느 지역에서 준비하시나요?</p>
         <div className="place">
           <PinIcon />
           <strong>{region.fullName}</strong>
@@ -120,7 +121,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
 
       <section className="block">
         <h2>날짜를 아직 모른다면</h2>
-        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.</p>
+        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>
         <div className="events">
           {region.courses.map((c) => (
             <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>

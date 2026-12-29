@@ -246,7 +246,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
         </button>
         <div className="progress">
           <p>
-            {steps.length}곳 중 {count}곳 골랐어요
+            {steps.length}단계 중 {count}단계 업체 선택 완료
           </p>
           <progress max={steps.length} value={count} aria-label="업체를 고른 단계" />
         </div>
@@ -310,7 +310,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
         <div>
         <p className="basis">
-          최근 4주 동안 AI 답변에 많이 언급된 업체입니다. 품질이나 만족도 순위가 아닙니다.
+          최근 4주 동안 AI 답변에 많이 언급된 업체입니다. 품질이나 만족도 순위가 아닙니다. 업체를 고르거나 날짜를 넣어 저장하면 홈에서 마감과 남은 일을 알려 드립니다.
         </p>
 
         {count === steps.length && (
@@ -388,7 +388,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                             고르기
                           </button>
                         )}
-                        <small className="proof">{evidence(b)}</small>
+                        <small className="proof">{evidence(b)} · <span className="nowrap">{asOf(step.week)}</span></small>
                         <span className="tools">
                           <button type="button" className="chip" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
                             {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
@@ -436,9 +436,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
       <div role="status">{party && <Celebrate steps={steps.length} />}</div>
 
-      <div className="savebar">
+      <div className="savebar" hidden={count === 0 && !date && !notice}>
         <p role="status">{notice}</p>
-        {!notice && !saved && <p className="promise">저장하면 홈에서 마감과 남은 일을 알려 드립니다.</p>}
         {(count > 0 || date) && upToDate ? (
           <div className="pair">
             <Link id="go-my" className="primary" href="/my">
@@ -463,7 +462,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
               save();
             }}
           >
-            {count > 0 ? `고른 업체 ${count}곳 저장하기` : date ? "날짜와 할 일 저장하기" : "날짜를 넣거나 업체를 고르면 저장돼요"}
+            {count > 0 ? `고른 업체 ${count}곳 저장하기` : "날짜와 할 일 저장하기"}
           </button>
         )}
       </div>

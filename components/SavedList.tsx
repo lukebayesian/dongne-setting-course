@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { COURSES, findStep } from "@/lib/courses";
+import { COURSES, findStep, inOrder } from "@/lib/courses";
 import type { Standout } from "@/lib/facts";
 import { countDone, progressOf } from "@/lib/progress";
 import { useSavedCourses } from "@/lib/saved";
@@ -57,13 +57,13 @@ export function SavedList({ available, standouts }: { available: string[]; stand
           return date && step ? dueDay(date, step.due) : "";
         };
         // 날짜가 있으면 마감일이 빠른 단계부터 보여 준다.
-        const steps = date ? [...c.steps].sort((a, b) => dayOf(a).localeCompare(dayOf(b))) : c.steps;
+        const steps = date ? [...c.steps].sort((a, b) => dayOf(a).localeCompare(dayOf(b))) : inOrder(course, c.steps);
         const firstPicked = steps.find((leaf) => picks[leaf]);
         return (
           <li key={id}>
             <h2>{canOpen ? <Link href={`/${id}`} prefetch={false}>{title}</Link> : title}</h2>
             <p>
-              {c.steps.length}곳 중 {picked.length}곳 골랐어요{done > 0 && `, ${done}곳은 마쳤어요`}
+              {c.steps.length}단계 중 {picked.length}단계 업체 선택 완료{done > 0 && `, ${done}단계는 마쳤어요`}
               {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
             </p>
             {dateLabel && date && (

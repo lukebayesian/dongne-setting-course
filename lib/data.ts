@@ -121,7 +121,8 @@ export async function peekStandout(regionSlug: string, steps: Course["steps"]) {
 
 /**
  * 지금 사는 동네와 새 동네의 차이. API는 부르지 않는다.
- * 두 동네의 측정 주가 섞이지 않게, 모든 단계를 이미 읽어 둔 때만 이번 측정을 쓰고 아니면 둘 다 저장본을 쓴다.
+ * 새 동네는 코스 화면이 방금 읽은 측정을 그대로 써서, 한 화면에서 같은 업체의 횟수가 다르게 보이지 않게 한다.
+ * 지금 동네는 같은 주의 측정이 있으면 그것을, 없으면 저장본을 쓰고 기준일을 함께 보인다.
  */
 export async function getBetween(courseSlug: string, fromSlug: string, toSlug: string): Promise<Between | null> {
   const found = findCourse(toSlug, courseSlug);
@@ -131,18 +132,17 @@ export async function getBetween(courseSlug: string, fromSlug: string, toSlug: s
   const both = course.steps.filter((s) => (from.leaves[s.leaf]?.businesses.length ?? 0) > 0);
   const leaves = both.map((s) => s.leaf);
   const [a, b] = await Promise.all([peekLeaves(fromSlug, leaves), peekLeaves(toSlug, leaves)]);
-  const fresh = leaves.every((leaf) => a.get(leaf)?.businesses.length && b.get(leaf)?.businesses.length);
-  const pairs = both.map((s) => ({
-    step: s,
-    from: { label: from.label, data: fresh ? a.get(s.leaf)! : from.leaves[s.leaf] },
-    to: { label: region.label, data: fresh ? b.get(s.leaf)! : s.data },
-  }));
+  const pairs = both.map((s) => {
+    const to = b.get(s.leaf) ?? s.data;
+    const kept = from.leaves[s.leaf];
+    const read = a.get(s.leaf);
+    return { step: s, from: { label: from.label, data: read?.businesses.length && kept.week !== to.week ? read : kept }, to: { label: region.label, data: to } };
+  });
   const rows = pairs.flatMap((p) => difference(p.step, p.from, p.to) ?? []).sort((x, y) => y.gap - x.gap);
   const names = pairs.length > 0 ? placeNames(pairs[0].from, pairs[0].to) : [from.label, region.label];
   return {
     from: { slug: fromSlug, name: names[0] },
     to: { slug: toSlug, name: names[1] },
-    week: rows[0]?.week ?? "",
     rows,
     missing: course.steps.filter((s) => !rows.some((r) => r.leaf === s.leaf)).map((s) => s.label),
   };
@@ -233,10 +233,15 @@ export type PlaceRecord = { leaf: string; data: LeafData; business: Business; li
 export const getPlace = cache(async (slug: string, step: string | undefined) => {
   let place = getPlaces().get(slug);
   const records = new Map<string, PlaceRecord>();
+  // 이번 주에 이미 읽어 둔 측정이 있으면 그 숫자를 써서, 코스와 업체 화면의 횟수가 같게 한다. API는 부르지 않는다.
+  const read = place ? await peekLeaves(place.region.slug, [...new Set(place.spots.map((s) => s.leaf))]) : new Map<string, LeafData>();
   for (const { leaf } of place?.spots ?? []) {
-    const data = place!.region.leaves[leaf];
-    const business = data.businesses.find((b) => b.slug === slug);
-    if (business) records.set(leaf, { leaf, data, business, live: false });
+    for (const [data, live] of [[read.get(leaf), true], [place!.region.leaves[leaf], false]] as const) {
+      const business = data?.businesses.find((b) => b.slug === slug);
+      if (!data || !business) continue;
+      records.set(leaf, { leaf, data, business, live });
+      break;
+    }
   }
 
   // 이번 주에 새로 들어온 업체는 저장본에 없다. 주소 끝의 지역 이름으로 찾는다.

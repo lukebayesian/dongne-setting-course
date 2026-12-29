@@ -1,5 +1,5 @@
 import type { Fact } from "@/lib/facts";
-import { questionUrl } from "@/lib/genrank";
+import { asOf, questionUrl } from "@/lib/genrank";
 import { StepArt } from "./StepArt";
 
 /** 사실의 근거 숫자와, 그 숫자가 나온 GenRank.com 질문 페이지 */
@@ -24,7 +24,9 @@ export function Facts({ facts, region }: { facts: Fact[]; region: string }) {
       <h2>이 동네에서만 보이는 것</h2>
       <p className="first">{facts[0].title}</p>
       <StepArt leaf={facts[0].links[0].leaf} />
-      <p>{facts[0].detail}</p>
+      <p>
+        {facts[0].detail} <small className="nowrap">{asOf(facts[0].week)}</small>
+      </p>
       <details>
         <summary>근거와 {facts.length > 1 ? `사실 ${facts.length - 1}개 더` : "질문"} 보기</summary>
       <ul>

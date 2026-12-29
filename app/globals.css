@@ -97,6 +97,9 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .planner .kinds { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; margin: .7rem 0 1rem; }
 .planner .kinds .chip { justify-content: center; min-height: 2.75rem; padding: 0 .2rem; white-space: nowrap; }
 .planner .kinds .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
+.planner .kinds .chip[data-off] { border-style: dashed; color: var(--muted); }
+.planner .kinds .chip[data-off][aria-pressed="true"] { border-color: var(--brick); background: var(--brick-soft); color: var(--brick); }
+.planner .only:not(:empty) { padding: .7rem .9rem; border-radius: .6rem; background: var(--brick-soft); }
 .planner label { font-weight: 600; }
 .planner .date { margin-top: .4rem; }
 .planner .primary { margin-top: 1rem; }
@@ -240,9 +243,13 @@ progress::-moz-progress-bar { background: var(--green); }
 /* 고른 곳은 누르는 것이 아니라 표시다. */
 .chosen { display: inline-flex; align-items: center; gap: .25rem; color: var(--brick); font-weight: 600; white-space: nowrap; outline-offset: 4px; }
 .proof, .tools, .extras { grid-column: 1 / -1; }
-.tools { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .5rem; }
-.tools > .chip { grid-column: 1 / -1; font-weight: 600; font-size: 1rem; }
-.tools .chip { justify-content: center; width: 100%; min-height: 2.75rem; }
+.tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; margin-top: .5rem; }
+.tools > .chip { font-weight: 600; }
+.tools .chip { justify-content: center; width: 100%; min-height: 2.75rem; padding: 0 .2rem; white-space: nowrap; }
+@media (max-width: 22.4rem) {
+  .tools { grid-template-columns: 1fr 1fr; }
+  .tools > .chip { grid-column: 1 / -1; }
+}
 .tools > .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
 .tools .maps { display: contents; }
 .tools .maps .chip { border-color: var(--beige-line); }
@@ -294,14 +301,15 @@ progress::-moz-progress-bar { background: var(--green); }
 .today .recorded { margin-top: .5rem; color: var(--green); }
 .today .recorded:empty { display: none; }
 .today .recorded .quiet { min-height: 2rem; margin: 0; }
-.savebar .promise { color: var(--muted); font-size: .85rem; }
 .picks .none { display: block; padding-bottom: .5rem; color: var(--muted); }
 details { margin-top: .6rem; }
 summary { display: inline-block; padding: .5rem .9rem; border: 1.5px solid var(--beige-line); border-radius: .6rem; background: var(--card); cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 details[open] summary { border-color: var(--green); }
 
-.savebar { position: fixed; z-index: 1; inset: auto 0 var(--tabs); max-width: 34rem; margin: 0 auto; padding: .75rem 1.25rem; border-top: 1px solid var(--beige-line); background: var(--paper); }
+.savebar { position: fixed; z-index: 1; inset: auto 0 var(--tabs); max-width: 34rem; margin: 0 auto; padding: .45rem 1.25rem; border-top: 1px solid var(--beige-line); background: var(--paper); }
+.savebar[hidden] { display: none; }
+.savebar .primary { min-height: 2.75rem; padding-block: .4rem; font-size: 1rem; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
 .second { background: var(--card); color: var(--green); box-shadow: inset 0 0 0 2px var(--green); }
 .second:hover { background: var(--beige); }
@@ -355,7 +363,7 @@ details[open] summary { border-color: var(--green); }
 .place-page .lead { margin: .5rem 0 0; }
 .place-page .maps { margin: .7rem 0; }
 .art { display: block; width: 100%; height: auto; aspect-ratio: 320 / 130; border-radius: .7rem; }
-.step-body .art { height: 7.5rem; margin-bottom: .7rem; aspect-ratio: auto; }
+.step-body .art { height: 5.5rem; margin-bottom: .7rem; aspect-ratio: auto; }
 .facts .art, .between .art { height: 6.5rem; margin: .6rem 0; aspect-ratio: auto; }
 .preview .art { margin: .6rem 0 .2rem; }
 .place-page .art { margin: .9rem 0; }

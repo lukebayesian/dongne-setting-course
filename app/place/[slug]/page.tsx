@@ -137,9 +137,9 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
                 </dd>
               </div>
               <div>
-                <dt>언급한 AI</dt>
+                <dt>언급한 AI 서비스</dt>
                 <dd>
-                  {business.aiCount}곳 <small>{data.panel}곳 중</small>
+                  {business.aiCount}종 <small>{data.panel}종 중</small>
                 </dd>
               </div>
               <div>

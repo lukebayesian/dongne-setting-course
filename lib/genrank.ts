@@ -85,7 +85,7 @@ export function summarize(result: ApiResult): LeafData {
 }
 
 export const evidence = (b: Pick<Business, "mentions" | "aiCount">) =>
-  `AI ${b.aiCount}곳이 최근 4주에 ${b.mentions}번 언급`;
+  `AI 서비스 ${b.aiCount}종이 최근 4주에 ${b.mentions}번 언급`;
 
 /** 업종과 지역으로 만든 질문의 이름. API와 GenRank.com 주소에 똑같이 쓴다. */
 export const questionSlug = (leaf: string, region: string) => `${leaf}--${region}`;

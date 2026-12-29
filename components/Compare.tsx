@@ -59,11 +59,11 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
               ))}
             </tr>
             <tr>
-              <th scope="row">언급한 AI</th>
+              <th scope="row">언급한 AI 서비스</th>
               {businesses.map((b) => (
                 <td key={b.slug}>
-                  <strong>{b.aiCount}곳</strong>
-                  <small>{step.panel}곳 중</small>
+                  <strong>{b.aiCount}종</strong>
+                  <small>{step.panel}종 중</small>
                 </td>
               ))}
             </tr>

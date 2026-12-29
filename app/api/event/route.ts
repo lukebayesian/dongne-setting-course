@@ -6,8 +6,9 @@ import { readEvent } from "@/lib/events";
 // 익명 사용 통계를 PostHog로 넘긴다. 브라우저가 직접 보내면 방문자의 IP가 PostHog에 닿으므로 서버가 대신 보낸다.
 // 쿠키, IP, 기기 정보는 읽지도 넘기지도 않는다.
 
-const KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
-const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST;
+// 서버에서만 읽는다. 배포 환경의 이름을 바꾸는 동안 통계가 끊기지 않게 예전 이름도 읽는다.
+const KEY = process.env.POSTHOG_KEY || process.env.NEXT_PUBLIC_POSTHOG_KEY;
+const HOST = process.env.POSTHOG_HOST || process.env.NEXT_PUBLIC_POSTHOG_HOST;
 const MAX = 1_000;
 
 export async function POST(request: Request) {

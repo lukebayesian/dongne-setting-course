@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { askText } from "../lib/ask.ts";
 import { findChanges } from "../lib/changes.ts";
-import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
+import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
@@ -31,11 +31,11 @@ test("데이터 없는 단계는 빠지고 순서는 유지된다", () => {
   );
 });
 
-test("약한 코스는 공통 단계를 붙여 3단계를 만든다", () => {
+test("약한 코스는 공통 단계를 붙여 3단계를 만들고 마감 순서로 놓는다", () => {
   assert.deepEqual(plan("pet", ["services-pets-vets", "services-pets-grooming", "places-cafes", "services-auto-wash"]), [
     "services-pets-vets",
-    "services-pets-grooming",
     "places-cafes",
+    "services-pets-grooming",
   ]);
 });
 
@@ -103,7 +103,7 @@ test("지금 측정 중인 AI의 언급만 세고 많은 순으로 고른다", (
     ["둘", 3, 2],
     ["하나", 1, 1],
   ]);
-  assert.equal(evidence(businesses[0]), "AI 2곳이 최근 4주에 3번 언급");
+  assert.equal(evidence(businesses[0]), "AI 서비스 2종이 최근 4주에 3번 언급");
   const { asked, panel, named } = summarize(result);
   assert.deepEqual({ asked, panel, named }, { asked: 8, panel: 2, named: 2 });
 });
@@ -191,10 +191,10 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
   assert.deepEqual(facts.map((f) => [f.links.map((l) => l.leaf).join(), f.basis]), [
     ["a", "언급 23번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
     ["b", "언급 6번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
-    ["a", "업체0 23번 언급 · AI 6곳 중 6곳 · 12월 27일 기준"],
+    ["a", "업체0 23번 언급 · AI 서비스 6종 중 6종 · 12월 27일 기준"],
     ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 12월 27일 기준"],
   ]);
-  assert.match(facts[0].detail, /보통 10번이라 13번 더 많아요. AI 6곳이 모두/);
+  assert.match(facts[0].detail, /보통 10번이라 13번 더 많아요. AI 서비스 6종이 모두/);
   assert.match(facts[1].detail, /보통 10번이라 4번 적어요/);
   assert.deepEqual(findFacts([steps[2]], () => typical), []);
 });
@@ -251,6 +251,16 @@ test("결혼은 웨딩홀 6개월 전, 사진 3개월 전이 마감이다", () =
   assert.equal(by("services-events-photography"), "2027년 7월 16일 (금)까지");
   assert.equal(findStep("pet", "services-auto-wash")?.label, "세차", "공통 단계도 찾는다");
   assert.equal(dueText("2027-10-16", 14), "2027년 10월 30일 (토)");
+});
+
+test("단계 번호와 날짜순 일정의 순서가 같다", () => {
+  for (const c of COURSES)
+    for (const has of [() => true, (leaf: string) => c.steps.some((s) => s.core && s.leaf === leaf), (leaf: string) => leaf !== c.steps[1].leaf])
+      for (const date of ["2027-02-28", "2027-03-31", "2027-10-16", "2028-01-31"]) {
+        const days = planSteps(c, has)!.map((s) => dueDay(date, s.due));
+        assert.deepEqual(days, [...days].sort(), `${c.name} ${date}`);
+      }
+  assert.deepEqual(inOrder("wedding", ["services-beauty-hair", "services-events-florists", "services-events-wedding"]), ["services-events-wedding", "services-events-florists", "services-beauty-hair"]);
 });
 
 test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
@@ -374,7 +384,9 @@ test("두 동네의 차이를 문장으로 만든다", () => {
   assert.match(difference(step, side("송파", "나", 7), side("수원", "가", 14))!.title, /수원에서는 AI들이 대체로 같은 곳을 말해요/);
   assert.match(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.title, /같은 이름/);
   assert.match(difference(step, side("수원", "가", 13), side("송파", "나", 11))!.title, /비슷해요/);
-  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27")), null, "측정 주가 다르면 견주지 않는다");
+  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27"))!.basis, "수원은 12월 20일, 송파는 12월 27일 기준", "기준일이 다르면 둘 다 적는다");
+  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.basis, "12월 20일 기준");
+  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2027-01-17")), null, "겹치는 기간이 없으면 견주지 않는다");
 });
 
 test("예약이 필요 없는 단계는 한 번에 마친다", () => {

@@ -29,7 +29,7 @@ export function SavedCards({ available }: { available: string[] }) {
               <small>저장한 코스</small>
               <strong>{title}</strong>
               <span>
-                {c.steps.length}곳 중 {c.steps.filter((leaf) => picks[leaf]).length}곳 골랐어요{done > 0 && `, ${done}곳은 마쳤어요`}
+                {c.steps.length}단계 중 {c.steps.filter((leaf) => picks[leaf]).length}단계 업체 선택 완료{done > 0 && `, ${done}단계는 마쳤어요`}
                 <Pending />
               </span>
             </Link>

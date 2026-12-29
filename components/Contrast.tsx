@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Contrast as Data, Side } from "@/lib/facts";
 import { asOf, businessUrl, questionUrl } from "@/lib/genrank";
-import { CountUp, LiveCard } from "./LiveCard";
+import { PopNumber, LiveCard } from "./LiveCard";
 
 type Props = { data: Data; course: { href: string; title: string } | null };
 
@@ -24,7 +24,7 @@ export function Contrast({ data, course }: Props) {
         {usual && (
           <li data-usual>
             <span>다른 지역 {usual.regions}곳의 중간값</span>
-            <CountUp to={usual.mentions} unit="번" />
+            <PopNumber value={usual.mentions} unit="번" />
             <i aria-hidden="true" style={{ width: `${(usual.mentions / high.asked) * 100}%` }} />
           </li>
         )}
@@ -57,7 +57,7 @@ function Bar({ side }: { side: Side }) {
           {side.top.name}
         </a>
       </span>
-      <CountUp to={side.top.mentions} unit="번" />
+      <PopNumber value={side.top.mentions} unit="번" />
       <i aria-hidden="true" style={{ width: `${(side.top.mentions / side.asked) * 100}%` }} />
     </li>
   );

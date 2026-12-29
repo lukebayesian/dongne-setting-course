@@ -27,6 +27,9 @@ export function addMonths(day: string, months: number): string {
 export type Due = number | { months: number };
 const size = (due: Due) => (typeof due === "number" ? due : due.months);
 
+/** 날짜 없이 순서를 정할 때 쓰는 어림한 날 수 */
+export const roughDays = (due: Due) => (typeof due === "number" ? due : due.months * 30.4);
+
 /** 이벤트 날짜에서 거꾸로 센 마감일 */
 export const dueDay = (date: string, due: Due) => (typeof due === "number" ? addDays(date, due) : addMonths(date, due.months));
 
