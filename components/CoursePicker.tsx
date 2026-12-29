@@ -1,33 +1,24 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { EventPhoto } from "./EventPhoto";
 import { PinIcon } from "./Icons";
 import { Pending } from "./Pending";
 import { groupBySido, matchesRegion, sidoOf } from "@/lib/regions";
-import { dot } from "@/lib/genrank";
-import { SourceNote } from "./SourceNote";
+import { Preview, type PreviewCourse } from "./Preview";
 
 export type PickerRegion = {
   slug: string;
   name: string;
   fullName: string;
   label: string;
-  courses: {
-    slug: string;
-    name: string;
-    intro: string;
-    stepCount: number;
-    preview: { label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
-    week: string;
-    fromWeek: string;
-    toWeek: string;
-  }[];
+  courses: PreviewCourse[];
 };
 
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string };
+/** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode };
 
-export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
+export function CoursePicker({ regions, initialRegion, exampleCourse, example }: Props) {
   const [regionSlug, setRegionSlug] = useState(initialRegion);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
@@ -110,42 +101,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse }: Props) {
       </section>
 
       <section className="block" aria-live="polite">
-        <h2>
-          예시: {region.label} {course.name} 코스
-        </h2>
-        <p className="hint">
-          전체 {course.stepCount}단계 중 첫 단계입니다. AI에게{" "}
-          <a href={course.preview[0].url} target="_blank" rel="noopener">
-            “{course.preview[0].question}”
-          </a>
-          라고 물은 결과이고, 코스를 열면 나머지 단계도 볼 수 있습니다.
-        </p>
-        <div className="preview">
-          <ol>
-            {course.preview.map((step, i) => (
-              <li key={step.label}>
-                <span className="step-label">
-                  {i + 1}단계 <i aria-hidden="true" /> {step.label}
-                </span>
-                <ul>
-                  {step.candidates.map((b) => (
-                    <li key={b.name}>
-                      <strong>{b.name}</strong>
-                      <small>{b.evidence}</small>
-                      <small className="cite">
-                        측정 주 {dot(course.week)}{" "}
-                        <a href={b.url} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
-                          출처: GenRank.com
-                        </a>
-                      </small>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-          </ol>
-        </div>
-        <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
+        {region.slug === initialRegion ? example : <Preview region={region} course={course} />}
       </section>
     </div>
   );

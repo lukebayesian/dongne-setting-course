@@ -3,9 +3,10 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
-import { benchmark, contrast, extremes, findFacts, spreadOf, type Benchmark, type Fact } from "./facts";
+import { benchmark, contrast, extremes, findFacts, spreadOf, standout, type Benchmark, type Fact, type Standout } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
-import { readLeaves } from "./live";
+import type { Comparable } from "./changes";
+import { peekLeaves, readLeaves } from "./live";
 import { displayName } from "./regions";
 
 const DIR = join(process.cwd(), "data", "regions");
@@ -77,6 +78,19 @@ export const getCourse = cache(async (regionSlug: string, courseSlug: string) =>
   return { region, course: { ...course, steps }, others, status };
 });
 
+/** API를 부르지 않고, 이미 읽어 둔 이번 측정으로만 만든 단계별 후보. 읽지 않은 단계는 저장본의 후보다. */
+export async function peekCourse(regionSlug: string, courseSlug: string): Promise<(Comparable & { live: boolean })[] | null> {
+  const found = findCourse(regionSlug, courseSlug);
+  if (!found) return null;
+  const { steps } = found.course;
+  const fresh = await peekLeaves(regionSlug, steps.map((s) => s.leaf));
+  return steps.map((s) => {
+    const data = fresh.get(s.leaf) ?? s.data;
+    const previous = s.data.week < data.week ? { week: s.data.week, slugs: s.data.businesses.map((b) => b.slug) } : null;
+    return { live: fresh.has(s.leaf), leaf: s.leaf, label: s.label, week: data.week, businesses: data.businesses.map(({ slug, name }) => ({ slug, name })), previous };
+  });
+}
+
 const benchmarks = new Map<string, Benchmark | null>();
 
 /** 같은 질문을 한 다른 지역들의 저장본 */
@@ -90,6 +104,13 @@ function othersOf(regionSlug: string, leaf: string): Benchmark | null {
 }
 
 export const getFacts = (regionSlug: string, steps: LiveStep[]): Fact[] => findFacts(steps, (leaf) => othersOf(regionSlug, leaf));
+
+/** 공유하는 그림에 넣는 비교 */
+export const getStandout = (regionSlug: string, steps: Course["steps"]): Standout | null => standout(steps, (leaf) => othersOf(regionSlug, leaf));
+export function getStoredStandout(regionSlug: string, courseSlug: string): Standout | null {
+  const found = findCourse(regionSlug, courseSlug);
+  return found && getStandout(regionSlug, found.course.steps);
+}
 
 /** 저장본에서 고른 뒤 이번 측정으로 다시 견줄 질문의 수. 질문마다 두 동네를 읽는다. */
 const CONTENDERS = 3;
@@ -141,6 +162,10 @@ export async function getContrast() {
 /** 정한 시간 안에 끝나지 않으면 null. 늦은 응답 때문에 첫 화면이 오래 비지 않게 한다. */
 export const within = <T,>(ms: number, work: Promise<T>): Promise<T | null> =>
   Promise.race([work, new Promise<null>((done) => setTimeout(() => done(null), ms))]);
+
+/** 캐시에 있으면 이 안에 끝난다. 넘으면 불러오는 중 화면을 먼저 보낸다. 금방 끝날 일에 그 화면이 번쩍이지 않게 한다. */
+const QUICK = 250;
+export const quickly = <T,>(work: Promise<T>) => within(QUICK, work);
 
 type Spot = { leaf: string; label: string; course: Pick<Course, "slug" | "name"> };
 export type Place = { slug: string; name: string; region: RegionCourses["region"]; spots: Spot[] };

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { COURSES, findStep } from "@/lib/courses";
+import type { Standout } from "@/lib/facts";
 import { useSavedCourses } from "@/lib/saved";
 import { dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, today } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
@@ -11,8 +12,8 @@ import { Pending } from "./Pending";
 import { ShareImage } from "./ShareImage";
 import { copyText } from "./send";
 
-/** available: 지금 열 수 있는 코스 주소("지역/코스") */
-export function SavedList({ available }: { available: string[] }) {
+/** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
+export function SavedList({ available, standouts }: { available: string[]; standouts: Record<string, Standout | null> }) {
   const { ready, courses } = useSavedCourses();
   const [notice, setNotice] = useState({ id: "", text: "" });
   if (!ready) return <p className="hint">불러오는 중입니다.</p>;
@@ -93,6 +94,7 @@ export function SavedList({ available }: { available: string[] }) {
               <ShareImage
                 course={course}
                 title={title}
+                standout={c.standout ?? standouts[id] ?? undefined}
                 dateLine={dateLabel && date ? `${dateLabel} ${koreanDay(date)}` : undefined}
                 rows={steps.flatMap((leaf) => {
                   const step = findStep(course, leaf);

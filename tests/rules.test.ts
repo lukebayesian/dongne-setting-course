@@ -3,7 +3,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findChanges } from "../lib/changes.ts";
 import { COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
-import { benchmark, contrast, extremes, findFacts } from "../lib/facts.ts";
+import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
+import { todoOf } from "../lib/todo.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
@@ -206,6 +207,15 @@ test("홈의 대표 사실은 같은 주에 같은 질문을 한 두 동네만 �
   assert.equal(extremes(many.slice(0, 5)), null);
 });
 
+test("공유 그림의 비교는 다른 지역과 차이가 가장 큰 단계를 고른다", () => {
+  const data = (mentions: number) => ({ question: "", week: "2026-12-20", fromWeek: "", toWeek: "", asked: 24, panel: 6, named: 5, businesses: [{ name: "가", slug: "a", mentions, aiCount: 3 }] });
+  const steps = [{ leaf: "x", label: "사진", data: data(13) }, { leaf: "y", label: "부케", data: data(4) }];
+  const s = standout(steps, () => ({ regions: 60, typical: 0.5, week: "2026-12-20" }))!;
+  assert.deepEqual([s.label, s.mentions, s.usual.mentions], ["부케", 4, 12]);
+  assert.equal(standoutText(s).title, "부케, AI에게 24번 물었더니");
+  assert.equal(standout(steps, () => null), null, "견줄 지역이 없으면 비교하지 않는다");
+});
+
 test("새로 들어온 업체는 더 새로운 측정이 있는 단계만 비교한다", () => {
   const step = (id: string, week: string, slugs: string[]) => ({ leaf: id, label: id, week, previous: null, businesses: slugs.map((slug) => ({ slug, name: slug, mentions: 1, aiCount: 1 })) });
   const steps = [step("a", "2026-12-27", ["x", "y"]), step("b", "2026-12-20", ["z"]), step("c", "2026-12-27", ["w"])];
@@ -233,6 +243,16 @@ test("결혼은 웨딩홀 6개월 전, 사진 3개월 전이 마감이다", () =
   assert.equal(by("services-events-photography"), "2027년 7월 16일 (금)까지");
   assert.equal(findStep("pet", "services-auto-wash")?.label, "세차", "공통 단계도 찾는다");
   assert.equal(dueText("2027-10-16", 14), "2027년 10월 30일 (토)");
+});
+
+test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
+  const course = (date?: string, picks = {}) => ({ regionName: "수원시", courseName: "결혼", steps: ["services-events-wedding", "services-events-photography", "services-beauty-hair"], date, savedPicks: picks });
+  const leaves = (list: { leaf: string }[]) => list.map((t) => t.leaf);
+  const t = todoOf([["gg-suwon/wedding", course("2027-04-05")], ["gg-guri/wedding", course()]], "2027-01-05");
+  assert.deepEqual([leaves(t.past), leaves(t.today), leaves(t.soon), t.next?.leaf, t.undated.length], [["services-events-wedding"], ["services-events-photography"], [], "services-beauty-hair", 1]);
+  assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05")]], "2026-12-29").soon), ["services-events-photography"]);
+  assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05", { "services-events-wedding": {} })]], "2027-01-05").past), [], "고른 단계는 할 일에서 빠진다");
+  assert.equal(todoOf([["gg-suwon/wedding", course("2026-01-01")]], "2027-01-05").past.length, 0, "오래 지난 코스는 알리지 않는다");
 });
 
 test("모든 단계에 업체를 고르기 전에 볼 영상이나 검색 링크가 있다", () => {

@@ -2,19 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
+import { Suspense } from "react";
 import { BackIcon } from "@/components/Icons";
+import { PlaceLoading } from "@/components/Loading";
 import { MapLinks } from "@/components/MapLinks";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
-import { getPlace } from "@/lib/data";
+import { getPlace, getPlaces, quickly } from "@/lib/data";
 import { businessUrl, dot, evidence, questionUrl } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ step?: string | string[] }> };
 
-async function read({ params, searchParams }: Props) {
+async function parse({ params, searchParams }: Props) {
   await connection();
   const [{ slug }, { step }] = await Promise.all([params, searchParams]);
   let name: string;
@@ -23,11 +25,13 @@ async function read({ params, searchParams }: Props) {
   } catch {
     return null;
   }
-  return getPlace(name, typeof step === "string" ? step : undefined);
+  return { name, step: typeof step === "string" ? step : undefined };
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
-  const found = await read(props);
+  const asked = await parse(props);
+  // 저장본에 있는 업체는 저장본으로 제목을 만들어, 제목이 API 응답을 기다리지 않게 한다.
+  const found = asked && (await getPlace(asked.name, getPlaces().has(asked.name) ? undefined : asked.step));
   if (!found) return {};
   const { place, records } = found;
   const labels = [...new Set(place.spots.map((s) => s.label))].join(", ");
@@ -45,8 +49,27 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default async function PlacePage(props: Props) {
-  const found = await read(props);
-  if (!found) notFound();
+  const asked = await parse(props);
+  if (!asked) notFound();
+  const reading = getPlace(asked.name, asked.step);
+  const known = getPlaces().get(asked.name);
+  // 저장본에 없는 업체는 읽어 봐야 있는지 알 수 있어, 404를 보낼 수 있게 끝까지 기다린다.
+  if (!known) {
+    if (!(await reading)) notFound();
+  } else if (!(await quickly(reading))) {
+    return (
+      <Suspense fallback={<PlaceLoading name={known.name} regionName={known.region.label} />}>
+        <PlaceView reading={reading} direct={!asked.step} />
+      </Suspense>
+    );
+  }
+  return <PlaceView reading={reading} direct={!asked.step} />;
+}
+
+/** direct: 단계 없이 주소로 바로 들어왔다. */
+async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPlace>; direct: boolean }) {
+  const found = await reading;
+  if (!found) return null;
   const { place, records } = found;
   const { region } = place;
   const first = records.find((r) => r.live) ?? records[0];
@@ -84,7 +107,7 @@ export default async function PlacePage(props: Props) {
           status={status}
           week={(records.find((r) => !r.live) ?? first).data.week} stored={records.filter((r) => !r.live).map((r) => label(r.leaf))}
           reason={
-            !(await props.searchParams).step && (
+            direct && (
               <>
                 이번 측정은 <Link href={`/${region.slug}/${back.course.slug}`} prefetch={false}>{region.label} {back.course.name} 코스</Link>에서 불러옵니다.
               </>

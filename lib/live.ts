@@ -1,4 +1,5 @@
 import "server-only";
+import { AsyncLocalStorage } from "node:async_hooks";
 import { unstable_cache } from "next/cache";
 import { questionSlug, summarize, type ApiResult, type LeafData } from "./genrank";
 
@@ -20,6 +21,12 @@ const MINUTE = 60_000;
 let pausedUntil = 0;
 const pause = (ms: number) => {
   pausedUntil = Math.max(pausedUntil, Date.now() + ms);
+};
+
+/** 이 안에서는 캐시만 읽는다. 캐시에 없으면 API를 부르지 않고 실패한다. */
+const cacheOnly = new AsyncLocalStorage<true>();
+const allowCall = () => {
+  if (cacheOnly.getStore()) throw new Error("캐시에 없습니다");
 };
 
 async function call<T>(path: string, timeout: number): Promise<T> {
@@ -71,6 +78,7 @@ type Run = { week_start: string; scope: string; status: string };
 const readLatestWeek = weekly(
   "genrank-latest-week-v1",
   async (_slot: string): Promise<string> => {
+    allowCall();
     const { runs } = await call<{ runs: Run[] }>("/runs?language=ko&scope=regional", RUNS_TIMEOUT);
     const weeks = runs.filter((r) => r.scope === "regional" && r.status === "completed").map((r) => r.week_start);
     if (weeks.length === 0) throw new Error("끝난 측정이 없습니다");
@@ -117,6 +125,7 @@ function request(region: string, leaf: string) {
 const readQuestion = weekly(
   "genrank-question-v2",
   async (_week: string, region: string, leaf: string): Promise<{ data: LeafData | null }> => {
+    allowCall();
     const result = (await request(region, leaf)).get(questionSlug(leaf, region));
     return { data: result ? summarize(result) : null };
   },
@@ -144,6 +153,25 @@ export async function readLeaves(region: string, leaves: string[]): Promise<Map<
     }),
   );
   return found;
+}
+
+/** 이미 읽어 둔 질문만 돌려준다. API 호출은 늘지 않는다. */
+export function peekLeaves(region: string, leaves: string[]): Promise<Map<string, LeafData>> {
+  return cacheOnly.run(true, async () => {
+    const found = new Map<string, LeafData>();
+    try {
+      const week = await readLatestWeek(weekSlot());
+      await Promise.all(
+        leaves.map(async (leaf) => {
+          const data = await readQuestion(week, region, leaf).then((r) => r.data, () => null);
+          if (data) found.set(leaf, data);
+        }),
+      );
+    } catch {
+      // 이번 주가 언제인지도 아직 읽지 않았다.
+    }
+    return found;
+  });
 }
 
 function report(what: string, error: unknown) {

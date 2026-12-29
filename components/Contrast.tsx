@@ -4,17 +4,12 @@ import { businessUrl, dot, questionUrl } from "@/lib/genrank";
 
 type Props = { data: Data; course: { href: string; title: string } | null };
 
-/** 홈의 대표 사실. 같은 질문에 답이 가장 다르게 나온 두 동네를 나란히 보여 준다. */
+/** 홈 제목에 올린 비교의 근거. 같은 질문에 답이 가장 다르게 나온 두 동네를 막대로 보여 준다. */
 export function Contrast({ data, course }: Props) {
-  const { title, high, low, usual } = data;
+  const { high, low, usual } = data;
   return (
-    <section className="headline" aria-label="이 동네에서만 보이는 것">
-      <small>이 동네에서만 보이는 것</small>
-      <h2>
-        {title.map((line) => (
-          <span key={line}>{line} </span>
-        ))}
-      </h2>
+    <section id="contrast" className="headline">
+      <h2>같은 질문, 다른 동네</h2>
       <p>질문은 같고 동네 이름만 다릅니다. AI의 답이 한 곳으로 모이는 동네가 있고, 갈리는 동네가 있습니다.</p>
       <ul className="bars">
         <Bar side={high} />
@@ -42,6 +37,23 @@ export function Contrast({ data, course }: Props) {
         </Link>
       )}
     </section>
+  );
+}
+
+/** 홈의 제목. 가장 크게 갈린 두 동네의 숫자를 그대로 쓴다. */
+export function ContrastTitle({ data }: { data: Data }) {
+  return (
+    <>
+      <h1 className="surprise">
+        {data.title.map((line, i) => (
+          <span key={line}>{i === 0 ? line : line.split(/(\d+번)/).map((part, j) => (j % 2 ? <b key={j}>{part}</b> : part))} </span>
+        ))}
+      </h1>
+      <p className="lead">동네가 바뀌면 답도 바뀝니다. 이사, 결혼, 출산, 반려동물에 필요한 곳을 할 일 순서대로 골라 보세요.</p>
+      <p className="cited">
+        측정 주 {dot(data.high.week)}, 출처: GenRank.com <a href="#contrast">근거 보기</a>
+      </p>
+    </>
   );
 }
 

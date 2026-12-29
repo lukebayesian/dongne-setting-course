@@ -117,6 +117,32 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
   return facts.map(({ fact }) => ({ ...fact, links: fact.links.map(({ leaf, label }) => ({ leaf, label })) }));
 }
 
+/** 공유하는 그림에 넣는 비교 하나. 그 코스에서 다른 지역과 차이가 가장 큰 단계 */
+export type Standout = { label: string; name: string; mentions: number; asked: number; week: string; usual: { regions: number; mentions: number; week: string } };
+
+export function standout(steps: Step[], others: (leaf: string) => Benchmark | null): Standout | null {
+  const [best] = steps
+    .flatMap((step) => {
+      const b = others(step.leaf);
+      return b && share(step.data) > 0 ? [{ step, b, gap: Math.abs(gapOf(step.data, b)) }] : [];
+    })
+    .sort((x, y) => y.gap - x.gap);
+  if (!best) return null;
+  const { label, data } = best.step;
+  const [top] = data.businesses;
+  return { label, name: top.name, mentions: top.mentions, asked: data.asked, week: data.week, usual: { regions: best.b.regions, mentions: usualOf(data, best.b), week: best.b.week } };
+}
+
+/** 그림에 쓰는 글. 막대의 전체 길이는 물은 횟수(asked)다. */
+export const standoutText = (s: Standout) => ({
+  title: `${s.label}, AI에게 ${s.asked}번 물었더니`,
+  bars: [
+    { label: `가장 많이 나온 ${s.name}`, mentions: s.mentions },
+    { label: `다른 지역 ${s.usual.regions}곳의 중간값`, mentions: s.usual.mentions },
+  ],
+  source: `출처: GenRank.com, ${dot(s.week)} 주`,
+});
+
 export type Side = { region: string; place: string; question: string; week: string; asked: number; top: Business };
 export type Contrast = { leaf: string; title: string[]; high: Side; low: Side; usual: { regions: number; mentions: number; week: string } | null };
 type Region = { region: string; data: LeafData };

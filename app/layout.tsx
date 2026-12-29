@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Gowun_Batang, IBM_Plex_Sans_KR } from "next/font/google";
 import type { ReactNode } from "react";
 import { ThemeSync } from "@/components/Theme";
-import { shareImage, SITE_NAME, SITE_URL } from "@/lib/site";
+import { HOME_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 import { PAPER, themeScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} | 새 동네, 어디부터 가야 할지 모르겠다면`, template: `%s | ${SITE_NAME}` },
   description: "이사, 결혼, 출산, 반려동물. 동네를 고르면 AI가 자주 언급하는 업체를 단계별 코스로 보여 줍니다.",
-  openGraph: { siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [shareImage("home", SITE_NAME)] },
+  openGraph: { siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [HOME_IMAGE] },
   twitter: { card: "summary_large_image" },
 };
 

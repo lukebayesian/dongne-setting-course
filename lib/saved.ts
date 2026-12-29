@@ -2,6 +2,7 @@
 // 고른 업체와 저장한 코스. 로그인이 없으므로 이 브라우저의 localStorage에만 남는다.
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 import type { Seen } from "./changes";
+import type { Standout } from "./facts";
 
 export type Pick = { slug: string; name: string; label: string };
 export type Picks = Record<string, Pick>;
@@ -22,6 +23,8 @@ export type SavedCourse = {
   date?: string;
   /** 저장할 때 단계마다 어떤 업체가 후보였는지. 새로 들어온 업체를 찾을 때 비교한다. */
   seen?: Record<string, Seen>;
+  /** 저장할 때 화면에 있던 다른 지역과의 비교. 공유 이미지에 넣는다. */
+  standout?: Standout;
   saved: boolean;
 };
 type Store = Record<string, SavedCourse>;

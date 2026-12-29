@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useSavedCourses } from "@/lib/saved";
 import { DeleteCourse } from "./DeleteCourse";
 import { Pending } from "./Pending";
+import { Today } from "./Today";
 
 const MAX = 2;
 
@@ -15,7 +16,8 @@ export function SavedCards({ available }: { available: string[] }) {
   if (saved.length === 0) return null;
 
   return (
-    <section className="saved-cards" aria-label="저장한 코스">
+    <section className="saved-cards" aria-label="오늘 할 일과 저장한 코스">
+      <Today saved={saved} />
       {saved.slice(0, MAX).map(([id, c]) => {
         const picks = c.savedPicks ?? c.picks ?? {};
         const title = `${c.regionName} ${c.courseName} 코스`;

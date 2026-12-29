@@ -1,12 +1,13 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
+import { standoutText } from "@/lib/facts";
 import { drawCourse, type CourseImage } from "./drawCourse";
 import { eventPhoto } from "./EventPhoto";
 
-type Props = { course: string } & Pick<CourseImage, "title" | "dateLine" | "rows">;
+type Props = { course: string } & Pick<CourseImage, "title" | "dateLine" | "rows" | "standout">;
 
 /** 고른 업체 목록을 그림으로 만들어 미리 보여 주고, 공유하거나 저장하게 한다. */
-export function ShareImage({ course, title, dateLine, rows }: Props) {
+export function ShareImage({ course, title, dateLine, rows, standout }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
   const [busy, setBusy] = useState(false);
@@ -23,7 +24,7 @@ export function ShareImage({ course, title, dateLine, rows }: Props) {
     setBusy(true);
     setNotice("");
     try {
-      const blob = await drawCourse({ title, dateLine, rows, photo: eventPhoto(course), host: window.location.host });
+      const blob = await drawCourse({ title, dateLine, rows, standout, photo: eventPhoto(course), host: window.location.host });
       const file = new File([blob], `${title}.png`, { type: "image/png" });
       setMade({ file, url: URL.createObjectURL(file) });
     } catch {
@@ -52,7 +53,7 @@ export function ShareImage({ course, title, dateLine, rows }: Props) {
         <h2 id={heading}>공유할 이미지</h2>
         {made && (
           <>
-            <img src={made.url} alt={`${title}. ${rows.map((r) => `${r.label}: ${r.name}`).join(", ")}`} />
+            <img src={made.url} alt={`${title}. ${rows.map((r) => `${r.label}: ${r.name}`).join(", ")}${standout ? `. ${standoutText(standout).title} ${standoutText(standout).bars.map((b) => `${b.label} ${b.mentions}번`).join(", ")}` : ""}`} />
             <p role="status">{notice}</p>
             <div className={canShare ? "pair" : undefined}>
               {canShare && (

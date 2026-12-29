@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
+import { Suspense } from "react";
 import { CourseChecklist } from "@/components/CourseChecklist";
 import { Facts } from "@/components/Facts";
+import { CourseLoading } from "@/components/Loading";
 import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
-import { findCourse, getCourse, getFacts } from "@/lib/data";
+import { findCourse, getCourse, getFacts, getStandout, quickly } from "@/lib/data";
 import { evidence, regionUrl } from "@/lib/genrank";
-import { shareImage, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ region: string; course: string }> };
 
@@ -22,22 +24,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${region.label} ${course.name} 코스 ${course.steps.length}단계`;
   const description = `${region.fullName}에서 ${course.name} 준비하기. ${course.steps.map((s) => s.label).join(", ")} 순서로, 최근 4주 AI 답변에 자주 언급된 업체를 확인하세요.`;
   const url = `/${region.slug}/${course.slug}`;
+  // 저장본이 바뀌면 주소도 바뀌어, 메신저가 예전 그림을 계속 쓰지 않는다.
+  const image = { url: `/og/course/${region.slug}/${course.slug}?week=${course.steps[0].data.week}`, width: 1200, height: 630, alt: `${region.label} ${course.name} 코스` };
   return {
     title,
     description,
     alternates: { canonical: url },
     // 레이아웃의 openGraph를 통째로 덮어쓰므로 공통 값도 다시 넣는다.
-    openGraph: { title, description, url, siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [shareImage(course.slug, `${course.name} 코스`)] },
+    openGraph: { title, description, url, siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [image] },
   };
 }
 
 export default async function CoursePage({ params }: Props) {
   const p = await params;
-  if (!findCourse(p.region, p.course)) notFound();
+  const known = findCourse(p.region, p.course);
+  if (!known) notFound();
   // 빌드할 때가 아니라 요청이 올 때 만든다. API 응답은 질문마다 측정 주 단위로 캐시한다.
   await connection();
-  const found = await getCourse(p.region, p.course);
-  if (!found) notFound();
+  const reading = getCourse(p.region, p.course);
+  if (await quickly(reading)) return <CourseView reading={reading} />;
+  return (
+    <Suspense fallback={<CourseLoading regionName={known.region.label} course={known.course} />}>
+      <CourseView reading={reading} />
+    </Suspense>
+  );
+}
+
+async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }) {
+  const found = await reading;
+  if (!found) return null;
   const { region, course, others, status } = found;
   const url = `${SITE_URL}/${region.slug}/${course.slug}`;
   const { week, fromWeek, toWeek } = (course.steps.find((s) => s.live) ?? course.steps[0]).data;
@@ -82,6 +97,7 @@ export default async function CoursePage({ params }: Props) {
         courseName={course.name}
         intro={course.intro}
         dateLabel={course.dateLabel}
+        standout={getStandout(region.slug, course.steps) ?? undefined}
         top={
           <>
             <StatusNote status={status} week={(stored[0] ?? course.steps[0]).data.week} stored={stored.map((s) => s.label)} />

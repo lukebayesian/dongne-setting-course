@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { findChanges, type Seen } from "@/lib/changes";
+import type { Standout } from "@/lib/facts";
 import { businessUrl, dot, evidence, questionUrl, type Business } from "@/lib/genrank";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
@@ -39,6 +40,7 @@ type Props = {
   courseName: string;
   intro: string;
   dateLabel: string;
+  standout?: Standout;
   steps: Step[];
   /** 측정 상태와 이 동네에서만 보이는 것 */
   top: ReactNode;
@@ -46,7 +48,7 @@ type Props = {
   children: ReactNode;
 };
 
-export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, dateLabel, steps, top, children }: Props) {
+export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, dateLabel, standout, steps, top, children }: Props) {
   const id = `${regionSlug}/${courseSlug}`;
   const { ready, courses, update, remove } = useSavedCourses();
   const [notice, setNotice] = useState("");
@@ -104,13 +106,13 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   });
 
   function write(change: Partial<SavedCourse>, message = "") {
-    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, seen: entry?.seen, ...change });
+    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, seen: entry?.seen, standout: entry?.standout, ...change });
     setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다.");
   }
 
   function save() {
     const seen = Object.fromEntries(steps.map((s) => [s.leaf, { week: s.week, slugs: s.businesses.map((b) => b.slug) }]));
-    write({ saved: true, savedPicks: picks, savedAt: Date.now(), seen }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
+    write({ saved: true, savedPicks: picks, savedAt: Date.now(), seen, standout }, `고른 업체 ${count}곳을 내 코스에 저장했습니다.`);
   }
 
   /** 마지막으로 저장한 상태로 되돌린다. 저장한 적이 없으면 모두 지운다. */
