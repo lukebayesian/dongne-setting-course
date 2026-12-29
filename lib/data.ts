@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
+import { difference, placeNames, type Between } from "./between";
 import { benchmark, contrast, extremes, findFacts, spreadOf, standout, type Benchmark, type Fact, type Standout } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import type { Comparable } from "./changes";
@@ -116,6 +117,35 @@ export async function peekStandout(regionSlug: string, steps: Course["steps"]) {
   const fresh = await peekRecent(regionSlug, steps.map((s) => s.leaf));
   const fact = getStandout(regionSlug, steps.map((s) => ({ ...s, data: fresh.get(s.leaf) ?? s.data })));
   return { fact, week: fact?.week ?? (fresh.get(steps[0].leaf) ?? steps[0].data).week, complete: fresh.size === steps.length };
+}
+
+/**
+ * 지금 사는 동네와 새 동네의 차이. API는 부르지 않는다.
+ * 두 동네의 측정 주가 섞이지 않게, 모든 단계를 이미 읽어 둔 때만 이번 측정을 쓰고 아니면 둘 다 저장본을 쓴다.
+ */
+export async function getBetween(courseSlug: string, fromSlug: string, toSlug: string): Promise<Between | null> {
+  const found = findCourse(toSlug, courseSlug);
+  const from = getRegions().find((r) => r.region.slug === fromSlug)?.region;
+  if (!found || !from || fromSlug === toSlug) return null;
+  const { region, course } = found;
+  const both = course.steps.filter((s) => (from.leaves[s.leaf]?.businesses.length ?? 0) > 0);
+  const leaves = both.map((s) => s.leaf);
+  const [a, b] = await Promise.all([peekLeaves(fromSlug, leaves), peekLeaves(toSlug, leaves)]);
+  const fresh = leaves.every((leaf) => a.get(leaf)?.businesses.length && b.get(leaf)?.businesses.length);
+  const pairs = both.map((s) => ({
+    step: s,
+    from: { label: from.label, data: fresh ? a.get(s.leaf)! : from.leaves[s.leaf] },
+    to: { label: region.label, data: fresh ? b.get(s.leaf)! : s.data },
+  }));
+  const rows = pairs.flatMap((p) => difference(p.step, p.from, p.to) ?? []).sort((x, y) => y.gap - x.gap);
+  const names = pairs.length > 0 ? placeNames(pairs[0].from, pairs[0].to) : [from.label, region.label];
+  return {
+    from: { slug: fromSlug, name: names[0] },
+    to: { slug: toSlug, name: names[1] },
+    week: rows[0]?.week ?? "",
+    rows,
+    missing: course.steps.filter((s) => !rows.some((r) => r.leaf === s.leaf)).map((s) => s.label),
+  };
 }
 
 /** 저장본에서 고른 뒤 이번 측정으로 다시 견줄 질문의 수. 질문마다 두 동네를 읽는다. */

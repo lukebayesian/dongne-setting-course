@@ -3,19 +3,21 @@ import Link from "next/link";
 import { useState } from "react";
 import { COURSES, findStep } from "@/lib/courses";
 import type { Standout } from "@/lib/facts";
+import { countDone, progressOf } from "@/lib/progress";
 import { useSavedCourses } from "@/lib/saved";
 import { dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, today } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { DeleteCourse } from "./DeleteCourse";
 import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
+import { Progress } from "./Progress";
 import { ShareImage } from "./ShareImage";
 import { copyText } from "./send";
 import { TogetherButton } from "./Together";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
 export function SavedList({ available, standouts }: { available: string[]; standouts: Record<string, Standout | null> }) {
-  const { ready, courses } = useSavedCourses();
+  const { ready, courses, update } = useSavedCourses();
   const [notice, setNotice] = useState({ id: "", text: "" });
   if (!ready) return <p className="hint">불러오는 중입니다.</p>;
 
@@ -38,6 +40,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
     <ul className="saved">
       {saved.map(([id, c]) => {
         const picks = c.savedPicks ?? c.picks ?? {};
+        const done = countDone(c.steps, picks, c.progress);
         const picked = c.steps.flatMap((leaf) => (picks[leaf] ? [picks[leaf]] : []));
         const title = `${c.regionName} ${c.courseName} 코스`;
         const canOpen = available.includes(id);
@@ -54,7 +57,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
           <li key={id}>
             <h2>{canOpen ? <Link href={`/${id}`} prefetch={false}>{title}</Link> : title}</h2>
             <p>
-              {c.steps.length}단계 중 {picked.length}단계 선택
+              {c.steps.length}단계 중 {picked.length}단계 선택{done > 0 && `, ${done}단계 마침`}
               {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
             </p>
             {dateLabel && date && (
@@ -87,6 +90,17 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                       </strong>
                     ) : <span className="none">아직 안 고름</span>}
                     {pick && <MapLinks regionName={c.regionName} name={pick.name} />}
+                    {pick && (
+                      <Progress
+                        name={pick.name}
+                        slug={pick.slug}
+                        step={step}
+                        value={progressOf(c.progress, leaf, pick.slug)}
+                        onChange={(next) => {
+                          if (!update(id, { ...c, progress: { ...c.progress, [leaf]: next } })) setNotice({ id, text: "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다." });
+                        }}
+                      />
+                    )}
                   </li>
                 ) : null;
               })}
@@ -101,7 +115,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                   shared={{ picks, date, compare: c.compare ?? {} }}
                   onNotice={(text) => setNotice({ id, text })}
                 />
-                <p className="hint">고른 업체{date ? ", 날짜" : ""}, 비교에 담은 업체가 링크에 들어갑니다. 받은 사람이 열면 같은 상태로 보이고, 그 뒤에 바꾼 내용은 링크를 다시 보내야 합니다.</p>
+                <p className="hint">고른 업체{date ? ", 날짜" : ""}, 비교에 담은 업체가 링크에 들어갑니다. 문의와 예약 기록, 메모는 들어가지 않습니다. 받은 사람이 열면 같은 상태로 보이고, 그 뒤에 바꾼 내용은 링크를 다시 보내야 합니다.</p>
               </>
             )}
             {picked.length > 0 && (

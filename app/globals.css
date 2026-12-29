@@ -214,17 +214,25 @@ progress::-moz-progress-bar { background: var(--green); }
 .candidates { display: grid; gap: .5rem; margin-top: .6rem; }
 .candidates li { border: 1.5px solid var(--beige-line); border-radius: .7rem; background: var(--card); }
 .candidates li:hover { border-color: var(--green); }
-.candidates button { position: relative; display: block; width: 100%; padding: .65rem 2.5rem .2rem .9rem; border: 0; border-radius: .7rem; background: none; text-align: left; }
-.candidates small { display: block; }
+/* 이름과 고르기를 크게, 근거와 나머지 할 일은 아래에 작게 둔다. */
+.candidates li:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .15rem .75rem; padding: .75rem .9rem .3rem; }
+.candidates li > button { min-width: 5rem; min-height: 2.75rem; padding: 0 1rem; border: 0; border-radius: .6rem; background: var(--green-fill); color: var(--on-fill); font-weight: 600; }
+.candidates li > button:hover { background: var(--green-hover); }
+.candidates li > button[aria-pressed="true"] { background: var(--brick-fill); }
+.proof, .extras { grid-column: 1 / -1; }
+.proof a { color: inherit; }
+.extras { display: flex; flex-wrap: wrap; gap: 0 .8rem; font-size: .88rem; }
+.extras a, .extras button { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0; border: 0; background: none; color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.extras button[aria-pressed="true"] { font-weight: 600; }
 .candidates strong { font-weight: 600; font-size: 1.05rem; }
 .candidates li[data-picked] { border-color: var(--brick); background: var(--brick-soft); }
-.most { display: inline-block; margin-left: .5rem; padding: 0 .5rem; border: 1px solid var(--green); border-radius: 1rem; color: var(--green); font-size: .8rem; white-space: nowrap; }
+.who strong { margin-right: .5rem; }
+.most { display: inline-block; margin-right: .3rem; padding: 0 .5rem; border: 1px solid var(--green); border-radius: 1rem; color: var(--green); font-size: .8rem; white-space: nowrap; }
 .maps { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; padding: 0 .9rem .5rem; font-size: .92rem; }
 .maps > small { width: 100%; margin-bottom: -.25rem; }
-.chip, .candidates .chip, .maps .chip { position: static; display: inline-flex; align-items: center; width: auto; min-height: 2.5rem; padding: 0 .65rem; border: 1.5px solid var(--green); border-radius: .6rem; background: var(--card); color: var(--green); font-size: .92rem; text-decoration: none; }
+.chip, .maps .chip { position: static; display: inline-flex; align-items: center; width: auto; min-height: 2.5rem; padding: 0 .65rem; border: 1.5px solid var(--green); border-radius: .6rem; background: var(--card); color: var(--green); font-size: .92rem; text-decoration: none; }
 .chip:hover { background: var(--beige); }
 .maps .chip[aria-pressed="true"] { background: var(--green-fill); border-color: var(--green-fill); color: var(--on-fill); }
-.candidates .chip[aria-pressed="true"]::after { content: none; }
 .compare-open, .compare-hint { margin-top: .7rem; }
 .compare { width: min(32rem, calc(100% - 1.25rem)); padding: 1.1rem .9rem; }
 .compare table { width: 100%; margin: .8rem 0; border-collapse: collapse; table-layout: fixed; }
@@ -238,7 +246,6 @@ progress::-moz-progress-bar { background: var(--green); }
 .compare .week { padding-inline: 0; font-size: .82rem; white-space: nowrap; }
 .compare p { margin: 0 0 .5rem; font-size: .9rem; }
 .maps a { display: inline-flex; align-items: center; min-height: 2.5rem; }
-.candidates button[aria-pressed="true"]::after { content: ""; position: absolute; right: 1.1rem; top: 50%; width: .4rem; height: .8rem; margin-top: -.55rem; border: solid var(--brick); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
 .picks { margin: .5rem 0 1rem; }
 .picks li { padding: .6rem 0 .1rem; border-top: 1px solid var(--beige-line); }
 .picks small, .picks strong { display: block; }
@@ -248,14 +255,21 @@ progress::-moz-progress-bar { background: var(--green); }
 .share-image img { display: block; width: auto; max-width: 100%; max-height: 62dvh; margin: .8rem auto; border: 1px solid var(--beige-line); border-radius: .6rem; }
 .picks .by { color: var(--brick); }
 .picks .maps { padding: 0 0 .7rem; }
+/* 고른 뒤의 진행 기록 */
+.track { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .6rem; padding-bottom: .9rem; }
+.track .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
+.track input { flex: 1 0 100%; min-width: 0; min-height: 2.75rem; padding: .3rem .75rem; border: 1.5px solid var(--beige-line); border-radius: .6rem; background: var(--paper); }
+.today li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 .75rem; padding: .3rem 0; }
+.today li small { grid-column: 1 / -1; }
+.today .recorded { margin-top: .5rem; color: var(--green); }
+.today .recorded:empty { display: none; }
+.today .recorded .quiet { min-height: 2rem; margin: 0; }
+.savebar .promise { color: var(--muted); font-size: .85rem; }
 .picks .none { display: block; padding-bottom: .5rem; color: var(--muted); }
 details { margin-top: .6rem; }
 summary { display: inline-block; padding: .5rem .9rem; border: 1.5px solid var(--beige-line); border-radius: .6rem; background: var(--card); cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 details[open] summary { border-color: var(--green); }
-.more { margin-top: .75rem; padding-left: .9rem; border-left: 2px solid var(--beige-line); font-size: .95rem; }
-.more p { margin-top: .4rem; }
-.asked { margin-top: .9rem; color: var(--muted); }
 
 .savebar { position: fixed; z-index: 1; inset: auto 0 var(--tabs); max-width: 34rem; margin: 0 auto; padding: .75rem 1.25rem; border-top: 1px solid var(--beige-line); background: var(--paper); }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
@@ -266,13 +280,23 @@ details[open] summary { border-color: var(--green); }
 /* 측정 상태, 이 동네에서만 보이는 것, 일정 */
 .status { margin-top: .9rem; color: var(--muted); font-size: .92rem; }
 .status:not([data-status="live"]) { padding: .75rem .9rem; border: 1.5px solid var(--brick-line); border-radius: .7rem; background: var(--brick-soft); color: var(--ink); }
-.facts, .schedule, .changes, .record { margin-top: 1.1rem; padding: 1.1rem; border: 1.5px solid var(--beige-line); border-radius: .9rem; background: var(--card); }
+.facts, .between, .schedule, .changes, .record { margin-top: 1.1rem; padding: 1.1rem; border: 1.5px solid var(--beige-line); border-radius: .9rem; background: var(--card); }
 .facts { border-color: var(--green); }
-.facts h2, .schedule h2, .changes h2, .record h2 { font-size: 1.15rem; }
+.facts h2, .between h2, .schedule h2, .changes h2, .record h2 { font-size: 1.15rem; }
+.facts .first { margin-top: .4rem; color: var(--green); font-weight: 600; font-size: 1.05rem; line-height: 1.45; }
+.facts summary, .between summary { padding: .55rem 0 0; border: 0; background: none; color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.facts details, .between details { margin-top: 0; }
 .facts li { margin-top: .9rem; }
 .facts li + li { padding-top: .9rem; border-top: 1px solid var(--beige-line); }
 .facts h3 { color: var(--green); font-size: 1rem; line-height: 1.45; }
 .facts h3 { font-size: 1.1rem; }
+.between select { width: 100%; min-height: 2.9rem; margin-top: .6rem; padding: .3rem .7rem; border: 1.5px solid var(--green); border-radius: .7rem; background: var(--card); color: inherit; font: inherit; }
+.between li { margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--beige-line); }
+.between ul:first-child li:first-child { border-top: 0; padding-top: 0; }
+.between h3 { color: var(--green); font-size: 1.05rem; line-height: 1.45; }
+.between .hint { margin: .8rem 0 0; font-size: .9rem; }
+.cites { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.cites a { padding: .35rem 0; }
 .evidence { display: block; margin-top: .3rem; }
 .evidence a { display: block; width: fit-content; padding: .3rem 0; }
 .changes ul { margin: .5rem 0; }
@@ -393,11 +417,6 @@ details[open] summary { border-color: var(--green); }
   .course { display: grid; grid-template-columns: minmax(0, 1fr) var(--steps); align-items: start; gap: 2.5rem; padding-top: 1.75rem; padding-bottom: 9rem; }
   .course .basis { margin-top: 0; }
   .savebar { inset: auto var(--edge) 0 auto; width: var(--steps); max-width: none; border: 1px solid var(--beige-line); border-bottom: 0; border-radius: .9rem .9rem 0 0; }
-  .candidates li:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
-  .candidates li > button { grid-row: 1 / 3; height: 100%; }
-  .candidates .maps { width: 19rem; padding: .3rem .9rem .3rem 0; }
-  .candidates .maps + .maps { padding-bottom: .6rem; }
-  .candidates .maps > small { width: auto; margin: 0; }
 
   .place-page { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.1rem; padding-block: 1.75rem 4rem; }
   .place-page > :not(.record) { grid-column: 1 / -1; margin-block: 0; }

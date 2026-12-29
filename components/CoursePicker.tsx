@@ -86,7 +86,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
 
       <section className="block">
         <h2>인생 이벤트 선택</h2>
-        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.</p>
+        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다. 업체를 고른 뒤에는 문의, 예약, 마감까지 챙겨 드립니다.</p>
         <div className="events">
           {region.courses.map((c) => (
             <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>

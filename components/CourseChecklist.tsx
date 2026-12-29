@@ -4,7 +4,9 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { findChanges, type Seen } from "@/lib/changes";
 import type { Standout } from "@/lib/facts";
 import { businessUrl, dot, evidence, questionUrl, type Business } from "@/lib/genrank";
+import { progressOf, stateLabel } from "@/lib/progress";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
+import { findStep } from "@/lib/courses";
 import { dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { MAX_COMPARE, type Shared } from "@/lib/together";
@@ -13,7 +15,7 @@ import { Guides } from "./Guides";
 import { BackIcon, ShareIcon } from "./Icons";
 import { Compare } from "./Compare";
 import { LeaveGuard } from "./LeaveGuard";
-import { MapLinks } from "./MapLinks";
+import { MapAnchors } from "./MapLinks";
 import { Pending } from "./Pending";
 import { Schedule } from "./Schedule";
 import { sendCourse } from "./send";
@@ -108,7 +110,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   });
 
   function write(change: Partial<SavedCourse>, message = "") {
-    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, compare: basket, seen: entry?.seen, standout: entry?.standout, ...change });
+    const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, compare: basket, seen: entry?.seen, standout: entry?.standout, progress: entry?.progress, ...change });
     setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다.");
   }
 
@@ -258,7 +260,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
         <div>
         <p className="basis">
-          단계마다 최근 4주 동안 AI 답변에 많이 언급된 업체를 후보로 보여 줍니다. 품질이나 만족도 순위가 아니니, 마음에 드는 곳을 골라 두세요.
+          최근 4주 동안 AI 답변에 많이 언급된 업체입니다. 품질이나 만족도 순위가 아닙니다.
         </p>
 
         <ol className="steps">
@@ -267,7 +269,6 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             const gone = picked && !step.businesses.some((b) => b.slug === picked.slug);
             const isOpen = open === step.leaf;
             const onlyPicked = picked && !gone && !showAll;
-            const current = step.businesses.find((b) => b.slug === picked?.slug);
             const most = Math.max(...step.businesses.map((b) => b.mentions));
             return (
               <li key={step.leaf} id={step.leaf} className="step" data-picked={picked ? true : undefined}>
@@ -276,7 +277,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     <span>
                       <b>{String(i + 1).padStart(2, "0")}</b> {step.label}
                     </span>
-                    {picked && <span className="badge">선택 완료</span>}
+                    {picked && <span className="badge">{stateLabel(findStep(courseSlug, step.leaf), progressOf(entry?.progress, step.leaf, picked.slug)?.state) ?? "선택 완료"}</span>}
                     <span className="due">
                       {dueLabel(step.due)}
                       {date && `, ${dueText(date, step.due)}`}
@@ -297,25 +298,30 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                   <ul className="candidates" aria-label={`${step.label} 후보`}>
                     {step.businesses.map((b) => (
                       <li key={b.slug} hidden={onlyPicked && b.slug !== picked.slug} data-picked={picked?.slug === b.slug || undefined}>
-                        <button type="button" disabled={!ready} aria-pressed={picked?.slug === b.slug} onClick={() => pick(step, b)}>
+                        <span className="who">
                           <strong>{b.name}</strong>
                           {b.mentions === most && <span className="most">AI 최다 언급</span>}
                           {isNew(step.leaf, b.slug) && <span className="most new">새로 들어옴</span>}
-                          <small>{evidence(b)}</small>
+                        </span>
+                        <button type="button" disabled={!ready} aria-pressed={picked?.slug === b.slug} aria-label={`${b.name} 고르기`} onClick={() => pick(step, b)}>
+                          {picked?.slug === b.slug ? "고름" : "고르기"}
                         </button>
-                        <span className="maps">
-                          <button type="button" className="chip" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
+                        <small className="proof">
+                          {evidence(b)}{" "}
+                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
+                            GenRank.com
+                          </a>
+                        </small>
+                        <span className="extras">
+                          <button type="button" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
                             {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
                           </button>
                           <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
                             업체 정보
                             <Pending />
                           </Link>
-                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
-                            GenRank.com
-                          </a>
+                          <MapAnchors regionName={regionName} name={b.name} />
                         </span>
-                        <MapLinks regionName={regionName} name={b.name} />
                       </li>
                     ))}
                   </ul>
@@ -326,29 +332,11 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     pickedSlug={picked?.slug}
                     onPick={(b) => pick(step, b)}
                   />
-                  {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다.</p>}
+                  {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다. <a href={businessUrl(picked.slug)} target="_blank" rel="noopener">GenRank.com에서 보기</a></p>}
                   {picked && !gone && step.businesses.length > 1 && (
                     <button type="button" className="quiet" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>
                       {showAll ? "다른 후보 접기" : "다른 후보 보기"}
                     </button>
-                  )}
-                  {picked && (
-                    <details>
-                      <summary>업체 정보 보기</summary>
-                      <div className="more">
-                        <p>
-                          <strong>{picked.name}</strong>
-                        </p>
-                        {current && <p>{evidence(current)}</p>}
-                        <p>
-                          <a href={businessUrl(picked.slug)} target="_blank" rel="noopener">
-                            GenRank에서 자세히 보기
-                          </a>
-                        </p>
-                        <p className="asked">AI에게 한 질문: “{step.question}”</p>
-                        <p className="asked">전화번호와 위치는 네이버지도나 카카오맵에서 확인해 주세요.</p>
-                      </div>
-                    </details>
                   )}
                 </div>
               </li>
@@ -362,6 +350,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
       <div className="savebar">
         <p role="status">{notice}</p>
+        {!notice && !saved && <p className="promise">저장하면 홈에서 마감과 남은 일을 알려 드립니다.</p>}
         {count > 0 && upToDate ? (
           <div className="pair">
             <Link id="go-my" className="primary" href="/my">

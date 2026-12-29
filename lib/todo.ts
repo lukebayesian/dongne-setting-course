@@ -1,9 +1,12 @@
-// 저장한 코스에서 오늘 할 일을 고른다. 브라우저에 저장한 날짜와 고른 업체만 쓴다.
+// 저장한 코스에서 오늘 할 일을 고른다. 브라우저에 저장한 날짜, 고른 업체, 진행 기록만 쓴다.
 import { findStep } from "./courses.ts";
+import { nextAction, progressOf, type Progress, type ProgressMap } from "./progress.ts";
 import { addDays, dueDay, isDay } from "./schedule.ts";
 
-type Saved = { regionName: string; courseName: string; steps: string[]; date?: string; picks?: Record<string, unknown>; savedPicks?: Record<string, unknown> };
-export type Task = { id: string; title: string; leaf: string; label: string; day: string };
+type Picked = Record<string, { slug: string; name: string }>;
+type Saved = { regionName: string; courseName: string; steps: string[]; date?: string; picks?: Picked; savedPicks?: Picked; progress?: ProgressMap };
+/** text: 할 일. record: 고른 업체에 할 일이면, 마쳤을 때 남길 기록과 버튼 이름. since: 문의한 날 */
+export type Task = { id: string; title: string; leaf: string; text: string; day: string; since?: string; record?: { name: string; label: string; value: Progress } };
 export type Todo = {
   past: Task[];
   today: Task[];
@@ -19,7 +22,7 @@ export const SOON_DAYS = 7;
 /** 이벤트가 이만큼 지난 코스는 더 알리지 않는다. */
 const OVER_DAYS = 90;
 
-/** 업체를 아직 고르지 않은 단계만 할 일로 본다. */
+/** 업체를 고르고, 문의하고, 예약할 때까지 할 일로 본다. */
 export function todoOf(courses: [id: string, course: Saved][], now: string): Todo {
   const undated: Todo["undated"] = [];
   const tasks: Task[] = [];
@@ -34,7 +37,16 @@ export function todoOf(courses: [id: string, course: Saved][], now: string): Tod
     const picks = c.savedPicks ?? c.picks ?? {};
     for (const leaf of c.steps) {
       const step = findStep(id.split("/")[1], leaf);
-      if (step && !picks[leaf]) tasks.push({ id, title, leaf, label: step.label, day: dueDay(date, step.due) });
+      if (!step) continue;
+      const base = { id, title, leaf, day: dueDay(date, step.due) };
+      const pick = picks[leaf];
+      if (!pick) {
+        tasks.push({ ...base, text: `${step.label} 고르기` });
+        continue;
+      }
+      const now = progressOf(c.progress, leaf, pick.slug);
+      const next = nextAction(step, pick.name, now?.state);
+      if (next) tasks.push({ ...base, text: next.text, since: now?.state && now.at, record: { name: pick.name, label: next.label, value: { slug: pick.slug, note: now?.note, state: next.state } } });
     }
   }
   tasks.sort((a, b) => a.day.localeCompare(b.day));

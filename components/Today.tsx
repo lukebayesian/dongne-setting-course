@@ -1,9 +1,10 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { findChanges, type Comparable } from "@/lib/changes";
 import { dot } from "@/lib/genrank";
-import type { SavedCourse } from "@/lib/saved";
+import type { ProgressMap } from "@/lib/progress";
+import { useSavedCourses, type SavedCourse } from "@/lib/saved";
 import { daysUntil, koreanDay, today } from "@/lib/schedule";
 import { SOON_DAYS, todoOf, type Task } from "@/lib/todo";
 import { Pending } from "./Pending";
@@ -16,23 +17,56 @@ const shortDay = (day: string) => koreanDay(day).replace(/^\d+년 /, "");
 export function Today({ saved }: { saved: [id: string, course: SavedCourse][] }) {
   const now = today();
   const { past, today: due, soon, next, undated } = todoOf(saved, now);
+  const { update } = useSavedCourses();
+  const [last, setLast] = useState<{ id: string; text: string; before: ProgressMap | undefined; key: number } | null>(null);
+  const put = (id: string, progress: ProgressMap | undefined) => {
+    const course = saved.find(([key]) => key === id)?.[1];
+    if (course) update(id, { ...course, progress });
+  };
+  function record(task: Task) {
+    if (!task.record) return;
+    const before = saved.find(([id]) => id === task.id)?.[1].progress;
+    put(task.id, { ...before, [task.leaf]: { ...task.record.value, at: now } });
+    setLast({ id: task.id, text: `${task.record.name}, ${task.record.label}으로 기록했습니다.`, before, key: Date.now() });
+  }
+  // 누른 줄이 바뀌거나 사라지므로 되돌리기로 초점을 옮긴다.
+  const focus = useCallback((button: HTMLButtonElement | null) => button?.focus({ preventScroll: true }), []);
   const quiet = past.length + due.length + soon.length === 0;
   return (
     <div className="today">
       <h2>
         오늘 할 일 <small>{koreanDay(now)}</small>
       </h2>
-      <Tasks name="오늘 마감" tasks={due} now={now} />
-      <Tasks name={`마감 임박, ${SOON_DAYS}일 안`} tasks={soon} now={now} />
-      <Tasks name="지난 할 일" tasks={past} now={now} late />
+      <p className="recorded" role="status">
+        {last && (
+          <>
+            {last.text}{" "}
+            <button
+              key={last.key}
+              ref={focus}
+              type="button"
+              className="quiet"
+              onClick={() => {
+                put(last.id, last.before);
+                setLast(null);
+              }}
+            >
+              되돌리기
+            </button>
+          </>
+        )}
+      </p>
+      <Tasks name="오늘 마감" tasks={due} now={now} onRecord={record} />
+      <Tasks name={`마감 임박, ${SOON_DAYS}일 안`} tasks={soon} now={now} onRecord={record} />
+      <Tasks name="지난 할 일" tasks={past} now={now} onRecord={record} late />
       {quiet && (undated.length < saved.length || next) && (
         <p>
           {SOON_DAYS}일 안에 마감인 일이 없습니다.
           {next && (
             <>
               {" "}
-              다음은 {koreanDay(next.day)}까지인 <TaskLink task={next} />
-              입니다.
+              다음 할 일은 <TaskLink task={next} />
+              {koreanDay(next.day)}까지입니다.
             </>
           )}
         </p>
@@ -55,14 +89,14 @@ export function Today({ saved }: { saved: [id: string, course: SavedCourse][] })
 
 function TaskLink({ task }: { task: Task }) {
   return (
-    <Link href={`/${task.id}#${task.leaf}`} prefetch={false}>
-      {task.label} 고르기
+    <Link href={task.record ? "/my" : `/${task.id}#${task.leaf}`} prefetch={false}>
+      {task.text}
       <Pending />
     </Link>
   );
 }
 
-function Tasks({ name, tasks, now, late }: { name: string; tasks: Task[]; now: string; late?: boolean }) {
+function Tasks({ name, tasks, now, onRecord, late }: { name: string; tasks: Task[]; now: string; onRecord: (task: Task) => void; late?: boolean }) {
   if (tasks.length === 0) return null;
   return (
     <section data-late={late}>
@@ -75,8 +109,14 @@ function Tasks({ name, tasks, now, late }: { name: string; tasks: Task[]; now: s
           return (
             <li key={`${t.id}/${t.leaf}`}>
               <TaskLink task={t} />
+              {t.record && (
+                <button type="button" className="chip" aria-label={`${t.text}, ${t.record.label}으로 기록`} onClick={() => onRecord(t)}>
+                  {t.record.label}
+                </button>
+              )}
               <small>
                 {t.title}, {shortDay(t.day)}, {left === 0 ? "오늘" : left > 0 ? `${left}일 남음` : `${-left}일 지남`}
+                {t.since && (t.since === now ? ", 오늘 문의함" : `, 문의한 지 ${daysUntil(now, t.since)}일`)}
               </small>
             </li>
           );

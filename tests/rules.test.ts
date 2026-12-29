@@ -5,7 +5,9 @@ import { askText } from "../lib/ask.ts";
 import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
+import { difference } from "../lib/between.ts";
 import { todoOf } from "../lib/todo.ts";
+import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
@@ -254,7 +256,12 @@ test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
   const t = todoOf([["gg-suwon/wedding", course("2027-04-05")], ["gg-guri/wedding", course()]], "2027-01-05");
   assert.deepEqual([leaves(t.past), leaves(t.today), leaves(t.soon), t.next?.leaf, t.undated.length], [["services-events-wedding"], ["services-events-photography"], [], "services-beauty-hair", 1]);
   assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05")]], "2026-12-29").soon), ["services-events-photography"]);
-  assert.deepEqual(leaves(todoOf([["gg-suwon/wedding", course("2027-04-05", { "services-events-wedding": {} })]], "2027-01-05").past), [], "고른 단계는 할 일에서 빠진다");
+  const hall = { "services-events-wedding": { slug: "a", name: "가나홀" } };
+  const past = (progress?: Progress) => todoOf([["gg-suwon/wedding", { ...course("2027-04-05", hall), ...(progress && { progress: { "services-events-wedding": progress } }) }]], "2027-01-05").past.map((t) => t.text);
+  assert.deepEqual(past(), ["가나홀에 문의하기"], "고른 뒤에는 문의가 남는다");
+  assert.deepEqual(past({ slug: "a", state: "asked", at: "2027-01-02" }), ["가나홀 예약하기"]);
+  assert.deepEqual(past({ slug: "a", state: "done" }), [], "예약하면 할 일에서 빠진다");
+  assert.deepEqual(past({ slug: "b", state: "done" }), ["가나홀에 문의하기"], "다른 업체의 기록은 쓰지 않는다");
   assert.equal(todoOf([["gg-suwon/wedding", course("2026-01-01")]], "2027-01-05").past.length, 0, "오래 지난 코스는 알리지 않는다");
 });
 
@@ -300,6 +307,28 @@ test("잘렸거나 고친 링크는 읽지 않는다", async () => {
   for (const bad of ["", "가나다", code.slice(0, -6), "A".repeat(20_000), "AAAA"]) assert.equal(await decodeShared(bad), null, bad.slice(0, 20));
   const wrong = await encodeShared({ date: "0002-13-40", picks: { a: { slug: "", name: "이름" } }, compare: { a: ["1", "2", "3", "4"] } });
   assert.deepEqual(await decodeShared(wrong), { picks: {}, date: undefined, compare: { a: ["1", "2", "3"] } });
+});
+
+test("두 동네의 차이를 문장으로 만든다", () => {
+  const side = (place: string, name: string, mentions: number, week = "2026-12-20") => ({
+    label: `${place}시`,
+    data: { question: `${place} 카페 추천해 줘`, week, fromWeek: week, toWeek: week, asked: 24, panel: 6, named: 9, businesses: [{ slug: name, name, mentions, aiCount: 3 }] } as LeafData,
+  });
+  const step = { leaf: "places-cafes", label: "동네 카페" };
+  const scattered = difference(step, side("수원", "가", 14), side("송파", "나", 7))!;
+  assert.equal(scattered.title, "동네 카페, 송파가 더 갈립니다");
+  assert.equal(scattered.detail, "수원은 24번 중 14번 같은 곳이지만, 송파는 많아야 7번입니다. 송파에서는 여러 곳을 비교해 보세요.");
+  assert.match(difference(step, side("송파", "나", 7), side("수원", "가", 14))!.title, /수원이 한 곳으로 더 모입니다/);
+  assert.match(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.title, /같은 이름/);
+  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27")), null, "측정 주가 다르면 견주지 않는다");
+});
+
+test("예약이 필요 없는 단계는 한 번에 마친다", () => {
+  const cafe = findStep("moving", "places-cafes");
+  assert.deepEqual(nextAction(cafe, "가나커피", undefined), { text: "가나커피 들러 보기", state: "done", label: "다녀옴" });
+  assert.equal(nextAction(cafe, "가나커피", "done"), null);
+  assert.equal(progressOf({ x: { slug: "a" } }, "x", undefined), undefined);
+  assert.equal(countDone(["x", "y"], { x: { slug: "a" }, y: { slug: "b" } }, { x: { slug: "a", state: "done" }, y: { slug: "c", state: "done" } }), 1);
 });
 
 test("측정 주는 일요일로 찾는다", () => {

@@ -3,13 +3,15 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { Suspense } from "react";
+import { Between } from "@/components/Between";
 import { CourseChecklist } from "@/components/CourseChecklist";
 import { Facts } from "@/components/Facts";
 import { CourseLoading } from "@/components/Loading";
 import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
-import { findCourse, getCourse, getFacts, getPlaces, getStandout, peekStandout, quickly } from "@/lib/data";
+import { findCourse, getCourse, getFacts, getPlaces, getRegions, getStandout, peekStandout, quickly } from "@/lib/data";
+import { groupBySido } from "@/lib/regions";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { courseJsonLd } from "@/lib/structured";
 
@@ -78,6 +80,11 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
           <>
             <StatusNote status={status} week={(stored[0] ?? course.steps[0]).data.week} stored={stored.map((s) => s.label)} />
             <Facts facts={getFacts(region.slug, course.steps)} region={region.slug} />
+            <Between
+              course={course.slug}
+              region={region.slug}
+              groups={groupBySido(getRegions().map((r) => r.region)).map((g) => ({ sido: g.sido, regions: g.regions.map((r) => ({ slug: r.slug, label: r.label })) }))}
+            />
           </>
         }
         steps={course.steps.map((s) => ({

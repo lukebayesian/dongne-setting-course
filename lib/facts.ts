@@ -8,7 +8,7 @@ type Step = { leaf: string; label: string; data: LeafData; previous?: Seen | nul
 /** 같은 질문을 한 다른 지역들. typical은 가장 많이 언급된 업체의 언급 비율 중간값이다. */
 export type Benchmark = { regions: number; typical: number; week: string };
 
-const share = (d: LeafData) => (d.asked > 0 && d.businesses[0] ? d.businesses[0].mentions / d.asked : 0);
+export const share = (d: LeafData) => (d.asked > 0 && d.businesses[0] ? d.businesses[0].mentions / d.asked : 0);
 /** 다른 지역과 이만큼은 달라야 "다르다"고 말한다. */
 const CLEAR_GAP = 0.1;
 const MIN_REGIONS = 10;
@@ -156,8 +156,11 @@ function split(question: string): [place: string, topic: string] | null {
   return m && [m[1], m[2]];
 }
 
+/** 질문에 쓴 동네 이름 */
+export const placeOf = (question: string) => split(question)?.[0];
+
 /** 받침이 있으면 앞의 조사, 없으면 뒤의 조사를 붙인다. */
-const josa = (word: string, closed: string, open: string) => word + ((word.charCodeAt(word.length - 1) - 0xac00) % 28 > 0 ? closed : open);
+export const josa = (word: string, closed: string, open: string) => word + ((word.charCodeAt(word.length - 1) - 0xac00) % 28 > 0 ? closed : open);
 
 export const spreadOf = (high: LeafData, low: LeafData) => share(high) - share(low);
 

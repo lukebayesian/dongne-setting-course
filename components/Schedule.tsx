@@ -45,7 +45,7 @@ export function Schedule({ id, title, dateLabel, steps, date, ready, onChange }:
       <h2>
         <label htmlFor={input}>{dateLabel}이 언제인가요?</label>
       </h2>
-      <p className="hint">날짜를 넣으면 단계마다 마감일을 거꾸로 계산합니다. 이 기기에만 저장됩니다.</p>
+      <p className="hint">단계마다 마감일을 계산합니다. 이 기기에만 저장됩니다.</p>
       <div className="date">
         <input
           id={input}

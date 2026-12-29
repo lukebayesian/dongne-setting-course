@@ -3,6 +3,7 @@
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 import type { Seen } from "./changes";
 import type { Standout } from "./facts";
+import type { ProgressMap } from "./progress";
 
 export type Pick = { slug: string; name: string; label: string };
 export type Picks = Record<string, Pick>;
@@ -27,6 +28,8 @@ export type SavedCourse = {
   seen?: Record<string, Seen>;
   /** 저장할 때 화면에 있던 다른 지역과의 비교. 공유 이미지에 넣는다. */
   standout?: Standout;
+  /** 단계(leaf)마다 고른 업체에 문의하고 예약한 기록 */
+  progress?: ProgressMap;
   saved: boolean;
 };
 type Store = Record<string, SavedCourse>;
