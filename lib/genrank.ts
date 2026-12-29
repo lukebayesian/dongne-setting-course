@@ -102,3 +102,8 @@ export function currentWeek(now = Date.now()): string {
 
 /** "2026-12-20" → "2026.12.20" */
 export const dot = (day: string) => day.replaceAll("-", ".");
+
+/** "2026-12-27" → "12월 27일" */
+export const monthDay = (day: string) => `${Number(day.slice(5, 7))}월 ${Number(day.slice(8, 10))}일`;
+/** 측정이 시작된 날. "2026-12-27" → "12월 27일 기준" */
+export const asOf = (day: string) => `${monthDay(day)} 기준`;

@@ -17,7 +17,7 @@ type Once = Pick<StepDef, "once"> | undefined;
 
 /** 누를 수 있는 상태와 그 이름 */
 export const statesOf = (step: Once): { state: State; label: string }[] =>
-  step?.once ? [{ state: "done", label: step.once.done }] : [{ state: "asked", label: "문의함" }, { state: "done", label: "예약함" }];
+  step?.once ? [{ state: "done", label: step.once.done }] : [{ state: "asked", label: "문의했어요" }, { state: "done", label: "예약했어요" }];
 
 export const stateLabel = (step: Once, state: State | undefined) => statesOf(step).find((s) => s.state === state)?.label;
 

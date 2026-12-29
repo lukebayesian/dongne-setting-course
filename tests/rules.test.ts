@@ -7,6 +7,7 @@ import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, planSteps } from "../lib/c
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
+import { legText, pickSpot, readStops, shortestOrder } from "../lib/route.ts";
 import { readEvent } from "../lib/events.ts";
 import { todoOf } from "../lib/todo.ts";
 import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
@@ -188,10 +189,10 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
   ];
   const facts = findFacts(steps, () => typical);
   assert.deepEqual(facts.map((f) => [f.links.map((l) => l.leaf).join(), f.basis]), [
-    ["a", "언급 23번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역 11곳의 중간값 10번 (2026.12.20 주)"],
-    ["b", "언급 6번 / 질문 24번 · 측정 주 2026.12.27 · 다른 지역 11곳의 중간값 10번 (2026.12.20 주)"],
-    ["a", "업체0 23번 언급 · AI 6곳 중 6곳 · 측정 주 2026.12.27"],
-    ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 측정 주 2026.12.27"],
+    ["a", "언급 23번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
+    ["b", "언급 6번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
+    ["a", "업체0 23번 언급 · AI 6곳 중 6곳 · 12월 27일 기준"],
+    ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 12월 27일 기준"],
   ]);
   assert.match(facts[0].detail, /보통 10번이라 13번 더 많아요. AI 6곳이 모두/);
   assert.match(facts[1].detail, /보통 10번이라 4번 적어요/);
@@ -339,6 +340,28 @@ test("사용 통계는 정해 둔 값만 받는다", () => {
   for (const bad of [null, "x", { ...ok, event: "login" }, { ...ok, visit: "luke" }, { ...ok, region: "수원" }, { ...ok, step: "메모" }, { ...ok, kind: "sms" }]) assert.equal(readEvent(bad), null);
 });
 
+test("고른 업체를 가장 짧게 도는 순서로 잇는다", () => {
+  assert.deepEqual(shortestOrder([[37.0, 127], [37.3, 127], [37.1, 127], [37.2, 127]]), [0, 2, 3, 1]);
+  assert.deepEqual(shortestOrder([[37.2, 127], [37.0, 127], [37.1, 127]]), [0, 2, 1]);
+  assert.deepEqual(shortestOrder([]), []);
+  assert.equal(legText({ meters: 3044, minutes: 15 }), "차로 15분, 3.0km");
+  assert.equal(legText({ meters: 640, minutes: 3 }), "차로 3분, 640m");
+});
+
+test("이름과 동네가 확실히 맞는 업체만 위치로 쓴다", () => {
+  const at = (title: string, address: string) => ({ title, address, point: [37, 127] as [number, number] });
+  const suwon = "경기도 수원시";
+  assert.equal(pickSpot([at("다른 곳", "경기도 수원시 팔달구"), at("<b>가나</b> 웨딩홀", "경기도 수원시 권선구")], "가나웨딩홀 (수원)", suwon)?.address, "경기도 수원시 권선구");
+  assert.equal(pickSpot([at("가나웨딩홀", "서울특별시 송파구")], "가나웨딩홀", suwon), null, "다른 동네");
+  assert.equal(pickSpot([at("가나웨딩홀 1호점", "경기도 수원시 팔달구"), at("가나웨딩홀 2호점", "경기도 수원시 권선구")], "가나웨딩홀", suwon), null, "어느 지점인지 모른다");
+});
+
+test("동선 요청은 모양이 맞는 것만 받는다", () => {
+  const stops = [{ leaf: "a", slug: "x" }, { leaf: "b", slug: "y", address: " 효원로 241 " }];
+  assert.deepEqual(readStops({ region: "gg-suwon", stops }), { region: "gg-suwon", stops: [stops[0], { leaf: "b", slug: "y", address: "효원로 241" }] });
+  for (const bad of [null, { region: "gg-suwon", stops: [stops[0]] }, { region: "gg-suwon", stops: [stops[0], stops[0]] }, { region: "gg-suwon", stops: [stops[0], { leaf: "b", slug: "y", address: "가".repeat(200) }] }]) assert.equal(readStops(bad), null);
+});
+
 test("두 동네의 차이를 문장으로 만든다", () => {
   const side = (place: string, name: string, mentions: number, week = "2026-12-20") => ({
     label: `${place}시`,
@@ -356,7 +379,7 @@ test("두 동네의 차이를 문장으로 만든다", () => {
 
 test("예약이 필요 없는 단계는 한 번에 마친다", () => {
   const cafe = findStep("moving", "places-cafes");
-  assert.deepEqual(nextAction(cafe, "가나커피", undefined), { text: "가나커피 들러 보기", state: "done", label: "다녀옴" });
+  assert.deepEqual(nextAction(cafe, "가나커피", undefined), { text: "가나커피 들러 보기", state: "done", label: "다녀왔어요" });
   assert.equal(nextAction(cafe, "가나커피", "done"), null);
   assert.equal(progressOf({ x: { slug: "a" } }, "x", undefined), undefined);
   assert.equal(countDone(["x", "y"], { x: { slug: "a" }, y: { slug: "b" } }, { x: { slug: "a", state: "done" }, y: { slug: "c", state: "done" } }), 1);

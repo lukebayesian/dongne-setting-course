@@ -28,6 +28,8 @@ export type SavedCourse = {
   seen?: Record<string, Seen>;
   /** 저장할 때 화면에 있던 다른 지역과의 비교. 공유 이미지에 넣는다. */
   standout?: Standout;
+  /** 단계(leaf)마다 붙여 넣은 업체 주소. 업체를 바꾸면 쓰지 않는다. */
+  addresses?: Record<string, { slug: string; address: string }>;
   /** 단계(leaf)마다 고른 업체에 문의하고 예약한 기록 */
   progress?: ProgressMap;
   saved: boolean;

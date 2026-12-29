@@ -87,7 +87,7 @@ export function Schedule({ id, title, dateLabel, steps, date, ready, onChange }:
             </ol>
           </details>
           <button type="button" className="primary second calendar" onClick={download}>
-            캘린더에 넣기 (.ics)
+            휴대폰 캘린더에 일정 추가
           </button>
           <p className="hint">
             {coming.length < rows.length && `날짜가 지난 ${rows.length - coming.length}단계는 캘린더 파일에서 빠집니다. `}

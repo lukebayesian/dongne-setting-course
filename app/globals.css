@@ -71,7 +71,8 @@ main { max-width: 34rem; margin: 0 auto; padding: 1.75rem 1.25rem 7rem; }
 [data-theme="dark"] .theme svg:last-child { display: block; }
 .title { display: flex; align-items: center; }
 .home h1 { font-size: clamp(1.9rem, 8.4vw, 2.6rem); }
-.home .surprise { font-size: clamp(1.45rem, 7.6vw, 2.3rem); }
+.home h1.surprise { font-size: clamp(1.25rem, 6.7vw, 2.3rem); }
+.headline .surprise { margin-bottom: .6rem; color: var(--green); font-family: var(--serif), "Nanum Myeongjo", serif; font-size: 1.3rem; line-height: 1.45; }
 .surprise span { display: block; }
 .surprise span:first-child:not(:nth-last-child(2)) { font-size: .76em; }
 .surprise b { color: var(--brick); }
@@ -90,6 +91,16 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .primary:hover { background: var(--green-hover); }
 .primary[aria-pressed="true"] { background: var(--card); color: var(--green); box-shadow: inset 0 0 0 2px var(--green); }
 .primary:disabled { opacity: .6; }
+
+/* 첫 화면에서 날짜만으로 할 일 보기 */
+.planner { margin-top: 1.5rem; padding: 1.1rem; border: 2px solid var(--green); border-radius: .9rem; background: var(--card); }
+.planner .kinds { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; margin: .7rem 0 1rem; }
+.planner .kinds .chip { justify-content: center; min-height: 2.75rem; padding: 0 .2rem; white-space: nowrap; }
+.planner .kinds .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
+.planner label { font-weight: 600; }
+.planner .date { margin-top: .4rem; }
+.planner .primary { margin-top: 1rem; }
+.planner .hint { margin: .6rem 0 0; font-size: .92rem; }
 
 /* 첫 화면의 대표 사실 */
 .headline { margin: 2.25rem 0 0; padding: 1.1rem 1.2rem; border-radius: .9rem; border: 1.5px solid var(--green); background: var(--card); }
@@ -203,7 +214,9 @@ progress::-moz-progress-bar { background: var(--green); }
 .step h2 button::after { content: ""; position: absolute; right: 1.2rem; top: 1.35rem; width: .55rem; height: .55rem; border: solid var(--green); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .step h2 button[aria-expanded="true"]::after { top: 1.6rem; transform: rotate(225deg); }
 .step h2 b { color: var(--green); font-weight: 600; }
-.picked { width: 100%; color: var(--brick); font-size: 1rem; }
+.picked { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: 0 1rem .8rem; color: var(--brick); }
+.picked strong { font-weight: 600; }
+.picked .chip { flex: none; }
 .step-body { padding: 0 1rem 1rem; }
 .quiet { min-height: 2.75rem; margin-top: .4rem; padding: 0 .25rem; border: 0; background: none; color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
 .badge { padding: .05rem .65rem; border-radius: 1rem; background: var(--brick-fill); color: #fff; font-size: .85rem; }
@@ -274,6 +287,7 @@ progress::-moz-progress-bar { background: var(--green); }
 /* 고른 뒤의 진행 기록 */
 .track { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .6rem; padding-bottom: .9rem; }
 .track .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
+.track .how { flex: 1 0 100%; padding: .55rem .75rem; border-radius: .6rem; background: var(--beige); color: var(--ink); font-size: .92rem; }
 .track input { flex: 1 0 100%; min-width: 0; min-height: 2.75rem; padding: .3rem .75rem; border: 1.5px solid var(--beige-line); border-radius: .6rem; background: var(--paper); }
 .today li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 .75rem; padding: .3rem 0; }
 .today li small { grid-column: 1 / -1; }
@@ -415,7 +429,7 @@ details[open] summary { border-color: var(--green); }
   .theme { position: fixed; z-index: 4; top: .5rem; right: var(--edge); margin: 0; }
 
   .home h1 { font-size: clamp(2.2rem, 3.4vw, 2.9rem); }
-  .home .surprise { font-size: clamp(2.2rem, 3.4vw, 2.9rem); }
+  .home h1.surprise { font-size: clamp(2.2rem, 3.4vw, 2.9rem); }
   .surprise span + span { display: inline; }
   .lead { max-width: none; font-size: 1.1rem; }
   .headline { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto 1fr auto; gap: 0 3.5rem; margin-top: 3rem; padding: 1.75rem 2rem; }
@@ -424,8 +438,8 @@ details[open] summary { border-color: var(--green); }
   .headline > .evidence { grid-column: 2; grid-row: 4; }
   .headline > a { justify-self: start; align-self: start; }
   .headline h2 { font-size: 2.1rem; }
-  .picker { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 0 3.5rem; }
-  .picker > :last-child { grid-column: 2; grid-row: 1 / 3; }
+  .picker { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto 1fr; gap: 0 3.5rem; }
+  .picker > :last-child { grid-column: 2; grid-row: 1 / 4; }
   .event { min-height: 10rem; }
   .all-courses { display: grid; grid-template-columns: repeat(4, 1fr); align-items: start; gap: .6rem; }
   .all-courses h2 { grid-column: 1 / -1; }
@@ -451,10 +465,10 @@ details[open] summary { border-color: var(--green); }
 }
 @media (min-width: 64rem) and (max-width: 75rem) { :root { --steps: 34rem; } }
 
-/* 홈 대표 카드: 테두리를 도는 빛과 살짝 기울기 */
+/* 홈 대표 카드와 완주 카드: 살짝 기울기. 대표 카드에는 테두리를 도는 빛이 있다. */
 @property --beam { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 .live { position: relative; transform: perspective(60rem) rotateX(var(--lean-x, 0deg)) rotateY(var(--lean-y, 0deg)); transition: transform .25s ease-out; }
-.live::before { content: ""; position: absolute; inset: -1.5px; padding: 2.5px; border-radius: inherit; background: conic-gradient(from var(--beam), transparent 0 62%, #e2b04f 78%, var(--brick) 90%, transparent); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; animation: beam 5s linear infinite; }
+.beam::before { content: ""; position: absolute; inset: -1.5px; padding: 2.5px; border-radius: inherit; background: conic-gradient(from var(--beam), transparent 0 62%, #e2b04f 78%, var(--brick) 90%, transparent); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; animation: beam 5s linear infinite; }
 @keyframes beam { to { --beam: 360deg; } }
 .bars b { font-variant-numeric: tabular-nums; }
 
@@ -472,6 +486,42 @@ details[open] summary { border-color: var(--green); }
 .savebar { view-transition-name: savebar; }
 ::view-transition-group(topbar), ::view-transition-group(tabbar), ::view-transition-group(savebar) { animation: none; z-index: 100; }
 
+/* 완주 카드: 보는 각도에 따라 빛깔이 바뀌는 카드 */
+.reward { display: grid; gap: .6rem; margin-bottom: 1.25rem; }
+.reward > p { color: var(--green); text-align: center; }
+.reward > p:empty { display: none; }
+.reward > .hint { margin: 0; color: var(--muted); font-size: .9rem; text-align: left; }
+.holo { overflow: hidden; padding: 1.2rem; border-radius: 1.1rem; background: linear-gradient(150deg, #1f4a36, #14322a 45%, #3a2a3f); color: #fbf3df; box-shadow: 0 .8rem 2rem rgb(20 40 30 / .28); isolation: isolate; }
+.holo::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .5; background: repeating-linear-gradient(115deg, #ff8fa3 0 6%, #ffd76e 12%, #8ff0b5 18%, #7fd4ff 24%, #c3a1ff 30%, #ff8fa3 36%); background-size: 260% 260%; background-position: var(--at, 40%) 50%; mix-blend-mode: soft-light; animation: shine 7s ease-in-out infinite alternate; }
+.holo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at var(--at, 80%) 0, rgb(255 255 255 / .28), transparent 55%); }
+.live[style*="--at"].holo::before { animation: none; opacity: .75; }
+@keyframes shine { from { background-position: 0 30%; } to { background-position: 100% 70%; } }
+.holo .head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.holo .head small { padding: .1rem .6rem; border: 1px solid rgb(251 243 223 / .6); border-radius: 1rem; font-size: .85rem; }
+.holo h2 { margin-top: .4rem; font-family: var(--serif), "Nanum Myeongjo", serif; font-size: 1.55rem; }
+.holo .head p { font-size: .95rem; }
+.holo h3 { margin: .7rem 0 .2rem; font-size: 1rem; font-weight: 600; }
+.holo li { display: grid; grid-template-columns: 1.7rem 1fr; gap: 0 .7rem; padding: .45rem 0; }
+.holo li > i { display: grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-top: .3rem; border-radius: 50%; background: #fbf3df; color: #1f4a36; font-style: normal; font-weight: 600; font-size: .9rem; }
+.holo li small, .holo li strong { display: block; }
+.holo small, .holo p, .holo h2, .holo h3 { color: inherit; }
+.holo li small { font-size: .85rem; opacity: .92; }
+.holo li strong { font-weight: 600; line-height: 1.4; }
+.holo li em { grid-column: 2; margin-top: .45rem; padding-left: .7rem; border-left: 2px dashed rgb(251 243 223 / .6); font-style: normal; font-size: .9rem; }
+.holo .total { margin-top: .4rem; padding-top: .7rem; border-top: 1px solid rgb(251 243 223 / .35); font-weight: 600; }
+.mascot { flex: none; overflow: visible; }
+.mascot .body { transform-origin: 62px 118px; animation: sway 2.4s ease-in-out infinite; }
+.mascot .wave { transform-origin: 32px 82px; animation: wave 1.2s ease-in-out infinite; }
+.mascot .eyes { transform-origin: 62px 77px; animation: blink 4s infinite; }
+@keyframes sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: translateY(-5px) rotate(3deg); } }
+@keyframes wave { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(16deg); } }
+@keyframes blink { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(.1); } }
+.spots { display: grid; gap: .8rem; padding: 1rem; border: 1.5px solid var(--beige-line); border-radius: .9rem; background: var(--card); }
+.spots p { font-size: .92rem; color: var(--muted); }
+.spots label span { display: flex; justify-content: space-between; gap: .6rem; font-weight: 600; }
+.spots label a { flex: none; font-weight: 400; }
+.spots input { width: 100%; min-height: 2.75rem; margin-top: .3rem; padding: .3rem .75rem; border: 1.5px solid var(--beige-line); border-radius: .6rem; background: var(--paper); }
+
 /* 코스 완주 축하 */
 .celebrate { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; overflow: hidden; pointer-events: none; }
 .celebrate p { padding: 1rem 1.6rem; border-radius: 1rem; background: var(--green-fill); color: var(--on-fill); font-size: 1.05rem; text-align: center; box-shadow: 0 .5rem 2rem rgb(0 0 0 / .28); animation: pop 3.5s cubic-bezier(.2, 1.3, .4, 1) both; }
@@ -484,7 +534,8 @@ details[open] summary { border-color: var(--green); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
   .live { transform: none; }
-  .live::before { animation: none; content: none; }
+  .beam::before { animation: none; content: none; }
+  .holo::before, .mascot * { animation: none !important; }
   .confetti { display: none; }
   .celebrate p { animation: none; }
   ::view-transition-old(*), ::view-transition-new(*), ::view-transition-group(*) { animation-duration: 0s !important; animation-delay: 0s !important; }

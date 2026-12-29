@@ -1,6 +1,6 @@
 // "이 동네에서만 보이는 것". 측정된 횟수만으로 계산하고, 없는 점수나 평가는 만들지 않는다.
 import type { Seen } from "./changes.ts";
-import { dot, type Business, type LeafData } from "./genrank.ts";
+import { asOf, monthDay, type Business, type LeafData } from "./genrank.ts";
 
 /** links: 근거가 된 질문. 화면에서 GenRank.com 질문 페이지로 잇는다. */
 export type Fact = { title: string; detail: string; basis: string; links: { leaf: string; label: string }[] };
@@ -32,8 +32,8 @@ const agreement = (data: LeafData) => {
   return aiCount === data.panel ? `AI ${data.panel}곳이 모두 말했어요.` : `AI ${data.panel}곳 중 ${aiCount}곳이 말했어요.`;
 };
 const basisOf = (data: LeafData, b: Benchmark | null) =>
-  `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번 · 측정 주 ${dot(data.week)}` +
-  (b ? ` · 다른 지역 ${b.regions}곳의 중간값 ${usualOf(data, b)}번 (${dot(b.week)} 주)` : "");
+  `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번 · ${asOf(data.week)}` +
+  (b ? ` · 다른 지역 ${b.regions}곳의 중간값 ${usualOf(data, b)}번 (${asOf(b.week)})` : "");
 
 /** 답이 한 업체로 모인 단계 */
 function gathered(step: Step, b: Benchmark | null): Fact {
@@ -93,7 +93,7 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
       fact: {
         title: `AI ${panel}곳이 모두 언급한 후보가 있는 단계는 ${measured.length}단계 중 ${agreed.length}단계`,
         detail: `${shown.map((a) => `${a.step.label}의 ${a.name}`).join(", ")}${agreed.length > shown.length ? " 등" : ""}입니다.${agreed.length < measured.length ? ` 나머지 단계의 후보 가운데는 ${panel}곳이 모두 언급한 업체가 없습니다.` : ""}`,
-        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI ${panel}곳 중 ${panel}곳 · 측정 주 ${dot(week)}`,
+        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI ${panel}곳 중 ${panel}곳 · ${asOf(week)}`,
         links: shown.map((a) => a.step),
       },
     });
@@ -109,9 +109,9 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
     facts.push({
       weight: 0,
       fact: {
-        title: `${dot(entered[0].since)} 주에는 없던 업체 ${entered.length}곳이 후보에 새로 들어왔습니다`,
+        title: `${monthDay(entered[0].since)}에는 없던 업체 ${entered.length}곳이 후보에 새로 들어왔습니다`,
         detail: `${shown.map((e) => `${e.step.label}의 ${e.b.name}`).join(", ")}${entered.length > shown.length ? " 등" : ""}입니다.`,
-        basis: `${shown.map((e) => `${e.b.name} ${e.b.mentions}번`).join(", ")} 언급 · 단계마다 후보 3곳 비교 · 측정 주 ${dot(entered[0].step.data.week)}`,
+        basis: `${shown.map((e) => `${e.b.name} ${e.b.mentions}번`).join(", ")} 언급 · 단계마다 후보 3곳 비교 · ${asOf(entered[0].step.data.week)}`,
         links: [...new Map(shown.map((e) => [e.step.leaf, e.step])).values()],
       },
     });
@@ -142,7 +142,7 @@ export const standoutText = (s: Standout) => ({
     { label: `가장 많이 나온 ${s.name}`, mentions: s.mentions },
     { label: `다른 지역 ${s.usual.regions}곳의 중간값`, mentions: s.usual.mentions },
   ],
-  source: `출처: GenRank.com, ${dot(s.week)} 주`,
+  source: `출처: GenRank.com, ${asOf(s.week)}`,
 });
 
 export type Side = { region: string; place: string; question: string; week: string; asked: number; top: Business };

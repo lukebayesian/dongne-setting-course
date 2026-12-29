@@ -1,4 +1,4 @@
-import { dot } from "@/lib/genrank";
+import { asOf } from "@/lib/genrank";
 import { Bones, LoadingNote } from "./Loading";
 import { StepArt } from "./StepArt";
 import { SourceNote } from "./SourceNote";
@@ -6,7 +6,8 @@ import { SourceNote } from "./SourceNote";
 export type PreviewCourse = {
   slug: string;
   name: string;
-  stepCount: number;
+  /** 코스의 단계(leaf) */
+  steps: string[];
   preview: { leaf: string; label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
   week: string;
   fromWeek: string;
@@ -21,7 +22,7 @@ export function Preview({ region, course }: { region: { slug: string; label: str
         예시: {region.label} {course.name} 코스
       </h2>
       <p className="hint">
-        전체 {course.stepCount}단계 중 첫 단계입니다. AI에게{" "}
+        전체 {course.steps.length}단계 중 첫 단계입니다. AI에게{" "}
         <a href={course.preview[0].url} target="_blank" rel="noopener">
           “{course.preview[0].question}”
         </a>
@@ -41,7 +42,7 @@ export function Preview({ region, course }: { region: { slug: string; label: str
                     <strong>{b.name}</strong>
                     <small>{b.evidence}</small>
                     <small className="cite">
-                      측정 주 {dot(course.week)}{" "}
+                      {asOf(course.week)}{" "}
                       <a href={b.url} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
                         출처: GenRank.com
                       </a>

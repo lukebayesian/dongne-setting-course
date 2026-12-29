@@ -14,7 +14,7 @@ import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
 import { askText } from "@/lib/ask";
 import { getPlace, getPlaces, quickly } from "@/lib/data";
-import { businessUrl, dot, evidence, questionUrl } from "@/lib/genrank";
+import { businessUrl, evidence, monthDay, questionUrl } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -143,8 +143,8 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
                 </dd>
               </div>
               <div>
-                <dt>측정 주</dt>
-                <dd>{dot(data.week)}</dd>
+                <dt>기준일</dt>
+                <dd>{monthDay(data.week)}</dd>
               </div>
             </dl>
             <p>

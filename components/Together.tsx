@@ -7,8 +7,8 @@ import { track } from "./track";
 
 type SendProps = { id: string; title: string; text: string; shared: Shared; className: string; onNotice: (text: string) => void };
 
-/** 지금 상태가 담긴 링크를 보낸다. 누른 뒤에 만들면 복사를 막는 브라우저가 있어 링크를 미리 만들어 둔다. */
-export function TogetherButton({ id, title, text, shared, className, onNotice }: SendProps) {
+/** 지금 상태가 담긴 링크. 누른 뒤에 만들면 복사를 막는 브라우저가 있어 미리 만들어 둔다. 만들기 전에는 빈 글자다. */
+export function useSharedLink(id: string, shared: Shared): string {
   const [link, setLink] = useState("");
   const state = JSON.stringify(shared);
   useEffect(() => {
@@ -22,6 +22,12 @@ export function TogetherButton({ id, title, text, shared, className, onNotice }:
       setLink("");
     };
   }, [id, state]);
+  return link;
+}
+
+/** 지금 상태가 담긴 링크를 보낸다. */
+export function TogetherButton({ id, title, text, shared, className, onNotice }: SendProps) {
+  const link = useSharedLink(id, shared);
   return (
     <button
       type="button"

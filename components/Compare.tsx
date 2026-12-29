@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useId, useRef } from "react";
-import { dot, questionUrl, type Business } from "@/lib/genrank";
+import { monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
 
 type Props = {
@@ -68,10 +68,10 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
               ))}
             </tr>
             <tr>
-              <th scope="row">측정 주</th>
+              <th scope="row">기준일</th>
               {businesses.map((b) => (
                 <td key={b.slug} className="week">
-                  {dot(step.week)}
+                  {monthDay(step.week)}
                 </td>
               ))}
             </tr>

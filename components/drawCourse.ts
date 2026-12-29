@@ -8,7 +8,8 @@ export type CourseImage = {
   /** "예식일 2027년 5월 16일 (일)" */
   dateLine?: string;
   photo?: string;
-  rows: { label: string; name: string; due?: string }[];
+  /** after: 다음 업체까지의 거리와 시간 */
+  rows: { label: string; name: string; due?: string; after?: string }[];
   /** 다른 지역과 가장 다른 단계의 비교 */
   standout?: Standout;
   host: string;
@@ -39,7 +40,7 @@ export async function drawCourse({ title, dateLine, photo, rows, standout, host 
   const fact = standout && standoutText(standout);
 
   // 한글 글꼴은 글자 묶음마다 나뉘어 있어, 그림에 쓸 글자를 먼저 받아 둔다.
-  const text = [title, dateLine, SITE_NAME, host, "0123456789번", ...(fact ? [fact.title, fact.source, ...fact.bars.map((b) => b.label)] : []), ...note, ...rows.flatMap((r) => [r.label, r.name, r.due])].join("");
+  const text = [title, dateLine, SITE_NAME, host, "0123456789번", ...(fact ? [fact.title, fact.source, ...fact.bars.map((b) => b.label)] : []), ...note, ...rows.flatMap((r) => [r.label, r.name, r.due, r.after])].join("");
   const [image] = await Promise.all([photo ? loadPhoto(photo) : null, ...Object.values(font).map((f) => document.fonts.load(f, text).catch(() => []))]);
 
   const canvas = document.createElement("canvas");
@@ -52,7 +53,7 @@ export async function drawCourse({ title, dateLine, photo, rows, standout, host 
   };
   const titleLines = wrap(title, font.title, inner);
   const items = rows.map((r) => ({ ...r, small: wrap(r.due ? `${r.label}, ${r.due}` : r.label, font.label, inner - 104), lines: wrap(r.name, font.name, inner - 104) }));
-  const rowHeight = (r: (typeof items)[number]) => 34 + r.small.length * 42 + r.lines.length * 56 + 26;
+  const rowHeight = (r: (typeof items)[number]) => 34 + r.small.length * 42 + r.lines.length * 56 + (r.after ? 40 : 0) + 26;
 
   const top = image ? PHOTO : 24;
   const headEnd = top + 56 + titleLines.length * 86 + (dateLine ? 52 : 0) + 28;
@@ -106,6 +107,7 @@ export async function drawCourse({ title, dateLine, photo, rows, standout, host 
       write(line, PAD + 104, at, font.name, COLOR.ink);
       at += 56;
     }
+    if (r.after) write(r.after, PAD + 104, at + 4, font.note, COLOR.green);
     y += rowHeight(r);
   });
 

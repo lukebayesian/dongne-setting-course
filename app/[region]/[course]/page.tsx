@@ -13,6 +13,7 @@ import { Pending } from "@/components/Pending";
 import { SourceNote } from "@/components/SourceNote";
 import { StatusNote } from "@/components/StatusNote";
 import { findCourse, getCourse, getFacts, getPlaces, getRegions, getStandout, peekStandout, quickly } from "@/lib/data";
+import { hasMapKey } from "@/lib/naver";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { courseJsonLd } from "@/lib/structured";
@@ -77,6 +78,7 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
         courseName={course.name}
         intro={course.intro}
         dateLabel={course.dateLabel}
+        canMeasure={hasMapKey()}
         standout={getStandout(region.slug, course.steps) ?? undefined}
         top={
           <>

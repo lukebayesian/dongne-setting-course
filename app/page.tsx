@@ -3,7 +3,7 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { Suspense } from "react";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
-import { Contrast, ContrastTitle } from "@/components/Contrast";
+import { Contrast } from "@/components/Contrast";
 import { HomeIcon } from "@/components/Icons";
 import { Bones, LoadingNote } from "@/components/Loading";
 import { Page } from "@/components/Page";
@@ -27,7 +27,7 @@ function previewOf(region: string, c: Course): PreviewCourse {
   return {
     slug: c.slug,
     name: c.name,
-    stepCount: c.steps.length,
+    steps: c.steps.map((s) => s.leaf),
     preview: c.steps.slice(0, 1).map((s) => ({
       leaf: s.leaf,
       label: s.label,
@@ -52,23 +52,6 @@ async function ContrastView({ reading }: { reading: Reading }) {
   const top = await reading;
   return top && <Contrast {...top} />;
 }
-
-async function Title({ reading }: { reading: Reading }) {
-  const top = await reading;
-  return top ? <ContrastTitle data={top.data} /> : <PlainTitle />;
-}
-
-/** 비교할 두 동네가 없거나 아직 읽는 중일 때의 제목 */
-const PlainTitle = ({ loading }: { loading?: boolean }) => (
-  <>
-    <h1 className="surprise">
-      <span>새 동네, 어디부터 </span>
-      <span>가야 할지 모르겠다면</span>
-    </h1>
-    <p className="lead">이사, 결혼, 출산, 반려동물에 필요한 곳을 새 동네에 맞춰, 할 일 순서대로 보여 드립니다.</p>
-    {loading && <LoadingNote>동네마다 답이 얼마나 다른지 불러오는 중입니다.</LoadingNote>}
-  </>
-);
 
 const ContrastLoading = () => (
   <section className="headline" aria-label="같은 질문, 다른 동네">
@@ -104,7 +87,11 @@ export default async function Home() {
           <ThemeToggle />
         </p>
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
-        {contrastReady ? <Title reading={contrast} /> : <Suspense fallback={<PlainTitle loading />}><Title reading={contrast} /></Suspense>}
+        <h1 className="surprise">
+          <span>이사 날짜만 정하면, </span>
+          <span>무엇을 준비할지 알려드려요</span>
+        </h1>
+        <p className="lead">결혼, 출산, 반려동물도 같아요. 동네와 날짜를 고르면 할 일을 날짜순으로 보여 드려요.</p>
 
         {regions.length > 0 ? (
           <>

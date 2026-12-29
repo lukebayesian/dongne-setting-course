@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { findChanges, type Comparable } from "@/lib/changes";
-import { dot } from "@/lib/genrank";
+import { monthDay } from "@/lib/genrank";
 import type { ProgressMap } from "@/lib/progress";
 import { useSavedCourses, type SavedCourse } from "@/lib/saved";
 import { daysUntil, koreanDay, today } from "@/lib/schedule";
@@ -27,7 +27,7 @@ export function Today({ saved }: { saved: [id: string, course: SavedCourse][] })
     if (!task.record) return;
     const before = saved.find(([id]) => id === task.id)?.[1].progress;
     put(task.id, { ...before, [task.leaf]: { ...task.record.value, at: now } });
-    setLast({ id: task.id, text: `${task.record.name}, ${task.record.label}으로 기록했습니다.`, before, key: Date.now() });
+    setLast({ id: task.id, text: `${task.record.name}, "${task.record.label}"로 기록했습니다.`, before, key: Date.now() });
   }
   // 누른 줄이 바뀌거나 사라지므로 되돌리기로 초점을 옮긴다.
   const focus = useCallback((button: HTMLButtonElement | null) => button?.focus({ preventScroll: true }), []);
@@ -110,13 +110,13 @@ function Tasks({ name, tasks, now, onRecord, late }: { name: string; tasks: Task
             <li key={`${t.id}/${t.leaf}`}>
               <TaskLink task={t} />
               {t.record && (
-                <button type="button" className="chip" aria-label={`${t.text}, ${t.record.label}으로 기록`} onClick={() => onRecord(t)}>
+                <button type="button" className="chip" aria-label={`${t.text}, ${t.record.label}`} onClick={() => onRecord(t)}>
                   {t.record.label}
                 </button>
               )}
               <small>
                 {t.title}, {shortDay(t.day)}, {left === 0 ? "오늘" : left > 0 ? `${left}일 남음` : `${-left}일 지남`}
-                {t.since && (t.since === now ? ", 오늘 문의함" : `, 문의한 지 ${daysUntil(now, t.since)}일`)}
+                {t.since && (t.since === now ? ", 오늘 문의했어요" : `, 문의한 지 ${daysUntil(now, t.since)}일`)}
               </small>
             </li>
           );
@@ -172,7 +172,7 @@ function NewPlaces({ saved }: { saved: [id: string, course: SavedCourse][] }) {
                   </Link>
                 )}
                 <small>
-                  {r.title}, {r.compared}단계를 {dot(r.since!)} 주 후보와 비교
+                  {r.title}, {r.compared}단계를 {monthDay(r.since!)} 후보와 비교
                 </small>
               </li>
             ))}
@@ -190,7 +190,7 @@ function NewPlaces({ saved }: { saved: [id: string, course: SavedCourse][] }) {
           ))}
         </p>
       ) : (
-        compared.length === 0 && rows.length > 0 && <p><small>새로 들어온 업체는 다음 측정이 나오면 알려 드립니다. 저장할 때와 지금의 측정 주가 같습니다.</small></p>
+        compared.length === 0 && rows.length > 0 && <p><small>새로 들어온 업체는 다음 측정이 나오면 알려 드립니다. 저장할 때와 지금이 같은 날 기준입니다.</small></p>
       )}
     </section>
   );

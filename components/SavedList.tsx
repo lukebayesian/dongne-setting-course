@@ -16,6 +16,10 @@ import { copyText } from "./send";
 import { track } from "./track";
 import { TogetherButton } from "./Together";
 
+/** 문의, 예약 버튼 위의 안내. 같은 말이 되풀이되지 않게 코스마다 첫 업체에만 붙인다. */
+const HOW = "실제로 문의하거나 예약한 뒤 눌러 주세요. 남은 일은 오늘 할 일에 자동으로 올라가요.";
+const HOW_UNDATED = "실제로 문의하거나 예약한 뒤 눌러 주세요. 코스에 날짜를 넣으면 남은 일이 오늘 할 일에 자동으로 올라가요.";
+
 /** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
 export function SavedList({ available, standouts }: { available: string[]; standouts: Record<string, Standout | null> }) {
   const { ready, courses, update } = useSavedCourses();
@@ -29,7 +33,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
     return (
       <div className="empty">
         <h2>아직 저장한 코스가 없습니다</h2>
-        <p>코스에서 업체를 고르고 저장하기를 누르면 여기에 모입니다.</p>
+        <p>날짜를 넣거나 업체를 고르고 저장하면 여기에 모입니다.</p>
         <Link className="primary" href="/">
           홈에서 코스 고르기
         </Link>
@@ -54,11 +58,12 @@ export function SavedList({ available, standouts }: { available: string[]; stand
         };
         // 날짜가 있으면 마감일이 빠른 단계부터 보여 준다.
         const steps = date ? [...c.steps].sort((a, b) => dayOf(a).localeCompare(dayOf(b))) : c.steps;
+        const firstPicked = steps.find((leaf) => picks[leaf]);
         return (
           <li key={id}>
             <h2>{canOpen ? <Link href={`/${id}`} prefetch={false}>{title}</Link> : title}</h2>
             <p>
-              {c.steps.length}단계 중 {picked.length}단계 선택{done > 0 && `, ${done}단계 마침`}
+              {c.steps.length}곳 중 {picked.length}곳 골랐어요{done > 0 && `, ${done}곳은 마쳤어요`}
               {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
             </p>
             {dateLabel && date && (
@@ -96,6 +101,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                         name={pick.name}
                         slug={pick.slug}
                         step={step}
+                        hint={leaf === firstPicked ? (date ? HOW : HOW_UNDATED) : undefined}
                         value={progressOf(c.progress, leaf, pick.slug)}
                         onChange={(next) => {
                           if (!update(id, { ...c, progress: { ...c.progress, [leaf]: next } })) setNotice({ id, text: "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다." });
@@ -106,7 +112,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                 ) : null;
               })}
             </ol>
-            {picked.length > 0 && canOpen && (
+            {(picked.length > 0 || date) && canOpen && (
               <>
                 <TogetherButton
                   id={id}

@@ -17,8 +17,8 @@ export type StepDef = {
 /** dateLabel: 일정을 계산할 때 기준이 되는 날의 이름 */
 export type CourseDef = { slug: string; name: string; dateLabel: string; intro: string; steps: StepDef[] };
 
-const CHECK = { todo: "진료 시간 확인하기", done: "확인함" };
-const VISIT = { todo: "들러 보기", done: "다녀옴" };
+const CHECK = { todo: "진료 시간 확인하기", done: "확인했어요" };
+const VISIT = { todo: "들러 보기", done: "다녀왔어요" };
 
 export const COURSES: CourseDef[] = [
   {
