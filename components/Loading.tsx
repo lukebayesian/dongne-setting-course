@@ -1,9 +1,12 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { Course } from "@/lib/data";
+import type { Course, Place, PlaceRecord, RegionCourses } from "@/lib/data";
+import { evidence } from "@/lib/genrank";
 import { dueLabel } from "@/lib/schedule";
 import { EventPhoto } from "./EventPhoto";
+import { GenRankLink, GroupHead } from "./GenRankLink";
 import { BackIcon } from "./Icons";
+import { Record } from "./Record";
 import { TabBar } from "./TabBar";
 
 /** 화면 낭독기에도 읽히는 불러오는 중 안내 */
@@ -16,19 +19,8 @@ export function LoadingNote({ children }: { children: ReactNode }) {
   );
 }
 
-/** 글이 들어올 자리. 화면이 밀리지 않게 줄 수만큼 자리를 잡아 둔다. */
-export function Bones({ lines = 3 }: { lines?: number }) {
-  return (
-    <span className="bones" aria-hidden="true">
-      {Array.from({ length: lines }, (_, i) => (
-        <i key={i} />
-      ))}
-    </span>
-  );
-}
-
-/** 이번 측정을 기다리는 동안의 코스 화면. 단계 이름은 저장본에 있어 먼저 보여 준다. */
-export function CourseLoading({ regionName, course }: { regionName: string; course: Course }) {
+/** 이번 측정을 기다리는 동안의 코스 화면. 저장본의 업체와 기준일, 출처를 먼저 보여 준다. 곧 바뀔 화면이라 고르기는 넣지 않는다. */
+export function CourseLoading({ region, course }: { region: RegionCourses["region"]; course: Course }) {
   return (
     <>
       <header className="topbar">
@@ -36,7 +28,7 @@ export function CourseLoading({ regionName, course }: { regionName: string; cour
           <BackIcon />
         </Link>
         <span>
-          {regionName} · {course.name} 코스
+          {region.label} · {course.name} 코스
         </span>
       </header>
       <main className="course" aria-busy="true">
@@ -44,7 +36,7 @@ export function CourseLoading({ regionName, course }: { regionName: string; cour
           <section className="summary">
             <div>
               <h1>
-                {regionName} {course.name} 세팅 코스
+                {region.label} {course.name} 세팅 코스
               </h1>
               <p>
                 {course.intro}, {course.steps.length}단계
@@ -54,7 +46,7 @@ export function CourseLoading({ regionName, course }: { regionName: string; cour
               <EventPhoto course={course.slug} square />
             </div>
           </section>
-          <LoadingNote>GenRank.com에서 이번 측정을 불러오는 중입니다. 몇 초 걸릴 수 있습니다.</LoadingNote>
+          <LoadingNote>저장된 결과를 먼저 보여 드려요. GenRank.com에서 새 측정을 불러오는 중입니다.</LoadingNote>
         </div>
         <ol className="steps">
           {course.steps.map((s, i) => (
@@ -63,7 +55,22 @@ export function CourseLoading({ regionName, course }: { regionName: string; cour
                 <b>{String(i + 1).padStart(2, "0")}</b> {s.label}
               </h2>
               <span className="due">{dueLabel(s.due)}</span>
-              <Bones lines={i === 0 ? 5 : 1} />
+              <GroupHead leaf={s.leaf} region={region.slug} week={s.data.week} />
+              {i === 0 ? (
+                <ul className="candidates" aria-label={`${s.label} 후보`}>
+                  {s.data.businesses.map((b) => (
+                    <li key={b.slug}>
+                      <strong>{b.name}</strong>
+                      <small className="proof">{evidence(b)}</small>
+                      <span className="extras">
+                        <GenRankLink slug={b.slug} name={b.name} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p>{s.data.businesses.map((b) => b.name).join(", ")}</p>
+              )}
             </li>
           ))}
         </ol>
@@ -73,21 +80,22 @@ export function CourseLoading({ regionName, course }: { regionName: string; cour
   );
 }
 
-export function PlaceLoading({ name, regionName }: { name: string; regionName: string }) {
+export function PlaceLoading({ place, records }: { place: Place; records: PlaceRecord[] }) {
   return (
     <>
       <header className="topbar">
         <Link href="/" aria-label="홈으로">
           <BackIcon />
         </Link>
-        <span>{regionName}</span>
+        <span>{place.region.label}</span>
       </header>
       <main className="place-page" aria-busy="true">
-        <h1>{name}</h1>
-        <LoadingNote>GenRank.com에서 이번 측정을 불러오는 중입니다.</LoadingNote>
-        <div className="record">
-          <Bones lines={5} />
-        </div>
+        <h1>{place.name}</h1>
+        <GenRankLink slug={place.slug} name={place.name} />
+        <LoadingNote>저장된 결과를 먼저 보여 드려요. 새 측정을 불러오는 중입니다.</LoadingNote>
+        {records.map((r) => (
+          <Record key={r.leaf} leaf={r.leaf} label={place.spots.find((s) => s.leaf === r.leaf)!.label} region={place.region.slug} data={r.data} business={r.business} />
+        ))}
       </main>
       <TabBar />
     </>

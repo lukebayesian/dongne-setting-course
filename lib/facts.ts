@@ -1,6 +1,6 @@
 // "이 동네에서만 보이는 것". 측정된 횟수만으로 계산하고, 없는 점수나 평가는 만들지 않는다.
 import type { Seen } from "./changes.ts";
-import { asOf, monthDay, type Business, type LeafData } from "./genrank.ts";
+import { asOf, type Business, type LeafData } from "./genrank.ts";
 
 /** links: 근거가 된 질문. 화면에서 GenRank.com 질문 페이지로 잇는다. */
 export type Fact = { title: string; detail: string; basis: string; week: string; links: { leaf: string; label: string }[] };
@@ -23,6 +23,9 @@ export function benchmark(leaves: LeafData[]): Benchmark | null {
   return { regions: shares.length, typical, week: leaves.map((l) => l.week).sort().at(-1)! };
 }
 
+/** 기준일이 다른 숫자는 견주지 않는다. 한 화면에 날짜가 섞이지 않게 한다. */
+const sameWeek = (data: LeafData, b: Benchmark | null) => (b?.week === data.week ? b : null);
+
 /** 가장 많이 언급된 업체의 언급 비율이 다른 지역보다 얼마나 높은지. 음수면 답이 더 갈린다. */
 const gapOf = (data: LeafData, b: Benchmark | null) => (b && share(data) > 0 ? share(data) - b.typical : 0);
 
@@ -32,8 +35,7 @@ const agreement = (data: LeafData) => {
   return aiCount === data.panel ? `AI 서비스 ${data.panel}종이 모두 말했어요.` : `AI 서비스 ${data.panel}종 중 ${aiCount}종이 말했어요.`;
 };
 const basisOf = (data: LeafData, b: Benchmark | null) =>
-  `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번 · ${asOf(data.week)}` +
-  (b ? ` · 다른 지역 ${b.regions}곳의 중간값 ${usualOf(data, b)}번 (${asOf(b.week)})` : "");
+  `언급 ${data.businesses[0].mentions}번 / 질문 ${data.asked}번` + (b ? ` · 다른 지역 ${b.regions}곳의 중간값 ${usualOf(data, b)}번` : "");
 
 /** 답이 한 업체로 모인 단계 */
 function gathered(step: Step, b: Benchmark | null): Fact {
@@ -70,7 +72,10 @@ function scattered(step: Step, b: Benchmark | null): Fact {
 export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | null): Fact[] {
   const measured = steps
     .filter((s) => share(s.data) > 0)
-    .map((step) => ({ step, b: others(step.leaf), share: share(step.data), gap: gapOf(step.data, others(step.leaf)) }));
+    .map((step) => {
+      const b = sameWeek(step.data, others(step.leaf));
+      return { step, b, share: share(step.data), gap: gapOf(step.data, b) };
+    });
   if (measured.length === 0) return [];
   const facts: { fact: Fact; weight: number }[] = [];
 
@@ -95,7 +100,7 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
       fact: {
         title: `AI 서비스 ${panel}종이 모두 언급한 후보가 있는 단계는 ${measured.length}단계 중 ${agreed.length}단계`,
         detail: `${shown.map((a) => `${a.step.label}의 ${a.name}`).join(", ")}${agreed.length > shown.length ? " 등" : ""}입니다.${agreed.length < measured.length ? ` 나머지 단계의 후보 가운데는 ${panel}종이 모두 언급한 업체가 없습니다.` : ""}`,
-        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI 서비스 ${panel}종 중 ${panel}종 · ${asOf(week)}`,
+        basis: `${shown.map((a) => `${a.name} ${a.mentions}번`).join(", ")} 언급 · AI 서비스 ${panel}종 중 ${panel}종`,
         week,
         links: shown.map((a) => a.step),
       },
@@ -105,16 +110,16 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
   const entered = measured.flatMap(({ step }) => {
     const { previous } = step;
     if (!previous || previous.week >= step.data.week) return [];
-    return step.data.businesses.filter((b) => !previous.slugs.includes(b.slug)).map((b) => ({ step, b, since: previous.week }));
+    return step.data.businesses.filter((b) => !previous.slugs.includes(b.slug)).map((b) => ({ step, b }));
   });
   if (entered.length > 0) {
     const shown = entered.slice(0, 3);
     facts.push({
       weight: 0,
       fact: {
-        title: `${monthDay(entered[0].since)}에는 없던 업체 ${entered.length}곳이 후보에 새로 들어왔습니다`,
+        title: `지난 측정에는 없던 업체 ${entered.length}곳이 후보에 새로 들어왔습니다`,
         detail: `${shown.map((e) => `${e.step.label}의 ${e.b.name}`).join(", ")}${entered.length > shown.length ? " 등" : ""}입니다.`,
-        basis: `${shown.map((e) => `${e.b.name} ${e.b.mentions}번`).join(", ")} 언급 · 단계마다 후보 3곳 비교 · ${asOf(entered[0].step.data.week)}`,
+        basis: `${shown.map((e) => `${e.b.name} ${e.b.mentions}번`).join(", ")} 언급 · 단계마다 후보 3곳 비교`,
         week: entered[0].step.data.week,
         links: [...new Map(shown.map((e) => [e.step.leaf, e.step])).values()],
       },
@@ -123,34 +128,35 @@ export function findFacts(steps: Step[], others: (leaf: string) => Benchmark | n
   return facts.map(({ fact }) => ({ ...fact, links: fact.links.map(({ leaf, label }) => ({ leaf, label })) }));
 }
 
-/** 공유하는 그림에 넣는 비교 하나. 그 코스에서 다른 지역과 차이가 가장 큰 단계 */
-export type Standout = { label: string; name: string; mentions: number; asked: number; week: string; usual: { regions: number; mentions: number; week: string } };
+/** 공유하는 그림에 넣는 사실 하나. 그 코스에서 다른 지역과 차이가 가장 큰 단계이고, 같은 기준일의 다른 지역이 없으면 답이 가장 모인 단계다. */
+export type Standout = { label: string; name: string; mentions: number; asked: number; week: string; usual: { regions: number; mentions: number; week: string } | null };
 
 export function standout(steps: Step[], others: (leaf: string) => Benchmark | null): Standout | null {
   const [best] = steps
-    .flatMap((step) => {
-      const b = others(step.leaf);
-      return b && share(step.data) > 0 ? [{ step, b, gap: Math.abs(gapOf(step.data, b)) }] : [];
+    .filter((step) => share(step.data) > 0)
+    .map((step) => {
+      const b = sameWeek(step.data, others(step.leaf));
+      return { step, b, gap: Math.abs(gapOf(step.data, b)) };
     })
-    .sort((x, y) => y.gap - x.gap);
+    .sort((x, y) => y.gap - x.gap || share(y.step.data) - share(x.step.data));
   if (!best) return null;
   const { label, data } = best.step;
   const [top] = data.businesses;
-  return { label, name: top.name, mentions: top.mentions, asked: data.asked, week: data.week, usual: { regions: best.b.regions, mentions: usualOf(data, best.b), week: best.b.week } };
+  return { label, name: top.name, mentions: top.mentions, asked: data.asked, week: data.week, usual: best.b && { regions: best.b.regions, mentions: usualOf(data, best.b), week: best.b.week } };
 }
 
-/** 그림에 쓰는 글. 막대의 전체 길이는 물은 횟수(asked)다. */
+/** 그림에 쓰는 글. 막대의 전체 길이는 물은 횟수(asked)다. 예전에 저장한 코스에는 기준일이 다른 중간값이 남아 있을 수 있어 뺀다. */
 export const standoutText = (s: Standout) => ({
   title: `${s.label}, AI에게 ${s.asked}번 물었더니`,
   bars: [
     { label: `가장 많이 나온 ${s.name}`, mentions: s.mentions },
-    { label: `다른 지역 ${s.usual.regions}곳의 중간값`, mentions: s.usual.mentions },
+    ...(s.usual?.week === s.week ? [{ label: `다른 지역 ${s.usual.regions}곳의 중간값`, mentions: s.usual.mentions }] : []),
   ],
   source: `출처: GenRank.com, ${asOf(s.week)}`,
 });
 
 export type Side = { region: string; place: string; question: string; week: string; asked: number; top: Business };
-export type Contrast = { leaf: string; title: string[]; high: Side; low: Side; usual: { regions: number; mentions: number; week: string } | null };
+export type Contrast = { leaf: string; title: string; high: Side; low: Side; usual: { regions: number; mentions: number } | null };
 type Region = { region: string; data: LeafData };
 
 /** 두 동네의 답이 이만큼은 달라야 홈에 올린다. */
@@ -183,16 +189,12 @@ export function contrast(leaf: string, high: Region, low: Region, b: Benchmark |
   if (share(low.data) === 0 || spreadOf(high.data, low.data) < CLEAR_CONTRAST) return null;
   const { asked, week } = high.data;
   const side = ({ region, data }: Region, place: string): Side => ({ region, place, question: data.question, week, asked, top: data.businesses[0] });
-  const [most, least] = [high.data.businesses[0].mentions, low.data.businesses[0].mentions];
+  const usual = sameWeek(high.data, b);
   return {
     leaf,
-    title: [
-      `AI에게 ${josa(h[1], "을", "를")} ${asked}번씩 물었더니`,
-      `${josa(h[0], "은", "는")} ${most === asked ? `${asked}번 모두` : `${most}번`} 같은 곳,`,
-      `${josa(l[0], "은", "는")} 많아야 ${least}번`,
-    ],
+    title: `AI에게 ${josa(h[1], "을", "를")} ${asked}번씩 물었더니`,
     high: side(high, h[0]),
     low: side(low, l[0]),
-    usual: b && { regions: b.regions, mentions: Math.round(b.typical * asked), week: b.week },
+    usual: usual && { regions: usual.regions, mentions: Math.round(usual.typical * asked) },
   };
 }

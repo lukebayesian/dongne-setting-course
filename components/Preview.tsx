@@ -1,5 +1,5 @@
-import { asOf } from "@/lib/genrank";
-import { Bones, LoadingNote } from "./Loading";
+import { GenRankLink } from "./GenRankLink";
+import { LoadingNote } from "./Loading";
 import { StepArt } from "./StepArt";
 import { SourceNote } from "./SourceNote";
 
@@ -8,14 +8,14 @@ export type PreviewCourse = {
   name: string;
   /** 코스의 단계(leaf) */
   steps: string[];
-  preview: { leaf: string; label: string; question: string; url: string; candidates: { name: string; url: string; evidence: string }[] }[];
+  preview: { leaf: string; label: string; question: string; url: string; candidates: { name: string; slug: string; evidence: string }[] }[];
   week: string;
   fromWeek: string;
   toWeek: string;
 };
 
-/** 홈의 예시. 고른 동네의 코스에서 첫 단계를 미리 보여 준다. */
-export function Preview({ region, course }: { region: { slug: string; label: string }; course: PreviewCourse }) {
+/** 홈의 예시. 고른 동네의 코스에서 첫 단계를 미리 보여 준다. loading: 이번 측정을 기다리는 동안 저장본을 먼저 보여 준다. */
+export function Preview({ region, course, loading }: { region: { slug: string; label: string }; course: PreviewCourse; loading?: boolean }) {
   return (
     <>
       <h2>
@@ -28,6 +28,8 @@ export function Preview({ region, course }: { region: { slug: string; label: str
         </a>
         라고 물은 결과이고, 코스를 열면 나머지 단계도 볼 수 있습니다.
       </p>
+      {loading && <LoadingNote>저장된 결과를 먼저 보여 드려요. 새 측정을 불러오는 중입니다.</LoadingNote>}
+      <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
       <div className="preview">
         <ol>
           {course.preview.map((step, i) => (
@@ -41,33 +43,13 @@ export function Preview({ region, course }: { region: { slug: string; label: str
                   <li key={b.name}>
                     <strong>{b.name}</strong>
                     <small>{b.evidence}</small>
-                    <small className="cite">
-                      {asOf(course.week)}{" "}
-                      <a href={b.url} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
-                        출처: GenRank.com
-                      </a>
-                    </small>
+                    <GenRankLink slug={b.slug} name={b.name} />
                   </li>
                 ))}
               </ul>
             </li>
           ))}
         </ol>
-      </div>
-      <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
-    </>
-  );
-}
-
-export function PreviewLoading({ region, course }: { region: { label: string }; course: { name: string } }) {
-  return (
-    <>
-      <h2>
-        예시: {region.label} {course.name} 코스
-      </h2>
-      <LoadingNote>이번 측정을 불러오는 중입니다.</LoadingNote>
-      <div className="preview">
-        <Bones lines={6} />
       </div>
     </>
   );

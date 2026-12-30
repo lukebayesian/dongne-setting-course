@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { findChanges, type Seen } from "@/lib/changes";
 import type { Standout } from "@/lib/facts";
-import { asOf, businessUrl, evidence, monthDay, questionUrl, type Business } from "@/lib/genrank";
+import { asOf, evidence, monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { progressOf, stateLabel } from "@/lib/progress";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { findStep } from "@/lib/courses";
@@ -13,6 +13,7 @@ import { MAX_COMPARE, type Shared } from "@/lib/together";
 import { EventPhoto } from "./EventPhoto";
 import { Guides } from "./Guides";
 import { Celebrate } from "./Celebrate";
+import { GenRankLink, GroupHead } from "./GenRankLink";
 import { BackIcon, CheckIcon, ShareIcon } from "./Icons";
 import { Compare } from "./Compare";
 import { LeaveGuard } from "./LeaveGuard";
@@ -41,7 +42,6 @@ type Step = {
   /** 저장본에 있는 이전 측정의 후보 */
   previous: Seen | null;
   /** 이 단계만 저장본일 때 그 측정 주 */
-  storedWeek: string | null;
 };
 type Props = {
   regionSlug: string;
@@ -320,7 +320,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             regionName={regionName}
             dateLabel={dateLabel}
             date={date}
-            rows={steps.map((s) => ({ leaf: s.leaf, label: s.label, slug: picks[s.leaf].slug, name: picks[s.leaf].name, due: s.due, day: date && dueDay(date, s.due) }))}
+            rows={steps.map((s) => ({ leaf: s.leaf, label: s.label, slug: picks[s.leaf].slug, name: picks[s.leaf].name, week: s.businesses.some((b) => b.slug === picks[s.leaf].slug) ? s.week : undefined, due: s.due, day: date && dueDay(date, s.due) }))}
             shared={{ picks, date, compare: basket }}
             standout={standout}
             canMeasure={canMeasure}
@@ -352,7 +352,10 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                 </h2>
                 {picked && (
                   <p className="picked">
-                    <strong>{picked.name}</strong>
+                    <span>
+                      <strong>{picked.name}</strong>
+                      <GenRankLink slug={picked.slug} name={picked.name} small />
+                    </span>
                     {!(isOpen && showAll) && (
                       <button type="button" className="chip" aria-label={`${step.label} 다시 고르기`} onClick={() => repick(step.leaf)}>
                         다시 고르기
@@ -364,13 +367,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                   <StepArt leaf={step.leaf} />
                   <p className="task">{step.task}</p>
                   <Guides course={courseSlug} leaf={step.leaf} label={step.label} />
-                  <p className="from">
-                    <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener">
-                      출처: GenRank.com “{step.question}”
-                    </a>
-                    {step.storedWeek && <span>저장된 측정본, {asOf(step.storedWeek)}</span>}
-                  </p>
                   {step.businesses.length === 0 && <p className="hint">이번 측정에서는 이 단계에 언급된 업체가 없습니다. 다음 측정을 기다리거나 다른 단계를 먼저 골라 보세요.</p>}
+                  {step.businesses.length > 0 && <GroupHead leaf={step.leaf} region={regionSlug} week={step.week} />}
                   <ul className="candidates" aria-label={`${step.label} 후보`}>
                     {step.businesses.map((b) => (
                       <li key={b.slug} hidden={onlyPicked && b.slug !== picked.slug} data-picked={picked?.slug === b.slug || undefined}>
@@ -388,25 +386,24 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                             고르기
                           </button>
                         )}
-                        <small className="proof">{evidence(b)} · <span className="nowrap">{asOf(step.week)}</span></small>
+                        <small className="proof">{evidence(b)}</small>
+                        <span className="extras">
+                          <GenRankLink slug={b.slug} name={b.name} />
+                          <Link className="chip" href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
+                            업체 정보
+                            <Pending />
+                          </Link>
+                        </span>
                         <span className="tools">
                           <button type="button" className="chip" disabled={!ready} aria-pressed={basket[step.leaf]?.includes(b.slug) ?? false} aria-label={`${b.name} 비교 담기`} onClick={() => putInBasket(step.leaf, b.slug)}>
                             {basket[step.leaf]?.includes(b.slug) ? "비교에 담음" : "비교 담기"}
                           </button>
                           <MapLinks regionName={regionName} name={b.name} />
                         </span>
-                        <span className="extras">
-                          <Link href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>
-                            업체 정보
-                            <Pending />
-                          </Link>
-                          <a href={businessUrl(b.slug)} target="_blank" rel="noopener" aria-label={`${b.name}, GenRank.com 업체 페이지`}>
-                            GenRank.com
-                          </a>
-                        </span>
                       </li>
                     ))}
                   </ul>
+                  <p className="from">AI에게 한 질문: “{step.question}”</p>
                   <Compare
                     regionSlug={regionSlug}
                     step={step}
@@ -415,7 +412,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     onPick={(b) => pick(step, b)}
                     onRemove={(slug) => putInBasket(step.leaf, slug)}
                   />
-                  {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다. <a href={businessUrl(picked.slug)} target="_blank" rel="noopener">GenRank.com에서 보기</a></p>}
+                  {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다.</p>}
                   {picked && (
                     <div className="after">
                       <button type="button" className="quiet" aria-label={`${picked.name} 선택 취소`} onClick={() => unpick(step.leaf)}>

@@ -60,31 +60,31 @@ export function findCourse(regionSlug: string, courseSlug: string) {
 
 /** live: 이번 측정을 API에서 읽었다. previous: 저장본이 더 이전 측정일 때, 그때의 후보. */
 export type LiveStep = Course["steps"][number] & { live: boolean; previous: { week: string; slugs: string[] } | null };
-export type Status = "live" | "partial" | "stored";
+export type Status = "live" | "stored";
 
-/** 코스에 필요한 질문만 API에서 읽고, 읽지 못한 단계는 저장본으로 채운다. */
+/** 코스에 필요한 질문만 API에서 읽는다. 하나라도 읽지 못하면 모든 단계를 저장본으로 보여 줘, 한 코스에 기준일이 섞이지 않게 한다. */
 export const getCourse = cache(async (regionSlug: string, courseSlug: string) => {
   const found = findCourse(regionSlug, courseSlug);
   if (!found) return null;
   const { region, course, others } = found;
   const fresh = await readLeaves(regionSlug, course.steps.map((s) => s.leaf));
+  const status: Status = fresh.size === course.steps.length ? "live" : "stored";
   const steps: LiveStep[] = course.steps.map((s) => {
     const data = fresh.get(s.leaf);
-    if (!data) return { ...s, live: false, previous: null };
+    if (!data || status === "stored") return { ...s, live: false, previous: null };
     const older = s.data.week < data.week;
     return { ...s, data, live: true, previous: older ? { week: s.data.week, slugs: s.data.businesses.map((b) => b.slug) } : null };
   });
-  const lives = steps.filter((s) => s.live).length;
-  const status: Status = lives === steps.length ? "live" : lives > 0 ? "partial" : "stored";
   return { region, course: { ...course, steps }, others, status };
 });
 
-/** API를 부르지 않고, 이미 읽어 둔 이번 측정으로만 만든 단계별 후보. 읽지 않은 단계는 저장본의 후보다. */
+/** API를 부르지 않고, 이미 읽어 둔 이번 측정으로만 만든 단계별 후보. 읽지 않은 단계가 있으면 코스 화면처럼 모두 저장본의 후보다. */
 export async function peekCourse(regionSlug: string, courseSlug: string): Promise<(Comparable & { live: boolean })[] | null> {
   const found = findCourse(regionSlug, courseSlug);
   if (!found) return null;
   const { steps } = found.course;
-  const fresh = await peekLeaves(regionSlug, steps.map((s) => s.leaf));
+  const read = await peekLeaves(regionSlug, steps.map((s) => s.leaf));
+  const fresh = read.size === steps.length ? read : new Map<string, LeafData>();
   return steps.map((s) => {
     const data = fresh.get(s.leaf) ?? s.data;
     const previous = s.data.week < data.week ? { week: s.data.week, slugs: s.data.businesses.map((b) => b.slug) } : null;
@@ -111,18 +111,19 @@ export const getStandout = (regionSlug: string, steps: Course["steps"]): Standou
 
 /**
  * 링크 미리보기 그림에 넣는 비교. 화면이 이미 읽어 둔 측정을 써서 화면과 측정 주가 같다. API는 부르지 않는다.
- * complete: 모든 단계를 읽어 두었다. 아니면 빠진 단계는 저장본이라, 그림을 오래 캐시하지 않는다.
+ * complete: 모든 단계를 읽어 두었다. 아니면 모두 저장본으로 그리고, 그림을 오래 캐시하지 않는다.
  */
 export async function peekStandout(regionSlug: string, steps: Course["steps"]) {
-  const fresh = await peekRecent(regionSlug, steps.map((s) => s.leaf));
+  const read = await peekRecent(regionSlug, steps.map((s) => s.leaf));
+  const complete = read.size === steps.length;
+  const fresh = complete ? read : new Map<string, LeafData>();
   const fact = getStandout(regionSlug, steps.map((s) => ({ ...s, data: fresh.get(s.leaf) ?? s.data })));
-  return { fact, week: fact?.week ?? (fresh.get(steps[0].leaf) ?? steps[0].data).week, complete: fresh.size === steps.length };
+  return { fact, week: fact?.week ?? (fresh.get(steps[0].leaf) ?? steps[0].data).week, complete };
 }
 
 /**
  * 지금 사는 동네와 새 동네의 차이. API는 부르지 않는다.
- * 새 동네는 코스 화면이 방금 읽은 측정을 그대로 써서, 한 화면에서 같은 업체의 횟수가 다르게 보이지 않게 한다.
- * 지금 동네는 같은 주의 측정이 있으면 그것을, 없으면 저장본을 쓰고 기준일을 함께 보인다.
+ * 두 동네의 이번 측정을 모두 읽어 두었으면 그것을, 아니면 둘 다 저장본을 써서 기준일이 같은 숫자끼리만 견준다.
  */
 export async function getBetween(courseSlug: string, fromSlug: string, toSlug: string): Promise<Between | null> {
   const found = findCourse(toSlug, courseSlug);
@@ -132,17 +133,18 @@ export async function getBetween(courseSlug: string, fromSlug: string, toSlug: s
   const both = course.steps.filter((s) => (from.leaves[s.leaf]?.businesses.length ?? 0) > 0);
   const leaves = both.map((s) => s.leaf);
   const [a, b] = await Promise.all([peekLeaves(fromSlug, leaves), peekLeaves(toSlug, leaves)]);
-  const pairs = both.map((s) => {
-    const to = b.get(s.leaf) ?? s.data;
-    const kept = from.leaves[s.leaf];
-    const read = a.get(s.leaf);
-    return { step: s, from: { label: from.label, data: read?.businesses.length && kept.week !== to.week ? read : kept }, to: { label: region.label, data: to } };
-  });
+  const read = leaves.every((l) => a.has(l) && b.has(l));
+  const pairs = both.map((s) => ({
+    step: s,
+    from: { label: from.label, data: read ? a.get(s.leaf)! : from.leaves[s.leaf] },
+    to: { label: region.label, data: read ? b.get(s.leaf)! : s.data },
+  }));
   const rows = pairs.flatMap((p) => difference(p.step, p.from, p.to) ?? []).sort((x, y) => y.gap - x.gap);
   const names = pairs.length > 0 ? placeNames(pairs[0].from, pairs[0].to) : [from.label, region.label];
   return {
     from: { slug: fromSlug, name: names[0] },
     to: { slug: toSlug, name: names[1] },
+    week: (pairs[0]?.to.data ?? course.steps[0].data).week,
     rows,
     missing: course.steps.filter((s) => !rows.some((r) => r.leaf === s.leaf)).map((s) => s.label),
   };
@@ -224,6 +226,16 @@ export function getPlaces(): Map<string, Place> {
   return all;
 }
 
+/** 이번 측정을 기다리는 동안 먼저 보여 줄 저장본의 기록 */
+export const storedRecords = (place: Place, step?: string): PlaceRecord[] =>
+  place.spots
+    .filter((s, i, all) => (step && all.some((x) => x.leaf === step) ? s.leaf === step : true) && all.findIndex((x) => x.leaf === s.leaf) === i)
+    .flatMap(({ leaf }) => {
+      const data = place.region.leaves[leaf];
+      const business = data?.businesses.find((b) => b.slug === place.slug);
+      return business ? [{ leaf, data, business, live: false }] : [];
+    });
+
 export type PlaceRecord = { leaf: string; data: LeafData; business: Business; live: boolean };
 
 /**
@@ -260,5 +272,7 @@ export const getPlace = cache(async (slug: string, step: string | undefined) => 
       if (!place.spots.some((s) => s.leaf === step)) place = { ...place, spots: [...place.spots, ...spots] };
     }
   }
-  return place && records.size > 0 ? { place, records: [...records.values()], known: getPlaces().has(slug) } : null;
+  // 단계마다 측정 주가 다르면 가장 최근 주만 보여 줘 기준일을 하나로 맞춘다.
+  const newest = [...records.values()].map((r) => r.data.week).sort().at(-1);
+  return place && newest ? { place, records: [...records.values()].filter((r) => r.data.week === newest), known: getPlaces().has(slug) } : null;
 });

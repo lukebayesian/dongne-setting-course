@@ -20,9 +20,9 @@ export type PickerRegion = {
 };
 
 /** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실 */ fact: ReactNode };
 
-export function CoursePicker({ regions, initialRegion, exampleCourse, example }: Props) {
+export function CoursePicker({ regions, initialRegion, exampleCourse, example, fact }: Props) {
   const [regionSlug, setRegionSlug] = useState(initialRegion);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
@@ -118,6 +118,8 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example }:
       </section>
 
       <Planner region={region} />
+
+      <div className="fact">{fact}</div>
 
       <section className="block">
         <h2>날짜를 아직 모른다면</h2>

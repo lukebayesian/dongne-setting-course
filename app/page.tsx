@@ -5,14 +5,13 @@ import { Suspense } from "react";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
 import { Contrast } from "@/components/Contrast";
 import { HomeIcon } from "@/components/Icons";
-import { Bones, LoadingNote } from "@/components/Loading";
 import { Page } from "@/components/Page";
-import { Preview, PreviewLoading, type PreviewCourse } from "@/components/Preview";
+import { Preview, type PreviewCourse } from "@/components/Preview";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
 import { getContrast, getCourse, getRegions, getStoredContrast, quickly, within, type Course } from "@/lib/data";
-import { businessUrl, evidence, questionUrl } from "@/lib/genrank";
+import { evidence, questionUrl } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME } from "@/lib/site";
 
@@ -33,7 +32,7 @@ function previewOf(region: string, c: Course): PreviewCourse {
       label: s.label,
       question: s.data.question,
       url: questionUrl(s.leaf, region),
-      candidates: s.data.businesses.map((b) => ({ name: b.name, url: businessUrl(b.slug), evidence: evidence(b) })),
+      candidates: s.data.businesses.map((b) => ({ name: b.name, slug: b.slug, evidence: evidence(b) })),
     })),
     week,
     fromWeek,
@@ -53,18 +52,11 @@ async function ContrastView({ reading }: { reading: Reading }) {
   return top && <Contrast {...top} />;
 }
 
-const ContrastLoading = () => (
-  <section className="headline" aria-label="같은 질문, 다른 동네">
-    <LoadingNote>두 동네의 이번 측정을 불러오는 중입니다.</LoadingNote>
-    <Bones lines={6} />
-  </section>
-);
-
 export default async function Home() {
   await connection();
   const contrast = within(PATIENCE, getContrast()).then((found) => found ?? getStoredContrast());
   const example = within(PATIENCE, getCourse(EXAMPLE.region, EXAMPLE.course));
-  // 캐시에 있으면 바로 그리고, 아니면 나머지 화면을 먼저 보낸 뒤 불러오는 중으로 표시한다.
+  // 캐시에 있으면 바로 그리고, 아니면 저장본을 먼저 보여 준 뒤 이번 측정으로 바꾼다.
   const [contrastReady, exampleReady] = await Promise.all([quickly(contrast), quickly(example)]);
   const regions: PickerRegion[] = getRegions().map(({ region, courses }) => ({
     slug: region.slug,
@@ -75,6 +67,7 @@ export default async function Home() {
   }));
   const first = regions.find((r) => r.slug === EXAMPLE.region);
   const firstCourse = first?.courses.find((c) => c.slug === EXAMPLE.course) ?? first?.courses[0];
+  const storedContrast = getStoredContrast();
   const exampleView = first && firstCourse && <Example region={first} stored={firstCourse} reading={example} />;
 
   return (
@@ -95,8 +88,7 @@ export default async function Home() {
 
         {regions.length > 0 ? (
           <>
-            <CoursePicker regions={regions} initialRegion={EXAMPLE.region} exampleCourse={EXAMPLE.course} example={exampleReady ? exampleView : first && firstCourse && <Suspense fallback={<PreviewLoading region={first} course={firstCourse} />}>{exampleView}</Suspense>} />
-            {contrastReady ? <ContrastView reading={contrast} /> : <Suspense fallback={<ContrastLoading />}><ContrastView reading={contrast} /></Suspense>}
+            <CoursePicker regions={regions} initialRegion={EXAMPLE.region} exampleCourse={EXAMPLE.course} example={exampleReady ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>} fact={contrastReady ? <ContrastView reading={contrast} /> : <Suspense fallback={storedContrast && <Contrast {...storedContrast} loading />}><ContrastView reading={contrast} /></Suspense>} />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
               {groupBySido(regions).map((g) => (

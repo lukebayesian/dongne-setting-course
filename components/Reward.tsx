@@ -7,13 +7,14 @@ import { mapQuery, naverMapUrl } from "@/lib/share";
 import type { Shared } from "@/lib/together";
 import { drawCourse } from "./drawCourse";
 import { eventPhoto } from "./EventPhoto";
+import { GenRankLink, WeekTag } from "./GenRankLink";
 import { LiveCard } from "./LiveCard";
 import { Mascot } from "./Mascot";
 import { copyText } from "./send";
 import { useSharedLink } from "./Together";
 import { track } from "./track";
 
-export type RewardRow = { leaf: string; label: string; slug: string; name: string; due: Due; day?: string };
+export type RewardRow = { leaf: string; label: string; slug: string; name: string; /** 후보에 있던 측정 주 */ week?: string; due: Due; day?: string };
 type Props = {
   id: string;
   title: string;
@@ -121,6 +122,11 @@ export function Reward({ id, title, regionName, dateLabel, date, rows, shared, s
           <Mascot course={course} />
         </div>
         <h3>{placed ? "가까운 순서로 도는 동선" : date ? "마감이 빠른 순서" : "준비하는 순서"}</h3>
+        {rows.every((r) => r.week) && (
+          <p className="as-of">
+            <WeekTag week={rows[0].week!} /> 출처: GenRank.com
+          </p>
+        )}
         <ol>
           {list.map((r, i) => {
             const leg = legAfter(i);
@@ -132,7 +138,10 @@ export function Reward({ id, title, regionName, dateLabel, date, rows, shared, s
                     {r.label}
                     {date && `, ${dueText(date, r.due)}`}
                   </small>
-                  <strong>{r.name}</strong>
+                  <strong>
+                    {r.name}
+                  </strong>
+                  <GenRankLink slug={r.slug} name={r.name} small />
                   {placed && !placed.found[r.leaf] && <small>위치를 찾지 못해 동선에서 뺐습니다</small>}
                 </span>
                 {leg !== undefined && <em>{leg ? legText(leg) : "차로 가는 길을 찾지 못했습니다"}</em>}

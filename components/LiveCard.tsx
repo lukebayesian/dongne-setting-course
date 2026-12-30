@@ -37,7 +37,7 @@ export function PopNumber({ value, unit }: { value: number; unit: string }) {
     const eye = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
       eye.disconnect();
-      el.animate([{ transform: "scale(1)" }, { transform: "scale(1.35)", offset: 0.4 }, { transform: "scale(1)" }], { duration: 600, easing: "ease-out" });
+      el.animate([{ transform: "scale(1)" }, { transform: "scale(1.12)", offset: 0.4 }, { transform: "scale(1)" }], { duration: 600, easing: "ease-out" });
     });
     eye.observe(el);
     return () => eye.disconnect();

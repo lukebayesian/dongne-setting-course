@@ -8,6 +8,7 @@ import { useSavedCourses } from "@/lib/saved";
 import { dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, today } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { DeleteCourse } from "./DeleteCourse";
+import { GenRankLink, WeekTag } from "./GenRankLink";
 import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
 import { Progress } from "./Progress";
@@ -58,6 +59,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
         };
         // 날짜가 있으면 마감일이 빠른 단계부터 보여 준다.
         const steps = date ? [...c.steps].sort((a, b) => dayOf(a).localeCompare(dayOf(b))) : inOrder(course, c.steps);
+        const weeks = [...new Set(steps.flatMap((leaf) => (picks[leaf] && c.seen?.[leaf]?.slugs.includes(picks[leaf].slug) ? [c.seen[leaf].week] : [])))];
         const firstPicked = steps.find((leaf) => picks[leaf]);
         return (
           <li key={id}>
@@ -72,6 +74,11 @@ export function SavedList({ available, standouts }: { available: string[]; stand
               </p>
             )}
             {dateLabel && !date && canOpen && <p>코스에서 {dateLabel}을 넣으면 단계별 마감일이 여기에 함께 보입니다.</p>}
+            {weeks.length === 1 && (
+              <p className="as-of">
+                고른 업체 <WeekTag week={weeks[0]} /> 출처: GenRank.com
+              </p>
+            )}
             <ol className="picks" aria-label={`${title}에서 고른 업체`}>
               {steps.map((leaf) => {
                 const pick = picks[leaf];
@@ -95,6 +102,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                         </Link>
                       </strong>
                     ) : <span className="none">아직 안 고름</span>}
+                    {pick && <GenRankLink slug={pick.slug} name={pick.name} />}
                     {pick && <MapLinks regionName={c.regionName} name={pick.name} />}
                     {pick && (
                       <Progress

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useId, useRef } from "react";
 import { monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
+import { GenRankLink } from "./GenRankLink";
 
 type Props = {
   regionSlug: string;
@@ -72,6 +73,14 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
               {businesses.map((b) => (
                 <td key={b.slug} className="week">
                   {monthDay(step.week)}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th scope="row">측정 결과</th>
+              {businesses.map((b) => (
+                <td key={b.slug}>
+                  <GenRankLink slug={b.slug} name={b.name} small text="보기" />
                 </td>
               ))}
             </tr>

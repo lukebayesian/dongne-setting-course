@@ -180,7 +180,7 @@ test("언급 횟수는 저장본에서도 물은 횟수를 넘지 않는다", ()
 });
 
 test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () => {
-  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [10], "2026-12-20")));
+  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [10], "2026-12-27")));
   assert.equal(benchmark([leaf(24, [10])]), null, "비교할 지역이 적으면 말하지 않는다");
   const steps = [
     { leaf: "a", label: "가", data: leaf(24, [23, 5], "2026-12-27", 6), previous: { week: "2026-12-20", slugs: ["s0"] } },
@@ -189,24 +189,27 @@ test("숨은 사실은 측정된 횟수와 측정 주를 근거로 단다", () =
   ];
   const facts = findFacts(steps, () => typical);
   assert.deepEqual(facts.map((f) => [f.links.map((l) => l.leaf).join(), f.basis]), [
-    ["a", "언급 23번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
-    ["b", "언급 6번 / 질문 24번 · 12월 27일 기준 · 다른 지역 11곳의 중간값 10번 (12월 20일 기준)"],
-    ["a", "업체0 23번 언급 · AI 서비스 6종 중 6종 · 12월 27일 기준"],
-    ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교 · 12월 27일 기준"],
+    ["a", "언급 23번 / 질문 24번 · 다른 지역 11곳의 중간값 10번"],
+    ["b", "언급 6번 / 질문 24번 · 다른 지역 11곳의 중간값 10번"],
+    ["a", "업체0 23번 언급 · AI 서비스 6종 중 6종"],
+    ["a", "업체1 5번 언급 · 단계마다 후보 3곳 비교"],
   ]);
   assert.match(facts[0].detail, /보통 10번이라 13번 더 많아요. AI 서비스 6종이 모두/);
   assert.match(facts[1].detail, /보통 10번이라 4번 적어요/);
   assert.deepEqual(findFacts([steps[2]], () => typical), []);
+  const older = benchmark(Array.from({ length: 11 }, () => leaf(24, [10], "2026-12-20")));
+  assert.ok(findFacts(steps, () => older).every((f) => !/다른 지역/.test(f.basis + f.detail)), "기준일이 다른 중간값은 쓰지 않는다");
 });
 
 test("홈의 대표 사실은 같은 주에 같은 질문을 한 두 동네만 견준다", () => {
   const at = (region: string, place: string, top: number, week = "2026-12-27", asked = 24) => ({ region, data: { ...leaf(asked, [top], week), question: `${place} 인테리어 업체 추천해 줘` } });
   const [high, low] = [at("a", "일산", 22), at("b", "종로", 5)];
-  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [14], "2026-12-20")));
+  const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [14], "2026-12-27")));
   const found = contrast("x", high, low, typical)!;
-  assert.deepEqual(found.title, ["AI에게 인테리어 업체를 24번씩 물었더니", "일산은 22번 같은 곳,", "종로는 많아야 5번"]);
-  assert.deepEqual(found.usual, { regions: 11, mentions: 14, week: "2026-12-20" });
-  assert.equal(contrast("x", at("a", "용산", 24), low, null)!.title[1], "용산은 24번 모두 같은 곳,");
+  assert.equal(found.title, "AI에게 인테리어 업체를 24번씩 물었더니");
+  assert.deepEqual([found.high.place, found.high.top.mentions, found.low.place, found.low.top.mentions], ["일산", 22, "종로", 5]);
+  assert.deepEqual(found.usual, { regions: 11, mentions: 14 });
+  assert.equal(contrast("x", high, low, { ...typical!, week: "2026-12-20" })!.usual, null, "기준일이 다른 중간값은 쓰지 않는다");
   assert.equal(contrast("x", high, at("b", "종로", 5, "2026-12-20"), null), null, "측정 주가 다르면 견주지 않는다");
   assert.equal(contrast("x", high, at("b", "종로", 5, "2026-12-27", 20), null), null, "물은 횟수가 다르면 견주지 않는다");
   assert.equal(contrast("x", high, at("b", "종로", 18), null), null, "차이가 뚜렷하지 않으면 올리지 않는다");
@@ -219,9 +222,13 @@ test("공유 그림의 비교는 다른 지역과 차이가 가장 큰 단계를
   const data = (mentions: number) => ({ question: "", week: "2026-12-20", fromWeek: "", toWeek: "", asked: 24, panel: 6, named: 5, businesses: [{ name: "가", slug: "a", mentions, aiCount: 3 }] });
   const steps = [{ leaf: "x", label: "사진", data: data(13) }, { leaf: "y", label: "부케", data: data(4) }];
   const s = standout(steps, () => ({ regions: 60, typical: 0.5, week: "2026-12-20" }))!;
-  assert.deepEqual([s.label, s.mentions, s.usual.mentions], ["부케", 4, 12]);
+  assert.deepEqual([s.label, s.mentions, s.usual?.mentions], ["부케", 4, 12]);
   assert.equal(standoutText(s).title, "부케, AI에게 24번 물었더니");
-  assert.equal(standout(steps, () => null), null, "견줄 지역이 없으면 비교하지 않는다");
+  for (const others of [() => null, () => ({ regions: 60, typical: 0.5, week: "2026-12-13" })]) {
+    const alone = standout(steps, others)!;
+    assert.deepEqual([alone.label, alone.usual, standoutText(alone).bars.length], ["사진", null, 1], "같은 기준일의 다른 지역이 없으면 답이 가장 모인 단계만 보인다");
+  }
+  assert.equal(standoutText({ ...s, week: "2026-12-27" }).bars.length, 1, "예전에 저장한 비교도 기준일이 다르면 뺀다");
 });
 
 test("새로 들어온 업체는 더 새로운 측정이 있는 단계만 비교한다", () => {
@@ -384,9 +391,7 @@ test("두 동네의 차이를 문장으로 만든다", () => {
   assert.match(difference(step, side("송파", "나", 7), side("수원", "가", 14))!.title, /수원에서는 AI들이 대체로 같은 곳을 말해요/);
   assert.match(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.title, /같은 이름/);
   assert.match(difference(step, side("수원", "가", 13), side("송파", "나", 11))!.title, /비슷해요/);
-  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27"))!.basis, "수원은 12월 20일, 송파는 12월 27일 기준", "기준일이 다르면 둘 다 적는다");
-  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6))!.basis, "12월 20일 기준");
-  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2027-01-17")), null, "겹치는 기간이 없으면 견주지 않는다");
+  assert.equal(difference(step, side("수원", "가", 5), side("송파", "가", 6, "2026-12-27")), null, "기준일이 다르면 견주지 않는다");
 });
 
 test("예약이 필요 없는 단계는 한 번에 마친다", () => {

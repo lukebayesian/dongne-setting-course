@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useId, useState } from "react";
 import type { Between as Data, Difference } from "@/lib/between";
-import { questionUrl } from "@/lib/genrank";
+import { asOf, questionUrl } from "@/lib/genrank";
 import { StepArt } from "./StepArt";
 
 type Props = { course: string; region: string; groups: { sido: string; regions: { slug: string; label: string }[] }[] };
@@ -86,7 +86,7 @@ export function Between({ course, region, groups }: Props) {
               </details>
             )}
             <p className="hint">
-              두 동네에 같은 질문을 한 결과입니다. 출처: GenRank.com
+              두 동네에 같은 주에 같은 질문을 한 결과입니다. {asOf(data.week)}. 출처: GenRank.com
               {data.missing.length > 0 && `. ${data.missing.join(", ")} 단계는 한쪽 동네에 데이터가 없어 비교하지 못했습니다.`}
             </p>
           </>
@@ -102,7 +102,6 @@ function Row({ row, data }: { row: Difference; data: Data }) {
       <h3>{row.title}</h3>
       <StepArt leaf={row.leaf} />
       <p>{row.detail}</p>
-      <small>{row.basis}</small>
       <small className="cites">
         {[data.from, data.to].map((side) => (
           <a key={side.slug} href={questionUrl(row.leaf, side.slug)} target="_blank" rel="noopener">

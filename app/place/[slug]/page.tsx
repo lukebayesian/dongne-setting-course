@@ -4,17 +4,19 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { Suspense } from "react";
 import { AskCopy } from "@/components/AskCopy";
+import { GenRankLink } from "@/components/GenRankLink";
 import { BackIcon } from "@/components/Icons";
 import { PlaceLoading } from "@/components/Loading";
 import { MapLinks } from "@/components/MapLinks";
+import { Record } from "@/components/Record";
 import { SourceNote } from "@/components/SourceNote";
 import { Page } from "@/components/Page";
 import { StepArt } from "@/components/StepArt";
 import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
 import { askText } from "@/lib/ask";
-import { getPlace, getPlaces, quickly } from "@/lib/data";
-import { businessUrl, evidence, monthDay, questionUrl } from "@/lib/genrank";
+import { getPlace, getPlaces, quickly, storedRecords } from "@/lib/data";
+import { evidence } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -62,7 +64,7 @@ export default async function PlacePage(props: Props) {
     if (!(await reading)) notFound();
   } else if (!(await quickly(reading))) {
     return (
-      <Suspense fallback={<PlaceLoading name={known.name} regionName={known.region.label} />}>
+      <Suspense fallback={<PlaceLoading place={known} records={storedRecords(known, asked.step)} />}>
         <PlaceView reading={reading} direct={!asked.step} />
       </Suspense>
     );
@@ -76,8 +78,8 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
   if (!found) return null;
   const { place, records } = found;
   const { region } = place;
-  const first = records.find((r) => r.live) ?? records[0];
-  const status = records.every((r) => r.live) ? "live" : records.some((r) => r.live) ? "partial" : "stored";
+  const first = records[0];
+  const status = first.live ? "live" : "stored";
   const label = (leaf: string) => place.spots.find((s) => s.leaf === leaf)?.label ?? "";
   const back = place.spots.find((s) => s.leaf === first.leaf) ?? place.spots[0];
 
@@ -114,9 +116,10 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
         <p className="lead">
           {region.fullName}에서 AI 답변에 자주 언급된 {label(first.leaf)} 업체입니다.
         </p>
+        <GenRankLink slug={place.slug} name={place.name} />
         <StatusNote
           status={status}
-          week={(records.find((r) => !r.live) ?? first).data.week} stored={records.filter((r) => !r.live).map((r) => label(r.leaf))}
+          week={first.data.week}
           reason={
             direct && (
               <>
@@ -126,34 +129,8 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
           }
         />
 
-        {records.map(({ leaf, data, business }) => (
-          <section key={leaf} className="record">
-            <h2>{label(leaf)} 단계의 언급 기록</h2>
-            <dl>
-              <div>
-                <dt>언급 횟수</dt>
-                <dd>
-                  {business.mentions}번 <small>질문 {data.asked}번 중</small>
-                </dd>
-              </div>
-              <div>
-                <dt>언급한 AI 서비스</dt>
-                <dd>
-                  {business.aiCount}종 <small>{data.panel}종 중</small>
-                </dd>
-              </div>
-              <div>
-                <dt>기준일</dt>
-                <dd>{monthDay(data.week)}</dd>
-              </div>
-            </dl>
-            <p>
-              AI에게 한 질문: “{data.question}”{" "}
-              <a href={questionUrl(leaf, region.slug)} target="_blank" rel="noopener">
-                GenRank.com에서 질문 보기
-              </a>
-            </p>
-          </section>
+        {records.map((r) => (
+          <Record key={r.leaf} leaf={r.leaf} label={label(r.leaf)} region={region.slug} data={r.data} business={r.business} />
         ))}
 
         {asks.length > 0 && (
@@ -183,11 +160,6 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
           <h2>위치와 연락처</h2>
           <p>연락처와 위치는 지도에서 확인해 주세요. 같은 이름의 다른 업체가 나올 수 있습니다.</p>
           <MapLinks regionName={region.label} name={place.name} />
-          <p>
-            <a href={businessUrl(place.slug)} target="_blank" rel="noopener">
-              GenRank.com 업체 페이지 보기
-            </a>
-          </p>
         </section>
 
         <p className="basis">언급 횟수는 AI 답변에 이름이 나온 횟수이고, 품질이나 만족도를 뜻하지 않습니다.</p>

@@ -50,7 +50,7 @@ export default async function CoursePage({ params }: Props) {
   const reading = getCourse(p.region, p.course);
   if (await quickly(reading)) return <CourseView reading={reading} />;
   return (
-    <Suspense fallback={<CourseLoading regionName={known.region.label} course={known.course} />}>
+    <Suspense fallback={<CourseLoading region={known.region} course={known.course} />}>
       <CourseView reading={reading} />
     </Suspense>
   );
@@ -60,8 +60,7 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
   const found = await reading;
   if (!found) return null;
   const { region, course, others, status } = found;
-  const { week, fromWeek, toWeek } = (course.steps.find((s) => s.live) ?? course.steps[0]).data;
-  const stored = course.steps.filter((s) => !s.live);
+  const { week, fromWeek, toWeek } = course.steps[0].data;
 
   const jsonLd = courseJsonLd({ siteName: SITE_NAME, siteUrl: SITE_URL, region, course, isKnown: (slug) => getPlaces().has(slug) });
 
@@ -82,7 +81,7 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
         standout={getStandout(region.slug, course.steps) ?? undefined}
         top={
           <>
-            <StatusNote status={status} week={(stored[0] ?? course.steps[0]).data.week} stored={stored.map((s) => s.label)} />
+            <StatusNote status={status} week={week} />
             <Facts facts={getFacts(region.slug, course.steps)} region={region.slug} />
             <Between
               course={course.slug}
@@ -100,7 +99,6 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
           asked: s.data.asked,
           panel: s.data.panel,
           previous: s.previous,
-          storedWeek: status === "partial" && !s.live ? s.data.week : null,
           question: s.data.question,
           businesses: s.data.businesses,
         }))}
