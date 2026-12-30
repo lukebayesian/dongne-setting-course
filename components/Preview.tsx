@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { asOf } from "@/lib/genrank";
 import { GenRankLink } from "./GenRankLink";
 import { LoadingNote } from "./Loading";
 import { StepArt } from "./StepArt";
@@ -13,6 +15,23 @@ export type PreviewCourse = {
   fromWeek: string;
   toWeek: string;
 };
+
+/** 이 동네의 이번 측정을 아직 읽지 않았을 때. 예전 기준일의 업체를 섞지 않고 코스로 보낸다. */
+export function PreviewLink({ region, course, week }: { region: { slug: string; label: string }; course: PreviewCourse; week: string }) {
+  return (
+    <>
+      <h2>
+        {region.label} {course.name} 코스
+      </h2>
+      <p className="hint">
+        전체 {course.steps.length}단계이고 첫 단계는 {course.preview[0].label}입니다. 코스를 열면 {asOf(week)} 업체를 단계마다 볼 수 있습니다.
+      </p>
+      <Link className="primary second" href={`/${region.slug}/${course.slug}`} prefetch={false}>
+        {region.label} 업체 보러 가기
+      </Link>
+    </>
+  );
+}
 
 /** 홈의 예시. 고른 동네의 코스에서 첫 단계를 미리 보여 준다. loading: 이번 측정을 기다리는 동안 저장본을 먼저 보여 준다. */
 export function Preview({ region, course, loading }: { region: { slug: string; label: string }; course: PreviewCourse; loading?: boolean }) {

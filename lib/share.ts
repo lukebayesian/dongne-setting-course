@@ -10,6 +10,13 @@ export function mapQuery(regionName: string, name: string): string {
 /** 업체 화면의 주소. step을 붙이면 그 단계의 이번 측정을 보여 준다. */
 export const placePath = (slug: string, step?: string) => `/place/${encodeURIComponent(slug)}${step ? `?step=${step}` : ""}`;
 
+/** 코스 주소 뒤에 붙이면 그 단계의 후보를 나란히 비교하는 창이 열린다. 붙이지 않은 "#단계"는 단계만 연다. */
+export const compareHash = (leaf: string) => `#${leaf}&compare`;
+export function readHash(hash: string): { leaf: string; compare: boolean } {
+  const [leaf, action] = hash.replace(/^#/, "").split("&");
+  return { leaf, compare: action === "compare" };
+}
+
 export const naverMapUrl = (query: string) => `https://map.naver.com/p/search/${encodeURIComponent(query)}`;
 export const kakaoMapUrl = (query: string) => `https://map.kakao.com/link/search/${encodeURIComponent(query)}`;
 

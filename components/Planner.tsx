@@ -96,7 +96,7 @@ export function Planner({ region }: { region: PickerRegion }) {
             ))}
           </ol>
         ) : (
-          <p className="hint">날짜를 고르면 준비할 일 {steps.length}가지와 마감이 바로 나와요.</p>
+          <p className="hint">날짜를 고르면 준비할 일 {steps.length}가지가 날짜순으로 바로 나와요.</p>
         )}
       </div>
       {date && (

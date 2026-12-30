@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useId, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import { monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
 import { GenRankLink } from "./GenRankLink";
@@ -11,20 +11,31 @@ type Props = {
   businesses: Business[];
   pickedSlug: string | undefined;
   onPick: (b: Business) => void;
-  onRemove: (slug: string) => void;
+  onRemove?: (slug: string) => void;
+  /** 담지 않고 후보를 바로 비교할 때. 창만 띄우고, 닫으면 부른다. */
+  onClose?: () => void;
 };
 
 /** 같은 단계의 업체를 나란히 본다. 측정된 숫자만 비교하고 점수는 매기지 않는다. */
-export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRemove }: Props) {
+export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRemove, onClose }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
+  const direct = !!onClose;
+  useEffect(() => {
+    if (!direct || dialog.current?.open) return;
+    dialog.current?.showModal();
+    // 누르지 않은 첫 링크에 초점 테두리가 생기지 않게 제목부터 읽게 한다.
+    document.getElementById(heading)?.focus();
+  }, [direct, heading]);
   if (businesses.length === 0) return null;
   return (
-    <div className="basket" role="group" aria-label={`${step.label} 비교에 담은 업체`}>
+    <div className={direct ? undefined : "basket"} role="group" aria-label={direct ? `${step.label} 후보 비교` : `${step.label} 비교에 담은 업체`}>
+      {!direct && (
+        <>
       <ul>
         {businesses.map((b) => (
           <li key={b.slug}>
-            <button type="button" aria-label={`${b.name}, 비교에서 빼기`} onClick={() => onRemove(b.slug)}>
+            <button type="button" aria-label={`${b.name}, 비교에서 빼기`} onClick={() => onRemove?.(b.slug)}>
               {b.name} <i aria-hidden="true">×</i>
             </button>
           </li>
@@ -34,8 +45,10 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
       <button type="button" className="primary compare-open" disabled={businesses.length < 2} onClick={() => dialog.current?.showModal()}>
         담은 {businesses.length}곳 비교하기
       </button>
-      <dialog ref={dialog} className="confirm compare" aria-labelledby={heading}>
-        <h2 id={heading}>{step.label} 비교</h2>
+        </>
+      )}
+      <dialog ref={dialog} className="confirm compare" onClose={onClose} aria-labelledby={heading}>
+        <h2 id={heading} tabIndex={-1}>{step.label} 비교</h2>
         <table>
           <thead>
             <tr>

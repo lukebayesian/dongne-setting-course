@@ -6,6 +6,7 @@ import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
+import { compareHash, readHash } from "../lib/share.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
 import { legText, pickSpot, readStops, shortestOrder } from "../lib/route.ts";
 import { readEvent } from "../lib/events.ts";
@@ -433,4 +434,11 @@ test("캘린더 파일은 규격의 줄 길이와 특수문자 규칙을 지킨�
 
 test("단계마다 GenRank.com 질문 페이지로 이어진다", () => {
   assert.equal(questionUrl("services-events-wedding", "gg-suwon"), "https://www.genrank.com/ko-kr/q/services-events-wedding--gg-suwon");
+});
+
+test("홈의 비교하기 주소는 그 단계를 열고 비교 창을 띄운다", () => {
+  assert.equal(compareHash("photo"), "#photo&compare");
+  assert.deepEqual(readHash(compareHash("photo")), { leaf: "photo", compare: true });
+  assert.deepEqual(readHash("#photo"), { leaf: "photo", compare: false }, "단계만 적은 예전 주소는 단계만 연다");
+  assert.deepEqual(readHash(""), { leaf: "", compare: false });
 });

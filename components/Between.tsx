@@ -1,17 +1,19 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import type { Between as Data, Difference } from "@/lib/between";
-import { asOf, questionUrl } from "@/lib/genrank";
+import { asOf, monthDay, questionUrl } from "@/lib/genrank";
 import { StepArt } from "./StepArt";
 
-type Props = { course: string; region: string; groups: { sido: string; regions: { slug: string; label: string }[] }[] };
+/** week: 화면에 보이는 측정 주. 비교에도 같은 주의 숫자만 쓴다. */
+type Props = { course: string; region: string; week: string; groups: { sido: string; regions: { slug: string; label: string }[] }[] };
 
 /** 지금 사는 동네. 다른 코스에서도 다시 고르지 않게 이 기기에 남긴다. */
 const KEY = "neighborhood-from:v1";
 const SHOWN = 2;
 
 /** 지금 사는 동네를 고르면, 새 동네에서 무엇이 달라지는지 단계마다 문장으로 알려 준다. */
-export function Between({ course, region, groups }: Props) {
+export function Between({ course, region, week, groups }: Props) {
   const field = useId();
   const [from, setFrom] = useState("");
   const [data, setData] = useState<Data | null>(null);
@@ -31,12 +33,12 @@ export function Between({ course, region, groups }: Props) {
     setFailed(false);
     if (!from) return;
     const stop = new AbortController();
-    fetch(`/api/between?${new URLSearchParams({ course, from, to: region })}`, { signal: stop.signal })
+    fetch(`/api/between?${new URLSearchParams({ course, from, to: region, week })}`, { signal: stop.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then(setData)
       .catch(() => !stop.signal.aborted && setFailed(true));
     return () => stop.abort();
-  }, [course, from, region]);
+  }, [course, from, region, week]);
 
   function choose(slug: string) {
     setFrom(slug);
@@ -67,7 +69,7 @@ export function Between({ course, region, groups }: Props) {
       </select>
       <div aria-live="polite">
         {failed && <p className="hint">두 동네를 비교하지 못했습니다. 잠시 뒤 다시 골라 주세요.</p>}
-        {data && data.rows.length === 0 && <p className="hint">두 동네에 함께 데이터가 있는 단계가 없습니다.</p>}
+        {data && data.rows.length === 0 && data.unread.length === 0 && <p className="hint">두 동네에 함께 데이터가 있는 단계가 없습니다.</p>}
         {data && data.rows.length > 0 && (
           <>
             <ul>
@@ -90,6 +92,20 @@ export function Between({ course, region, groups }: Props) {
               {data.missing.length > 0 && `. ${data.missing.join(", ")} 단계는 한쪽 동네에 데이터가 없어 비교하지 못했습니다.`}
             </p>
           </>
+        )}
+        {data && data.unread.length > 0 && (
+          <p className="hint">
+            {data.rows.length > 0 ? `${data.unread.join(", ")} 단계는 ` : ""}
+            {data.from.name}의 {monthDay(data.week)} 측정을 아직 읽지 않아 비교하지 못했어요.{" "}
+            {data.open && (
+              <>
+                <Link href={data.open} prefetch={false}>
+                  {data.from.name} 코스 열기
+                </Link>
+                를 누르고 돌아오면 비교할 수 있어요.
+              </>
+            )}
+          </p>
         )}
       </div>
     </section>

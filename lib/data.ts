@@ -9,6 +9,7 @@ import type { Business, LeafData, RegionData } from "./genrank";
 import type { Comparable } from "./changes";
 import { peekLeaves, peekRecent, readLeaves } from "./live";
 import { displayName } from "./regions";
+import { compareHash, placePath } from "./share";
 
 const DIR = join(process.cwd(), "data", "regions");
 
@@ -123,9 +124,9 @@ export async function peekStandout(regionSlug: string, steps: Course["steps"]) {
 
 /**
  * 지금 사는 동네와 새 동네의 차이. API는 부르지 않는다.
- * 두 동네의 이번 측정을 모두 읽어 두었으면 그것을, 아니면 둘 다 저장본을 써서 기준일이 같은 숫자끼리만 견준다.
+ * week: 화면에 보이는 측정 주. 이미 읽어 둔 측정과 저장본 가운데 이 주의 숫자만 써서, 한 화면에 기준일이 둘이 되지 않게 한다.
  */
-export async function getBetween(courseSlug: string, fromSlug: string, toSlug: string): Promise<Between | null> {
+export async function getBetween(courseSlug: string, fromSlug: string, toSlug: string, week?: string | null): Promise<Between | null> {
   const found = findCourse(toSlug, courseSlug);
   const from = getRegions().find((r) => r.region.slug === fromSlug)?.region;
   if (!found || !from || fromSlug === toSlug) return null;
@@ -133,20 +134,22 @@ export async function getBetween(courseSlug: string, fromSlug: string, toSlug: s
   const both = course.steps.filter((s) => (from.leaves[s.leaf]?.businesses.length ?? 0) > 0);
   const leaves = both.map((s) => s.leaf);
   const [a, b] = await Promise.all([peekLeaves(fromSlug, leaves), peekLeaves(toSlug, leaves)]);
-  const read = leaves.every((l) => a.has(l) && b.has(l));
-  const pairs = both.map((s) => ({
-    step: s,
-    from: { label: from.label, data: read ? a.get(s.leaf)! : from.leaves[s.leaf] },
-    to: { label: region.label, data: read ? b.get(s.leaf)! : s.data },
-  }));
+  const shown = week || ([...b.values()][0] ?? course.steps[0].data).week;
+  const pairs = both.flatMap((s) => {
+    const [f, t] = [[a.get(s.leaf), from.leaves[s.leaf]], [b.get(s.leaf), s.data]].map((all) => all.find((d) => d?.week === shown));
+    return f && t ? [{ step: s, from: { label: from.label, data: f }, to: { label: region.label, data: t } }] : [];
+  });
+  const unread = both.filter((s) => !pairs.some((p) => p.step === s));
   const rows = pairs.flatMap((p) => difference(p.step, p.from, p.to) ?? []).sort((x, y) => y.gap - x.gap);
   const names = pairs.length > 0 ? placeNames(pairs[0].from, pairs[0].to) : [from.label, region.label];
   return {
     from: { slug: fromSlug, name: names[0] },
     to: { slug: toSlug, name: names[1] },
-    week: (pairs[0]?.to.data ?? course.steps[0].data).week,
+    week: shown,
     rows,
-    missing: course.steps.filter((s) => !rows.some((r) => r.leaf === s.leaf)).map((s) => s.label),
+    missing: course.steps.filter((s) => !unread.includes(s) && !rows.some((r) => r.leaf === s.leaf)).map((s) => s.label),
+    unread: unread.map((s) => s.label),
+    open: unread.length > 0 && findCourse(fromSlug, courseSlug) ? `/${fromSlug}/${courseSlug}` : null,
   };
 }
 
@@ -178,9 +181,14 @@ function pickContrast(list: Pair[]) {
     .flatMap((p) => contrast(p.leaf, p.high, p.low, othersOf(p.high.region, p.leaf)) ?? [])
     .sort((a, b) => b.high.top.mentions / b.high.asked - b.low.top.mentions / b.low.asked - (a.high.top.mentions / a.high.asked - a.low.top.mentions / a.low.asked));
   if (!best) return null;
-  const found = getRegions().find((r) => r.region.slug === best.high.region);
-  const course = found?.courses.find((c) => c.steps.some((s) => s.leaf === best.leaf));
-  return { data: best, course: found && course ? { href: `/${found.region.slug}/${course.slug}#${best.leaf}`, title: `${found.region.label} ${course.name} 코스` } : null };
+  // 답이 모인 동네는 그 업체를 확인하고, 갈린 동네는 후보를 나란히 비교하게 한다.
+  const course = getRegions().find((r) => r.region.slug === best.low.region)?.courses.find((c) => c.steps.some((s) => s.leaf === best.leaf));
+  const count = list.find((p) => p.leaf === best.leaf)!.low.data.businesses.length;
+  return {
+    data: best,
+    check: placePath(best.high.top.slug, best.leaf),
+    compare: course && count > 1 ? { href: `/${best.low.region}/${course.slug}${compareHash(best.leaf)}`, count } : null,
+  };
 }
 
 /** 홈의 대표 사실, 저장본만으로 고른 것 */

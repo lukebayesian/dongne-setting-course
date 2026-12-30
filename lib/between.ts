@@ -13,6 +13,10 @@ export type Between = {
   rows: Difference[];
   /** 한쪽 동네에 데이터가 없어 견주지 못한 단계 */
   missing: string[];
+  /** 데이터는 있지만 이 기준일의 측정을 아직 읽지 않은 단계 */
+  unread: string[];
+  /** 열면 그 측정을 읽게 되는 코스 주소 */
+  open: string | null;
 };
 
 /** 언급 비율이 이만큼은 달라야 "다르다"고 말한다. 24번 물었으면 4번 차이다. */

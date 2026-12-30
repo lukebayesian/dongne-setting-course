@@ -70,6 +70,8 @@ main { max-width: 34rem; margin: 0 auto; padding: 1.75rem 1.25rem 7rem; }
 .theme svg:last-child, [data-theme="dark"] .theme svg:first-child { display: none; }
 [data-theme="dark"] .theme svg:last-child { display: block; }
 .title { display: flex; align-items: center; }
+.home { padding-top: .9rem; }
+.home .logo { margin-bottom: .7rem; }
 .home h1 { font-size: clamp(1.9rem, 8.4vw, 2.6rem); }
 .home h1.surprise { font-size: clamp(1.25rem, 6.7vw, 2.3rem); }
 .surprise span { display: block; }
@@ -103,19 +105,26 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .planner .hint { margin: .6rem 0 0; font-size: .92rem; }
 
 /* 첫 화면의 대표 사실 */
-.headline { margin: 2.25rem 0 0; padding: 1.1rem 1.2rem; border-radius: .9rem; border: 1.5px solid var(--green); background: var(--card); }
-.headline h2 { margin: .2rem 0 .5rem; color: var(--green); font-family: var(--serif), "Nanum Myeongjo", serif; font-size: clamp(1.45rem, 6.6vw, 1.9rem); line-height: 1.35; text-wrap: balance; }
-.headline > a { display: inline-block; padding: .5rem 0 0; font-weight: 600; }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: .8rem 0; }
-.duo li { min-width: 0; display: flex; flex-direction: column; padding: .8rem .9rem; border-radius: .8rem; background: var(--beige); color: var(--green); }
+.headline { margin: .8rem 0 0; padding: .8rem .9rem; border-radius: .9rem; border: 1.5px solid var(--green); background: var(--card); }
+.headline h2 { color: var(--green); font-size: clamp(.95rem, 4.4vw, 1.25rem); font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.headline summary { padding: .5rem 0 0; border: 0; background: none; color: var(--green); font-size: .92rem; text-decoration: underline; text-underline-offset: 3px; }
+.headline details { margin: 0; }
+.fact > .primary { margin-top: .7rem; }
+#start { scroll-margin-top: -7rem; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: .5rem 0; }
+.duo li { min-width: 0; display: flex; flex-direction: column; padding: .5rem .6rem .6rem; border-radius: .8rem; background: var(--beige); color: var(--green); }
 .duo li + li { background: var(--brick-soft); color: var(--brick); }
-.duo strong { font-size: 1.15rem; font-weight: 600; }
-.duo b { font-size: clamp(3rem, 15vw, 4.2rem); font-weight: 600; line-height: 1.15; white-space: nowrap; }
-.duo li > i { display: block; height: .6rem; margin: .2rem 0 .5rem; overflow: hidden; border-radius: 1rem; background: var(--track); }
+.duo strong { font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.duo b { font-size: clamp(2.3rem, 12vw, 3.4rem); font-weight: 600; line-height: 1.1; white-space: nowrap; }
+.duo li > i { display: block; height: .45rem; margin: .1rem 0 .35rem; overflow: hidden; border-radius: 1rem; background: var(--track); }
 .duo i i { display: block; height: 100%; border-radius: 1rem; background: currentColor; }
-.duo span { color: var(--ink); }
-.duo a { margin-top: auto; padding: .4rem 0; font-size: .92rem; }
-.why { padding: .7rem .9rem; border-left: 4px solid var(--brick); background: var(--paper); }
+.duo span { margin-bottom: .45rem; color: var(--ink); font-size: .9rem; line-height: 1.4; }
+.duo a { display: flex; align-items: center; justify-content: center; min-height: 2.75rem; margin-top: auto; padding: 0 .3rem; border-radius: .6rem; background: var(--green-fill); color: var(--on-fill); font-weight: 600; font-size: .95rem; text-align: center; text-decoration: none; }
+.duo a:hover { background: var(--green-hover); }
+.duo li + li a { background: var(--brick-fill); }
+.duo li + li a:hover { background: var(--brick-hover); }
+.headline .as-of { margin-bottom: .4rem; }
+.why { padding: .35rem .7rem; font-size: .95rem; line-height: 1.45; border-left: 4px solid var(--brick); background: var(--paper); }
 .why strong { font-weight: 600; }
 
 /* 이벤트 카드 */
@@ -272,6 +281,7 @@ progress::-moz-progress-bar { background: var(--green); }
 .basket li i { margin-left: .2rem; font-style: normal; }
 .basket .hint { margin: 0 0 .6rem; font-size: .9rem; }
 .compare { width: min(32rem, calc(100% - 1.25rem)); padding: 1.1rem .9rem; }
+.compare h2:focus { outline: none; }
 .compare table { width: 100%; margin: .8rem 0; border-collapse: collapse; table-layout: fixed; }
 .compare thead td, .compare tbody th { width: 3.6rem; }
 .compare tbody th { color: var(--muted); font-size: .85rem; font-weight: 400; text-align: left; }
@@ -441,11 +451,13 @@ details[open] summary { border-color: var(--green); }
   .home h1.surprise { font-size: clamp(2.2rem, 3.4vw, 2.9rem); }
   .surprise span + span { display: inline; }
   .lead { max-width: none; font-size: 1.1rem; }
-  .headline { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3.5rem; margin-top: 0; padding: 1.4rem 2rem; }
+  .home { padding-top: 2.5rem; }
+  .home .logo { margin: 0; }
+  .fact > .primary { width: 22rem; margin-top: 1rem; }
+  .headline { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: .6rem 3.5rem; margin-top: 1.2rem; padding: 1.4rem 2rem; }
   .headline > * { grid-column: 1; }
   .headline > .duo { grid-column: 2; grid-row: 1 / 7; margin: 0; }
-  .headline > a { justify-self: start; align-self: start; }
-  .headline h2 { font-size: 2.1rem; }
+  .headline h2 { font-size: 1.7rem; }
   .picker { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto 1fr; gap: 0 3.5rem; }
   .picker > .fact { grid-column: 1 / -1; grid-row: 1; }
   .picker > :last-child { grid-column: 2; grid-row: 2 / 5; }

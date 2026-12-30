@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState, type ReactNode } from "react";
+import { Suspense, use, useState, type ReactNode } from "react";
 import { EventPhoto } from "./EventPhoto";
 import { onlyText, Planner } from "./Planner";
 import { PinIcon } from "./Icons";
@@ -9,7 +9,7 @@ import { Pending } from "./Pending";
 import { COURSES } from "@/lib/courses";
 import { nearest } from "@/lib/nearest";
 import { groupBySido, searchRegions, sidoOf } from "@/lib/regions";
-import { Preview, type PreviewCourse } from "./Preview";
+import { Preview, PreviewLink, type PreviewCourse } from "./Preview";
 
 export type PickerRegion = {
   slug: string;
@@ -20,9 +20,15 @@ export type PickerRegion = {
 };
 
 /** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실 */ fact: ReactNode };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
 
-export function CoursePicker({ regions, initialRegion, exampleCourse, example, fact }: Props) {
+/** 다른 동네의 예시는 저장본이다. 첫 화면의 다른 숫자와 기준일이 같을 때만 업체를 보여 준다. */
+function OtherPreview({ region, course, week }: { region: PickerRegion; course: PreviewCourse; week: Promise<string> }) {
+  const shown = use(week);
+  return course.week === shown ? <Preview region={region} course={course} /> : <PreviewLink region={region} course={course} week={shown} />;
+}
+
+export function CoursePicker({ regions, initialRegion, exampleCourse, example, fact, week }: Props) {
   const [regionSlug, setRegionSlug] = useState(initialRegion);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
@@ -68,7 +74,14 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
 
   return (
     <div className="picker">
-      <section className="block">
+      <div className="fact">
+        {fact}
+        <a className="primary" href="#start">
+          내 동네와 날짜 고르기
+        </a>
+      </div>
+
+      <section className="block" id="start">
         <h2>동네 선택</h2>
         <p className="hint">어느 지역에서 준비하시나요?</p>
         <div className="place">
@@ -119,8 +132,6 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
 
       <Planner region={region} />
 
-      <div className="fact">{fact}</div>
-
       <section className="block">
         <h2>날짜를 아직 모른다면</h2>
         <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>
@@ -140,7 +151,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
       </section>
 
       <section className="block" aria-live="polite">
-        {region.slug === initialRegion ? example : <Preview region={region} course={course} />}
+        {region.slug === initialRegion ? example : <Suspense fallback={null}><OtherPreview region={region} course={course} week={week} /></Suspense>}
       </section>
     </div>
   );

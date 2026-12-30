@@ -8,7 +8,7 @@ import { progressOf, stateLabel } from "@/lib/progress";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { findStep } from "@/lib/courses";
 import { dueDay, dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
-import { courseText, placePath } from "@/lib/share";
+import { courseText, placePath, readHash } from "@/lib/share";
 import { MAX_COMPARE, type Shared } from "@/lib/together";
 import { EventPhoto } from "./EventPhoto";
 import { Guides } from "./Guides";
@@ -68,6 +68,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   const [opened, setOpened] = useState<string | null | undefined>();
   const [showAll, setShowAll] = useState(false);
   const [party, setParty] = useState(false);
+  /** 홈의 "비교하기"로 들어와 후보를 바로 비교하는 단계 */
+  const [comparing, setComparing] = useState<string | null>(null);
   const moveTo = useRef<string | null>(null);
   const justSaved = useRef(false);
   const chosen = useRef<string | null>(null);
@@ -106,8 +108,14 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
   // 검색 결과 등에서 #단계 주소로 들어오면 그 단계를 연다.
   useEffect(() => {
-    const leaf = decodeURIComponent(window.location.hash.slice(1));
-    if (steps.some((s) => s.leaf === leaf)) setOpened(leaf);
+    const { leaf, compare } = readHash(decodeURIComponent(window.location.hash));
+    const step = steps.find((s) => s.leaf === leaf);
+    if (!step) return;
+    setOpened(leaf);
+    if (!compare) return;
+    // 새로 고칠 때 비교 창이 다시 뜨지 않게 주소에는 단계만 남긴다.
+    window.history.replaceState(window.history.state, "", `#${leaf}`);
+    if (step.businesses.length > 1) setComparing(leaf);
   }, [steps]);
 
   // 고른 버튼이 접혀 사라지므로, 카드가 바뀐 뒤 다음에 볼 카드로 초점과 화면을 옮긴다.
@@ -167,6 +175,12 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     const shown = steps.find((s) => s.leaf === leaf)?.businesses ?? [];
     const now = (basket[leaf] ?? []).filter((s) => shown.some((b) => b.slug === s));
     write({ compare: { ...basket, [leaf]: now.includes(slug) ? now.filter((s) => s !== slug) : [...now, slug].slice(0, MAX_COMPARE) } });
+  }
+
+  /** 비교 창을 닫으면 그 단계의 카드를 보여 준다. 창에서 업체를 골랐으면 고르기가 정한 다음 단계로 간다. */
+  function closeCompare(leaf: string) {
+    setComparing(null);
+    moveTo.current ??= leaf;
   }
 
   /** 고른 업체는 그대로 두고 후보를 모두 펼친다. */
@@ -412,6 +426,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                     onPick={(b) => pick(step, b)}
                     onRemove={(slug) => putInBasket(step.leaf, slug)}
                   />
+                  {comparing === step.leaf && (
+                    <Compare regionSlug={regionSlug} step={step} businesses={step.businesses} pickedSlug={picked?.slug} onPick={(b) => pick(step, b)} onClose={() => closeCompare(step.leaf)} />
+                  )}
                   {gone && <p className="hint">전에 고른 곳({picked.name})이 이번 주 후보에는 없습니다.</p>}
                   {picked && (
                     <div className="after">

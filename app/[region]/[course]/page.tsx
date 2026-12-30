@@ -86,6 +86,7 @@ async function CourseView({ reading }: { reading: ReturnType<typeof getCourse> }
             <Between
               course={course.slug}
               region={region.slug}
+              week={week}
               groups={groupBySido(getRegions().map((r) => r.region)).map((g) => ({ sido: g.sido, regions: g.regions.map((r) => ({ slug: r.slug, label: r.label })) }))}
             />
           </>

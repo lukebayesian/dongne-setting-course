@@ -40,24 +40,31 @@ function previewOf(region: string, c: Course): PreviewCourse {
   };
 }
 
-async function Example({ region, stored, reading }: { region: PickerRegion; stored: PreviewCourse; reading: Promise<Awaited<ReturnType<typeof getCourse>>> }) {
-  const found = await reading;
-  return <Preview region={region} course={found ? previewOf(region.slug, found.course) : stored} />;
+/** 대표 사실과 예시. course가 없으면 예시도 저장본이다. */
+type Shown = { top: ReturnType<typeof getStoredContrast>; course: Course | null };
+
+/** 둘 다 같은 주의 측정으로 읽었을 때만 쓰고, 아니면 둘 다 저장본을 써서 첫 화면의 기준일을 하나로 맞춘다. */
+async function readHome(): Promise<Shown> {
+  const found = await within(PATIENCE, Promise.all([getContrast(), getCourse(EXAMPLE.region, EXAMPLE.course)]));
+  const [top, example] = found ?? [];
+  return top && example && top.data.high.week === example.course.steps[0].data.week ? { top, course: example.course } : { top: getStoredContrast(), course: null };
 }
 
-type Reading = Promise<ReturnType<typeof getStoredContrast>>;
+async function Example({ region, stored, reading }: { region: PickerRegion; stored: PreviewCourse; reading: Promise<Shown> }) {
+  const { course } = await reading;
+  return <Preview region={region} course={course ? previewOf(region.slug, course) : stored} />;
+}
 
-async function ContrastView({ reading }: { reading: Reading }) {
-  const top = await reading;
+async function ContrastView({ reading }: { reading: Promise<Shown> }) {
+  const { top } = await reading;
   return top && <Contrast {...top} />;
 }
 
 export default async function Home() {
   await connection();
-  const contrast = within(PATIENCE, getContrast()).then((found) => found ?? getStoredContrast());
-  const example = within(PATIENCE, getCourse(EXAMPLE.region, EXAMPLE.course));
+  const reading = readHome();
   // 캐시에 있으면 바로 그리고, 아니면 저장본을 먼저 보여 준 뒤 이번 측정으로 바꾼다.
-  const [contrastReady, exampleReady] = await Promise.all([quickly(contrast), quickly(example)]);
+  const ready = await quickly(reading);
   const regions: PickerRegion[] = getRegions().map(({ region, courses }) => ({
     slug: region.slug,
     name: region.name,
@@ -68,7 +75,8 @@ export default async function Home() {
   const first = regions.find((r) => r.slug === EXAMPLE.region);
   const firstCourse = first?.courses.find((c) => c.slug === EXAMPLE.course) ?? first?.courses[0];
   const storedContrast = getStoredContrast();
-  const exampleView = first && firstCourse && <Example region={first} stored={firstCourse} reading={example} />;
+  const exampleView = first && firstCourse && <Example region={first} stored={firstCourse} reading={reading} />;
+  const week = reading.then((r) => r.course?.steps[0].data.week ?? firstCourse?.week ?? "");
 
   return (
     <>
@@ -84,11 +92,17 @@ export default async function Home() {
           <span>이사 날짜만 정하면, </span>
           <span>무엇을 준비할지 알려드려요</span>
         </h1>
-        <p className="lead">결혼, 출산, 반려동물도 같아요. 동네와 날짜를 고르면 할 일을 날짜순으로 보여 드려요.</p>
 
         {regions.length > 0 ? (
           <>
-            <CoursePicker regions={regions} initialRegion={EXAMPLE.region} exampleCourse={EXAMPLE.course} example={exampleReady ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>} fact={contrastReady ? <ContrastView reading={contrast} /> : <Suspense fallback={storedContrast && <Contrast {...storedContrast} loading />}><ContrastView reading={contrast} /></Suspense>} />
+            <CoursePicker
+              regions={regions}
+              initialRegion={EXAMPLE.region}
+              exampleCourse={EXAMPLE.course}
+              week={week}
+              example={ready ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>}
+              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast && <Contrast {...storedContrast} loading />}><ContrastView reading={reading} /></Suspense>}
+            />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
               {groupBySido(regions).map((g) => (
