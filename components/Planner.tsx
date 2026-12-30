@@ -5,6 +5,7 @@ import { COURSES, findStep } from "@/lib/courses";
 import { useSavedCourses } from "@/lib/saved";
 import { dueDay, dueLabel, dueText, isDay, today } from "@/lib/schedule";
 import { josa } from "@/lib/facts";
+import { guessDay } from "@/lib/todo";
 import type { PickerRegion } from "./CoursePicker";
 
 /** "종로구는 현재 결혼 코스만 제공해요" */
@@ -24,9 +25,11 @@ export function Planner({ region }: { region: PickerRegion }) {
   const dateLabel = COURSES.find((c) => c.slug === kind)?.dateLabel ?? "날짜";
   const id = `${region.slug}/${kind}`;
   const entry = courses[id];
-  const value = typed ?? entry?.date ?? "";
-  const date = isDay(value) && value >= "2020-01-01" ? value : undefined;
   const now = today();
+  // 빈칸으로 시작하지 않게 두 달 뒤를 미리 적어 둔다. 서버와 기기의 오늘이 다를 수 있어 저장 내용을 읽은 뒤에 넣는다.
+  const value = typed ?? entry?.date ?? (ready ? guessDay(now) : "");
+  const guessed = typed === undefined && !entry?.date;
+  const date = isDay(value) && value >= "2020-01-01" ? value : undefined;
   const rows = date
     ? steps
         .flatMap((leaf) => findStep(kind, leaf) ?? [])
@@ -53,7 +56,7 @@ export function Planner({ region }: { region: PickerRegion }) {
 
   return (
     <section className="planner" aria-label="날짜로 할 일 보기">
-      <h2>언제, 무엇을 앞두고 있나요?</h2>
+      <h2>무엇을 앞두고 있나요?</h2>
       <div className="kinds" role="group" aria-label="이벤트">
         {COURSES.map((c) => (
           <button
@@ -71,13 +74,14 @@ export function Planner({ region }: { region: PickerRegion }) {
           </button>
         ))}
       </div>
-      <p role="status" className="only">{!course && `${onlyText(region)}. 위에서 제공하는 코스를 고르거나 지역을 바꿔 주세요.`}</p>
+      <p role="status" className="only">{!course && `${onlyText(region)}. 다른 코스를 고르거나 동네를 바꿔 주세요.`}</p>
       {course && (
         <>
       <label htmlFor={input}>{dateLabel}</label>
       <div className="date">
         <input id={input} type="date" value={value} min="2020-01-01" max="2099-12-31" disabled={!ready} onChange={(e) => setTyped(e.target.value)} />
       </div>
+      {guessed && date && <p className="hint">두 달 뒤로 적어 뒀어요. 내 날짜로 바꿔 보세요.</p>}
       <div aria-live="polite">
         {date ? (
           <ol className="timeline">
@@ -89,24 +93,24 @@ export function Planner({ region }: { region: PickerRegion }) {
                   <small>{r.task}</small>
                   <small>
                     {dueText(date, r.due)}
-                    {r.day < now && ", 이미 지났으니 먼저 챙기세요"}
+                    {r.day < now && ", 지났으니 먼저 챙기세요"}
                   </small>
                 </span>
               </li>
             ))}
           </ol>
         ) : (
-          <p className="hint">날짜를 고르면 준비할 일 {steps.length}가지가 날짜순으로 바로 나와요.</p>
+          <p className="hint">날짜를 고르면 할 일 {steps.length}가지를 적어 드려요.</p>
         )}
       </div>
       {date && (
         <>
           <button type="button" className="primary" disabled={!ready || going} onClick={save}>
-            {going ? "코스를 여는 중입니다" : "일정 저장하고 업체 보러 가기"}
+            {going ? "코스를 열고 있어요" : "저장하고 업체 보러 가기"}
           </button>
           <p className="hint">
-            {failed ? "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다. " : "업체를 고르지 않아도 저장돼요. 이 기기에만 저장합니다. "}
-            날짜 간격은 저희가 정한 권장값이고 GenRank 데이터가 아닙니다.
+            {failed ? "이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요. " : "업체는 나중에 골라도 돼요. 이 기기에만 저장해요. "}
+            날짜 간격은 저희가 정한 권장값이에요. GenRank 데이터가 아니에요.
           </p>
         </>
       )}

@@ -4,13 +4,13 @@ import { test } from "node:test";
 import { askText } from "../lib/ask.ts";
 import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
-import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
+import { benchmark, contrast, extremes, findFacts, standout, standoutText, tally } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
 import { compareHash, readHash } from "../lib/share.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
 import { legText, pickSpot, readStops, shortestOrder } from "../lib/route.ts";
 import { readEvent } from "../lib/events.ts";
-import { todoOf } from "../lib/todo.ts";
+import { pageOf, todoOf } from "../lib/todo.ts";
 import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
@@ -207,7 +207,7 @@ test("홈의 대표 사실은 같은 주에 같은 질문을 한 두 동네만 �
   const [high, low] = [at("a", "일산", 22), at("b", "종로", 5)];
   const typical = benchmark(Array.from({ length: 11 }, () => leaf(24, [14], "2026-12-27")));
   const found = contrast("x", high, low, typical)!;
-  assert.equal(found.title, "AI에게 인테리어 업체를 24번씩 물었더니");
+  assert.equal(found.topic, "인테리어 업체");
   assert.deepEqual([found.high.place, found.high.top.mentions, found.low.place, found.low.top.mentions], ["일산", 22, "종로", 5]);
   assert.deepEqual(found.usual, { regions: 11, mentions: 14 });
   assert.equal(contrast("x", high, low, { ...typical!, week: "2026-12-20" })!.usual, null, "기준일이 다른 중간값은 쓰지 않는다");
@@ -284,6 +284,26 @@ test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
   assert.deepEqual(past({ slug: "a", state: "done" }), [], "예약하면 할 일에서 빠진다");
   assert.deepEqual(past({ slug: "b", state: "done" }), ["가나홀에 문의하기"], "다른 업체의 기록은 쓰지 않는다");
   assert.equal(todoOf([["gg-suwon/wedding", course("2026-01-01")]], "2027-01-05").past.length, 0, "오래 지난 코스는 알리지 않는다");
+});
+
+test("답이 갈린 동네는 기준일이 모두 같을 때만 센다", () => {
+  const some = [...Array.from({ length: 9 }, () => leaf(24, [12], "2026-12-27")), leaf(24, [11], "2026-12-27")];
+  assert.deepEqual(tally(some, "2026-12-27"), { regions: 10, split: 1 }, "절반이면 갈린 것이 아니다");
+  assert.equal(tally([...some, leaf(24, [5], "2026-12-20")], "2026-12-27"), null, "다른 날짜가 섞이면 세지 않는다");
+  assert.equal(tally(some, "2027-01-03"), null, "화면의 기준일과 달라도 세지 않는다");
+  assert.equal(tally(some.slice(1), "2026-12-27"), null, "동네가 적으면 세지 않는다");
+});
+
+test("수첩 첫 장은 날짜를 두 달 뒤로 미리 적고 가장 가까운 마감을 고른다", () => {
+  const saved = { regionName: "수원시", courseName: "결혼", steps: course("wedding").steps.map((s) => s.leaf) };
+  const blank = pageOf("gg-suwon/wedding", saved, "2026-12-30");
+  assert.deepEqual([blank.date, blank.guessed, blank.rows.length], ["2027-02-28", true, 7]);
+  const page = pageOf("gg-suwon/wedding", { ...saved, date: "2027-04-10" }, "2026-12-30");
+  assert.deepEqual([page.guessed, page.next?.leaf, page.next?.day], [false, "services-events-photography", "2027-01-10"]);
+  assert.equal(pageOf("gg-suwon/wedding", { ...saved, date: "2026-12-01" }, "2026-12-30").next?.leaf, "services-beauty-hair", "앞으로 올 마감이 없으면 가장 최근에 지난 일");
+  const picks = Object.fromEntries(saved.steps.map((leaf) => [leaf, { slug: "a", name: "가" }]));
+  const progress = Object.fromEntries(saved.steps.map((leaf) => [leaf, { slug: "a", state: "done" as const }]));
+  assert.equal(pageOf("gg-suwon/wedding", { ...saved, date: "2027-04-10", savedPicks: picks, progress }, "2026-12-30").next, null);
 });
 
 test("문의 질문은 모든 단계에 있고 업체 이름으로 시작한다", () => {

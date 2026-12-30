@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { copyText } from "./send";
 
-const DONE = "문의 질문을 복사했습니다. 문자나 채팅에 붙여 넣으세요.";
+const DONE = "복사했어요. 문자나 채팅에 붙여 넣으세요.";
 
 /** 업체에 보낼 질문을 보여 주고 한 번에 복사한다. */
 export function AskCopy({ text, label }: { text: string; label: string }) {

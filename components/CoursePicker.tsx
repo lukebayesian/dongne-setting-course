@@ -7,6 +7,7 @@ import { PinIcon } from "./Icons";
 import { Shared } from "./Page";
 import { Pending } from "./Pending";
 import { COURSES } from "@/lib/courses";
+import { josa } from "@/lib/facts";
 import { nearest } from "@/lib/nearest";
 import { groupBySido, searchRegions, sidoOf } from "@/lib/regions";
 import { Preview, PreviewLink, type PreviewCourse } from "./Preview";
@@ -20,7 +21,7 @@ export type PickerRegion = {
 };
 
 /** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실과 시작 버튼 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
 
 /** 다른 동네의 예시는 저장본이다. 첫 화면의 다른 숫자와 기준일이 같을 때만 업체를 보여 준다. */
 function OtherPreview({ region, course, week }: { region: PickerRegion; course: PreviewCourse; week: Promise<string> }) {
@@ -52,7 +53,7 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
 
   /** 버튼을 눌렀을 때만 위치를 묻는다. 좌표는 이 함수 안에서만 쓰고 보내거나 남기지 않는다. */
   function locate() {
-    if (!navigator.geolocation) return setFound("이 브라우저에서는 위치를 쓸 수 없습니다. 이름으로 찾아 주세요.");
+    if (!navigator.geolocation) return setFound("이 브라우저에서는 위치를 못 써요. 이름으로 찾아 주세요.");
     setLocating(true);
     setFound("");
     navigator.geolocation.getCurrentPosition(
@@ -60,13 +61,13 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
         setLocating(false);
         const near = nearest(regions.map((r) => r.slug), [coords.latitude, coords.longitude]);
         const hit = near && regions.find((r) => r.slug === near.slug);
-        if (!hit) return setFound("가까운 동네를 찾지 못했습니다. 이름으로 찾아 주세요.");
+        if (!hit) return setFound("가까운 동네를 못 찾았어요. 이름으로 찾아 주세요.");
         choose(hit);
-        setFound(`코스가 있는 동네 가운데 가장 가까운 ${hit.label}입니다.${near.km > 30 ? ` 약 ${Math.round(near.km)}km 떨어져 있습니다.` : ""} 위치는 저장하지 않았습니다.`);
+        setFound(`가장 가까운 동네는 ${josa(hit.label, "이에요", "예요")}.${near.km > 30 ? ` 약 ${Math.round(near.km)}km 떨어져 있어요.` : ""} 위치는 저장하지 않았어요.`);
       },
       (error) => {
         setLocating(false);
-        setFound(error.code === error.PERMISSION_DENIED ? "위치를 허용하지 않아 찾지 못했습니다. 이름으로 찾아 주세요." : "지금 위치를 읽지 못했습니다. 이름으로 찾아 주세요.");
+        setFound(error.code === error.PERMISSION_DENIED ? "위치를 허용하지 않아 못 찾았어요. 이름으로 찾아 주세요." : "지금은 위치를 못 읽었어요. 이름으로 찾아 주세요.");
       },
       { timeout: 10_000, maximumAge: 600_000 },
     );
@@ -76,14 +77,10 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
     <div className="picker">
       <div className="fact">
         {fact}
-        <a className="primary" href="#start">
-          내 동네와 날짜 고르기
-        </a>
       </div>
 
       <section className="block" id="start">
-        <h2>동네 선택</h2>
-        <p className="hint">어느 지역에서 준비하시나요?</p>
+        <h2>어느 동네인가요?</h2>
         <div className="place">
           <PinIcon />
           <strong>{region.fullName}</strong>
@@ -126,15 +123,15 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
                 {r.name === r.fullName ? `${r.label} 전체` : searching ? r.label : r.name}
               </button>
             ))}
-          <p role="status">{searching && shown.length === 0 && `"${query.trim()}"에 맞는 지역이 없습니다. 아직 코스가 없는 지역일 수 있습니다.`}</p>
+          <p role="status">{searching && shown.length === 0 && `"${query.trim()}"는 아직 없어요. 다른 이름으로 찾아 보세요.`}</p>
         </div>
       </section>
 
       <Planner region={region} />
 
       <section className="block">
-        <h2>날짜를 아직 모른다면</h2>
-        <p className="hint">앞둔 변화를 누르면 {region.label} 코스로 바로 이동합니다.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>
+        <h2>날짜는 아직 몰라요</h2>
+        <p className="hint">누르면 {region.label} 코스가 바로 열려요.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>
         <div className="events">
           {region.courses.map((c) => (
             <Link key={c.slug} className="event" href={`/${region.slug}/${c.slug}`} prefetch={false} aria-label={`${region.label} ${c.name} 코스`}>

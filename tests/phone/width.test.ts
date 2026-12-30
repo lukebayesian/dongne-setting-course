@@ -11,6 +11,7 @@ import { chromium, type Browser, type Page } from "playwright-core";
 const PHONES = [
   { name: "작은 휴대폰", width: 320, height: 568 },
   { name: "안드로이드", width: 360, height: 640 },
+  { name: "작은 아이폰", width: 375, height: 553 },
   { name: "아이폰", width: 390, height: 664 },
   { name: "큰 휴대폰", width: 430, height: 740 },
 ];
@@ -111,6 +112,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       const dialog = page.locator("dialog[open]");
       await dialog.waitFor();
       assert.ok((await dialog.locator("thead th").count()) >= 2, "후보를 나란히 비교한다");
+      assert.match(await dialog.innerText(), /웨딩 촬영 여부 미확인, 전화로 먼저 확인|가능/);
       assert.deepEqual(await tooWide(page), [], "비교 창");
       await dialog.getByRole("button", { name: "닫기" }).click();
       await page.waitForFunction(() => {
@@ -126,10 +128,28 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       await page.context().close();
     });
 
+    test(`${phone.name} ${phone.width}px: 저장하고 다시 오면 수첩 첫 장이 먼저 보인다`, async () => {
+      const page = await open(phone, "/");
+      const field = page.locator(".planner input[type=date]");
+      const date = await field.inputValue();
+      assert.match(date, /^\d{4}-\d{2}-\d{2}$/, "날짜가 미리 적혀 있다");
+      await page.locator(".planner .primary").click();
+      await page.waitForURL("**/gg-suwon/moving");
+
+      await page.goto(base, { waitUntil: "networkidle" });
+      assert.equal(await page.locator(".when input").inputValue(), date, "저장한 날짜");
+      assert.equal(await page.locator(".notebook > .todo > li").count(), 7, "할 일 7가지");
+      for (const selector of [".when", ".nearest"]) await inFirstScreen(page, selector);
+      assert.ok(!(await page.locator(".saved-list").isVisible()), "저장한 코스는 한 줄로 접혀 있다");
+      await page.locator(".shelf summary").click();
+      assert.deepEqual(await tooWide(page), [], "펼친 수첩");
+      await page.context().close();
+    });
+
     // 가장 작은 휴대폰에서는 버튼까지 담으면 글자가 너무 작아져, 제목과 핵심 결과까지만 확인한다.
     test(`${phone.name} ${phone.width}px: 첫 화면에 제목, 핵심 결과${phone.width > 320 ? ", 버튼이" : "가"} 함께 보인다`, async () => {
       const page = await open(phone, "/");
-      for (const selector of ["h1", ".duo", ...(phone.width > 320 ? [".fact > .primary"] : [])]) await inFirstScreen(page, selector);
+      for (const selector of ["h1", ".duo", ...(phone.width > 320 ? [".fact .primary"] : [])]) await inFirstScreen(page, selector);
       await page.context().close();
     });
   }

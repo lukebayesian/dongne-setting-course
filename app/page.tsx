@@ -57,8 +57,17 @@ async function Example({ region, stored, reading }: { region: PickerRegion; stor
 
 async function ContrastView({ reading }: { reading: Promise<Shown> }) {
   const { top } = await reading;
-  return top && <Contrast {...top} />;
+  return top ? <Contrast {...top}>{START}</Contrast> : START;
 }
+
+const START = (
+  <>
+    <p className="promise">날짜만 정하면, 할 일을 적어 드려요.</p>
+    <a className="primary" href="#start">
+      내 동네와 날짜 고르기
+    </a>
+  </>
+);
 
 export default async function Home() {
   await connection();
@@ -88,11 +97,6 @@ export default async function Home() {
           <ThemeToggle />
         </p>
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
-        <h1 className="surprise">
-          <span>이사 날짜만 정하면, </span>
-          <span>무엇을 준비할지 알려드려요</span>
-        </h1>
-
         {regions.length > 0 ? (
           <>
             <CoursePicker
@@ -101,7 +105,7 @@ export default async function Home() {
               exampleCourse={EXAMPLE.course}
               week={week}
               example={ready ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>}
-              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast && <Contrast {...storedContrast} loading />}><ContrastView reading={reading} /></Suspense>}
+              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast ? <Contrast {...storedContrast} loading>{START}</Contrast> : START}><ContrastView reading={reading} /></Suspense>}
             />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
@@ -128,7 +132,7 @@ export default async function Home() {
           </>
         ) : (
           <div className="empty">
-            <p>아직 보여 드릴 동네 데이터가 없습니다. 데이터를 모으는 대로 코스를 열겠습니다.</p>
+            <p>아직 보여 드릴 동네가 없어요. 데이터가 모이면 코스를 열게요.</p>
           </div>
         )}
       </main>

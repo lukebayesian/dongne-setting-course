@@ -2,7 +2,6 @@ import Link from "next/link";
 import { asOf } from "@/lib/genrank";
 import { GenRankLink } from "./GenRankLink";
 import { LoadingNote } from "./Loading";
-import { StepArt } from "./StepArt";
 import { SourceNote } from "./SourceNote";
 
 export type PreviewCourse = {
@@ -24,7 +23,7 @@ export function PreviewLink({ region, course, week }: { region: { slug: string; 
         {region.label} {course.name} 코스
       </h2>
       <p className="hint">
-        전체 {course.steps.length}단계이고 첫 단계는 {course.preview[0].label}입니다. 코스를 열면 {asOf(week)} 업체를 단계마다 볼 수 있습니다.
+        {course.preview[0].label}부터 {course.steps.length}단계예요. 열면 {asOf(week)} 업체가 나와요.
       </p>
       <Link className="primary second" href={`/${region.slug}/${course.slug}`} prefetch={false}>
         {region.label} 업체 보러 가기
@@ -38,16 +37,16 @@ export function Preview({ region, course, loading }: { region: { slug: string; l
   return (
     <>
       <h2>
-        예시: {region.label} {course.name} 코스
+        {region.label} {course.name} 코스, 첫 단계
       </h2>
       <p className="hint">
-        전체 {course.steps.length}단계 중 첫 단계입니다. AI에게{" "}
+        AI에게{" "}
         <a href={course.preview[0].url} target="_blank" rel="noopener">
           “{course.preview[0].question}”
         </a>
-        라고 물은 결과이고, 코스를 열면 나머지 단계도 볼 수 있습니다.
+        라고 물었어요. 나머지 {course.steps.length - 1}단계는 코스에 있어요.
       </p>
-      {loading && <LoadingNote>저장된 결과를 먼저 보여 드려요. 새 측정을 불러오는 중입니다.</LoadingNote>}
+      {loading && <LoadingNote>저장해 둔 결과예요. 새 측정을 불러오고 있어요.</LoadingNote>}
       <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />
       <div className="preview">
         <ol>
@@ -56,7 +55,6 @@ export function Preview({ region, course, loading }: { region: { slug: string; l
               <span className="step-label">
                 {i + 1}단계 <i aria-hidden="true" /> {step.label}
               </span>
-              <StepArt leaf={step.leaf} />
               <ul>
                 {step.candidates.map((b) => (
                   <li key={b.name}>

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import type { Between as Data, Difference } from "@/lib/between";
 import { asOf, monthDay, questionUrl } from "@/lib/genrank";
-import { StepArt } from "./StepArt";
 
 /** week: 화면에 보이는 측정 주. 비교에도 같은 주의 숫자만 쓴다. */
 type Props = { course: string; region: string; week: string; groups: { sido: string; regions: { slug: string; label: string }[] }[] };
@@ -53,7 +52,7 @@ export function Between({ course, region, week, groups }: Props) {
   return (
     <section className="between">
       <h2>
-        <label htmlFor={field}>지금 사는 동네와 무엇이 다를까요?</label>
+        <label htmlFor={field}>지금 동네와 뭐가 다를까요?</label>
       </h2>
       <select id={field} value={from} onChange={(e) => choose(e.target.value)}>
         <option value="">지금 사는 동네 고르기</option>
@@ -68,8 +67,8 @@ export function Between({ course, region, week, groups }: Props) {
         ))}
       </select>
       <div aria-live="polite">
-        {failed && <p className="hint">두 동네를 비교하지 못했습니다. 잠시 뒤 다시 골라 주세요.</p>}
-        {data && data.rows.length === 0 && data.unread.length === 0 && <p className="hint">두 동네에 함께 데이터가 있는 단계가 없습니다.</p>}
+        {failed && <p className="hint">비교하지 못했어요. 잠시 뒤 다시 골라 주세요.</p>}
+        {data && data.rows.length === 0 && data.unread.length === 0 && <p className="hint">두 동네에 겹치는 단계가 없어요.</p>}
         {data && data.rows.length > 0 && (
           <>
             <ul>
@@ -88,8 +87,8 @@ export function Between({ course, region, week, groups }: Props) {
               </details>
             )}
             <p className="hint">
-              두 동네에 같은 주에 같은 질문을 한 결과입니다. {asOf(data.week)}. 출처: GenRank.com
-              {data.missing.length > 0 && `. ${data.missing.join(", ")} 단계는 한쪽 동네에 데이터가 없어 비교하지 못했습니다.`}
+              같은 질문, {asOf(data.week)}. 출처: GenRank.com
+              {data.missing.length > 0 && `. ${data.missing.join(", ")} 단계는 한쪽 동네에 데이터가 없어요.`}
             </p>
           </>
         )}
@@ -116,7 +115,6 @@ function Row({ row, data }: { row: Difference; data: Data }) {
   return (
     <li>
       <h3>{row.title}</h3>
-      <StepArt leaf={row.leaf} />
       <p>{row.detail}</p>
       <small className="cites">
         {[data.from, data.to].map((side) => (

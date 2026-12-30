@@ -19,7 +19,7 @@ export default function MyCourses() {
           <h1>내 코스</h1>
           <ThemeToggle />
         </div>
-        <p className="lead">저장은 이 기기에만 보관돼요.</p>
+        <p className="lead">이 기기에만 저장돼요.</p>
         <SavedList available={available} standouts={standouts} />
       </main>
       </Page>

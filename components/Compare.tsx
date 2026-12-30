@@ -3,10 +3,12 @@ import Link from "next/link";
 import { useEffect, useId, useRef } from "react";
 import { monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
+import { needsShootCheck, shootPage } from "@/lib/wedding-shoot";
 import { GenRankLink } from "./GenRankLink";
 
 type Props = {
   regionSlug: string;
+  courseSlug: string;
   step: { leaf: string; label: string; week: string; asked: number; panel: number };
   businesses: Business[];
   pickedSlug: string | undefined;
@@ -16,18 +18,33 @@ type Props = {
   onClose?: () => void;
 };
 
+/** 화면이 바뀌는 동안 창을 띄우면 이전 화면과 겹쳐 비쳐 보인다. 바뀐 뒤에 띄운다. */
+async function afterTransition() {
+  await new Promise((next) => requestAnimationFrame(() => requestAnimationFrame(next)));
+  const moving = document.getAnimations().filter((a) => (a.effect as KeyframeEffect | null)?.pseudoElement?.startsWith("::view-transition"));
+  await Promise.race([Promise.allSettled(moving.map((a) => a.finished)), new Promise((next) => setTimeout(next, 1000))]);
+}
+
 /** 같은 단계의 업체를 나란히 본다. 측정된 숫자만 비교하고 점수는 매기지 않는다. */
-export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRemove, onClose }: Props) {
+export function Compare({ regionSlug, courseSlug, step, businesses, pickedSlug, onPick, onRemove, onClose }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
   const direct = !!onClose;
   useEffect(() => {
-    if (!direct || dialog.current?.open) return;
-    dialog.current?.showModal();
-    // 누르지 않은 첫 링크에 초점 테두리가 생기지 않게 제목부터 읽게 한다.
-    document.getElementById(heading)?.focus();
+    if (!direct) return;
+    let left = false;
+    afterTransition().then(() => {
+      if (left || !dialog.current || dialog.current.open) return;
+      dialog.current.showModal();
+      // 누르지 않은 첫 링크에 초점 테두리가 생기지 않게 제목부터 읽게 한다.
+      document.getElementById(heading)?.focus();
+    });
+    return () => {
+      left = true;
+    };
   }, [direct, heading]);
   if (businesses.length === 0) return null;
+  const pages = businesses.map((b) => shootPage(b.slug));
   return (
     <div className={direct ? undefined : "basket"} role="group" aria-label={direct ? `${step.label} 후보 비교` : `${step.label} 비교에 담은 업체`}>
       {!direct && (
@@ -41,7 +58,7 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
           </li>
         ))}
       </ul>
-      {businesses.length === 1 && <p className="hint">한 곳 더 담으면 나란히 비교할 수 있습니다.</p>}
+      {businesses.length === 1 && <p className="hint">한 곳만 더 담으면 비교할 수 있어요.</p>}
       <button type="button" className="primary compare-open" disabled={businesses.length < 2} onClick={() => dialog.current?.showModal()}>
         담은 {businesses.length}곳 비교하기
       </button>
@@ -97,6 +114,26 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
                 </td>
               ))}
             </tr>
+            {needsShootCheck(courseSlug, step.leaf) && (
+              <tr>
+                <th scope="row">웨딩 촬영</th>
+                {pages.some(Boolean) ? (
+                  businesses.map((b, i) => (
+                    <td key={b.slug}>
+                      {pages[i] ? (
+                        <a href={pages[i]} target="_blank" rel="noopener" aria-label={`${b.name} 웨딩 촬영 공식 안내 (새 창)`}>
+                          가능
+                        </a>
+                      ) : (
+                        <small>미확인, 전화로 먼저 확인</small>
+                      )}
+                    </td>
+                  ))
+                ) : (
+                  <td colSpan={businesses.length}>웨딩 촬영 여부 미확인, 전화로 먼저 확인</td>
+                )}
+              </tr>
+            )}
             <tr>
               <td />
               {businesses.map((b) => (
@@ -121,7 +158,7 @@ export function Compare({ regionSlug, step, businesses, pickedSlug, onPick, onRe
             </tr>
           </tbody>
         </table>
-        <p>언급 횟수는 AI 답변에 이름이 나온 횟수이고, 품질이나 만족도를 뜻하지 않습니다.</p>
+        <p>AI 답변에 이름이 나온 횟수예요. 품질이나 만족도가 아니에요.</p>
         <p>
           <a href={questionUrl(step.leaf, regionSlug)} target="_blank" rel="noopener">
             출처: GenRank.com

@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
 import { difference, placeNames, type Between } from "./between";
-import { benchmark, contrast, extremes, findFacts, spreadOf, standout, type Benchmark, type Fact, type Standout } from "./facts";
+import { benchmark, contrast, extremes, findFacts, spreadOf, standout, tally, type Benchmark, type Fact, type Standout } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import type { Comparable } from "./changes";
 import { peekLeaves, peekRecent, readLeaves } from "./live";
@@ -186,6 +186,7 @@ function pickContrast(list: Pair[]) {
   const count = list.find((p) => p.leaf === best.leaf)!.low.data.businesses.length;
   return {
     data: best,
+    tally: tally(getRegions().flatMap((r) => r.region.leaves[best.leaf] ?? []), best.high.week),
     check: placePath(best.high.top.slug, best.leaf),
     compare: course && count > 1 ? { href: `/${best.low.region}/${course.slug}${compareHash(best.leaf)}`, count } : null,
   };

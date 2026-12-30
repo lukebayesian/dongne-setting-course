@@ -14,7 +14,7 @@ export function DeleteCourse({ id, title }: { id: string; title: string }) {
       </button>
       <dialog ref={dialog} className="confirm" aria-labelledby={heading}>
         <h2 id={heading}>{title}를 삭제할까요?</h2>
-        <p>고른 업체도 함께 지워지고 되돌릴 수 없습니다.</p>
+        <p>고른 업체도 지워져요. 되돌릴 수 없어요.</p>
         <div className="pair">
           <button type="button" className="primary second" onClick={() => dialog.current?.close()}>
             취소

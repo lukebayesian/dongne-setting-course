@@ -7,15 +7,15 @@ export function StatusNote({ status, week, reason }: { status: Status; week: str
   if (status === "live")
     return (
       <p className="status" data-status="live">
-        GenRank.com에서 불러온 측정입니다. {asOf(week)}
+        GenRank.com에서 불러온 측정이에요. {asOf(week)}
       </p>
     );
   return (
     <div className="status" data-status={status} role="status">
-      <strong>저장된 측정본을 보여주고 있습니다</strong>
+      <strong>저장해 둔 측정이에요</strong>
       <p>
-        {reason || "지금은 GenRank.com에서 새 측정을 불러오지 못했습니다."}{" "}
-        저장본은 {asOf(week)}입니다.
+        {reason || "지금은 GenRank.com에서 새 측정을 못 불러왔어요."}{" "}
+        {asOf(week)}이에요.
       </p>
     </div>
   );

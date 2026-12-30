@@ -156,7 +156,8 @@ export const standoutText = (s: Standout) => ({
 });
 
 export type Side = { region: string; place: string; question: string; week: string; asked: number; top: Business };
-export type Contrast = { leaf: string; title: string; high: Side; low: Side; usual: { regions: number; mentions: number } | null };
+/** topic: 질문에서 동네를 뺀 말. "사진관" */
+export type Contrast = { leaf: string; topic: string; high: Side; low: Side; usual: { regions: number; mentions: number } | null };
 type Region = { region: string; data: LeafData };
 
 /** 두 동네의 답이 이만큼은 달라야 홈에 올린다. */
@@ -173,6 +174,16 @@ export const placeOf = (question: string) => split(question)?.[0];
 
 /** 받침이 있으면 앞의 조사, 없으면 뒤의 조사를 붙인다. */
 export const josa = (word: string, closed: string, open: string) => word + ((word.charCodeAt(word.length - 1) - 0xac00) % 28 > 0 ? closed : open);
+
+/** 같은 질문을 한 동네 가운데 답이 갈린 곳. 갈렸다는 것은 가장 많이 나온 업체도 물은 횟수의 절반이 안 된다는 뜻이다. */
+export type Tally = { regions: number; split: number };
+
+/** 기준일이 week인 숫자만으로 센다. 다른 날짜가 하나라도 섞여 있으면 세지 않는다. */
+export function tally(leaves: LeafData[], week: string): Tally | null {
+  const measured = leaves.filter((d) => share(d) > 0);
+  if (measured.length < MIN_REGIONS || measured.some((d) => d.week !== week)) return null;
+  return { regions: measured.length, split: measured.filter((d) => !agrees(d)).length };
+}
 
 export const spreadOf = (high: LeafData, low: LeafData) => share(high) - share(low);
 
@@ -192,7 +203,7 @@ export function contrast(leaf: string, high: Region, low: Region, b: Benchmark |
   const usual = sameWeek(high.data, b);
   return {
     leaf,
-    title: `AI에게 ${josa(h[1], "을", "를")} ${asked}번씩 물었더니`,
+    topic: h[1],
     high: side(high, h[0]),
     low: side(low, l[0]),
     usual: usual && { regions: usual.regions, mentions: Math.round(usual.typical * asked) },

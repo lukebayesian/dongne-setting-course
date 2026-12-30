@@ -45,7 +45,7 @@ export function Schedule({ id, title, dateLabel, steps, date, ready, onChange }:
       <h2>
         <label htmlFor={input}>{dateLabel}이 언제인가요?</label>
       </h2>
-      <p className="hint">단계마다 마감일을 계산합니다. 이 기기에만 저장됩니다.</p>
+      <p className="hint">날짜를 넣으면 마감일을 적어 드려요. 이 기기에만 저장해요.</p>
       <div className="date">
         <input
           id={input}
@@ -78,7 +78,7 @@ export function Schedule({ id, title, dateLabel, steps, date, ready, onChange }:
                     <strong>{r.label}</strong>
                     <small>
                       {dueText(date, r.due)}
-                      {r.day < now && !r.picked && ", 날짜가 지났습니다"}
+                      {r.day < now && !r.picked && ", 지났어요"}
                     </small>
                     {r.picked && <small>고른 업체: {r.picked}</small>}
                   </span>
@@ -87,11 +87,11 @@ export function Schedule({ id, title, dateLabel, steps, date, ready, onChange }:
             </ol>
           </details>
           <button type="button" className="primary second calendar" onClick={download}>
-            휴대폰 캘린더에 일정 추가
+            휴대폰 캘린더에 넣기
           </button>
           <p className="hint">
-            {coming.length < rows.length && `날짜가 지난 ${rows.length - coming.length}단계는 캘린더 파일에서 빠집니다. `}
-            날짜 간격은 저희가 정한 권장값이고 GenRank 데이터가 아닙니다. 업체 사정에 맞춰 조정하세요.
+            {coming.length < rows.length && `지난 ${rows.length - coming.length}단계는 캘린더에서 빠져요. `}
+            날짜 간격은 저희가 정한 권장값이에요. GenRank 데이터가 아니에요.
           </p>
         </>
       )}

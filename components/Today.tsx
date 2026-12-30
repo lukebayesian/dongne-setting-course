@@ -1,42 +1,93 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useId, useState } from "react";
 import { findChanges, type Comparable } from "@/lib/changes";
+import { COURSES } from "@/lib/courses";
 import { monthDay } from "@/lib/genrank";
-import type { ProgressMap } from "@/lib/progress";
+import { countDone, type ProgressMap } from "@/lib/progress";
 import { useSavedCourses, type SavedCourse } from "@/lib/saved";
-import { daysUntil, koreanDay, today } from "@/lib/schedule";
-import { SOON_DAYS, todoOf, type Task } from "@/lib/todo";
+import { daysUntil, isDay, koreanDay, today } from "@/lib/schedule";
+import { isOver, pageOf, SOON_DAYS, todoOf, type Task } from "@/lib/todo";
+import { DeleteCourse } from "./DeleteCourse";
+import { Pen } from "./Pen";
 import { Pending } from "./Pending";
 
 const MAX = 3;
+type Saved = [id: string, course: SavedCourse];
 /** "2027년 1월 5일 (화)"에서 연도를 뺀다. 오늘과 가까운 날에만 쓴다. */
 const shortDay = (day: string) => koreanDay(day).replace(/^\d+년 /, "");
+const leftText = (day: string, now: string) => {
+  const left = daysUntil(day, now);
+  return left === 0 ? "오늘까지" : left > 0 ? `${left}일 남음` : `${-left}일 지남`;
+};
+const sinceText = (since: string | undefined, now: string) => since && (since === now ? ", 오늘 문의했어요" : `, 문의한 지 ${daysUntil(now, since)}일`);
 
-/** 저장한 코스가 있을 때 홈 맨 위에 보이는 오늘 할 일과 새로 들어온 업체 */
-export function Today({ saved }: { saved: [id: string, course: SavedCourse][] }) {
+/** 준비 수첩의 첫 장. 최근에 저장한 코스의 날짜, 할 일, 가장 가까운 마감을 먼저 보이고, 나머지 저장 코스는 한 줄로 접는다. */
+export function Today({ saved }: { saved: Saved[] }) {
   const now = today();
-  const { past, today: due, soon, next, undated } = todoOf(saved, now);
+  const field = useId();
   const { update } = useSavedCourses();
   const [last, setLast] = useState<{ id: string; text: string; before: ProgressMap | undefined; key: number } | null>(null);
-  const put = (id: string, progress: ProgressMap | undefined) => {
-    const course = saved.find(([key]) => key === id)?.[1];
-    if (course) update(id, { ...course, progress });
+  // 오래전에 끝난 코스는 첫 장에 두지 않는다. 모두 끝났으면 가장 최근 코스를 둔다.
+  const [id, course] = saved.find(([, c]) => !isOver(c.date, now)) ?? saved[0];
+  const { date, guessed, rows, next } = pageOf(id, course, now);
+  const dateLabel = COURSES.find((c) => c.slug === id.split("/")[1])?.dateLabel ?? "날짜";
+  const rest = saved.filter(([key]) => key !== id);
+  const other = todoOf(rest, now);
+  const urgent = other.past.length + other.today.length + other.soon.length;
+  const fresh = useFresh(saved);
+  const added = fresh.reduce((sum, r) => sum + r.added.length, 0);
+
+  const put = (key: string, progress: ProgressMap | undefined) => {
+    const target = saved.find(([k]) => k === key)?.[1];
+    if (target) update(key, { ...target, progress });
   };
   function record(task: Task) {
     if (!task.record) return;
-    const before = saved.find(([id]) => id === task.id)?.[1].progress;
+    const before = saved.find(([key]) => key === task.id)?.[1].progress;
     put(task.id, { ...before, [task.leaf]: { ...task.record.value, at: now } });
-    setLast({ id: task.id, text: `${task.record.name}, "${task.record.label}"로 기록했습니다.`, before, key: Date.now() });
+    setLast({ id: task.id, text: `${task.record.name}, "${task.record.label}"로 적었어요.`, before, key: Date.now() });
   }
   // 누른 줄이 바뀌거나 사라지므로 되돌리기로 초점을 옮긴다.
   const focus = useCallback((button: HTMLButtonElement | null) => button?.focus({ preventScroll: true }), []);
-  const quiet = past.length + due.length + soon.length === 0;
+
   return (
-    <div className="today">
+    <section className="notebook" aria-label="준비 수첩">
       <h2>
-        오늘 할 일 <small>{koreanDay(now)}</small>
+        {course.regionName} {course.courseName} 수첩
       </h2>
+      <div className="when">
+        <label htmlFor={field}>{dateLabel}</label>
+        <input
+          id={field}
+          type="date"
+          value={date}
+          min="2020-01-01"
+          max="2099-12-31"
+          onChange={(e) => {
+            // 연도를 치는 중에는 0002년처럼 덜 채워진 값이 온다.
+            if (isDay(e.target.value) && e.target.value >= "2020-01-01") update(id, { ...course, date: e.target.value });
+          }}
+        />
+      </div>
+      {guessed && (
+        <p className="guess">
+          아직 안 정해서 두 달 뒤로 적어 뒀어요.{" "}
+          <button type="button" className="quiet" onClick={() => update(id, { ...course, date })}>
+            이 날짜로 정하기
+          </button>
+        </p>
+      )}
+      {next ? (
+        <p className="nearest">
+          가장 가까운 마감은 <Pen>{shortDay(next.day)}</Pen>
+          <small>
+            {next.label}, {leftText(next.day, now)}
+          </small>
+        </p>
+      ) : (
+        <p className="nearest">할 일을 다 마쳤어요.</p>
+      )}
       <p className="recorded" role="status">
         {last && (
           <>
@@ -56,34 +107,62 @@ export function Today({ saved }: { saved: [id: string, course: SavedCourse][] })
           </>
         )}
       </p>
-      <Tasks name="오늘 마감" tasks={due} now={now} onRecord={record} />
-      <Tasks name={`마감 임박, ${SOON_DAYS}일 안`} tasks={soon} now={now} onRecord={record} />
-      <Tasks name="지난 할 일" tasks={past} now={now} onRecord={record} late />
-      {quiet && (undated.length < saved.length || next) && (
-        <p>
-          {SOON_DAYS}일 안에 마감인 일이 없습니다.
-          {next && (
-            <>
-              {" "}
-              다음 할 일은 <TaskLink task={next} />
-              {koreanDay(next.day)}까지입니다.
-            </>
-          )}
-        </p>
-      )}
-      {undated.length > 0 && (
-        <p>
-          날짜를 넣으면 할 일과 마감을 알려 드립니다.{" "}
-          {undated.slice(0, MAX).map((c) => (
-            <Link key={c.id} href={`/${c.id}`} prefetch={false}>
-              {c.title}에 날짜 넣기
-              <Pending />
-            </Link>
-          ))}
-        </p>
-      )}
-      <NewPlaces saved={saved} />
-    </div>
+      <h3>할 일 {rows.length}가지</h3>
+      <ol className="todo">
+        {rows.map((r) => (
+          <li key={r.leaf} data-late={(r.task && r.day < now) || undefined} data-done={!r.task || undefined}>
+            <b>{monthDay(r.day)}</b>
+            <span>
+              {r.task ? <TaskLink task={r.task} /> : <Link href="/my">{r.label}</Link>}
+              <small>
+                {r.task ? leftText(r.day, now) : "마쳤어요"}
+                {r.task && sinceText(r.task.since, now)}
+              </small>
+            </span>
+            {r.task?.record && <RecordButton task={r.task} onRecord={record} />}
+          </li>
+        ))}
+      </ol>
+      <Link className="primary" href={`/${id}`} prefetch={false}>
+        코스 열기
+        <Pending />
+      </Link>
+
+      <details className="shelf">
+        <summary>
+          저장한 코스 {saved.length}개
+          {urgent > 0 && `, 다른 코스 할 일 ${urgent}개`}
+          {added > 0 && `, 새 업체 ${added}곳`}
+        </summary>
+        <Tasks name="오늘 마감" tasks={other.today} now={now} onRecord={record} />
+        <Tasks name={`${SOON_DAYS}일 안에 마감`} tasks={other.soon} now={now} onRecord={record} />
+        <Tasks name="지난 할 일" tasks={other.past} now={now} onRecord={record} />
+        <NewPlaces rows={fresh} />
+        <ul className="saved-list">
+          {saved.map(([key, c]) => {
+            const picks = c.savedPicks ?? c.picks ?? {};
+            const done = countDone(c.steps, picks, c.progress);
+            const title = `${c.regionName} ${c.courseName} 코스`;
+            return (
+              <li key={key}>
+                <Link href={`/${key}`} prefetch={false}>
+                  <strong>{title}</strong>
+                  <small>
+                    {c.steps.length}단계 중 {c.steps.filter((leaf) => picks[leaf]).length}단계 골랐어요{done > 0 && `, ${done}단계는 마쳤어요`}
+                    {!isDay(c.date) && ". 날짜는 아직이에요"}
+                    <Pending />
+                  </small>
+                </Link>
+                <DeleteCourse id={key} title={title} />
+              </li>
+            );
+          })}
+        </ul>
+        <Link className="all" href="/my">
+          내 코스에서 자세히 보기
+        </Link>
+      </details>
+    </section>
   );
 }
 
@@ -96,39 +175,43 @@ function TaskLink({ task }: { task: Task }) {
   );
 }
 
-function Tasks({ name, tasks, now, onRecord, late }: { name: string; tasks: Task[]; now: string; onRecord: (task: Task) => void; late?: boolean }) {
+const RecordButton = ({ task, onRecord }: { task: Task; onRecord: (task: Task) => void }) =>
+  task.record && (
+    <button type="button" className="chip" aria-label={`${task.text}, ${task.record.label}`} onClick={() => onRecord(task)}>
+      {task.record.label}
+    </button>
+  );
+
+/** 첫 장에 없는 다른 코스의 급한 일 */
+function Tasks({ name, tasks, now, onRecord }: { name: string; tasks: Task[]; now: string; onRecord: (task: Task) => void }) {
   if (tasks.length === 0) return null;
   return (
-    <section data-late={late}>
+    <>
       <h3>
-        {name} <b>{tasks.length}개</b>
+        {name} {tasks.length}개
       </h3>
-      <ul>
-        {tasks.slice(0, MAX).map((t) => {
-          const left = daysUntil(t.day, now);
-          return (
-            <li key={`${t.id}/${t.leaf}`}>
+      <ul className="todo">
+        {tasks.slice(0, MAX).map((t) => (
+          <li key={`${t.id}/${t.leaf}`} data-late={t.day < now || undefined}>
+            <b>{monthDay(t.day)}</b>
+            <span>
               <TaskLink task={t} />
-              {t.record && (
-                <button type="button" className="chip" aria-label={`${t.text}, ${t.record.label}`} onClick={() => onRecord(t)}>
-                  {t.record.label}
-                </button>
-              )}
               <small>
-                {t.title}, {shortDay(t.day)}, {left === 0 ? "오늘" : left > 0 ? `${left}일 남음` : `${-left}일 지남`}
-                {t.since && (t.since === now ? ", 오늘 문의했어요" : `, 문의한 지 ${daysUntil(now, t.since)}일`)}
+                {t.title}, {leftText(t.day, now)}
+                {sinceText(t.since, now)}
               </small>
-            </li>
-          );
-        })}
+            </span>
+            <RecordButton task={t} onRecord={onRecord} />
+          </li>
+        ))}
       </ul>
       {tasks.length > MAX && <Link href="/my">나머지 {tasks.length - MAX}개는 내 코스에서 보기</Link>}
-    </section>
+    </>
   );
 }
 
 /** 저장할 때의 후보와 이번 측정을 견준다. 서버는 이미 읽어 둔 측정만 돌려준다. */
-function NewPlaces({ saved }: { saved: [id: string, course: SavedCourse][] }) {
+function useFresh(saved: Saved[]) {
   const ids = saved.map(([id]) => id).join(",");
   const [fresh, setFresh] = useState<Record<string, (Comparable & { live: boolean })[]> | null>(null);
   useEffect(() => {
@@ -139,59 +222,44 @@ function NewPlaces({ saved }: { saved: [id: string, course: SavedCourse][] }) {
       .catch(() => {});
     return () => stop.abort();
   }, [ids]);
-  if (!fresh) return null;
+  return saved.flatMap(([id, c]) => (fresh?.[id] ? [{ id, title: `${c.regionName} ${c.courseName} 코스`, unread: fresh[id].some((s) => !s.live), ...findChanges(fresh[id], c.seen) }] : []));
+}
 
-  const rows = saved.flatMap(([id, c]) => (fresh[id] ? [{ id, title: `${c.regionName} ${c.courseName} 코스`, unread: fresh[id].some((s) => !s.live), ...findChanges(fresh[id], c.seen) }] : []));
+function NewPlaces({ rows }: { rows: ReturnType<typeof useFresh> }) {
+  if (rows.length === 0) return null;
   const compared = rows.filter((r) => r.compared > 0);
-  const added = compared.reduce((sum, r) => sum + r.added.length, 0);
   const unread = rows.filter((r) => r.unread && r.compared === 0);
   return (
-    <section>
-      {compared.length > 0 && (
-        <>
-          <h3>
-            {added > 0 ? (
-              <>
-                저장한 뒤 새로 들어온 업체 <b>{added}곳</b>
-              </>
-            ) : (
-              "새로 들어온 업체가 없습니다"
-            )}
-          </h3>
-          <ul>
-            {compared.map((r) => (
-              <li key={r.id}>
-                {r.added.length > 0 && (
-                  <Link href={`/${r.id}#${r.added[0].leaf}`} prefetch={false}>
-                    {r.added
-                      .slice(0, MAX)
-                      .map((a) => a.name)
-                      .join(", ")}
-                    {r.added.length > MAX && ` 외 ${r.added.length - MAX}곳`}
-                    <Pending />
-                  </Link>
-                )}
-                <small>
-                  {r.title}, {r.compared}단계를 {monthDay(r.since!)} 후보와 비교
-                </small>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-      {unread.length > 0 ? (
-        <p>
-          <small>이번 측정을 아직 읽지 않은 코스가 있습니다. 열면 새로 들어온 업체를 확인합니다.</small>{" "}
-          {unread.slice(0, MAX).map((r) => (
-            <Link key={r.id} href={`/${r.id}`} prefetch={false}>
-              {r.title} 열기
+    <div className="news">
+      <h3>새로 들어온 업체</h3>
+      {compared.map((r) => (
+        <p key={r.id}>
+          {r.added.length > 0 ? (
+            <Link href={`/${r.id}#${r.added[0].leaf}`} prefetch={false}>
+              {r.added
+                .slice(0, MAX)
+                .map((a) => a.name)
+                .join(", ")}
+              {r.added.length > MAX && ` 외 ${r.added.length - MAX}곳`}
               <Pending />
             </Link>
-          ))}
+          ) : (
+            "없어요."
+          )}{" "}
+          <small>
+            {r.title}, {r.compared}단계를 {monthDay(r.since!)} 후보와 비교했어요.
+          </small>
         </p>
-      ) : (
-        compared.length === 0 && rows.length > 0 && <p><small>새로 들어온 업체는 다음 측정이 나오면 알려 드립니다. 저장할 때와 지금이 같은 날 기준입니다.</small></p>
-      )}
-    </section>
+      ))}
+      {unread.slice(0, MAX).map((r) => (
+        <p key={r.id}>
+          <Link href={`/${r.id}`} prefetch={false}>
+            {r.title}를 열면 확인해요
+            <Pending />
+          </Link>
+        </p>
+      ))}
+      {compared.length + unread.length === 0 && <p>다음 측정이 나오면 알려 드려요.</p>}
+    </div>
   );
 }

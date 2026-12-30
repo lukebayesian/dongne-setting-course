@@ -114,7 +114,7 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
         <h1>{place.name}</h1>
         <StepArt leaf={first.leaf} />
         <p className="lead">
-          {region.fullName}에서 AI 답변에 자주 언급된 {label(first.leaf)} 업체입니다.
+          AI가 자주 말한 {region.fullName} {label(first.leaf)} 후보예요.
         </p>
         <GenRankLink slug={place.slug} name={place.name} />
         <StatusNote
@@ -123,14 +123,14 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
           reason={
             direct && (
               <>
-                이번 측정은 <Link href={`/${region.slug}/${back.course.slug}`} prefetch={false}>{region.label} {back.course.name} 코스</Link>에서 불러옵니다.
+                새 측정은 <Link href={`/${region.slug}/${back.course.slug}`} prefetch={false}>{region.label} {back.course.name} 코스</Link>에서 볼 수 있어요.
               </>
             )
           }
         />
 
-        {records.map((r) => (
-          <Record key={r.leaf} leaf={r.leaf} label={label(r.leaf)} region={region.slug} data={r.data} business={r.business} />
+        {records.map((r, i) => (
+          <Record key={r.leaf} pen={i === 0} leaf={r.leaf} label={label(r.leaf)} region={region.slug} data={r.data} business={r.business} />
         ))}
 
         {asks.length > 0 && (
@@ -139,7 +139,7 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
             {asks.map((a) => (
               <AskCopy key={a.leaf} text={a.text} label={`${place.name} ${label(a.leaf)} 문의 질문 복사`} />
             ))}
-            <p className="hint">질문은 저희가 준비한 예시이고 GenRank 데이터가 아닙니다. 필요한 내용만 고쳐서 보내세요.</p>
+            <p className="hint">저희가 쓴 예시예요. GenRank 데이터가 아니에요. 고쳐서 보내세요.</p>
           </section>
         )}
 
@@ -158,11 +158,11 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
 
         <section className="record">
           <h2>위치와 연락처</h2>
-          <p>연락처와 위치는 지도에서 확인해 주세요. 같은 이름의 다른 업체가 나올 수 있습니다.</p>
+          <p>지도에서 확인해 주세요. 이름이 같은 다른 곳이 나올 수도 있어요.</p>
           <MapLinks regionName={region.label} name={place.name} />
         </section>
 
-        <p className="basis">언급 횟수는 AI 답변에 이름이 나온 횟수이고, 품질이나 만족도를 뜻하지 않습니다.</p>
+        <p className="basis">AI 답변에 이름이 나온 횟수예요. 품질이나 만족도가 아니에요.</p>
         <SourceNote region={region.slug} week={first.data.week} fromWeek={first.data.fromWeek} toWeek={first.data.toWeek} />
       </main>
       </Page>

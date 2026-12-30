@@ -46,13 +46,13 @@ export function CourseLoading({ region, course }: { region: RegionCourses["regio
               <EventPhoto course={course.slug} square />
             </div>
           </section>
-          <LoadingNote>저장된 결과를 먼저 보여 드려요. GenRank.com에서 새 측정을 불러오는 중입니다.</LoadingNote>
+          <LoadingNote>저장해 둔 결과예요. GenRank.com에서 새 측정을 불러오고 있어요.</LoadingNote>
         </div>
         <ol className="steps">
           {course.steps.map((s, i) => (
             <li key={s.leaf} className="step step-loading">
               <h2>
-                <b>{String(i + 1).padStart(2, "0")}</b> {s.label}
+                <b>{i + 1}</b> {s.label}
               </h2>
               <span className="due">{dueLabel(s.due)}</span>
               <GroupHead leaf={s.leaf} region={region.slug} week={s.data.week} />
@@ -92,7 +92,7 @@ export function PlaceLoading({ place, records }: { place: Place; records: PlaceR
       <main className="place-page" aria-busy="true">
         <h1>{place.name}</h1>
         <GenRankLink slug={place.slug} name={place.name} />
-        <LoadingNote>저장된 결과를 먼저 보여 드려요. 새 측정을 불러오는 중입니다.</LoadingNote>
+        <LoadingNote>저장해 둔 결과예요. 새 측정을 불러오고 있어요.</LoadingNote>
         {records.map((r) => (
           <Record key={r.leaf} leaf={r.leaf} label={place.spots.find((s) => s.leaf === r.leaf)!.label} region={place.region.slug} data={r.data} business={r.business} />
         ))}

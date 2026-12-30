@@ -109,7 +109,7 @@ export function LeaveGuard({ dirty, count, onSave, onDiscard }: Props) {
   return (
     <dialog ref={dialog} className="confirm" aria-labelledby={heading} data-dirty={dirty || undefined} onClose={stay}>
       <h2 id={heading}>저장하지 않은 선택이 있어요</h2>
-      <p>저장하지 않고 나가면 이번에 고른 내용은 사라집니다.</p>
+      <p>그냥 나가면 이번에 고른 내용은 사라져요.</p>
       <div className="stack">
         {count > 0 && (
           <button type="button" className="primary" onClick={() => leave(onSave)}>

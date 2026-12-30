@@ -3,12 +3,13 @@ import Link from "next/link";
 import { useState } from "react";
 import { COURSES, findStep, inOrder } from "@/lib/courses";
 import type { Standout } from "@/lib/facts";
+import { asOf, NEW_WEEK } from "@/lib/genrank";
 import { countDone, progressOf } from "@/lib/progress";
 import { useSavedCourses } from "@/lib/saved";
 import { dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, today } from "@/lib/schedule";
 import { courseText, placePath } from "@/lib/share";
 import { DeleteCourse } from "./DeleteCourse";
-import { GenRankLink, WeekTag } from "./GenRankLink";
+import { GenRankLink } from "./GenRankLink";
 import { MapLinks } from "./MapLinks";
 import { Pending } from "./Pending";
 import { Progress } from "./Progress";
@@ -18,14 +19,13 @@ import { track } from "./track";
 import { TogetherButton } from "./Together";
 
 /** 문의, 예약 버튼 위의 안내. 같은 말이 되풀이되지 않게 코스마다 첫 업체에만 붙인다. */
-const HOW = "실제로 문의하거나 예약한 뒤 눌러 주세요. 남은 일은 오늘 할 일에 자동으로 올라가요.";
-const HOW_UNDATED = "실제로 문의하거나 예약한 뒤 눌러 주세요. 코스에 날짜를 넣으면 남은 일이 오늘 할 일에 자동으로 올라가요.";
+const HOW = "문의하거나 예약했으면 눌러 주세요. 남은 일은 홈의 수첩에 적어 둘게요.";
 
 /** available: 지금 열 수 있는 코스 주소("지역/코스"). standouts: 저장본으로 계산한 다른 지역과의 비교 */
 export function SavedList({ available, standouts }: { available: string[]; standouts: Record<string, Standout | null> }) {
   const { ready, courses, update } = useSavedCourses();
   const [notice, setNotice] = useState({ id: "", text: "" });
-  if (!ready) return <p className="hint">불러오는 중입니다.</p>;
+  if (!ready) return <p className="hint">불러오고 있어요.</p>;
 
   const saved = Object.entries(courses)
     .filter(([, c]) => c.saved)
@@ -33,8 +33,8 @@ export function SavedList({ available, standouts }: { available: string[]; stand
   if (saved.length === 0) {
     return (
       <div className="empty">
-        <h2>아직 저장한 코스가 없습니다</h2>
-        <p>날짜를 넣거나 업체를 고르고 저장하면 여기에 모입니다.</p>
+        <h2>아직 저장한 코스가 없어요</h2>
+        <p>날짜를 넣고 저장하면 여기에 모여요.</p>
         <Link className="primary" href="/">
           홈에서 코스 고르기
         </Link>
@@ -65,18 +65,19 @@ export function SavedList({ available, standouts }: { available: string[]; stand
           <li key={id}>
             <h2>{canOpen ? <Link href={`/${id}`} prefetch={false}>{title}</Link> : title}</h2>
             <p>
-              {c.steps.length}단계 중 {picked.length}단계 업체 선택 완료{done > 0 && `, ${done}단계는 마쳤어요`}
-              {!canOpen && ". 이번 주에는 데이터가 부족해 코스 화면을 열 수 없습니다."}
+              {c.steps.length}단계 중 {picked.length}단계 골랐어요{done > 0 && `, ${done}단계는 마쳤어요`}
+              {!canOpen && ". 이번 주에는 데이터가 모자라 코스를 못 열어요."}
             </p>
             {dateLabel && date && (
               <p>
                 {dateLabel} {koreanDay(date)}, 오늘은 <span className="nowrap">{dday(-daysUntil(date, today()))}</span>
               </p>
             )}
-            {dateLabel && !date && canOpen && <p>코스에서 {dateLabel}을 넣으면 단계별 마감일이 여기에 함께 보입니다.</p>}
+            {dateLabel && !date && canOpen && <p>{dateLabel}을 넣으면 마감일도 보여요.</p>}
             {weeks.length === 1 && (
               <p className="as-of">
-                고른 업체 <WeekTag week={weeks[0]} /> 출처: GenRank.com
+                <span>{asOf(weeks[0])}, 출처: GenRank.com</span>
+                <span>{NEW_WEEK} 새 숫자는 코스에서 볼 수 있어요.</span>
               </p>
             )}
             <ol className="picks" aria-label={`${title}에서 고른 업체`}>
@@ -91,7 +92,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                     {date && step && (
                       <small className="by">
                         {dueLabel(step.due)}, {dueText(date, step.due)}
-                        {!pick && dayOf(leaf) < today() && ", 날짜가 지났습니다"}
+                        {!pick && dayOf(leaf) < today() && ", 지났어요"}
                       </small>
                     )}
                     {pick ? (
@@ -109,10 +110,10 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                         name={pick.name}
                         slug={pick.slug}
                         step={step}
-                        hint={leaf === firstPicked ? (date ? HOW : HOW_UNDATED) : undefined}
+                        hint={leaf === firstPicked ? HOW : undefined}
                         value={progressOf(c.progress, leaf, pick.slug)}
                         onChange={(next) => {
-                          if (!update(id, { ...c, progress: { ...c.progress, [leaf]: next } })) setNotice({ id, text: "이 브라우저에는 저장할 수 없어, 화면을 닫으면 사라집니다." });
+                          if (!update(id, { ...c, progress: { ...c.progress, [leaf]: next } })) setNotice({ id, text: "이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요." });
                         }}
                       />
                     )}
@@ -130,7 +131,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                   shared={{ picks, date, compare: c.compare ?? {} }}
                   onNotice={(text) => setNotice({ id, text })}
                 />
-                <p className="hint">고른 업체{date ? ", 날짜" : ""}, 비교에 담은 업체가 링크에 들어갑니다. 문의와 예약 기록, 메모는 들어가지 않습니다. 받은 사람이 열면 같은 상태로 보이고, 그 뒤에 바꾼 내용은 링크를 다시 보내야 합니다.</p>
+                <p className="hint">고른 업체{date ? "와 날짜" : ""}, 비교에 담은 업체를 링크로 보내요. 기록과 메모는 안 보내요. 나중에 바꾸면 링크를 다시 보내 주세요.</p>
               </>
             )}
             {picked.length > 0 && (
@@ -153,7 +154,7 @@ export function SavedList({ available, standouts }: { available: string[]; stand
                 aria-label={`${title} 텍스트로 복사`}
                 onClick={async () => {
                   track("share_click", id, { kind: "text" });
-                  setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했습니다.") });
+                  setNotice({ id, text: await copyText(courseText(title, picked), "고른 업체를 복사했어요.") });
                 }}
               >
                 텍스트로 복사
