@@ -15,6 +15,11 @@ export const metadata: Metadata = {
   description: "이사, 결혼, 출산, 반려동물. 동네를 고르면 AI가 자주 언급하는 업체를 단계별 코스로 보여 줍니다.",
   openGraph: { siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [HOME_IMAGE] },
   twitter: { card: "summary_large_image" },
+  // 구글과 네이버에 사이트 소유자임을 알리는 태그. 누구나 볼 수 있는 값이라 비밀이 아니다.
+  verification: {
+    google: "zK5Y9hDxxFFwLST9KHNEN4kZsV-jiRgZ6-nj7Iks_qI",
+    other: { "naver-site-verification": "04107ecc0972fe656e06a06394b9e7e9e65750de" },
+  },
 };
 
 export const viewport: Viewport = {
