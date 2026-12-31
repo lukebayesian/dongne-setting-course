@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { Suspense } from "react";
 import { AskCopy } from "@/components/AskCopy";
+import { CheckNote } from "@/components/CheckNote";
 import { GenRankLink } from "@/components/GenRankLink";
 import { BackIcon } from "@/components/Icons";
 import { PlaceLoading } from "@/components/Loading";
@@ -15,6 +16,7 @@ import { StepArt } from "@/components/StepArt";
 import { StatusNote } from "@/components/StatusNote";
 import { TabBar } from "@/components/TabBar";
 import { askText } from "@/lib/ask";
+import { checkOf, purposeOf } from "@/lib/checks";
 import { getPlace, getPlaces, quickly, storedRecords } from "@/lib/data";
 import { evidence } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
@@ -83,8 +85,11 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
   const label = (leaf: string) => place.spots.find((s) => s.leaf === leaf)?.label ?? "";
   const back = place.spots.find((s) => s.leaf === first.leaf) ?? place.spots[0];
 
+  /** 결혼 코스에도 나오는 단계면 그 일이 되는지 함께 알린다. */
+  const purpose = (leaf: string) => (place.spots.some((s) => s.leaf === leaf && s.course.slug === "wedding") ? purposeOf("wedding", leaf) : undefined);
   const asks = records.flatMap(({ leaf }) => {
-    const text = askText(place.name, leaf);
+    const wanted = purpose(leaf);
+    const text = askText(place.name, leaf, wanted ? { purpose: wanted, status: checkOf(place.slug, leaf).status } : undefined);
     return text ? [{ leaf, text }] : [];
   });
 
@@ -132,6 +137,16 @@ async function PlaceView({ reading, direct }: { reading: ReturnType<typeof getPl
         {records.map((r, i) => (
           <Record key={r.leaf} pen={i === 0} leaf={r.leaf} label={label(r.leaf)} region={region.slug} data={r.data} business={r.business} />
         ))}
+
+        {records.some((r) => purpose(r.leaf)) && (
+          <section className="record">
+            <h2>결혼 준비라면, 공식 안내</h2>
+            {records.map((r) => {
+              const wanted = purpose(r.leaf);
+              return wanted && <CheckNote key={r.leaf} slug={place.slug} name={place.name} leaf={r.leaf} purpose={wanted} />;
+            })}
+          </section>
+        )}
 
         {asks.length > 0 && (
           <section className="record">

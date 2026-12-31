@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { CHECKED_AT, checkOf, purposeOf } from "@/lib/checks";
 import type { Contrast as Data, Side } from "@/lib/facts";
 import { asOf, businessUrl, monthDay, nextWeek, questionUrl } from "@/lib/genrank";
 import { LoadingNote } from "./Loading";
@@ -21,6 +22,7 @@ type Props = {
 /** 전국 집계 아래에 두는 두 동네의 사례. 답이 모인 곳과 갈린 곳을 바로 할 일로 잇는다. */
 export function Contrast({ data, check, compare, shownWeek, loading, children }: Props) {
   const { high, low, usual, topic } = data;
+  const purpose = purposeOf("wedding", data.leaf);
   return (
     <section id="contrast" className="headline">
       {/* 저장한 사람에게는 위의 집계 설명을 접으므로, 무엇을 물었는지 여기에 적는다. */}
@@ -39,6 +41,7 @@ export function Contrast({ data, check, compare, shownWeek, loading, children }:
           )}
         </Row>
       </ul>
+      {purpose && <Checked side={high} leaf={data.leaf} purpose={purpose} />}
       <p className="as-of">
         {high.week !== shownWeek && (
           <>
@@ -48,7 +51,7 @@ export function Contrast({ data, check, compare, shownWeek, loading, children }:
             </a>
           </>
         )}
-        <span>언급률은 품질이 아니에요.</span>
+        {!purpose && <span>언급률은 품질이 아니에요.</span>}
       </p>
       {loading && <LoadingNote>저장해 둔 결과예요. 새 측정을 불러오고 있어요.</LoadingNote>}
       {children}
@@ -56,7 +59,7 @@ export function Contrast({ data, check, compare, shownWeek, loading, children }:
       <details>
         <summary>숫자의 근거 보기</summary>
         <small className="evidence">
-          가장 많이 나온 업체가 {high.asked}번 중 몇 번 나왔는지 센 숫자예요.
+          가장 많이 나온 업체가 {high.asked}번 중 몇 번 나왔는지 센 숫자예요. 언급률은 품질이 아니에요.
           {usual && ` 다른 지역 ${usual.regions}곳의 중간값은 ${usual.mentions}번이에요.`}
           {[high, low].map((s) => (
             <span key={s.region}>
@@ -71,6 +74,30 @@ export function Contrast({ data, check, compare, shownWeek, loading, children }:
         </small>
       </details>
     </section>
+  );
+}
+
+const SAID = {
+  confirmed: (purpose: string) => `공식 안내에서 ${purpose}을 확인했어요`,
+  not_found: (purpose: string) => `공식 안내에서 ${purpose}은 확인되지 않았어요`,
+  unchecked: (purpose: string) => `${purpose}은 아직 미확인이에요`,
+};
+
+/** 답이 모인 동네의 1위 업체가 그 일을 하는지, 공식 안내로 확인한 결과 */
+function Checked({ side, leaf, purpose }: { side: Side; leaf: string; purpose: string }) {
+  const { status, sources, looked } = checkOf(side.top.slug, leaf);
+  return (
+    <p className="verdict">
+      AI가 {side.asked}번 중 {side.top.mentions}번 추천한 {side.place} 사진관, {SAID[status](purpose)}.{" "}
+      <small>
+        {sources[0] && (
+          <a href={sources[0].url} target="_blank" rel="noopener">
+            {sources[0].label}
+          </a>
+        )}
+        {looked && ` ${monthDay(CHECKED_AT)} 확인`}
+      </small>
+    </p>
   );
 }
 

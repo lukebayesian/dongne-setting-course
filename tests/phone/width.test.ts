@@ -112,7 +112,8 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       const dialog = page.locator("dialog[open]");
       await dialog.waitFor();
       assert.ok((await dialog.locator("thead th").count()) >= 2, "후보를 나란히 비교한다");
-      assert.match(await dialog.innerText(), /웨딩 촬영 여부 미확인, 전화로 먼저 확인|가능/);
+      assert.match(await dialog.innerText(), /웨딩 촬영/);
+      assert.match(await dialog.innerText(), /확인됨|확인 안 됨|미확인/);
       assert.deepEqual(await tooWide(page), [], "비교 창");
       await dialog.getByRole("button", { name: "닫기" }).click();
       await page.waitForFunction(() => {

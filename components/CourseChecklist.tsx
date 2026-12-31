@@ -16,6 +16,8 @@ import { Celebrate } from "./Celebrate";
 import { GenRankLink, GroupHead } from "./GenRankLink";
 import { BackIcon, CheckIcon, ShareIcon } from "./Icons";
 import { Compare } from "./Compare";
+import { CheckNote } from "./CheckNote";
+import { purposeOf } from "@/lib/checks";
 import { LeaveGuard } from "./LeaveGuard";
 import { MapLinks } from "./MapLinks";
 import { buzz } from "./motion";
@@ -404,6 +406,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                           </button>
                         )}
                         <small className="proof">{evidence(b)}</small>
+                        {purposeOf(courseSlug, step.leaf) && <CheckNote slug={b.slug} name={b.name} leaf={step.leaf} purpose={purposeOf(courseSlug, step.leaf)!} />}
                         <span className="extras">
                           <GenRankLink slug={b.slug} name={b.name} />
                           <Link className="chip" href={placePath(b.slug, step.leaf)} prefetch={false} data-keep aria-label={`${b.name} 업체 정보`}>

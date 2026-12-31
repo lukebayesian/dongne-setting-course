@@ -1,4 +1,5 @@
 // 업체에 보낼 문의 문장. GenRank 데이터가 아니라 우리가 쓴 질문이고, 업체에 대해 아는 척하지 않고 묻기만 한다.
+import { phoneQuestion, type Status } from "./checks.ts";
 
 const ASK: Record<string, { about: string; questions: string[] }> = {
   "services-realestate-agents": { about: "집을 구하고 있어 상담을 받고 싶습니다.", questions: ["원하는 지역과 예산을 말씀드리면 볼 수 있는 집이 있을까요?", "집을 보러 갈 수 있는 요일과 시간은 언제인가요?", "중개 수수료와 따로 드는 비용은 얼마인가요?"] },
@@ -24,8 +25,10 @@ const ASK: Record<string, { about: string; questions: string[] }> = {
 };
 
 /** 업체에 그대로 붙여 넣을 수 있는 문의 문장. 질문을 준비하지 않은 단계면 null */
-export function askText(name: string, leaf: string): string | null {
+export function askText(name: string, leaf: string, found?: { purpose: string; status: Status }): string | null {
   const ask = ASK[leaf];
   if (!ask) return null;
-  return [`안녕하세요. ${name}에 문의드립니다.`, ask.about, ...ask.questions.map((q, i) => `${i + 1}. ${q}`), "답변 부탁드립니다. 감사합니다."].join("\n");
+  // 결혼 준비라면 그 일이 되는지부터 묻는다. 확인 결과에 따라 첫 질문이 다르다.
+  const questions = found ? [phoneQuestion(found.purpose, found.status), ...ask.questions.slice(0, 2)] : ask.questions;
+  return [`안녕하세요. ${name}에 문의드립니다.`, ask.about, ...questions.map((q, i) => `${i + 1}. ${q}`), "답변 부탁드립니다. 감사합니다."].join("\n");
 }

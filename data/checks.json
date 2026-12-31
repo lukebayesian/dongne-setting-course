@@ -1,0 +1,414 @@
+{
+ "checkedAt": "2026-12-31",
+ "items": [
+  {
+   "slug": "ca웨딩컨벤션-asan",
+   "leaf": "services-events-wedding",
+   "name": "CA웨딩컨벤션",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "아모르아트웨딩컨벤션-cheongju",
+   "leaf": "services-events-wedding",
+   "name": "아모르아트웨딩컨벤션",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://www.amourart.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "스카이컨벤션웨딩홀-춘천-chuncheon",
+   "leaf": "services-events-wedding",
+   "name": "스카이컨벤션웨딩홀 (춘천)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://skyconvention.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "더파티움-안양-gg-anyang",
+   "leaf": "services-events-wedding",
+   "name": "더파티움 안양",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.thepartyumanyang.com/weddingprice",
+     "label": "공식 예식 비용표"
+    }
+   ]
+  },
+  {
+   "slug": "파로스컨벤션-남양주-다산신도시-웨딩홀-gg-namyangju",
+   "leaf": "services-events-wedding",
+   "name": "파로스컨벤션",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://pharosconvention.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "파티움하우스-수원-gg-suwon",
+   "leaf": "services-events-wedding",
+   "name": "파티움하우스 수원",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://partyumhouse.com/guide/price/",
+     "label": "공식 예식 비용표"
+    }
+   ]
+  },
+  {
+   "slug": "메리빌리아-더프레스티지-gg-suwon",
+   "leaf": "services-events-wedding",
+   "name": "메리빌리아 더프레스티지",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "수원파티웨딩유-gg-suwon",
+   "leaf": "services-events-wedding",
+   "name": "수원파티웨딩유",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://partyweddingyou.co.kr/wedding/amor/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "티아라스튜디오-chuncheon",
+   "leaf": "services-events-photography",
+   "name": "티아라스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://tiarastudio.kr/reservation",
+     "label": "공식 상품 목록"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩 상품(200,000원)은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요."
+  },
+  {
+   "slug": "우리동네사진관-종로점-seoul-jongno",
+   "leaf": "services-events-photography",
+   "name": "우리동네사진관 종로점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://www.wphoto.kr/price.html",
+     "label": "공식 가격표"
+    }
+   ]
+  },
+  {
+   "slug": "우리동네사진관-진주점-jinju",
+   "leaf": "services-events-photography",
+   "name": "우리동네사진관 진주점",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://sajinkwan.com/?page_id=1400",
+     "label": "브랜드 지점 안내"
+    }
+   ],
+   "note": "브랜드 안내만 봤어요. 진주점 자체 안내는 찾지 못했어요."
+  },
+  {
+   "slug": "새로나스튜디오-gg-suwon",
+   "leaf": "services-events-photography",
+   "name": "새로나스튜디오",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "부엉이스튜디오-gg-suwon",
+   "leaf": "services-events-photography",
+   "name": "부엉이스튜디오",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.daangn.com/kr/local-profile/1096448/",
+     "label": "업체가 등록한 당근 프로필"
+    },
+    {
+     "url": "http://owlstu.com/",
+     "label": "공식 사이트"
+    }
+   ],
+   "note": "당근 프로필에 '웨딩사진'이 적혀 있어요. 공식 사이트의 상품에서는 웨딩을 찾지 못했어요."
+  },
+  {
+   "slug": "오디티모드-수원행궁점-gg-suwon",
+   "leaf": "services-events-photography",
+   "name": "오디티모드 수원행궁점",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://odtmode.com/PRICE",
+     "label": "브랜드 가격 안내"
+    }
+   ],
+   "note": "브랜드 안내만 봤어요. 이 지점에서 되는지는 확인하지 못했어요."
+  },
+  {
+   "slug": "홍대-증명사진-레코디드-seoul-mapo",
+   "leaf": "services-events-photography",
+   "name": "홍대 증명사진 레코디드",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://www.recorded.co.kr/PRICE",
+     "label": "공식 가격 안내"
+    }
+   ]
+  },
+  {
+   "slug": "오디티모드-seoul-mapo",
+   "leaf": "services-events-photography",
+   "name": "오디티모드",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://odtmode.com/PRICE",
+     "label": "공식 가격 안내"
+    }
+   ]
+  },
+  {
+   "slug": "피엔스튜디오-홍대점-seoul-mapo",
+   "leaf": "services-events-photography",
+   "name": "피엔스튜디오 홍대점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://www.daangn.com/kr/local-profile/%ED%94%BC%EC%97%94%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%ED%99%8D%EB%8C%80%EC%A0%90-gcim9hi91w8b/",
+     "label": "업체가 등록한 당근 프로필"
+    }
+   ],
+   "note": "검색에 나온 홈페이지 주소는 다른 내용이 떠서 쓰지 않았어요."
+  },
+  {
+   "slug": "그라벨르헤어-종로점-seoul-jongno",
+   "leaf": "services-beauty-hair",
+   "name": "그라벨르헤어 종로점",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "세레니끄-산본점-gg-gunpo",
+   "leaf": "services-beauty-skincare",
+   "name": "세레니끄 산본점",
+   "status": "unchecked",
+   "sources": [],
+   "note": "산본점의 안내를 찾지 못했어요."
+  },
+  {
+   "slug": "루아르에스테틱-gg-gwangmyeong",
+   "leaf": "services-beauty-skincare",
+   "name": "루아르에스테틱",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.daangn.com/kr/local-profile/%EB%A3%A8%EC%95%84%EB%A5%B4-%EC%97%90%EC%8A%A4%ED%85%8C%ED%8B%B1-t5rtfpt92pg8/",
+     "label": "업체가 등록한 당근 가격표"
+    }
+   ]
+  },
+  {
+   "slug": "브이메디스파-incheon-bupyeong",
+   "leaf": "services-beauty-skincare",
+   "name": "브이메디스파",
+   "status": "unchecked",
+   "sources": [],
+   "note": "웨딩 관리를 적은 업체 안내를 찾지 못했어요."
+  },
+  {
+   "slug": "달리아-에스테틱-신촌점-seoul-seodaemun",
+   "leaf": "services-beauty-skincare",
+   "name": "달리아 에스테틱 신촌점",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://dalia.kr/program/",
+     "label": "브랜드 프로그램 안내"
+    }
+   ],
+   "note": "브랜드 안내에는 신부 관리가 있어요. 신촌점에서 되는지는 확인하지 못했어요."
+  },
+  {
+   "slug": "건대부동산공인중개사사무소-seoul-gwangjin",
+   "leaf": "services-realestate-agents",
+   "name": "건대부동산공인중개사사무소",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "꽃으로물들다-jinju",
+   "leaf": "services-events-florists",
+   "name": "꽃으로물들다",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "스노우폭스-플라워-건대입구점-seoul-gwangjin",
+   "leaf": "services-events-florists",
+   "name": "스노우폭스 플라워 건대입구점",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://snowfoxflowers.com/category/wedding/258/",
+     "label": "브랜드 공식몰 웨딩 상품"
+    }
+   ],
+   "note": "브랜드 공식몰에는 부케 상품이 있어요. 이 지점에서 되는지는 확인하지 못했어요."
+  },
+  {
+   "slug": "퍼스트가든-웨딩홀-gg-paju",
+   "leaf": "services-events-wedding",
+   "name": "퍼스트가든 웨딩홀",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.firstgarden.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "bw웨딩-gumi",
+   "leaf": "services-events-wedding",
+   "name": "BW웨딩",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://bwwedding.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "예술웨딩컨벤션-mokpo",
+   "leaf": "services-events-wedding",
+   "name": "예술웨딩컨벤션",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://art2760060.com/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "l65-호텔웨딩컨벤션-seoul-dongdaemun",
+   "leaf": "services-events-wedding",
+   "name": "L65 호텔웨딩컨벤션",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.l65hotelwedding.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "더뉴컨벤션웨딩-seoul-gangseo",
+   "leaf": "services-events-wedding",
+   "name": "더뉴컨벤션웨딩",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://thenewwed.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "ku컨벤션웨딩홀-seoul-gwangjin",
+   "leaf": "services-events-wedding",
+   "name": "KU컨벤션웨딩홀",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.kkweddinghall.co.kr/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "로프트가든344-seoul-yangcheon",
+   "leaf": "services-events-wedding",
+   "name": "로프트가든344",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.loftgarden344.com/wedding",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "w웨딩홀-양산점-yangsan",
+   "leaf": "services-events-wedding",
+   "name": "W웨딩홀 양산점",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "http://www.wweddingys.com/",
+     "label": "공식 사이트"
+    }
+   ]
+  },
+  {
+   "slug": "보테가마지오-seoul-seongdong",
+   "leaf": "services-events-wedding",
+   "name": "보테가마지오",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 직접 운영하는 페이지를 찾지 못했어요."
+  },
+  {
+   "slug": "로운인테리어-changwon",
+   "leaf": "services-home-remodeling",
+   "name": "로운인테리어",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.rounn.co.kr/",
+     "label": "공식 사이트"
+    }
+   ],
+   "note": "아파트 리모델링을 안내해요."
+  },
+  {
+   "slug": "예원디자인-인테리어-안양평촌점-gg-anyang",
+   "leaf": "services-home-remodeling",
+   "name": "예원디자인 인테리어 (안양평촌점)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://yewoninterior.co.kr/",
+     "label": "공식 사이트"
+    }
+   ],
+   "note": "아파트 인테리어를 안내해요."
+  }
+ ]
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef } from "react";
 import { monthDay, questionUrl, type Business } from "@/lib/genrank";
 import { placePath } from "@/lib/share";
-import { needsShootCheck, shootPage } from "@/lib/wedding-shoot";
+import { checkOf, purposeOf, STATUS_TEXT } from "@/lib/checks";
 import { GenRankLink } from "./GenRankLink";
 
 type Props = {
@@ -44,7 +44,7 @@ export function Compare({ regionSlug, courseSlug, step, businesses, pickedSlug, 
     };
   }, [direct, heading]);
   if (businesses.length === 0) return null;
-  const pages = businesses.map((b) => shootPage(b.slug));
+  const purpose = purposeOf(courseSlug, step.leaf);
   return (
     <div className={direct ? undefined : "basket"} role="group" aria-label={direct ? `${step.label} 후보 비교` : `${step.label} 비교에 담은 업체`}>
       {!direct && (
@@ -114,24 +114,23 @@ export function Compare({ regionSlug, courseSlug, step, businesses, pickedSlug, 
                 </td>
               ))}
             </tr>
-            {needsShootCheck(courseSlug, step.leaf) && (
+            {purpose && (
               <tr>
-                <th scope="row">웨딩 촬영</th>
-                {pages.some(Boolean) ? (
-                  businesses.map((b, i) => (
+                <th scope="row">{purpose}</th>
+                {businesses.map((b) => {
+                  const { status, sources } = checkOf(b.slug, step.leaf);
+                  return (
                     <td key={b.slug}>
-                      {pages[i] ? (
-                        <a href={pages[i]} target="_blank" rel="noopener" aria-label={`${b.name} 웨딩 촬영 공식 안내 (새 창)`}>
-                          가능
+                      {sources[0] ? (
+                        <a href={sources[0].url} target="_blank" rel="noopener" aria-label={`${b.name} ${purpose} ${STATUS_TEXT[status]}, ${sources[0].label} (새 창)`}>
+                          {STATUS_TEXT[status]}
                         </a>
                       ) : (
-                        <small>미확인, 전화로 먼저 확인</small>
+                        <small>{STATUS_TEXT[status]}</small>
                       )}
                     </td>
-                  ))
-                ) : (
-                  <td colSpan={businesses.length}>웨딩 촬영 여부 미확인, 전화로 먼저 확인</td>
-                )}
+                  );
+                })}
               </tr>
             )}
             <tr>

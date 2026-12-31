@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { askText } from "../lib/ask.ts";
+import { CHECKS, checkOf, purposeOf } from "../lib/checks.ts";
 import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
@@ -340,6 +341,30 @@ test("문의 질문은 모든 단계에 있고 업체 이름으로 시작한다"
     assert.equal(lines.filter((l) => /^\d\. .+\?$/.test(l) || /^\d\. .+\? .+\?$/.test(l)).length, 3, leaf);
   }
   assert.equal(askText("업체", "없는-단계"), null);
+});
+
+test("확인 결과의 업체는 저장본에 있고, 확인했다고 적은 것에는 출처가 있다", () => {
+  const dir = new URL("../data/regions/", import.meta.url);
+  const all = readdirSync(dir).map((f) => JSON.parse(readFileSync(new URL(f, dir), "utf8")) as RegionData);
+  for (const c of CHECKS) {
+    assert.ok(all.some((r) => r.leaves[c.leaf]?.businesses.some((b) => b.slug === c.slug)), c.slug);
+    if (c.status !== "unchecked") assert.ok(c.sources.length > 0, c.slug);
+    assert.ok(purposeOf("wedding", c.leaf), c.leaf);
+  }
+  for (const step of course("wedding").steps) {
+    const found = all.flatMap((r) => (r.name === r.fullName ? [] : (r.leaves[step.leaf]?.businesses.slice(0, 1) ?? [])));
+    const most = Math.max(...found.map((b) => b.mentions));
+    for (const b of found.filter((x) => x.mentions === most)) assert.ok(CHECKS.some((c) => c.slug === b.slug && c.leaf === step.leaf), `${step.label} 최다 언급 ${b.name}의 확인이 없습니다`);
+  }
+  assert.equal(checkOf("없는-업체", "services-events-wedding").status, "unchecked");
+});
+
+test("전화로 물어볼 질문은 확인 결과에 따라 다르고, 확인 안 된 것을 안 한다고 쓰지 않는다", () => {
+  const first = (status: "confirmed" | "not_found" | "unchecked") => askText("업체", "services-events-photography", { purpose: "웨딩 촬영", status })!.split("\n")[2];
+  assert.equal(new Set([first("confirmed"), first("not_found"), first("unchecked")]).size, 3);
+  assert.match(first("not_found"), /찾지 못했/);
+  for (const status of ["confirmed", "not_found", "unchecked"] as const) assert.doesNotMatch(first(status), /안 (하|해)|않으시|불가/);
+  assert.equal(purposeOf("moving", "services-events-photography"), undefined, "결혼 코스에서만 웨딩을 묻는다");
 });
 
 test("코스의 구조화 데이터에 HowTo와 ItemList가 있다", () => {
