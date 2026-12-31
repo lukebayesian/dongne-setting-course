@@ -2,28 +2,28 @@
  "slug": "gwangju",
  "name": "광주광역시",
  "fullName": "광주광역시",
- "collectedAt": "2026-12-25T10:44:30.027Z",
+ "collectedAt": "2026-12-31T00:41:53.779Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "광주 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 69,
+   "named": 70,
    "businesses": [
     {
      "name": "광주 해인부동산",
      "slug": "광주-해인부동산-gwangju",
-     "mentions": 5,
+     "mentions": 4,
      "aiCount": 2
     },
     {
-     "name": "황금힐 공인중개사사무소",
-     "slug": "황금힐-공인중개사사무소-gwangju",
-     "mentions": 5,
-     "aiCount": 2
+     "name": "가화공인중개사무소",
+     "slug": "가화공인중개사무소-gwangju",
+     "mentions": 4,
+     "aiCount": 1
     },
     {
      "name": "기쁨공인중개사무소",
@@ -35,70 +35,70 @@
   },
   "services-home-remodeling": {
    "question": "광주 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 61,
+   "named": 62,
    "businesses": [
     {
      "name": "1204디자인",
      "slug": "1204디자인-gwangju",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 4
     },
     {
      "name": "리노디자인",
      "slug": "리노디자인-gwangju",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 4
     },
     {
      "name": "명원 인테리어",
      "slug": "명원-인테리어-gwangju",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 2
     }
    ]
   },
   "services-logistics-moving": {
    "question": "광주 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 35,
    "businesses": [
     {
      "name": "좋은날익스프레스",
      "slug": "좋은날익스프레스-gwangju",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "24번가",
+     "slug": "24번가-gwangju",
+     "mentions": 4,
+     "aiCount": 2
     },
     {
      "name": "서광이삿짐화물센타",
      "slug": "서광이삿짐화물센타-gwangju",
      "mentions": 4,
      "aiCount": 2
-    },
-    {
-     "name": "24번가",
-     "slug": "24번가-gwangju",
-     "mentions": 3,
-     "aiCount": 2
     }
    ]
   },
   "services-home-cleaning": {
    "question": "광주 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 57,
+   "named": 59,
    "businesses": [
     {
      "name": "지판단",
@@ -113,21 +113,50 @@
      "aiCount": 4
     },
     {
-     "name": "청소이모",
-     "slug": "청소이모-gwangju",
+     "name": "광주청소타운",
+     "slug": "광주청소타운-gwangju",
      "mentions": 5,
      "aiCount": 2
     }
    ]
   },
-  "services-health-dental": {
-   "question": "광주 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "광주 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 56,
+   "named": 122,
+   "businesses": [
+    {
+     "name": "양림동 호양호림",
+     "slug": "양림동-호양호림-gwangju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "크림집 수완점",
+     "slug": "크림집-수완점-gwangju",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "커볶",
+     "slug": "커볶-gwangju",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "광주 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 59,
    "businesses": [
     {
      "name": "광주 완플란트치과의원",
@@ -138,83 +167,54 @@
     {
      "name": "제이엘치과의원",
      "slug": "제이엘치과의원-gwangju",
-     "mentions": 8,
+     "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "미르치과병원",
-     "slug": "미르치과병원-gwangju",
+     "name": "365굿플란트치과의원",
+     "slug": "365굿플란트치과의원-gwangju",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "광주 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 61,
    "businesses": [
     {
      "name": "아이맘아동병원",
      "slug": "아이맘아동병원-gwangju",
-     "mentions": 17,
+     "mentions": 15,
      "aiCount": 6
     },
     {
-     "name": "광주기독병원",
-     "slug": "광주기독병원-gwangju",
-     "mentions": 11,
-     "aiCount": 4
+     "name": "광주센트럴병원 (광주 광산구)",
+     "slug": "광주센트럴병원-광주-광산구-gwangju",
+     "mentions": 9,
+     "aiCount": 6
     },
     {
-     "name": "광산수완미래아동병원",
-     "slug": "광산수완미래아동병원-gwangju",
-     "mentions": 10,
-     "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "광주 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 120,
-   "businesses": [
-    {
-     "name": "양림동 호양호림",
-     "slug": "양림동-호양호림-gwangju",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
-     "name": "커볶",
-     "slug": "커볶-gwangju",
-     "mentions": 5,
-     "aiCount": 3
-    },
-    {
-     "name": "크림집 수완점",
-     "slug": "크림집-수완점-gwangju",
-     "mentions": 5,
-     "aiCount": 3
+     "name": "우리아동병원 (광주 서구 금호동)",
+     "slug": "우리아동병원-광주-서구-금호동-gwangju",
+     "mentions": 9,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "광주 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 27,
    "businesses": [
     {
      "name": "까사디루체 (광주 북구 웨딩홀)",
@@ -223,172 +223,172 @@
      "aiCount": 6
     },
     {
-     "name": "드메르웨딩홀",
-     "slug": "드메르웨딩홀-gwangju",
+     "name": "웨딩그룹위더스 광주",
+     "slug": "웨딩그룹위더스-광주-gwangju",
      "mentions": 18,
      "aiCount": 5
     },
     {
-     "name": "웨딩그룹위더스 광주",
-     "slug": "웨딩그룹위더스-광주-gwangju",
-     "mentions": 18,
+     "name": "드메르웨딩홀",
+     "slug": "드메르웨딩홀-gwangju",
+     "mentions": 17,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "광주 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 71,
    "businesses": [
     {
      "name": "수도사진관",
      "slug": "수도사진관-gwangju",
-     "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "배시시 스튜디오",
-     "slug": "배시시-스튜디오-gwangju",
-     "mentions": 8,
+     "mentions": 10,
      "aiCount": 3
     },
     {
      "name": "레드셔터 광주점",
      "slug": "레드셔터-광주점-gwangju",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
+    },
+    {
+     "name": "데이로그사진관 광주첨단점",
+     "slug": "데이로그사진관-광주첨단점-gwangju",
+     "mentions": 6,
+     "aiCount": 2
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "광주 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 80,
+   "named": 81,
    "businesses": [
     {
      "name": "온에스테틱 광주점",
      "slug": "온에스테틱-광주점-gwangju",
-     "mentions": 11,
-     "aiCount": 5
+     "mentions": 9,
+     "aiCount": 3
     },
     {
      "name": "끌리메 광주점",
      "slug": "끌리메-광주점-gwangju",
      "mentions": 5,
-     "aiCount": 3
-    },
-    {
-     "name": "리큐브에스테틱",
-     "slug": "리큐브에스테틱-gwangju",
-     "mentions": 4,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "광주 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 83,
-   "businesses": [
-    {
-     "name": "인아웃룸헤어 충장로점",
-     "slug": "인아웃룸헤어-충장로점-gwangju",
-     "mentions": 11,
-     "aiCount": 3
     },
     {
-     "name": "가이아헤어 첨단점",
-     "slug": "가이아헤어-첨단점-gwangju",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "다선헤어 충장로미용실",
-     "slug": "다선헤어-충장로미용실-gwangju",
-     "mentions": 6,
+     "name": "밴스의원 광주",
+     "slug": "밴스의원-광주-gwangju",
+     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-events-florists": {
    "question": "광주 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 90,
+   "named": 92,
    "businesses": [
     {
      "name": "스마일플라워",
      "slug": "스마일플라워-gwangju",
-     "mentions": 11,
-     "aiCount": 4
+     "mentions": 10,
+     "aiCount": 5
     },
     {
      "name": "소솜화",
      "slug": "소솜화-gwangju",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 3
     },
     {
      "name": "더나은꽃집",
      "slug": "더나은꽃집-gwangju",
      "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "광주 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 82,
+   "businesses": [
+    {
+     "name": "인아웃룸헤어 충장로점",
+     "slug": "인아웃룸헤어-충장로점-gwangju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "다선헤어 충장로미용실",
+     "slug": "다선헤어-충장로미용실-gwangju",
+     "mentions": 7,
      "aiCount": 3
+    },
+    {
+     "name": "예슬쌀롱 헤어",
+     "slug": "예슬쌀롱-헤어-gwangju",
+     "mentions": 6,
+     "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "광주 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 55,
+   "named": 49,
    "businesses": [
-    {
-     "name": "에덴병원",
-     "slug": "에덴병원-gwangju",
-     "mentions": 17,
-     "aiCount": 6
-    },
     {
      "name": "W여성병원",
      "slug": "w여성병원-gwangju",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
+    },
+    {
+     "name": "에덴병원",
+     "slug": "에덴병원-gwangju",
+     "mentions": 14,
+     "aiCount": 6
     },
     {
      "name": "시엘병원 (광주광역시 서구)",
      "slug": "시엘병원-광주광역시-서구-gwangju",
-     "mentions": 15,
-     "aiCount": 5
+     "mentions": 14,
+     "aiCount": 4
     }
    ]
   },
   "services-care-postpartum": {
    "question": "광주 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 31,
+   "named": 30,
    "businesses": [
     {
      "name": "더엘산후조리원",
@@ -399,25 +399,25 @@
     {
      "name": "에덴병원 산후조리원",
      "slug": "에덴병원-산후조리원-gwangju",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 6
     },
     {
      "name": "모아산후조리원",
      "slug": "모아산후조리원-gwangju",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 4
     }
    ]
   },
   "services-health-oriental": {
    "question": "광주 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 51,
    "businesses": [
     {
      "name": "자연과한의원 광주점",
@@ -428,7 +428,7 @@
     {
      "name": "광주자생한방병원",
      "slug": "광주자생한방병원-gwangju",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
     },
     {
@@ -441,28 +441,28 @@
   },
   "services-care-childcare": {
    "question": "광주 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 42,
    "businesses": [
     {
-     "name": "유덕하나어린이집",
-     "slug": "유덕하나어린이집-gwangju",
-     "mentions": 5,
-     "aiCount": 2
-    },
-    {
-     "name": "국공립운암어린이집",
-     "slug": "국공립운암어린이집-gwangju",
+     "name": "광주밀알특수어린이집",
+     "slug": "광주밀알특수어린이집-gwangju",
      "mentions": 4,
-     "aiCount": 3
+     "aiCount": 2
     },
     {
      "name": "광주광역시시립보듬이나눔이어린이집",
      "slug": "광주광역시시립보듬이나눔이어린이집-gwangju",
+     "mentions": 4,
+     "aiCount": 1
+    },
+    {
+     "name": "꼬모드어린이집",
+     "slug": "꼬모드어린이집-gwangju",
      "mentions": 4,
      "aiCount": 1
     }
@@ -470,17 +470,17 @@
   },
   "services-pets-vets": {
    "question": "광주 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 68,
+   "named": 47,
    "businesses": [
     {
      "name": "24시공감동물메디컬센터",
      "slug": "24시공감동물메디컬센터-gwangju",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
@@ -490,8 +490,8 @@
      "aiCount": 6
     },
     {
-     "name": "광주24시스카이동물메디컬센터",
-     "slug": "광주24시스카이동물메디컬센터-gwangju",
+     "name": "24시블루밍동물병원",
+     "slug": "24시블루밍동물병원-gwangju",
      "mentions": 11,
      "aiCount": 5
     }
@@ -499,70 +499,70 @@
   },
   "services-pets-grooming": {
    "question": "광주 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 79,
+   "named": 75,
    "businesses": [
     {
      "name": "크리스타일",
      "slug": "크리스타일-gwangju",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 4
     },
     {
      "name": "다드멍",
      "slug": "다드멍-gwangju",
-     "mentions": 7,
-     "aiCount": 3
+     "mentions": 6,
+     "aiCount": 2
     },
     {
-     "name": "유독그루밍",
-     "slug": "유독그루밍-gwangju",
+     "name": "허그몽몽",
+     "slug": "허그몽몽-gwangju",
      "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-pets-boarding": {
    "question": "광주 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 47,
    "businesses": [
     {
      "name": "마마스미독펜트하우스",
      "slug": "마마스미독펜트하우스-gwangju",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     },
     {
      "name": "퍼피토피아 첨단점",
      "slug": "퍼피토피아-첨단점-gwangju",
-     "mentions": 9,
+     "mentions": 11,
      "aiCount": 3
     },
     {
-     "name": "프렌즈도그 호텔 광주 서구점",
-     "slug": "프렌즈도그-호텔-광주-서구점-gwangju",
-     "mentions": 7,
-     "aiCount": 3
+     "name": "커몬댕댕",
+     "slug": "커몬댕댕-gwangju",
+     "mentions": 6,
+     "aiCount": 2
     }
    ]
   },
   "services-auto-wash": {
    "question": "광주 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 69,
    "businesses": [
     {
      "name": "워시홀 빛고을점",
@@ -577,10 +577,10 @@
      "aiCount": 4
     },
     {
-     "name": "디테일링워시 첨단점",
-     "slug": "디테일링워시-첨단점-gwangju",
-     "mentions": 7,
-     "aiCount": 2
+     "name": "송정게러지",
+     "slug": "송정게러지-gwangju",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   }

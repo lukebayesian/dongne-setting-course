@@ -2,21 +2,21 @@
  "slug": "incheon-songdo",
  "name": "연수구",
  "fullName": "인천광역시 연수구",
- "collectedAt": "2026-12-25T10:44:30.062Z",
+ "collectedAt": "2026-12-31T00:42:09.854Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "송도 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 70,
    "businesses": [
     {
      "name": "송도이편한프로공인중개사사무소",
      "slug": "송도이편한프로공인중개사사무소-incheon-songdo",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 2
     },
     {
@@ -26,56 +26,56 @@
      "aiCount": 2
     },
     {
-     "name": "센시티공인중개사사무소",
-     "slug": "센시티공인중개사사무소-incheon-songdo",
+     "name": "마리나베이공인중개사사무소",
+     "slug": "마리나베이공인중개사사무소-incheon-songdo",
      "mentions": 4,
-     "aiCount": 1
+     "aiCount": 2
     }
    ]
   },
   "services-home-remodeling": {
    "question": "송도 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 45,
    "businesses": [
     {
      "name": "아리움디자인",
      "slug": "아리움디자인-incheon-songdo",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 12,
+     "aiCount": 6
     },
     {
      "name": "고운디자인",
      "slug": "고운디자인-incheon-songdo",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
      "name": "올인홈 디자인",
      "slug": "올인홈-디자인-incheon-songdo",
-     "mentions": 5,
+     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "송도 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 45,
    "businesses": [
     {
-     "name": "비포에프터클린",
-     "slug": "비포에프터클린-incheon-songdo",
+     "name": "굿모닝크린",
+     "slug": "굿모닝크린-incheon-songdo",
      "mentions": 5,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
      "name": "올케어하우스클린",
@@ -91,48 +91,77 @@
     }
    ]
   },
-  "services-health-dental": {
-   "question": "송도 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "송도 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 67,
    "businesses": [
     {
-     "name": "서울스마트치과의원",
-     "slug": "서울스마트치과의원-incheon-songdo",
-     "mentions": 13,
+     "name": "포레스트아웃팅스 송도점",
+     "slug": "포레스트아웃팅스-송도점-incheon-songdo",
+     "mentions": 15,
      "aiCount": 5
     },
+    {
+     "name": "기노스코 송도점",
+     "slug": "기노스코-송도점-incheon-songdo",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "롱비치커피앤브래드",
+     "slug": "롱비치커피앤브래드-incheon-songdo",
+     "mentions": 12,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "송도 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 50,
+   "businesses": [
     {
      "name": "송도퍼스트치과의원",
      "slug": "송도퍼스트치과의원-incheon-songdo",
-     "mentions": 13,
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "서울스마트치과의원",
+     "slug": "서울스마트치과의원-incheon-songdo",
+     "mentions": 12,
      "aiCount": 5
     },
     {
-     "name": "강남365치과의원 송도글로벌점",
-     "slug": "강남365치과의원-송도글로벌점-incheon-songdo",
+     "name": "루틴치과의원 인천송도",
+     "slug": "루틴치과의원-인천송도-incheon-songdo",
      "mentions": 10,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "송도 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 25,
+   "named": 21,
    "businesses": [
     {
      "name": "송도맘편한소아청소년과의원",
      "slug": "송도맘편한소아청소년과의원-incheon-songdo",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
@@ -144,45 +173,16 @@
     {
      "name": "V.I.C 365소아청소년과의원",
      "slug": "v-i-c-365소아청소년과의원-incheon-songdo",
-     "mentions": 17,
+     "mentions": 15,
      "aiCount": 5
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "송도 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 70,
-   "businesses": [
-    {
-     "name": "포레스트아웃팅스 송도점",
-     "slug": "포레스트아웃팅스-송도점-incheon-songdo",
-     "mentions": 16,
-     "aiCount": 5
-    },
-    {
-     "name": "기노스코 송도점",
-     "slug": "기노스코-송도점-incheon-songdo",
-     "mentions": 14,
-     "aiCount": 6
-    },
-    {
-     "name": "롱비치커피앤브래드",
-     "slug": "롱비치커피앤브래드-incheon-songdo",
-     "mentions": 13,
-     "aiCount": 4
     }
    ]
   },
   "services-events-wedding": {
    "question": "송도 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 25,
@@ -190,61 +190,67 @@
     {
      "name": "메리빌리아 송도",
      "slug": "메리빌리아-송도-incheon-songdo",
-     "mentions": 22,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "마레벨라웨딩 송도",
      "slug": "마레벨라웨딩-송도-incheon-songdo",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "다르미앙",
      "slug": "다르미앙-incheon-songdo",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 4
     }
    ]
   },
   "services-events-photography": {
    "question": "송도 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 34,
+   "named": 35,
    "businesses": [
     {
      "name": "바리스냅",
      "slug": "바리스냅-incheon-songdo",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
     },
     {
-     "name": "스튜디오 봄날 송도점",
-     "slug": "스튜디오-봄날-송도점-incheon-songdo",
-     "mentions": 9,
-     "aiCount": 4
+     "name": "송도스튜디오 동백",
+     "slug": "송도스튜디오-동백-incheon-songdo",
+     "mentions": 10,
+     "aiCount": 3
     },
     {
      "name": "블루룸스튜디오",
      "slug": "블루룸스튜디오-incheon-songdo",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "송도 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 56,
+   "named": 51,
    "businesses": [
+    {
+     "name": "루미에르잔 에스테틱",
+     "slug": "루미에르잔-에스테틱-incheon-songdo",
+     "mentions": 13,
+     "aiCount": 5
+    },
     {
      "name": "에스테티아 송도1호점",
      "slug": "에스테티아-송도1호점-incheon-songdo",
@@ -252,53 +258,18 @@
      "aiCount": 4
     },
     {
-     "name": "루미에르잔 에스테틱",
-     "slug": "루미에르잔-에스테틱-incheon-songdo",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
-     "name": "키웰 인천송도점",
-     "slug": "키웰-인천송도점-incheon-songdo",
+     "name": "휴먼피부과의원",
+     "slug": "휴먼피부과의원-incheon-songdo",
      "mentions": 8,
      "aiCount": 3
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "송도 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 71,
-   "businesses": [
-    {
-     "name": "준오헤어 송도센트럴파크점",
-     "slug": "준오헤어-송도센트럴파크점-incheon-songdo",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "차홍룸 송도점",
-     "slug": "차홍룸-송도점-incheon-songdo",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "고정현헤어 송도센트럴점",
-     "slug": "고정현헤어-송도센트럴점-incheon-songdo",
-     "mentions": 5,
-     "aiCount": 2
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "송도 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 36,
@@ -316,79 +287,108 @@
      "aiCount": 4
     },
     {
-     "name": "잉글리쉬로즈 송도",
-     "slug": "잉글리쉬로즈-송도-incheon-songdo",
-     "mentions": 13,
+     "name": "프롬데이지",
+     "slug": "프롬데이지-incheon-songdo",
+     "mentions": 12,
      "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "송도 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 71,
+   "businesses": [
+    {
+     "name": "준오헤어 송도센트럴파크점",
+     "slug": "준오헤어-송도센트럴파크점-incheon-songdo",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "차홍룸 송도점",
+     "slug": "차홍룸-송도점-incheon-songdo",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 송도크리스탈오션점",
+     "slug": "준오헤어-송도크리스탈오션점-incheon-songdo",
+     "mentions": 5,
+     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "송도 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 27,
+   "named": 24,
    "businesses": [
     {
      "name": "송도여성의원",
      "slug": "송도여성의원-incheon-songdo",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
-    },
-    {
-     "name": "송도연세숲산부인과의원",
-     "slug": "송도연세숲산부인과의원-incheon-songdo",
-     "mentions": 16,
-     "aiCount": 5
     },
     {
      "name": "윰산부인과의원",
      "slug": "윰산부인과의원-incheon-songdo",
      "mentions": 16,
      "aiCount": 4
+    },
+    {
+     "name": "송도연세숲산부인과의원",
+     "slug": "송도연세숲산부인과의원-incheon-songdo",
+     "mentions": 15,
+     "aiCount": 5
     }
    ]
   },
   "services-care-postpartum": {
    "question": "송도 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 15,
+   "named": 13,
    "businesses": [
     {
      "name": "송도퀸즈그로브산후조리원",
      "slug": "송도퀸즈그로브산후조리원-incheon-songdo",
-     "mentions": 20,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "W산후조리원 송도점",
      "slug": "w산후조리원-송도점-incheon-songdo",
-     "mentions": 18,
-     "aiCount": 5
+     "mentions": 19,
+     "aiCount": 6
     },
     {
-     "name": "곽생로산후조리원 송도점",
-     "slug": "곽생로산후조리원-송도점-incheon-songdo",
+     "name": "곽생로산후조리원",
+     "slug": "곽생로산후조리원-incheon-songdo",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-health-oriental": {
    "question": "송도 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 32,
    "businesses": [
     {
      "name": "365송도경희한의원",
@@ -403,27 +403,27 @@
      "aiCount": 6
     },
     {
-     "name": "송도함소아한의원",
-     "slug": "송도함소아한의원-incheon-songdo",
-     "mentions": 9,
+     "name": "숨쉬는한의원 송도점",
+     "slug": "숨쉬는한의원-송도점-incheon-songdo",
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "송도 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 74,
+   "named": 82,
    "businesses": [
     {
      "name": "국공립송도누리숲어린이집",
      "slug": "국공립송도누리숲어린이집-incheon-songdo",
      "mentions": 14,
-     "aiCount": 6
+     "aiCount": 5
     },
     {
      "name": "국공립송도센트럴시티어린이집",
@@ -434,19 +434,19 @@
     {
      "name": "국공립글로벌파크어린이집",
      "slug": "국공립글로벌파크어린이집-incheon-songdo",
-     "mentions": 10,
+     "mentions": 8,
      "aiCount": 5
     }
    ]
   },
   "services-pets-vets": {
    "question": "송도 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 35,
+   "named": 37,
    "businesses": [
     {
      "name": "온동물의료센터",
@@ -463,77 +463,77 @@
     {
      "name": "투게더동물병원",
      "slug": "투게더동물병원-incheon-songdo",
-     "mentions": 13,
-     "aiCount": 5
+     "mentions": 12,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "송도 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 37,
    "businesses": [
-    {
-     "name": "송도그",
-     "slug": "송도그-incheon-songdo",
-     "mentions": 11,
-     "aiCount": 4
-    },
     {
      "name": "도그 아틀리에",
      "slug": "도그-아틀리에-incheon-songdo",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 3
     },
     {
-     "name": "그루밍무무",
-     "slug": "그루밍무무-incheon-songdo",
+     "name": "송도그",
+     "slug": "송도그-incheon-songdo",
      "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "그루머솔",
+     "slug": "그루머솔-incheon-songdo",
+     "mentions": 8,
      "aiCount": 3
     }
    ]
   },
   "services-pets-boarding": {
    "question": "송도 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 26,
    "businesses": [
     {
      "name": "앙쥬레브 애견호텔&애견유치원 송도점",
      "slug": "앙쥬레브-애견호텔-애견유치원-송도점-incheon-songdo",
-     "mentions": 17,
+     "mentions": 18,
      "aiCount": 6
+    },
+    {
+     "name": "송도 센트럴파크 호텔",
+     "slug": "송도-센트럴파크-호텔-incheon-songdo",
+     "mentions": 12,
+     "aiCount": 5
     },
     {
      "name": "UH 플랫 더 송도",
      "slug": "uh-플랫-더-송도-incheon-songdo",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 5
-    },
-    {
-     "name": "사이좋개 송도점",
-     "slug": "사이좋개-송도점-incheon-songdo",
-     "mentions": 13,
-     "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "송도 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 34,
    "businesses": [
     {
      "name": "웰컴워시 송도점",
@@ -544,13 +544,13 @@
     {
      "name": "AWC스팀손세차장",
      "slug": "awc스팀손세차장-incheon-songdo",
-     "mentions": 11,
-     "aiCount": 3
+     "mentions": 12,
+     "aiCount": 4
     },
     {
      "name": "워시존 송도점",
      "slug": "워시존-송도점-incheon-songdo",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 5
     }
    ]

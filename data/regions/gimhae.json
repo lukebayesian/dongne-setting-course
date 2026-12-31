@@ -2,22 +2,22 @@
  "slug": "gimhae",
  "name": "김해시",
  "fullName": "경상남도 김해시",
- "collectedAt": "2026-12-25T10:44:29.991Z",
+ "collectedAt": "2026-12-31T00:41:44.891Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "김해 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 72,
+   "named": 73,
    "businesses": [
     {
      "name": "힐스테이트김해부동산공인중개사사무소",
      "slug": "힐스테이트김해부동산공인중개사사무소-gimhae",
-     "mentions": 6,
-     "aiCount": 2
+     "mentions": 8,
+     "aiCount": 3
     },
     {
      "name": "리치공인중개사무소",
@@ -26,108 +26,137 @@
      "aiCount": 2
     },
     {
-     "name": "사랑방부동산중개사무소",
-     "slug": "사랑방부동산중개사무소-gimhae",
-     "mentions": 5,
-     "aiCount": 2
+     "name": "김해공인중개사사무소",
+     "slug": "김해공인중개사사무소-gimhae",
+     "mentions": 4,
+     "aiCount": 3
     }
    ]
   },
   "services-home-remodeling": {
    "question": "김해 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 78,
+   "named": 69,
    "businesses": [
     {
      "name": "태인디자인",
      "slug": "태인디자인-gimhae",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "더본앤홈",
      "slug": "더본앤홈-gimhae",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 2
     },
     {
      "name": "나나바스",
      "slug": "나나바스-gimhae",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 2
     }
    ]
   },
   "services-logistics-moving": {
    "question": "김해 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 37,
    "businesses": [
     {
      "name": "패밀리익스프레스",
      "slug": "패밀리익스프레스-gimhae",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     },
     {
      "name": "김해이사몰",
      "slug": "김해이사몰-gimhae",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 3
     },
     {
      "name": "김해행복익스프레스",
      "slug": "김해행복익스프레스-gimhae",
-     "mentions": 8,
-     "aiCount": 4
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "김해 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 58,
+   "named": 69,
    "businesses": [
     {
      "name": "청소의신 김해",
      "slug": "청소의신-김해-gimhae",
-     "mentions": 6,
-     "aiCount": 2
-    },
-    {
-     "name": "유광크리닝",
-     "slug": "유광크리닝-gimhae",
-     "mentions": 5,
-     "aiCount": 2
+     "mentions": 8,
+     "aiCount": 3
     },
     {
      "name": "대한위생공사",
      "slug": "대한위생공사-gimhae",
      "mentions": 4,
      "aiCount": 1
+    },
+    {
+     "name": "빠른청소",
+     "slug": "빠른청소-gimhae",
+     "mentions": 4,
+     "aiCount": 1
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "김해 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 79,
+   "businesses": [
+    {
+     "name": "서부커피로스터스",
+     "slug": "서부커피로스터스-gimhae",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "올오버 베이커리&커피",
+     "slug": "올오버-베이커리-커피-gimhae",
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "밀집",
+     "slug": "밀집-gimhae",
+     "mentions": 7,
+     "aiCount": 4
     }
    ]
   },
   "services-health-dental": {
    "question": "김해 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 36,
    "businesses": [
     {
      "name": "뉴욕치과병원",
@@ -136,32 +165,32 @@
      "aiCount": 5
     },
     {
-     "name": "자기치아살리기365일야간드림플란트치과병원",
-     "slug": "자기치아살리기365일야간드림플란트치과병원-gimhae",
+     "name": "미소치과의원 김해",
+     "slug": "미소치과의원-김해-gimhae",
      "mentions": 13,
      "aiCount": 5
     },
     {
-     "name": "미소치과의원 김해",
-     "slug": "미소치과의원-김해-gimhae",
-     "mentions": 11,
-     "aiCount": 5
+     "name": "자기치아살리기365일야간드림플란트치과병원",
+     "slug": "자기치아살리기365일야간드림플란트치과병원-gimhae",
+     "mentions": 12,
+     "aiCount": 4
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "김해 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 41,
    "businesses": [
     {
      "name": "김해아동병원",
      "slug": "김해아동병원-gimhae",
-     "mentions": 18,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -173,82 +202,53 @@
     {
      "name": "굿키움연합소아청소년과의원",
      "slug": "굿키움연합소아청소년과의원-gimhae",
-     "mentions": 13,
+     "mentions": 11,
      "aiCount": 5
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "김해 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 86,
-   "businesses": [
-    {
-     "name": "서부커피로스터스",
-     "slug": "서부커피로스터스-gimhae",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "올오버 베이커리&커피",
-     "slug": "올오버-베이커리-커피-gimhae",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "포븐",
-     "slug": "포븐-gimhae",
-     "mentions": 8,
-     "aiCount": 4
     }
    ]
   },
   "services-events-wedding": {
    "question": "김해 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 12,
+   "named": 9,
    "businesses": [
     {
      "name": "김해더파티 웨딩홀",
      "slug": "김해더파티-웨딩홀-gimhae",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "JW웨딩컨벤션센터",
      "slug": "jw웨딩컨벤션센터-gimhae",
-     "mentions": 20,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "메르시앙웨딩홀",
      "slug": "메르시앙웨딩홀-gimhae",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     }
    ]
   },
   "services-events-photography": {
    "question": "김해 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 46,
    "businesses": [
     {
      "name": "보다사진관",
      "slug": "보다사진관-gimhae",
-     "mentions": 14,
+     "mentions": 16,
      "aiCount": 6
     },
     {
@@ -258,79 +258,50 @@
      "aiCount": 4
     },
     {
-     "name": "스튜디오데얼 사진관",
-     "slug": "스튜디오데얼-사진관-gimhae",
+     "name": "십이월사진관",
+     "slug": "십이월사진관-gimhae",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "김해 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 57,
+   "named": 56,
    "businesses": [
     {
      "name": "고운빛깔에스테틱 김해장유점",
      "slug": "고운빛깔에스테틱-김해장유점-gimhae",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "트로이아르케에스테틱",
-     "slug": "트로이아르케에스테틱-gimhae",
-     "mentions": 6,
+     "mentions": 8,
      "aiCount": 3
     },
     {
      "name": "메디라움의원",
      "slug": "메디라움의원-gimhae",
-     "mentions": 6,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "김해 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 74,
-   "businesses": [
-    {
-     "name": "베이즈헤어 김해율하점",
-     "slug": "베이즈헤어-김해율하점-gimhae",
-     "mentions": 9,
-     "aiCount": 5
-    },
-    {
-     "name": "아이드블랑 김해삼계점 (김해 삼계동 지점)",
-     "slug": "아이드블랑-김해삼계점-김해-삼계동-지점-gimhae",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "아이드블랑 김해내외점 (김해 내외동 지점)",
-     "slug": "아이드블랑-김해내외점-김해-내외동-지점-gimhae",
      "mentions": 7,
-     "aiCount": 4
+     "aiCount": 3
+    },
+    {
+     "name": "뮤즈의원 김해",
+     "slug": "뮤즈의원-김해-gimhae",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "김해 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 64,
    "businesses": [
     {
      "name": "러브천사플라워",
@@ -339,32 +310,61 @@
      "aiCount": 3
     },
     {
-     "name": "중앙플라워",
-     "slug": "중앙플라워-gimhae",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
      "name": "삼방동 플로레스",
      "slug": "삼방동-플로레스-gimhae",
      "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "중앙플라워",
+     "slug": "중앙플라워-gimhae",
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "김해 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 72,
+   "businesses": [
+    {
+     "name": "베이즈헤어 김해율하점",
+     "slug": "베이즈헤어-김해율하점-gimhae",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "아이드블랑 김해삼계점 (김해 삼계동 지점)",
+     "slug": "아이드블랑-김해삼계점-김해-삼계동-지점-gimhae",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "레드릭 맨즈헤어 김해내외점",
+     "slug": "레드릭-맨즈헤어-김해내외점-gimhae",
+     "mentions": 6,
      "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "김해 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 23,
+   "named": 20,
    "businesses": [
     {
      "name": "우리여성병원",
      "slug": "우리여성병원-gimhae",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -383,86 +383,86 @@
   },
   "services-care-postpartum": {
    "question": "김해 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 16,
+   "named": 17,
    "businesses": [
     {
      "name": "맘스드림산후조리원",
      "slug": "맘스드림산후조리원-gimhae",
-     "mentions": 21,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "오즈산후조리원",
      "slug": "오즈산후조리원-gimhae",
-     "mentions": 17,
+     "mentions": 18,
      "aiCount": 5
     },
     {
      "name": "장유맘산후조리원",
      "slug": "장유맘산후조리원-gimhae",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "김해 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 36,
+   "named": 35,
    "businesses": [
     {
-     "name": "더나은365한의원",
-     "slug": "더나은365한의원-gimhae",
+     "name": "신세계한의원",
+     "slug": "신세계한의원-gimhae",
      "mentions": 14,
      "aiCount": 6
     },
     {
-     "name": "신세계한의원",
-     "slug": "신세계한의원-gimhae",
-     "mentions": 13,
-     "aiCount": 5
+     "name": "더나은365한의원",
+     "slug": "더나은365한의원-gimhae",
+     "mentions": 12,
+     "aiCount": 6
     },
     {
      "name": "경희365한의원",
      "slug": "경희365한의원-gimhae",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "김해 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 82,
+   "named": 77,
    "businesses": [
     {
      "name": "김해어린이집",
      "slug": "김해어린이집-gimhae",
-     "mentions": 12,
-     "aiCount": 5
+     "mentions": 10,
+     "aiCount": 4
     },
     {
-     "name": "자연해나어린이집",
-     "slug": "자연해나어린이집-gimhae",
-     "mentions": 6,
+     "name": "봄봄어린이집",
+     "slug": "봄봄어린이집-gimhae",
+     "mentions": 5,
      "aiCount": 3
     },
     {
-     "name": "공립장유어린이집",
-     "slug": "공립장유어린이집-gimhae",
+     "name": "센텀또래어린이집",
+     "slug": "센텀또래어린이집-gimhae",
      "mentions": 5,
      "aiCount": 3
     }
@@ -470,19 +470,13 @@
   },
   "services-pets-vets": {
    "question": "김해 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 35,
+   "named": 37,
    "businesses": [
-    {
-     "name": "김해동물메디컬센터",
-     "slug": "김해동물메디컬센터-gimhae",
-     "mentions": 24,
-     "aiCount": 6
-    },
     {
      "name": "김해 24시 르엘동물의료센터",
      "slug": "김해-24시-르엘동물의료센터-gimhae",
@@ -490,96 +484,102 @@
      "aiCount": 6
     },
     {
+     "name": "김해동물메디컬센터",
+     "slug": "김해동물메디컬센터-gimhae",
+     "mentions": 23,
+     "aiCount": 6
+    },
+    {
      "name": "다독다독 동물병원",
      "slug": "다독다독-동물병원-gimhae",
-     "mentions": 13,
+     "mentions": 10,
      "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "김해 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 63,
    "businesses": [
     {
-     "name": "꿈꾸는강아지",
-     "slug": "꿈꾸는강아지-gimhae",
+     "name": "멍클리프",
+     "slug": "멍클리프-gimhae",
      "mentions": 8,
-     "aiCount": 4
+     "aiCount": 2
     },
     {
-     "name": "루나독",
-     "slug": "루나독-gimhae",
-     "mentions": 8,
+     "name": "꼬몽",
+     "slug": "꼬몽-gimhae",
+     "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "해피멍데이 애견미용",
-     "slug": "해피멍데이-애견미용-gimhae",
-     "mentions": 8,
+     "name": "꿈꾸는강아지",
+     "slug": "꿈꾸는강아지-gimhae",
+     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-pets-boarding": {
    "question": "김해 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 22,
    "businesses": [
     {
      "name": "해피멍데이 애견호텔",
      "slug": "해피멍데이-애견호텔-gimhae",
-     "mentions": 17,
-     "aiCount": 5
-    },
-    {
-     "name": "맘바이 김해점",
-     "slug": "맘바이-김해점-gimhae",
-     "mentions": 14,
+     "mentions": 16,
      "aiCount": 5
     },
     {
      "name": "롯데호텔앤리조트 김해",
      "slug": "롯데호텔앤리조트-김해-gimhae",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
+    },
+    {
+     "name": "맘바이 김해점",
+     "slug": "맘바이-김해점-gimhae",
+     "mentions": 12,
+     "aiCount": 5
     }
    ]
   },
   "services-auto-wash": {
    "question": "김해 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 50,
    "businesses": [
     {
      "name": "컴인워시 김해점",
      "slug": "컴인워시-김해점-gimhae",
-     "mentions": 11,
-     "aiCount": 4
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "브라더스 손세차",
+     "slug": "브라더스-손세차-gimhae",
+     "mentions": 10,
+     "aiCount": 3
     },
     {
      "name": "세차의고수 김해점",
      "slug": "세차의고수-김해점-gimhae",
-     "mentions": 10,
-     "aiCount": 5
-    },
-    {
-     "name": "ABC스팀세차장 김해삼계점",
-     "slug": "abc스팀세차장-김해삼계점-gimhae",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
     }
    ]

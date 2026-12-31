@@ -2,20 +2,26 @@
  "slug": "daegu-suseong",
  "name": "수성구",
  "fullName": "대구광역시 수성구",
- "collectedAt": "2026-12-25T10:44:29.702Z",
+ "collectedAt": "2026-12-31T00:41:29.677Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "수성구 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 70,
+   "named": 76,
    "businesses": [
     {
      "name": "나무공인중개사사무소",
      "slug": "나무공인중개사사무소-daegu-suseong",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "최가네부동산공인중개사사무소",
+     "slug": "최가네부동산공인중개사사무소-daegu-suseong",
      "mentions": 4,
      "aiCount": 2
     },
@@ -24,49 +30,72 @@
      "slug": "골드퀸공인중개사사무소-daegu-suseong",
      "mentions": 4,
      "aiCount": 1
-    },
-    {
-     "name": "대구삼성부동산중개",
-     "slug": "대구삼성부동산중개-daegu-suseong",
-     "mentions": 4,
-     "aiCount": 1
     }
    ]
   },
   "services-home-cleaning": {
    "question": "수성구 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 48,
    "businesses": [
     {
      "name": "제이엘하우스",
      "slug": "제이엘하우스-daegu-suseong",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "119꿀벌대청소",
+     "slug": "119꿀벌대청소-daegu-suseong",
+     "mentions": 6,
+     "aiCount": 4
     },
     {
      "name": "호야크린",
      "slug": "호야크린-daegu-suseong",
      "mentions": 6,
      "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "수성구 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 92,
+   "businesses": [
+    {
+     "name": "포켓",
+     "slug": "포켓-daegu-suseong",
+     "mentions": 10,
+     "aiCount": 4
     },
     {
-     "name": "119꿀벌대청소",
-     "slug": "119꿀벌대청소-daegu-suseong",
-     "mentions": 5,
+     "name": "브리튼헨지",
+     "slug": "브리튼헨지-daegu-suseong",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "아이올리",
+     "slug": "아이올리-daegu-suseong",
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-health-dental": {
    "question": "수성구 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 59,
@@ -75,7 +104,7 @@
      "name": "굿티스치과의원",
      "slug": "굿티스치과의원-daegu-suseong",
      "mentions": 13,
-     "aiCount": 5
+     "aiCount": 4
     },
     {
      "name": "아이큰숲치과의원",
@@ -86,25 +115,25 @@
     {
      "name": "라온치과병원",
      "slug": "라온치과병원-daegu-suseong",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "수성구 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 34,
+   "named": 39,
    "businesses": [
     {
      "name": "시지연합소아청소년과의원",
      "slug": "시지연합소아청소년과의원-daegu-suseong",
-     "mentions": 20,
-     "aiCount": 6
+     "mentions": 19,
+     "aiCount": 5
     },
     {
      "name": "21세기연합소아과의원",
@@ -115,48 +144,19 @@
     {
      "name": "수성아동병원",
      "slug": "수성아동병원-daegu-suseong",
-     "mentions": 11,
-     "aiCount": 5
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "수성구 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 83,
-   "businesses": [
-    {
-     "name": "브리튼헨지",
-     "slug": "브리튼헨지-daegu-suseong",
      "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "포켓",
-     "slug": "포켓-daegu-suseong",
-     "mentions": 11,
      "aiCount": 5
-    },
-    {
-     "name": "아이올리",
-     "slug": "아이올리-daegu-suseong",
-     "mentions": 10,
-     "aiCount": 3
     }
    ]
   },
   "services-events-photography": {
    "question": "수성구 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 38,
    "businesses": [
     {
      "name": "몬탁스튜디오",
@@ -171,113 +171,113 @@
      "aiCount": 5
     },
     {
-     "name": "레인보우스튜디오",
-     "slug": "레인보우스튜디오-daegu-suseong",
+     "name": "모임스튜디오",
+     "slug": "모임스튜디오-daegu-suseong",
      "mentions": 10,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "수성구 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 80,
+   "named": 84,
    "businesses": [
     {
      "name": "오하이스킨",
      "slug": "오하이스킨-daegu-suseong",
      "mentions": 8,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "애플피부과",
      "slug": "애플피부과-daegu-suseong",
-     "mentions": 5,
-     "aiCount": 2
+     "mentions": 6,
+     "aiCount": 3
     },
     {
-     "name": "멋진인생에스테틱 두피센터 황금점",
-     "slug": "멋진인생에스테틱-두피센터-황금점-daegu-suseong",
+     "name": "아름다운피부과",
+     "slug": "아름다운피부과-daegu-suseong",
      "mentions": 4,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "수성구 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 59,
-   "businesses": [
-    {
-     "name": "살롱드부래미 범어점",
-     "slug": "살롱드부래미-범어점-daegu-suseong",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "26도헤어 수성점",
-     "slug": "26도헤어-수성점-daegu-suseong",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "화미주아티클헤어 대구수성점",
-     "slug": "화미주아티클헤어-대구수성점-daegu-suseong",
-     "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "수성구 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 70,
+   "named": 69,
    "businesses": [
     {
      "name": "비긴투블룸",
      "slug": "비긴투블룸-daegu-suseong",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     },
     {
-     "name": "대구꽃집꽃길",
-     "slug": "대구꽃집꽃길-daegu-suseong",
+     "name": "꽃을피워 봄봄",
+     "slug": "꽃을피워-봄봄-daegu-suseong",
      "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "루피나플라워 대구수성점",
-     "slug": "루피나플라워-대구수성점-daegu-suseong",
-     "mentions": 7,
-     "aiCount": 2
+     "name": "대구꽃집꽃길",
+     "slug": "대구꽃집꽃길-daegu-suseong",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "수성구 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 55,
+   "businesses": [
+    {
+     "name": "살롱드부래미 범어점",
+     "slug": "살롱드부래미-범어점-daegu-suseong",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "26도헤어 수성점",
+     "slug": "26도헤어-수성점-daegu-suseong",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "화미주아티클헤어 대구수성점",
+     "slug": "화미주아티클헤어-대구수성점-daegu-suseong",
+     "mentions": 10,
+     "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "수성구 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 22,
    "businesses": [
     {
      "name": "W더블유여성병원",
      "slug": "w더블유여성병원-daegu-suseong",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -287,79 +287,79 @@
      "aiCount": 6
     },
     {
-     "name": "대구르네여성의원",
-     "slug": "대구르네여성의원-daegu-suseong",
-     "mentions": 15,
-     "aiCount": 5
+     "name": "파티마여성병원",
+     "slug": "파티마여성병원-daegu-suseong",
+     "mentions": 14,
+     "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "수성구 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 63,
    "businesses": [
-    {
-     "name": "설명한의원 대구수성",
-     "slug": "설명한의원-대구수성-daegu-suseong",
-     "mentions": 8,
-     "aiCount": 4
-    },
     {
      "name": "당당한의원 대구수성",
      "slug": "당당한의원-대구수성-daegu-suseong",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "설명한의원 대구수성",
+     "slug": "설명한의원-대구수성-daegu-suseong",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "참다운한의원",
      "slug": "참다운한의원-daegu-suseong",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "수성구 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 54,
    "businesses": [
+    {
+     "name": "본동물메디컬센터 24시수성점",
+     "slug": "본동물메디컬센터-24시수성점-daegu-suseong",
+     "mentions": 16,
+     "aiCount": 6
+    },
     {
      "name": "리드동물의료센터",
      "slug": "리드동물의료센터-daegu-suseong",
-     "mentions": 18,
+     "mentions": 15,
      "aiCount": 6
     },
     {
      "name": "24시 범어동물의료센터",
      "slug": "24시-범어동물의료센터-daegu-suseong",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
-     "name": "본동물메디컬센터 24시수성점",
-     "slug": "본동물메디컬센터-24시수성점-daegu-suseong",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "수성구 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 61,
+   "named": 55,
    "businesses": [
     {
      "name": "메종퍼피",
@@ -370,7 +370,7 @@
     {
      "name": "버들강아지 애견미용 애견호텔",
      "slug": "버들강아지-애견미용-애견호텔-daegu-suseong",
-     "mentions": 6,
+     "mentions": 5,
      "aiCount": 3
     },
     {

@@ -44,7 +44,7 @@ export function Preview({ region, course, loading }: { region: { slug: string; l
         <a href={course.preview[0].url} target="_blank" rel="noopener">
           “{course.preview[0].question}”
         </a>
-        라고 물었어요. 나머지 {course.steps.length - 1}단계는 코스에 있어요.
+        라고 물은 결과예요.
       </p>
       {loading && <LoadingNote>저장해 둔 결과예요. 새 측정을 불러오고 있어요.</LoadingNote>}
       <SourceNote region={region.slug} week={course.week} fromWeek={course.fromWeek} toWeek={course.toWeek} />

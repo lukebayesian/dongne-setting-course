@@ -100,6 +100,11 @@ export function currentWeek(now = Date.now()): string {
   return kst.toISOString().slice(0, 10);
 }
 
+/** 다음 측정 주가 시작하는 일요일 */
+export function nextWeek(now = Date.now()): string {
+  return currentWeek(now + 7 * 24 * 60 * 60 * 1000);
+}
+
 /** 새 측정이 언제 나오는지. 코스와 내 코스에서 같은 말로 알린다. */
 export const NEW_WEEK = "새 측정은 매주 일요일에 시작해요.";
 

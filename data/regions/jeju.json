@@ -2,45 +2,45 @@
  "slug": "jeju",
  "name": "제주특별자치도",
  "fullName": "제주특별자치도",
- "collectedAt": "2026-12-25T10:44:30.089Z",
+ "collectedAt": "2026-12-31T00:42:20.713Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "제주 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 78,
+   "named": 83,
    "businesses": [
     {
      "name": "제주당근부동산중개",
      "slug": "제주당근부동산중개-jeju",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "제주부동산중개L",
-     "slug": "제주부동산중개l-jeju",
-     "mentions": 5,
+     "mentions": 8,
      "aiCount": 3
     },
     {
      "name": "제주교차로 부동산",
      "slug": "제주교차로-부동산-jeju",
-     "mentions": 4,
+     "mentions": 6,
      "aiCount": 4
+    },
+    {
+     "name": "달혜공인중개사",
+     "slug": "달혜공인중개사-jeju",
+     "mentions": 5,
+     "aiCount": 2
     }
    ]
   },
   "services-home-remodeling": {
    "question": "제주 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 75,
+   "named": 62,
    "businesses": [
     {
      "name": "체리디자인",
@@ -51,25 +51,25 @@
     {
      "name": "디자인대통",
      "slug": "디자인대통-jeju",
-     "mentions": 10,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "정명건설",
      "slug": "정명건설-jeju",
-     "mentions": 7,
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "제주 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 50,
    "businesses": [
     {
      "name": "링크클린",
@@ -80,7 +80,7 @@
     {
      "name": "청년홈클린",
      "slug": "청년홈클린-jeju",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 6
     },
     {
@@ -91,25 +91,54 @@
     }
    ]
   },
-  "services-health-dental": {
-   "question": "제주 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "제주 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 57,
+   "named": 128,
+   "businesses": [
+    {
+     "name": "커피 템플",
+     "slug": "커피-템플-jeju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "서귀피안 베이커리",
+     "slug": "서귀피안-베이커리-jeju",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "카페 델문도",
+     "slug": "카페-델문도-jeju",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "제주 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 61,
    "businesses": [
     {
      "name": "제주고운이치과의원",
      "slug": "제주고운이치과의원-jeju",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 4
     },
     {
      "name": "제주365치과의원",
      "slug": "제주365치과의원-jeju",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     },
     {
@@ -122,13 +151,19 @@
   },
   "services-health-pediatrics": {
    "question": "제주 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 56,
    "businesses": [
+    {
+     "name": "문앤송소아청소년과의원",
+     "slug": "문앤송소아청소년과의원-jeju",
+     "mentions": 14,
+     "aiCount": 5
+    },
     {
      "name": "우리들소아과의원",
      "slug": "우리들소아과의원-jeju",
@@ -136,85 +171,50 @@
      "aiCount": 6
     },
     {
-     "name": "문앤송소아청소년과의원",
-     "slug": "문앤송소아청소년과의원-jeju",
+     "name": "연동365일의원",
+     "slug": "연동365일의원-jeju",
      "mentions": 12,
-     "aiCount": 5
-    },
-    {
-     "name": "주 소아청소년과의원",
-     "slug": "주-소아청소년과의원-jeju",
-     "mentions": 10,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "제주 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 127,
-   "businesses": [
-    {
-     "name": "서귀피안 베이커리",
-     "slug": "서귀피안-베이커리-jeju",
-     "mentions": 6,
-     "aiCount": 3
-    },
-    {
-     "name": "원앤온리",
-     "slug": "원앤온리-jeju",
-     "mentions": 6,
-     "aiCount": 3
-    },
-    {
-     "name": "커피 템플",
-     "slug": "커피-템플-jeju",
-     "mentions": 6,
-     "aiCount": 3
     }
    ]
   },
   "services-events-wedding": {
    "question": "제주 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 50,
    "businesses": [
     {
      "name": "아젠토 피오레 컨벤션",
      "slug": "아젠토-피오레-컨벤션-jeju",
-     "mentions": 15,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "헤리티크 제주",
      "slug": "헤리티크-제주-헤리스가든-jeju",
-     "mentions": 14,
-     "aiCount": 5
+     "mentions": 12,
+     "aiCount": 4
     },
     {
-     "name": "노팅힐웨딩컨벤션",
-     "slug": "노팅힐웨딩컨벤션-jeju",
+     "name": "제주신화월드",
+     "slug": "제주신화월드-jeju",
      "mentions": 10,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-events-photography": {
    "question": "제주 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 56,
+   "named": 58,
    "businesses": [
     {
      "name": "시와 스튜디오",
@@ -223,27 +223,27 @@
      "aiCount": 4
     },
     {
-     "name": "보통청춘기록실",
-     "slug": "보통청춘기록실-jeju",
-     "mentions": 8,
-     "aiCount": 5
+     "name": "노형동사진관",
+     "slug": "노형동사진관-jeju",
+     "mentions": 9,
+     "aiCount": 4
     },
     {
-     "name": "사랑이야기스튜디오 제주점",
-     "slug": "사랑이야기스튜디오-제주점-jeju",
+     "name": "보통청춘기록실",
+     "slug": "보통청춘기록실-jeju",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "제주 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 78,
+   "named": 72,
    "businesses": [
     {
      "name": "제주아름다운피부과의원",
@@ -254,37 +254,66 @@
     {
      "name": "톡스앤필의원 제주점",
      "slug": "톡스앤필의원-제주점-jeju",
-     "mentions": 6,
+     "mentions": 8,
      "aiCount": 3
     },
     {
      "name": "제주스킨라운지 노형점",
      "slug": "제주스킨라운지-노형점-jeju",
-     "mentions": 5,
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "제주 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 54,
+   "businesses": [
+    {
+     "name": "오색꽃집",
+     "slug": "오색꽃집-jeju",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "폴플라워",
+     "slug": "폴플라워-jeju",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "제주24시꽃집가원플라워",
+     "slug": "제주24시꽃집가원플라워-jeju",
+     "mentions": 8,
      "aiCount": 3
     }
    ]
   },
   "services-beauty-hair": {
    "question": "제주 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 79,
+   "named": 89,
    "businesses": [
+    {
+     "name": "케빈헤어살롱",
+     "slug": "케빈헤어살롱-jeju",
+     "mentions": 8,
+     "aiCount": 4
+    },
     {
      "name": "피에이치헤어(PHHAIR)",
      "slug": "피에이치헤어-phhair-jeju",
      "mentions": 6,
      "aiCount": 2
-    },
-    {
-     "name": "케빈헤어살롱",
-     "slug": "케빈헤어살롱-jeju",
-     "mentions": 5,
-     "aiCount": 4
     },
     {
      "name": "세실 제주연동점",
@@ -294,77 +323,48 @@
     }
    ]
   },
-  "services-events-florists": {
-   "question": "제주 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 56,
-   "businesses": [
-    {
-     "name": "제주24시꽃집가원플라워",
-     "slug": "제주24시꽃집가원플라워-jeju",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "오색꽃집",
-     "slug": "오색꽃집-jeju",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
-     "name": "안나네꽃마을",
-     "slug": "안나네꽃마을-jeju",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
   "services-health-obgyn": {
    "question": "제주 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 31,
    "businesses": [
     {
      "name": "맘편한산부인과의원",
      "slug": "맘편한산부인과의원-jeju",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "제주대학교병원",
      "slug": "제주대학교병원-jeju",
-     "mentions": 15,
+     "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "제주한라병원",
      "slug": "제주한라병원-jeju",
-     "mentions": 11,
+     "mentions": 13,
      "aiCount": 5
     }
    ]
   },
   "services-care-postpartum": {
    "question": "제주 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 9,
+   "named": 8,
    "businesses": [
     {
      "name": "서귀포공공산후조리원",
      "slug": "서귀포공공산후조리원-jeju",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
@@ -376,25 +376,25 @@
     {
      "name": "메종포레산후조리원",
      "slug": "메종포레산후조리원-jeju",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "제주 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 55,
+   "named": 54,
    "businesses": [
     {
      "name": "제주사랑한의원",
      "slug": "제주사랑한의원-jeju",
-     "mentions": 16,
-     "aiCount": 6
+     "mentions": 14,
+     "aiCount": 5
     },
     {
      "name": "후한의원 제주점",
@@ -403,8 +403,8 @@
      "aiCount": 5
     },
     {
-     "name": "으뜸경희한의원",
-     "slug": "으뜸경희한의원-jeju",
+     "name": "경희미르애한의원",
+     "slug": "경희미르애한의원-jeju",
      "mentions": 8,
      "aiCount": 4
     }
@@ -412,9 +412,9 @@
   },
   "services-care-childcare": {
    "question": "제주 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 63,
@@ -422,18 +422,18 @@
     {
      "name": "공립모두별어린이집",
      "slug": "공립모두별어린이집-jeju",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
      "name": "제주특별자치도공관어린이집",
      "slug": "제주특별자치도공관어린이집-jeju",
-     "mentions": 6,
-     "aiCount": 3
+     "mentions": 5,
+     "aiCount": 2
     },
     {
-     "name": "제주근로복지공단어린이집",
-     "slug": "제주근로복지공단어린이집-jeju",
+     "name": "제주특별자치도청 어린이집",
+     "slug": "제주특별자치도청-어린이집-jeju",
      "mentions": 4,
      "aiCount": 2
     }
@@ -441,117 +441,117 @@
   },
   "services-pets-vets": {
    "question": "제주 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 40,
    "businesses": [
     {
-     "name": "제주24시숨동물의료센터",
-     "slug": "제주24시숨동물의료센터-jeju",
+     "name": "브이동물메디컬센터",
+     "slug": "브이동물메디컬센터-jeju",
      "mentions": 22,
      "aiCount": 6
     },
     {
-     "name": "브이동물메디컬센터",
-     "slug": "브이동물메디컬센터-jeju",
-     "mentions": 20,
+     "name": "제주24시숨동물의료센터",
+     "slug": "제주24시숨동물의료센터-jeju",
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "AVC반려동물메디컬센터",
      "slug": "avc반려동물메디컬센터-jeju",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "제주 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 57,
    "businesses": [
     {
      "name": "슈몽슈몽",
      "slug": "슈몽슈몽-jeju",
-     "mentions": 10,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "도곤도곤 애견미용실",
      "slug": "도곤도곤-애견미용실-jeju",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
      "name": "599애견미용",
      "slug": "599애견미용-jeju",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-boarding": {
    "question": "제주 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 72,
    "businesses": [
     {
      "name": "메종 글래드 제주",
      "slug": "메종-글래드-제주-jeju",
      "mentions": 12,
-     "aiCount": 5
+     "aiCount": 4
     },
     {
      "name": "헤이 서귀포",
      "slug": "헤이-서귀포-jeju",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
      "name": "베콩스 애견호텔&놀이터&미용",
      "slug": "베콩스-애견호텔-놀이터-미용-jeju",
-     "mentions": 7,
-     "aiCount": 2
+     "mentions": 8,
+     "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "제주 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 56,
+   "named": 62,
    "businesses": [
     {
      "name": "메가웨이브 실내 셀프세차장",
      "slug": "메가웨이브-실내-셀프세차장-jeju",
-     "mentions": 14,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "셀스퀘어",
      "slug": "셀스퀘어-jeju",
-     "mentions": 8,
+     "mentions": 7,
      "aiCount": 4
     },
     {
-     "name": "제주굿덴트세차",
-     "slug": "제주굿덴트세차-jeju",
+     "name": "외도점",
+     "slug": "외도점-jeju",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 3
     }
    ]
   }

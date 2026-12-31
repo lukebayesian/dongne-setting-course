@@ -2,13 +2,13 @@
  "slug": "pohang",
  "name": "포항시",
  "fullName": "경상북도 포항시",
- "collectedAt": "2026-12-25T10:44:30.145Z",
+ "collectedAt": "2026-12-31T00:42:41.887Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "포항 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 74,
@@ -16,14 +16,14 @@
     {
      "name": "강산부동산",
      "slug": "강산부동산-pohang",
-     "mentions": 10,
+     "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "포항유지부동산",
      "slug": "포항유지부동산-pohang",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 7,
+     "aiCount": 3
     },
     {
      "name": "포항부동산 공인중개사",
@@ -35,46 +35,46 @@
   },
   "services-home-remodeling": {
    "question": "포항 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 68,
    "businesses": [
     {
      "name": "지오디자인스튜디오",
      "slug": "지오디자인스튜디오-pohang",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
-    },
-    {
-     "name": "LX하우시스 지인스퀘어 포항",
-     "slug": "lx하우시스-지인스퀘어-포항-pohang",
-     "mentions": 7,
-     "aiCount": 2
     },
     {
      "name": "다빈인테리어",
      "slug": "다빈인테리어-pohang",
-     "mentions": 5,
-     "aiCount": 2
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "제이디자인 (포항점)",
+     "slug": "제이디자인-포항점-pohang",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-logistics-moving": {
    "question": "포항 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 45,
    "businesses": [
     {
      "name": "포항이사나라 익스프레스",
      "slug": "포항이사나라-익스프레스-pohang",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     },
     {
@@ -84,21 +84,21 @@
      "aiCount": 3
     },
     {
-     "name": "영일대익스프레스",
-     "slug": "영일대익스프레스-pohang",
-     "mentions": 5,
-     "aiCount": 3
+     "name": "청춘익스프레스",
+     "slug": "청춘익스프레스-pohang",
+     "mentions": 6,
+     "aiCount": 4
     }
    ]
   },
   "services-home-cleaning": {
    "question": "포항 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 42,
    "businesses": [
     {
      "name": "화이트홈케어",
@@ -113,90 +113,32 @@
      "aiCount": 3
     },
     {
-     "name": "열정크린",
-     "slug": "열정크린-pohang",
+     "name": "더 그린케어",
+     "slug": "더-그린케어-pohang",
      "mentions": 7,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "포항 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 52,
-   "businesses": [
-    {
-     "name": "포항 스카이플란트치과의원",
-     "slug": "포항-스카이플란트치과의원-pohang",
-     "mentions": 17,
-     "aiCount": 5
-    },
-    {
-     "name": "미르치과병원",
-     "slug": "미르치과병원-pohang",
-     "mentions": 16,
-     "aiCount": 6
-    },
-    {
-     "name": "예스치과의원",
-     "slug": "예스치과의원-pohang",
-     "mentions": 11,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "포항 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 37,
-   "businesses": [
-    {
-     "name": "아이맘소아청소년과의원",
-     "slug": "아이맘소아청소년과의원-pohang",
-     "mentions": 19,
-     "aiCount": 6
-    },
-    {
-     "name": "박응원미모아소아청소년과의원",
-     "slug": "박응원미모아소아청소년과의원-pohang",
-     "mentions": 18,
-     "aiCount": 6
-    },
-    {
-     "name": "준호연합소아청소년과의원",
-     "slug": "준호연합소아청소년과의원-pohang",
-     "mentions": 17,
-     "aiCount": 5
+     "aiCount": 2
     }
    ]
   },
   "places-cafes": {
    "question": "포항 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 73,
+   "named": 85,
    "businesses": [
     {
      "name": "오브레멘",
      "slug": "오브레멘-pohang",
-     "mentions": 15,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "헤이안",
      "slug": "헤이안-pohang",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 5
     },
     {
@@ -207,11 +149,69 @@
     }
    ]
   },
+  "services-health-dental": {
+   "question": "포항 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 49,
+   "businesses": [
+    {
+     "name": "미르치과병원",
+     "slug": "미르치과병원-pohang",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "포항 스카이플란트치과의원",
+     "slug": "포항-스카이플란트치과의원-pohang",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "예스치과의원",
+     "slug": "예스치과의원-pohang",
+     "mentions": 12,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "포항 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 34,
+   "businesses": [
+    {
+     "name": "준호연합소아청소년과의원",
+     "slug": "준호연합소아청소년과의원-pohang",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "박응원미모아소아청소년과의원",
+     "slug": "박응원미모아소아청소년과의원-pohang",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "아이맘소아청소년과의원",
+     "slug": "아이맘소아청소년과의원-pohang",
+     "mentions": 17,
+     "aiCount": 5
+    }
+   ]
+  },
   "services-events-wedding": {
    "question": "포항 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 17,
@@ -219,13 +219,13 @@
     {
      "name": "라메르웨딩컨벤션",
      "slug": "라메르웨딩컨벤션-pohang",
-     "mentions": 20,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "포마레웨딩컨벤션",
      "slug": "포마레웨딩컨벤션-pohang",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -238,18 +238,18 @@
   },
   "services-events-photography": {
    "question": "포항 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 45,
    "businesses": [
     {
      "name": "사랑이야기 스튜디오 포항점",
      "slug": "사랑이야기-스튜디오-포항점-pohang",
-     "mentions": 15,
-     "aiCount": 4
+     "mentions": 17,
+     "aiCount": 5
     },
     {
      "name": "더예쁜사진관 포항점",
@@ -260,20 +260,26 @@
     {
      "name": "삼이일스마일",
      "slug": "삼이일스마일-pohang",
-     "mentions": 8,
+     "mentions": 10,
      "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "포항 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 63,
    "businesses": [
+    {
+     "name": "나이스뷰티",
+     "slug": "나이스뷰티-pohang",
+     "mentions": 8,
+     "aiCount": 4
+    },
     {
      "name": "새미모 포항점",
      "slug": "새미모-포항점-pohang",
@@ -283,31 +289,54 @@
     {
      "name": "약손명가 포항점",
      "slug": "약손명가-포항점-pohang",
-     "mentions": 8,
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "포항 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 59,
+   "businesses": [
+    {
+     "name": "담꽃",
+     "slug": "담꽃-pohang",
+     "mentions": 11,
      "aiCount": 3
     },
     {
-     "name": "나이스뷰티",
-     "slug": "나이스뷰티-pohang",
-     "mentions": 7,
-     "aiCount": 4
+     "name": "누리플라워",
+     "slug": "누리플라워-pohang",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "한아름꽃화원",
+     "slug": "한아름꽃화원-pohang",
+     "mentions": 8,
+     "aiCount": 3
     }
    ]
   },
   "services-beauty-hair": {
    "question": "포항 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 88,
+   "named": 89,
    "businesses": [
     {
-     "name": "가온길헤어 포항본점",
-     "slug": "가온길헤어-포항본점-pohang",
-     "mentions": 11,
-     "aiCount": 5
+     "name": "토니앤가이 포항점",
+     "slug": "토니앤가이-포항점-pohang",
+     "mentions": 9,
+     "aiCount": 3
     },
     {
      "name": "휴이엠헤어 포항양덕점",
@@ -316,50 +345,21 @@
      "aiCount": 3
     },
     {
-     "name": "토니앤가이 포항점",
-     "slug": "토니앤가이-포항점-pohang",
+     "name": "가온길헤어 포항본점",
+     "slug": "가온길헤어-포항본점-pohang",
      "mentions": 8,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "포항 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 60,
-   "businesses": [
-    {
-     "name": "누리플라워",
-     "slug": "누리플라워-pohang",
-     "mentions": 10,
-     "aiCount": 6
-    },
-    {
-     "name": "담꽃",
-     "slug": "담꽃-pohang",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "한아름꽃화원",
-     "slug": "한아름꽃화원-pohang",
-     "mentions": 9,
-     "aiCount": 3
+     "aiCount": 5
     }
    ]
   },
   "services-health-obgyn": {
    "question": "포항 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 20,
+   "named": 21,
    "businesses": [
     {
      "name": "포항여성병원",
@@ -376,77 +376,48 @@
     {
      "name": "아이맘산부인과의원",
      "slug": "아이맘산부인과의원-pohang",
-     "mentions": 18,
-     "aiCount": 6
-    }
-   ]
-  },
-  "services-care-postpartum": {
-   "question": "포항 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 4,
-   "businesses": [
-    {
-     "name": "포항엘리시아산후조리원",
-     "slug": "포항엘리시아산후조리원-pohang",
-     "mentions": 24,
-     "aiCount": 6
-    },
-    {
-     "name": "여성아이병원 산후조리원",
-     "slug": "여성아이병원-산후조리원-pohang",
-     "mentions": 21,
-     "aiCount": 6
-    },
-    {
-     "name": "위드유산후조리원",
-     "slug": "위드유산후조리원-pohang",
-     "mentions": 20,
+     "mentions": 17,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "포항 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 47,
    "businesses": [
     {
      "name": "미소웰한의원",
      "slug": "미소웰한의원-pohang",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "대구한의대학교 부속 포항한방병원",
      "slug": "대구한의대학교-부속-포항한방병원-pohang",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 4
     },
     {
-     "name": "효자한의원",
-     "slug": "효자한의원-pohang",
-     "mentions": 8,
+     "name": "혜성한의원",
+     "slug": "혜성한의원-pohang",
+     "mentions": 10,
      "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "포항 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 75,
+   "named": 74,
    "businesses": [
     {
      "name": "시립힐스테이트포항어린이집",
@@ -455,14 +426,14 @@
      "aiCount": 4
     },
     {
-     "name": "시립힐스테이트초곡어린이집",
-     "slug": "시립힐스테이트초곡어린이집-pohang",
-     "mentions": 9,
+     "name": "POSTECH어린이집",
+     "slug": "postech어린이집-pohang",
+     "mentions": 10,
      "aiCount": 4
     },
     {
-     "name": "POSTECH어린이집",
-     "slug": "postech어린이집-pohang",
+     "name": "시립힐스테이트초곡어린이집",
+     "slug": "시립힐스테이트초곡어린이집-pohang",
      "mentions": 9,
      "aiCount": 3
     }
@@ -470,9 +441,9 @@
   },
   "services-pets-vets": {
    "question": "포항 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 31,
@@ -486,12 +457,12 @@
     {
      "name": "24시 화이트동물메디컬센터",
      "slug": "24시-화이트동물메디컬센터-pohang",
-     "mentions": 17,
+     "mentions": 16,
      "aiCount": 5
     },
     {
-     "name": "포항보담동물병원",
-     "slug": "포항보담동물병원-pohang",
+     "name": "홍경태동물의료원",
+     "slug": "홍경태동물의료원-pohang",
      "mentions": 16,
      "aiCount": 5
     }
@@ -499,41 +470,41 @@
   },
   "services-pets-grooming": {
    "question": "포항 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 45,
    "businesses": [
     {
      "name": "개구쟁이애견",
      "slug": "개구쟁이애견-pohang",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     },
     {
      "name": "뽀숑그루밍",
      "slug": "뽀숑그루밍-pohang",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
      "name": "미미펫살롱",
      "slug": "미미펫살롱-pohang",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 3
     }
    ]
   },
   "services-pets-boarding": {
    "question": "포항 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 59,
    "businesses": [
     {
      "name": "화이트7",
@@ -545,29 +516,29 @@
      "name": "태담이네하우스",
      "slug": "태담이네하우스-pohang",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
-     "name": "더원",
-     "slug": "더원-pohang",
-     "mentions": 6,
+     "name": "포항 마담아네뜨풀빌라",
+     "slug": "포항-마담아네뜨풀빌라-pohang",
+     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "포항 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 68,
+   "named": 71,
    "businesses": [
     {
      "name": "카샵 양덕점",
      "slug": "카샵-양덕점-pohang",
-     "mentions": 15,
+     "mentions": 12,
      "aiCount": 5
     },
     {
@@ -577,10 +548,10 @@
      "aiCount": 4
     },
     {
-     "name": "JIT스마트워시 (포항 본점)",
-     "slug": "jit스마트워시-포항-본점-pohang",
-     "mentions": 7,
-     "aiCount": 2
+     "name": "카샵 본점 디테일링 손세차",
+     "slug": "카샵-본점-디테일링-손세차-pohang",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   }

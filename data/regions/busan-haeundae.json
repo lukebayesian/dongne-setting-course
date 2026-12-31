@@ -2,50 +2,50 @@
  "slug": "busan-haeundae",
  "name": "해운대구",
  "fullName": "부산광역시 해운대구",
- "collectedAt": "2026-12-25T10:44:29.604Z",
+ "collectedAt": "2026-12-31T00:41:24.747Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "해운대 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 68,
+   "named": 69,
    "businesses": [
     {
      "name": "해운대양소장공인중개사사무소",
      "slug": "해운대양소장공인중개사사무소-busan-haeundae",
-     "mentions": 8,
+     "mentions": 7,
      "aiCount": 4
+    },
+    {
+     "name": "신신공인중개사사무소",
+     "slug": "신신공인중개사사무소-busan-haeundae",
+     "mentions": 5,
+     "aiCount": 2
     },
     {
      "name": "해운대강남LCT공인중개사사무소",
      "slug": "해운대강남lct공인중개사사무소-busan-haeundae",
-     "mentions": 5,
-     "aiCount": 3
-    },
-    {
-     "name": "센텀새온부동산공인중개사사무소",
-     "slug": "센텀새온부동산공인중개사사무소-busan-haeundae",
      "mentions": 4,
-     "aiCount": 2
+     "aiCount": 3
     }
    ]
   },
   "services-home-remodeling": {
    "question": "해운대 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 75,
    "businesses": [
     {
      "name": "필립인테리어",
      "slug": "필립인테리어-busan-haeundae",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
     },
     {
@@ -64,12 +64,12 @@
   },
   "services-home-cleaning": {
    "question": "해운대 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 38,
    "businesses": [
     {
      "name": "히트클린",
@@ -78,53 +78,82 @@
      "aiCount": 2
     },
     {
-     "name": "클린비서 해운대점",
-     "slug": "클린비서-해운대점-busan-haeundae",
+     "name": "에덴 홈클리닉",
+     "slug": "에덴-홈클리닉-busan-haeundae",
      "mentions": 5,
      "aiCount": 2
     },
     {
-     "name": "하이엔드 그린 해운대",
-     "slug": "하이엔드-그린-해운대-busan-haeundae",
-     "mentions": 4,
+     "name": "클린비서 해운대점",
+     "slug": "클린비서-해운대점-busan-haeundae",
+     "mentions": 5,
      "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "해운대 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 69,
+   "businesses": [
+    {
+     "name": "엣지993",
+     "slug": "엣지993-busan-haeundae",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "모모스커피 마린시티점",
+     "slug": "모모스커피-마린시티점-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "금송덕미 해운대 해리단길점",
+     "slug": "금송덕미-해운대-해리단길점-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 4
     }
    ]
   },
   "services-health-dental": {
    "question": "해운대 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 47,
    "businesses": [
     {
-     "name": "서울하이안치과의원 해운대점",
-     "slug": "서울하이안치과의원-해운대점-busan-haeundae",
-     "mentions": 11,
-     "aiCount": 4
+     "name": "더블유에스치과병원",
+     "slug": "더블유에스치과병원-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 5
     },
     {
      "name": "센텀뉴욕치과",
      "slug": "센텀뉴욕치과-busan-haeundae",
-     "mentions": 11,
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "더블유에스치과병원",
-     "slug": "더블유에스치과병원-busan-haeundae",
-     "mentions": 8,
-     "aiCount": 4
+     "name": "서울하이안치과의원 해운대점",
+     "slug": "서울하이안치과의원-해운대점-busan-haeundae",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "해운대 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 34,
@@ -132,61 +161,38 @@
     {
      "name": "더큰아이소아청소년과의원",
      "slug": "더큰아이소아청소년과의원-busan-haeundae",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "센텀아동병원",
      "slug": "센텀아동병원-busan-haeundae",
-     "mentions": 17,
+     "mentions": 15,
      "aiCount": 6
     },
     {
      "name": "해운대아이랑소아청소년과의원",
      "slug": "해운대아이랑소아청소년과의원-busan-haeundae",
-     "mentions": 14,
-     "aiCount": 6
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "해운대 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 68,
-   "businesses": [
-    {
-     "name": "모모스커피 마린시티점",
-     "slug": "모모스커피-마린시티점-busan-haeundae",
-     "mentions": 11,
-     "aiCount": 6
-    },
-    {
-     "name": "비비비당",
-     "slug": "비비비당-busan-haeundae",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
-     "name": "엣지993",
-     "slug": "엣지993-busan-haeundae",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 13,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "해운대 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 26,
+   "named": 25,
    "businesses": [
+    {
+     "name": "한화리조트 해운대 웨딩홀",
+     "slug": "한화리조트-해운대-웨딩홀-busan-haeundae",
+     "mentions": 19,
+     "aiCount": 6
+    },
     {
      "name": "W웨딩 팔레드시즈웨딩홀",
      "slug": "w웨딩-팔레드시즈웨딩홀-busan-haeundae",
@@ -194,38 +200,32 @@
      "aiCount": 6
     },
     {
-     "name": "한화리조트 해운대 웨딩홀",
-     "slug": "한화리조트-해운대-웨딩홀-busan-haeundae",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
-     "name": "W웨딩 마리나컨벤션",
-     "slug": "w웨딩-마리나컨벤션-busan-haeundae",
-     "mentions": 15,
+     "name": "센텀사이언스파크 웨딩홀",
+     "slug": "센텀사이언스파크-웨딩홀-busan-haeundae",
+     "mentions": 14,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "해운대 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 35,
    "businesses": [
     {
      "name": "해리단사진관",
      "slug": "해리단사진관-busan-haeundae",
-     "mentions": 15,
+     "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "시그널스튜디오 부산해운대점",
      "slug": "시그널스튜디오-부산해운대점-busan-haeundae",
-     "mentions": 11,
+     "mentions": 13,
      "aiCount": 4
     },
     {
@@ -238,46 +238,81 @@
   },
   "services-beauty-skincare": {
    "question": "해운대 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 62,
    "businesses": [
     {
      "name": "더함 에스테틱 해운대본점",
      "slug": "더함-에스테틱-해운대본점-busan-haeundae",
-     "mentions": 8,
-     "aiCount": 2
-    },
-    {
-     "name": "이숲에스테틱",
-     "slug": "이숲에스테틱-busan-haeundae",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
      "name": "미인가 부산본점",
      "slug": "미인가-부산본점-busan-haeundae",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "리에스테틱 해운대장산점",
+     "slug": "리에스테틱-해운대장산점-busan-haeundae",
      "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "해운대 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 48,
+   "businesses": [
+    {
+     "name": "부산꽃집포레스트진 해운대점",
+     "slug": "부산꽃집포레스트진-해운대점-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "소호앤노호 해운대점",
+     "slug": "소호앤노호-해운대점-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "이숲팜",
+     "slug": "이숲팜-busan-haeundae",
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-beauty-hair": {
    "question": "해운대 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 57,
+   "named": 59,
    "businesses": [
+    {
+     "name": "이경민포레 가든",
+     "slug": "이경민포레-가든-busan-haeundae",
+     "mentions": 10,
+     "aiCount": 5
+    },
     {
      "name": "마노드제이미 해운대 마린시티점",
      "slug": "마노드제이미-해운대-마린시티점-busan-haeundae",
-     "mentions": 11,
+     "mentions": 9,
      "aiCount": 4
     },
     {
@@ -285,62 +320,27 @@
      "slug": "유아크헤어-부산해운대점-busan-haeundae",
      "mentions": 9,
      "aiCount": 4
-    },
-    {
-     "name": "이쁘다헤어 해운대점",
-     "slug": "이쁘다헤어-해운대점-busan-haeundae",
-     "mentions": 9,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "해운대 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 46,
-   "businesses": [
-    {
-     "name": "부산꽃집포레스트진 해운대점",
-     "slug": "부산꽃집포레스트진-해운대점-busan-haeundae",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
-     "name": "소호앤노호 해운대점",
-     "slug": "소호앤노호-해운대점-busan-haeundae",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "봄앤봄플라워",
-     "slug": "해운대꽃부티크봄앤봄플라워-busan-haeundae",
-     "mentions": 8,
-     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "해운대 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 27,
    "businesses": [
     {
      "name": "메디우먼여성의원",
      "slug": "메디우먼여성의원-busan-haeundae",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 6
     },
     {
-     "name": "퀸즈파크여성병원",
-     "slug": "퀸즈파크여성병원-busan-haeundae",
+     "name": "제일여성병원",
+     "slug": "제일여성병원-busan-haeundae",
      "mentions": 17,
      "aiCount": 6
     },
@@ -354,17 +354,17 @@
   },
   "services-care-postpartum": {
    "question": "해운대 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 13,
+   "named": 12,
    "businesses": [
     {
      "name": "엘리움산후조리원",
      "slug": "엘리움산후조리원-busan-haeundae",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -376,53 +376,53 @@
     {
      "name": "제일여성산후조리원",
      "slug": "제일여성산후조리원-busan-haeundae",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "해운대 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 35,
    "businesses": [
     {
      "name": "해운누리한의원",
      "slug": "해운누리한의원-busan-haeundae",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "해운대자생한방병원",
-     "slug": "해운대자생한방병원-busan-haeundae",
-     "mentions": 10,
+     "mentions": 15,
      "aiCount": 5
     },
     {
      "name": "약동한의원",
      "slug": "약동한의원-busan-haeundae",
-     "mentions": 9,
-     "aiCount": 5
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "해운대자생한방병원",
+     "slug": "해운대자생한방병원-busan-haeundae",
+     "mentions": 12,
+     "aiCount": 6
     }
    ]
   },
   "services-pets-vets": {
    "question": "해운대 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 32,
+   "named": 30,
    "businesses": [
     {
      "name": "해운대 플러스동물병원",
      "slug": "해운대-플러스동물병원-busan-haeundae",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
@@ -435,58 +435,58 @@
      "name": "해운대24시동물의료원",
      "slug": "해운대24시동물의료원-busan-haeundae",
      "mentions": 18,
-     "aiCount": 5
+     "aiCount": 6
     }
    ]
   },
   "services-pets-grooming": {
    "question": "해운대 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 32,
    "businesses": [
     {
      "name": "무아몽",
      "slug": "무아몽-busan-haeundae",
      "mentions": 18,
-     "aiCount": 6
+     "aiCount": 5
     },
     {
      "name": "독앤걸즈",
      "slug": "독앤걸즈-busan-haeundae",
-     "mentions": 8,
-     "aiCount": 5
+     "mentions": 7,
+     "aiCount": 4
     },
     {
-     "name": "멍탕멍컷",
-     "slug": "멍탕멍컷-busan-haeundae",
-     "mentions": 8,
-     "aiCount": 5
+     "name": "슈슈퍼피",
+     "slug": "슈슈퍼피-busan-haeundae",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-pets-boarding": {
    "question": "해운대 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 37,
    "businesses": [
     {
      "name": "영무파라드호텔",
      "slug": "영무파라드호텔-busan-haeundae",
-     "mentions": 19,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "더펫텔",
      "slug": "더펫텔-busan-haeundae",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 5
     },
     {
@@ -499,12 +499,12 @@
   },
   "services-auto-wash": {
    "question": "해운대 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 30,
    "businesses": [
     {
      "name": "컴인워시 해운대점",
@@ -519,9 +519,9 @@
      "aiCount": 5
     },
     {
-     "name": "리플렉스 워시 플레이",
-     "slug": "리플렉스-워시-플레이-busan-haeundae",
-     "mentions": 12,
+     "name": "나노텍 부산해운대점",
+     "slug": "나노텍-부산해운대점-busan-haeundae",
+     "mentions": 11,
      "aiCount": 4
     }
    ]

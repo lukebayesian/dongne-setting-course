@@ -2,57 +2,57 @@
  "slug": "gg-pyeongtaek",
  "name": "평택시",
  "fullName": "경기도 평택시",
- "collectedAt": "2026-12-25T10:44:29.922Z",
+ "collectedAt": "2026-12-31T00:41:41.555Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "평택 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 80,
+   "named": 77,
    "businesses": [
-    {
-     "name": "평택 땅 여사 공인중개사 사무소",
-     "slug": "평택-땅-여사-공인중개사-사무소-gg-pyeongtaek",
-     "mentions": 4,
-     "aiCount": 1
-    },
-    {
-     "name": "미라클공인중개사사무소",
-     "slug": "미라클공인중개사사무소-gg-pyeongtaek",
-     "mentions": 3,
-     "aiCount": 2
-    },
     {
      "name": "박군공인중개사사무소",
      "slug": "박군공인중개사사무소-gg-pyeongtaek",
-     "mentions": 3,
+     "mentions": 4,
      "aiCount": 2
+    },
+    {
+     "name": "서희 부동산 공인중개사 사무소",
+     "slug": "서희-부동산-공인중개사-사무소-gg-pyeongtaek",
+     "mentions": 4,
+     "aiCount": 2
+    },
+    {
+     "name": "맨하탄공인중개사사무소",
+     "slug": "맨하탄공인중개사사무소-gg-pyeongtaek",
+     "mentions": 4,
+     "aiCount": 1
     }
    ]
   },
   "services-home-remodeling": {
    "question": "평택 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 73,
+   "named": 67,
    "businesses": [
     {
      "name": "대현인테리어 디자인",
      "slug": "대현인테리어-디자인-gg-pyeongtaek",
-     "mentions": 9,
+     "mentions": 11,
      "aiCount": 4
     },
     {
      "name": "디자인 궁",
      "slug": "디자인-궁-gg-pyeongtaek",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 2
     },
     {
      "name": "신디자인 평택점",
@@ -64,133 +64,75 @@
   },
   "services-logistics-moving": {
    "question": "평택 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 41,
    "businesses": [
     {
      "name": "한일익스프레스",
      "slug": "한일익스프레스-gg-pyeongtaek",
-     "mentions": 10,
-     "aiCount": 5
+     "mentions": 7,
+     "aiCount": 4
     },
     {
-     "name": "지산익스프레스",
-     "slug": "지산익스프레스-gg-pyeongtaek",
-     "mentions": 6,
-     "aiCount": 3
+     "name": "24번가",
+     "slug": "24번가-gg-pyeongtaek",
+     "mentions": 4,
+     "aiCount": 2
     },
     {
      "name": "동양익스프레스",
      "slug": "동양익스프레스-gg-pyeongtaek",
-     "mentions": 5,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-home-cleaning": {
-   "question": "평택 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 61,
-   "businesses": [
-    {
-     "name": "제이엘하우스",
-     "slug": "제이엘하우스-gg-pyeongtaek",
-     "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "하나클린",
-     "slug": "하나클린-gg-pyeongtaek",
-     "mentions": 5,
-     "aiCount": 2
-    },
-    {
-     "name": "유니클린텍",
-     "slug": "유니클린텍-gg-pyeongtaek",
      "mentions": 4,
      "aiCount": 2
     }
    ]
   },
-  "services-health-dental": {
-   "question": "평택 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "services-home-cleaning": {
+   "question": "평택 입주청소 업체 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 75,
+   "named": 60,
    "businesses": [
     {
-     "name": "365래온치과병원",
-     "slug": "365래온치과병원-gg-pyeongtaek",
-     "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "연세꿈꾸는치과교정과치과의원 평택지제점",
-     "slug": "연세꿈꾸는치과교정과치과의원-평택지제점-gg-pyeongtaek",
+     "name": "제이엘하우스",
+     "slug": "제이엘하우스-gg-pyeongtaek",
      "mentions": 10,
-     "aiCount": 4
-    },
-    {
-     "name": "모두가원하는치과",
-     "slug": "모두가원하는치과-gg-pyeongtaek",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "평택 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 33,
-   "businesses": [
-    {
-     "name": "박샘소아청소년과의원",
-     "slug": "박샘소아청소년과의원-gg-pyeongtaek",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
-     "name": "성세아이들병원",
-     "slug": "성세아이들병원-gg-pyeongtaek",
-     "mentions": 17,
      "aiCount": 5
     },
     {
-     "name": "호소아청소년과의원",
-     "slug": "호소아청소년과의원-gg-pyeongtaek",
-     "mentions": 15,
-     "aiCount": 5
+     "name": "유니클린텍",
+     "slug": "유니클린텍-gg-pyeongtaek",
+     "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "공감입주청소",
+     "slug": "공감입주청소-gg-pyeongtaek",
+     "mentions": 4,
+     "aiCount": 1
     }
    ]
   },
   "places-cafes": {
    "question": "평택 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 76,
    "businesses": [
     {
      "name": "호커스포커스로스터스",
      "slug": "호커스포커스로스터스-gg-pyeongtaek",
-     "mentions": 14,
+     "mentions": 17,
      "aiCount": 5
     },
     {
@@ -202,116 +144,203 @@
     {
      "name": "터프이너프 로스터스",
      "slug": "터프이너프-로스터스-gg-pyeongtaek",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "평택 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 73,
+   "businesses": [
+    {
+     "name": "365래온치과병원",
+     "slug": "365래온치과병원-gg-pyeongtaek",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "연세꿈꾸는치과교정과치과의원 평택지제점",
+     "slug": "연세꿈꾸는치과교정과치과의원-평택지제점-gg-pyeongtaek",
      "mentions": 9,
      "aiCount": 4
+    },
+    {
+     "name": "연세고덕에스치과의원 평택",
+     "slug": "연세고덕에스치과의원-평택-gg-pyeongtaek",
+     "mentions": 7,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "평택 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 32,
+   "businesses": [
+    {
+     "name": "성세아이들병원",
+     "slug": "성세아이들병원-gg-pyeongtaek",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "호소아청소년과의원",
+     "slug": "호소아청소년과의원-gg-pyeongtaek",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "박샘소아청소년과의원",
+     "slug": "박샘소아청소년과의원-gg-pyeongtaek",
+     "mentions": 15,
+     "aiCount": 6
     }
    ]
   },
   "services-events-wedding": {
    "question": "평택 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 19,
    "businesses": [
     {
-     "name": "엔팰리스컨벤션",
-     "slug": "엔팰리스컨벤션-gg-pyeongtaek",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
      "name": "티웨딩 평택",
      "slug": "티웨딩-평택-gg-pyeongtaek",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
     },
     {
      "name": "제이앤제이아트컨벤션",
      "slug": "제이앤제이아트컨벤션-gg-pyeongtaek",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 5
+    },
+    {
+     "name": "엔팰리스컨벤션",
+     "slug": "엔팰리스컨벤션-gg-pyeongtaek",
+     "mentions": 15,
+     "aiCount": 6
     }
    ]
   },
   "services-events-photography": {
    "question": "평택 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 45,
    "businesses": [
-    {
-     "name": "새로나스튜디오",
-     "slug": "새로나스튜디오-gg-pyeongtaek",
-     "mentions": 13,
-     "aiCount": 5
-    },
     {
      "name": "헬로포토 사진관 평택 본점",
      "slug": "헬로포토-사진관-평택-본점-gg-pyeongtaek",
+     "mentions": 13,
+     "aiCount": 4
+    },
+    {
+     "name": "새로나스튜디오",
+     "slug": "새로나스튜디오-gg-pyeongtaek",
      "mentions": 12,
      "aiCount": 4
     },
     {
-     "name": "윤스튜디오",
-     "slug": "윤스튜디오-gg-pyeongtaek",
+     "name": "시안사진관 평택점",
+     "slug": "시안사진관-평택점-gg-pyeongtaek",
      "mentions": 11,
-     "aiCount": 5
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "평택 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 78,
+   "named": 74,
    "businesses": [
     {
      "name": "더마인 에스테틱",
      "slug": "더마인-에스테틱-gg-pyeongtaek",
-     "mentions": 6,
+     "mentions": 8,
      "aiCount": 2
     },
     {
-     "name": "에멜리아",
-     "slug": "에멜리아-gg-pyeongtaek",
+     "name": "뜰에스테틱 고덕점 (평택)",
+     "slug": "뜰에스테틱-고덕점-평택-gg-pyeongtaek",
      "mentions": 5,
-     "aiCount": 2
+     "aiCount": 5
     },
     {
-     "name": "휴먼피부과 평택점",
-     "slug": "휴먼피부과-평택점-gg-pyeongtaek",
+     "name": "피오렌에스테틱",
+     "slug": "피오렌에스테틱-gg-pyeongtaek",
      "mentions": 5,
-     "aiCount": 2
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "평택 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 59,
+   "businesses": [
+    {
+     "name": "푸릇한",
+     "slug": "푸릇한-gg-pyeongtaek",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "자뎅드로즈",
+     "slug": "자뎅드로즈-gg-pyeongtaek",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "힐링플라워",
+     "slug": "힐링플라워-gg-pyeongtaek",
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-hair": {
    "question": "평택 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 76,
+   "named": 74,
    "businesses": [
-    {
-     "name": "찰스리헤어테크 소사벌점",
-     "slug": "찰스리헤어테크-소사벌점-gg-pyeongtaek",
-     "mentions": 8,
-     "aiCount": 3
-    },
     {
      "name": "찰스리헤어테크 평택역점",
      "slug": "찰스리헤어테크-평택역점-gg-pyeongtaek",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "찰스리헤어테크 소사벌점",
+     "slug": "찰스리헤어테크-소사벌점-gg-pyeongtaek",
      "mentions": 8,
      "aiCount": 3
     },
@@ -323,54 +352,25 @@
     }
    ]
   },
-  "services-events-florists": {
-   "question": "평택 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 57,
-   "businesses": [
-    {
-     "name": "푸릇한",
-     "slug": "푸릇한-gg-pyeongtaek",
-     "mentions": 13,
-     "aiCount": 6
-    },
-    {
-     "name": "힐링플라워",
-     "slug": "힐링플라워-gg-pyeongtaek",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
-     "name": "나무 플라워 앤 플랜트",
-     "slug": "나무-플라워-앤-플랜트-gg-pyeongtaek",
-     "mentions": 9,
-     "aiCount": 3
-    }
-   ]
-  },
   "services-health-obgyn": {
    "question": "평택 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 25,
+   "named": 30,
    "businesses": [
     {
      "name": "지엔산부인과의원",
      "slug": "지엔산부인과의원-gg-pyeongtaek",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "더네이처산부인과의원",
      "slug": "더네이처산부인과의원-gg-pyeongtaek",
-     "mentions": 22,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -383,75 +383,75 @@
   },
   "services-care-postpartum": {
    "question": "평택 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 18,
+   "named": 20,
    "businesses": [
     {
      "name": "이보리아산후조리원",
      "slug": "이보리아산후조리원-gg-pyeongtaek",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 6
+    },
+    {
+     "name": "럭셔리포레",
+     "slug": "럭셔리포레-gg-pyeongtaek",
+     "mentions": 17,
+     "aiCount": 5
     },
     {
      "name": "라헨느산후조리원",
      "slug": "라헨느산후조리원-gg-pyeongtaek",
      "mentions": 16,
      "aiCount": 5
-    },
-    {
-     "name": "럭셔리포레",
-     "slug": "럭셔리포레-gg-pyeongtaek",
-     "mentions": 15,
-     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "평택 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 52,
    "businesses": [
     {
      "name": "평택사랑인한의원",
      "slug": "평택사랑인한의원-gg-pyeongtaek",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "미소로한의원 평택",
      "slug": "미소로한의원-평택-gg-pyeongtaek",
-     "mentions": 12,
+     "mentions": 10,
      "aiCount": 6
     },
     {
-     "name": "경희본앤척한의원 평택고덕",
-     "slug": "경희본앤척한의원-평택고덕-gg-pyeongtaek",
+     "name": "자연과한의원",
+     "slug": "자연과한의원-gg-pyeongtaek",
      "mentions": 8,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-care-childcare": {
    "question": "평택 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 74,
+   "named": 68,
    "businesses": [
     {
      "name": "시립가내마우리5단지어린이집",
      "slug": "시립가내마우리5단지어린이집-gg-pyeongtaek",
-     "mentions": 4,
+     "mentions": 5,
      "aiCount": 2
     },
     {
@@ -470,17 +470,17 @@
   },
   "services-pets-vets": {
    "question": "평택 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 27,
+   "named": 26,
    "businesses": [
     {
      "name": "24시 라움동물의료센터",
      "slug": "24시-라움동물의료센터-gg-pyeongtaek",
-     "mentions": 23,
+     "mentions": 24,
      "aiCount": 6
     },
     {
@@ -490,32 +490,32 @@
      "aiCount": 6
     },
     {
-     "name": "24시 지제동물의료센터",
-     "slug": "24시-지제동물의료센터-gg-pyeongtaek",
-     "mentions": 13,
-     "aiCount": 6
+     "name": "블리스 동물의료센터",
+     "slug": "블리스-동물의료센터-gg-pyeongtaek",
+     "mentions": 14,
+     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "평택 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 63,
+   "named": 59,
    "businesses": [
     {
      "name": "샤네리",
      "slug": "샤네리-gg-pyeongtaek",
-     "mentions": 13,
+     "mentions": 15,
      "aiCount": 6
     },
     {
      "name": "멍브라운",
      "slug": "멍브라운-gg-pyeongtaek",
-     "mentions": 10,
+     "mentions": 8,
      "aiCount": 4
     },
     {
@@ -528,12 +528,12 @@
   },
   "services-pets-boarding": {
    "question": "평택 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 52,
+   "named": 47,
    "businesses": [
     {
      "name": "쉐이크테일",
@@ -542,44 +542,44 @@
      "aiCount": 5
     },
     {
+     "name": "아늑호텔 앤 스파",
+     "slug": "아늑호텔-앤-스파-gg-pyeongtaek",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
      "name": "호텔 델루멍",
      "slug": "호텔-델루멍-gg-pyeongtaek",
      "mentions": 5,
      "aiCount": 4
-    },
-    {
-     "name": "매너멍라이프",
-     "slug": "매너멍라이프-gg-pyeongtaek",
-     "mentions": 5,
-     "aiCount": 2
     }
    ]
   },
   "services-auto-wash": {
    "question": "평택 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 65,
    "businesses": [
     {
      "name": "워시랩 포승평택항점",
      "slug": "워시랩-포승평택항점-gg-pyeongtaek",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 4
     },
     {
      "name": "Y2디테일링",
      "slug": "y2디테일링-gg-pyeongtaek",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "디케이워시 고덕점",
-     "slug": "디케이워시-고덕점-gg-pyeongtaek",
-     "mentions": 7,
+     "name": "블루버킷",
+     "slug": "블루버킷-gg-pyeongtaek",
+     "mentions": 8,
      "aiCount": 4
     }
    ]

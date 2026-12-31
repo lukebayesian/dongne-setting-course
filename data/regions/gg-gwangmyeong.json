@@ -2,16 +2,16 @@
  "slug": "gg-gwangmyeong",
  "name": "광명시",
  "fullName": "경기도 광명시",
- "collectedAt": "2026-12-25T10:44:29.858Z",
+ "collectedAt": "2026-12-31T00:41:38.286Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "광명 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 74,
+   "named": 78,
    "businesses": [
     {
      "name": "100억부동산공인중개사사무소",
@@ -20,33 +20,33 @@
      "aiCount": 3
     },
     {
-     "name": "광명부자부동산공인중개사사무소",
-     "slug": "광명부자부동산공인중개사사무소-gg-gwangmyeong",
+     "name": "명성공인중개사사무소",
+     "slug": "명성공인중개사사무소-gg-gwangmyeong",
      "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     },
     {
      "name": "광명역 GIDC 스타공인중개사사무소",
      "slug": "광명역-gidc-스타공인중개사사무소-gg-gwangmyeong",
-     "mentions": 5,
-     "aiCount": 2
+     "mentions": 4,
+     "aiCount": 3
     }
    ]
   },
   "services-home-remodeling": {
    "question": "광명 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 59,
    "businesses": [
     {
      "name": "모퉁이돌디자인",
      "slug": "모퉁이돌디자인-gg-gwangmyeong",
-     "mentions": 13,
-     "aiCount": 5
+     "mentions": 12,
+     "aiCount": 4
     },
     {
      "name": "터치홈 인테리어",
@@ -55,108 +55,50 @@
      "aiCount": 4
     },
     {
-     "name": "바인인테리어",
-     "slug": "바인인테리어-gg-gwangmyeong",
-     "mentions": 5,
+     "name": "유찬인테리어",
+     "slug": "유찬인테리어-gg-gwangmyeong",
+     "mentions": 7,
      "aiCount": 2
     }
    ]
   },
   "services-home-cleaning": {
    "question": "광명 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 63,
    "businesses": [
     {
      "name": "클린다나와",
      "slug": "클린다나와-gg-gwangmyeong",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 2
     },
     {
-     "name": "그린프로청소",
-     "slug": "그린프로청소-gg-gwangmyeong",
+     "name": "비포에프터클린",
+     "slug": "비포에프터클린-gg-gwangmyeong",
      "mentions": 5,
      "aiCount": 2
     },
     {
-     "name": "블루케어",
-     "slug": "블루케어-gg-gwangmyeong",
+     "name": "청소헤븐",
+     "slug": "청소헤븐-gg-gwangmyeong",
      "mentions": 5,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "광명 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 69,
-   "businesses": [
-    {
-     "name": "광명77플란트치과의원",
-     "slug": "광명77플란트치과의원-gg-gwangmyeong",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "서울김앤장치과의원 광명",
-     "slug": "서울김앤장치과의원-광명-gg-gwangmyeong",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "탑티어치과의원 광명",
-     "slug": "탑티어치과의원-광명-gg-gwangmyeong",
-     "mentions": 9,
-     "aiCount": 5
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "광명 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 31,
-   "businesses": [
-    {
-     "name": "준소아청소년과의원",
-     "slug": "준소아청소년과의원-gg-gwangmyeong",
-     "mentions": 24,
-     "aiCount": 6
-    },
-    {
-     "name": "아이원소아청소년과의원",
-     "slug": "아이원소아청소년과의원-gg-gwangmyeong",
-     "mentions": 18,
-     "aiCount": 6
-    },
-    {
-     "name": "연합뉴소아청소년과의원",
-     "slug": "연합뉴소아청소년과의원-gg-gwangmyeong",
-     "mentions": 14,
-     "aiCount": 5
     }
    ]
   },
   "places-cafes": {
    "question": "광명 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 58,
    "businesses": [
     {
      "name": "소하고택",
@@ -167,51 +109,109 @@
     {
      "name": "스너그 로스터리",
      "slug": "스너그-로스터리-gg-gwangmyeong",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 6
     },
     {
-     "name": "소올투베이커리 광명점",
-     "slug": "소올투베이커리-광명점-gg-gwangmyeong",
+     "name": "BLCTD 덕안",
+     "slug": "blctd-덕안-gg-gwangmyeong",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "광명 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 73,
+   "businesses": [
+    {
+     "name": "광명77플란트치과의원",
+     "slug": "광명77플란트치과의원-gg-gwangmyeong",
      "mentions": 10,
      "aiCount": 3
+    },
+    {
+     "name": "서울감동치과의원 광명점",
+     "slug": "서울감동치과의원-광명점-gg-gwangmyeong",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "서울김앤장치과의원 광명",
+     "slug": "서울김앤장치과의원-광명-gg-gwangmyeong",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "광명 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 33,
+   "businesses": [
+    {
+     "name": "준소아청소년과의원",
+     "slug": "준소아청소년과의원-gg-gwangmyeong",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "아이원소아청소년과의원",
+     "slug": "아이원소아청소년과의원-gg-gwangmyeong",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "연합뉴소아청소년과의원",
+     "slug": "연합뉴소아청소년과의원-gg-gwangmyeong",
+     "mentions": 14,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "광명 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 10,
+   "named": 15,
    "businesses": [
     {
      "name": "아이벡스컨벤션",
      "slug": "아이벡스컨벤션-gg-gwangmyeong",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "광명무역센터컨벤션",
      "slug": "광명무역센터컨벤션-gg-gwangmyeong",
-     "mentions": 21,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "라포에트",
      "slug": "라포에트-gg-gwangmyeong",
-     "mentions": 17,
+     "mentions": 18,
      "aiCount": 6
     }
    ]
   },
   "services-events-photography": {
    "question": "광명 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 25,
@@ -225,25 +225,25 @@
     {
      "name": "조아패밀리 스튜디오 광명점",
      "slug": "조아패밀리-스튜디오-광명점-gg-gwangmyeong",
-     "mentions": 17,
-     "aiCount": 5
+     "mentions": 16,
+     "aiCount": 4
     },
     {
      "name": "추억사진관 광명점",
      "slug": "추억사진관-광명점-gg-gwangmyeong",
-     "mentions": 12,
-     "aiCount": 3
+     "mentions": 13,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "광명 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 57,
    "businesses": [
     {
      "name": "루아르에스테틱",
@@ -252,27 +252,56 @@
      "aiCount": 5
     },
     {
-     "name": "스킨앤바디포레 광명철산점",
-     "slug": "스킨앤바디포레-광명철산점-gg-gwangmyeong",
-     "mentions": 6,
-     "aiCount": 4
-    },
-    {
      "name": "톤즈의원 광명점",
      "slug": "톤즈의원-광명점-gg-gwangmyeong",
      "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "휴먼피부과의원 광명철산점",
+     "slug": "휴먼피부과의원-광명철산점-gg-gwangmyeong",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "광명 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 51,
+   "businesses": [
+    {
+     "name": "수뜰",
+     "slug": "수뜰-gg-gwangmyeong",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "광명꽃집꽃을닮다",
+     "slug": "광명꽃집꽃을닮다-gg-gwangmyeong",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃채울 철산점",
+     "slug": "꽃채울-철산점-gg-gwangmyeong",
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-beauty-hair": {
    "question": "광명 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 55,
    "businesses": [
     {
      "name": "그로잉살롱 광명철산점",
@@ -283,175 +312,146 @@
     {
      "name": "네이플헤어 광명사거리역점",
      "slug": "네이플헤어-광명사거리역점-gg-gwangmyeong",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 3
     },
     {
      "name": "준오헤어 광명아브뉴프랑점",
      "slug": "준오헤어-광명아브뉴프랑점-gg-gwangmyeong",
-     "mentions": 10,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "광명 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 42,
-   "businesses": [
-    {
-     "name": "광명꽃집꽃을닮다",
-     "slug": "광명꽃집꽃을닮다-gg-gwangmyeong",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
-     "name": "수뜰",
-     "slug": "수뜰-gg-gwangmyeong",
-     "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "꽃채울 철산점",
-     "slug": "꽃채울-철산점-gg-gwangmyeong",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "광명 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 17,
+   "named": 15,
    "businesses": [
-    {
-     "name": "미래여성산부인과",
-     "slug": "미래여성산부인과-gg-gwangmyeong",
-     "mentions": 18,
-     "aiCount": 6
-    },
     {
      "name": "광명 GM제일 산부인과",
      "slug": "광명-gm제일-산부인과-gg-gwangmyeong",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 5
     },
     {
-     "name": "이즈맘 산부인과",
-     "slug": "이즈맘-산부인과-gg-gwangmyeong",
-     "mentions": 16,
+     "name": "미래여성산부인과",
+     "slug": "미래여성산부인과-gg-gwangmyeong",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "애플산부인과의원 광명철산",
+     "slug": "애플산부인과의원-광명철산-gg-gwangmyeong",
+     "mentions": 14,
      "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "광명 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 25,
+   "named": 23,
    "businesses": [
     {
      "name": "광명제일산후조리원 (소하점)",
      "slug": "광명제일산후조리원-소하점-gg-gwangmyeong",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "이즈맘 산후조리원",
      "slug": "이즈맘-산후조리원-gg-gwangmyeong",
-     "mentions": 18,
-     "aiCount": 5
+     "mentions": 19,
+     "aiCount": 6
     },
     {
      "name": "미래여성산후조리원",
      "slug": "미래여성산후조리원-gg-gwangmyeong",
      "mentions": 13,
-     "aiCount": 4
+     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "광명 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 39,
    "businesses": [
     {
      "name": "광명늘한의원",
      "slug": "광명늘한의원-gg-gwangmyeong",
-     "mentions": 16,
+     "mentions": 14,
      "aiCount": 6
+    },
+    {
+     "name": "미올한의원 광명",
+     "slug": "미올한의원-광명-gg-gwangmyeong",
+     "mentions": 14,
+     "aiCount": 5
     },
     {
      "name": "광명 맥심한의원",
      "slug": "광명-맥심한의원-gg-gwangmyeong",
      "mentions": 13,
      "aiCount": 5
-    },
-    {
-     "name": "미올한의원 광명",
-     "slug": "미올한의원-광명-gg-gwangmyeong",
-     "mentions": 11,
-     "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "광명 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 68,
+   "named": 69,
    "businesses": [
     {
      "name": "시립소하누리어린이집",
      "slug": "시립소하누리어린이집-gg-gwangmyeong",
-     "mentions": 10,
-     "aiCount": 5
-    },
-    {
-     "name": "시립 푸른어린이집",
-     "slug": "시립-푸른어린이집-gg-gwangmyeong",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "시립철산누리어린이집",
-     "slug": "시립철산누리어린이집-gg-gwangmyeong",
-     "mentions": 9,
+     "name": "광명푸른숲어린이집",
+     "slug": "광명푸른숲어린이집-gg-gwangmyeong",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "시립구름산어린이집",
+     "slug": "시립구름산어린이집-gg-gwangmyeong",
+     "mentions": 8,
      "aiCount": 3
     }
    ]
   },
   "services-pets-vets": {
    "question": "광명 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 22,
    "businesses": [
     {
      "name": "24시 다시봄동물의료센터",
      "slug": "24시-다시봄동물의료센터-gg-gwangmyeong",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -461,18 +461,18 @@
      "aiCount": 6
     },
     {
-     "name": "24시 모두의동물병원",
-     "slug": "24시-모두의동물병원-gg-gwangmyeong",
-     "mentions": 15,
+     "name": "치료해주오 광명점",
+     "slug": "치료해주오-광명점-gg-gwangmyeong",
+     "mentions": 14,
      "aiCount": 5
     }
    ]
   },
   "services-auto-wash": {
    "question": "광명 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 40,
@@ -486,14 +486,14 @@
     {
      "name": "유워시 광명(소하동)",
      "slug": "유워시-광명-소하동-gg-gwangmyeong",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 5
     },
     {
      "name": "오토앤 셀프세차장 소하점",
      "slug": "오토앤-셀프세차장-소하점-gg-gwangmyeong",
-     "mentions": 10,
-     "aiCount": 5
+     "mentions": 8,
+     "aiCount": 4
     }
    ]
   }

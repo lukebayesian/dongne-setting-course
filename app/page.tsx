@@ -5,12 +5,13 @@ import { Suspense } from "react";
 import { CoursePicker, type PickerRegion } from "@/components/CoursePicker";
 import { Contrast } from "@/components/Contrast";
 import { HomeIcon } from "@/components/Icons";
+import { Nationwide } from "@/components/Nationwide";
 import { Page } from "@/components/Page";
 import { Preview, type PreviewCourse } from "@/components/Preview";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
-import { getContrast, getCourse, getRegions, getStoredContrast, quickly, within, type Course } from "@/lib/data";
+import { getContrast, getCourse, getNationwide, getRegions, getStoredContrast, quickly, within, type Course } from "@/lib/data";
 import { evidence, questionUrl } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME } from "@/lib/site";
@@ -55,9 +56,15 @@ async function Example({ region, stored, reading }: { region: PickerRegion; stor
   return <Preview region={region} course={course ? previewOf(region.slug, course) : stored} />;
 }
 
+/** 전국 집계가 한 주의 측정이면 그 주 */
+function countedWeek() {
+  const counted = getNationwide();
+  return counted && counted.fromWeek === counted.toWeek ? counted.toWeek : undefined;
+}
+
 async function ContrastView({ reading }: { reading: Promise<Shown> }) {
   const { top } = await reading;
-  return top ? <Contrast {...top}>{START}</Contrast> : START;
+  return top ? <Contrast {...top} shownWeek={countedWeek()}>{START}</Contrast> : START;
 }
 
 const START = (
@@ -84,6 +91,7 @@ export default async function Home() {
   const first = regions.find((r) => r.slug === EXAMPLE.region);
   const firstCourse = first?.courses.find((c) => c.slug === EXAMPLE.course) ?? first?.courses[0];
   const storedContrast = getStoredContrast();
+  const counted = getNationwide();
   const exampleView = first && firstCourse && <Example region={first} stored={firstCourse} reading={reading} />;
   const week = reading.then((r) => r.course?.steps[0].data.week ?? firstCourse?.week ?? "");
 
@@ -96,6 +104,7 @@ export default async function Home() {
           {SITE_NAME}
           <ThemeToggle />
         </p>
+        {counted && <Nationwide data={counted} />}
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
         {regions.length > 0 ? (
           <>
@@ -105,7 +114,7 @@ export default async function Home() {
               exampleCourse={EXAMPLE.course}
               week={week}
               example={ready ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>}
-              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast ? <Contrast {...storedContrast} loading>{START}</Contrast> : START}><ContrastView reading={reading} /></Suspense>}
+              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast ? <Contrast {...storedContrast} shownWeek={countedWeek()} loading>{START}</Contrast> : START}><ContrastView reading={reading} /></Suspense>}
             />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>

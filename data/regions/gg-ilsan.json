@@ -2,45 +2,45 @@
  "slug": "gg-ilsan",
  "name": "고양시",
  "fullName": "경기도 고양시",
- "collectedAt": "2026-12-25T10:44:29.884Z",
+ "collectedAt": "2026-12-31T00:41:39.612Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "일산 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 70,
+   "named": 63,
    "businesses": [
+    {
+     "name": "두산리더스 공인중개사사무소",
+     "slug": "두산리더스-공인중개사사무소-gg-ilsan",
+     "mentions": 6,
+     "aiCount": 2
+    },
     {
      "name": "삼성공인중개사사무소",
      "slug": "삼성공인중개사사무소-gg-ilsan",
      "mentions": 6,
-     "aiCount": 3
+     "aiCount": 2
     },
     {
-     "name": "킨텍스나이스공인중개사사무소",
-     "slug": "킨텍스나이스공인중개사사무소-gg-ilsan",
+     "name": "와이공인중개사사무소",
+     "slug": "와이공인중개사사무소-gg-ilsan",
      "mentions": 5,
-     "aiCount": 2
-    },
-    {
-     "name": "두산리더스 공인중개사사무소",
-     "slug": "두산리더스-공인중개사사무소-gg-ilsan",
-     "mentions": 4,
-     "aiCount": 2
+     "aiCount": 3
     }
    ]
   },
   "services-home-remodeling": {
    "question": "일산 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 58,
+   "named": 52,
    "businesses": [
     {
      "name": "오르도디자인",
@@ -49,27 +49,27 @@
      "aiCount": 3
     },
     {
+     "name": "착한인테리어",
+     "slug": "착한인테리어-gg-ilsan",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
      "name": "디자인대디",
      "slug": "디자인대디-gg-ilsan",
      "mentions": 6,
-     "aiCount": 2
-    },
-    {
-     "name": "이정 디자인 컴퍼니",
-     "slug": "이정-디자인-컴퍼니-gg-ilsan",
-     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-logistics-moving": {
    "question": "일산 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 53,
    "businesses": [
     {
      "name": "우상욱의 이사쟁이",
@@ -78,8 +78,8 @@
      "aiCount": 5
     },
     {
-     "name": "통인익스프레스 일산동구점",
-     "slug": "통인익스프레스-일산동구점-gg-ilsan",
+     "name": "백마익스프레스",
+     "slug": "백마익스프레스-gg-ilsan",
      "mentions": 6,
      "aiCount": 3
     },
@@ -93,24 +93,24 @@
   },
   "services-home-cleaning": {
    "question": "일산 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 57,
    "businesses": [
     {
      "name": "제이엘하우스",
      "slug": "제이엘하우스-gg-ilsan",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 4
     },
     {
-     "name": "정도클린",
-     "slug": "정도클린-gg-ilsan",
-     "mentions": 6,
-     "aiCount": 3
+     "name": "더클린컴퍼니",
+     "slug": "더클린컴퍼니-gg-ilsan",
+     "mentions": 5,
+     "aiCount": 2
     },
     {
      "name": "청소방위대",
@@ -120,77 +120,19 @@
     }
    ]
   },
-  "services-health-dental": {
-   "question": "일산 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 42,
-   "businesses": [
-    {
-     "name": "사과나무치과병원",
-     "slug": "사과나무치과병원-gg-ilsan",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "화이트드림치과의원 일산",
-     "slug": "화이트드림치과의원-일산-gg-ilsan",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "연세덴티프로치과",
-     "slug": "연세덴티프로치과-gg-ilsan",
-     "mentions": 12,
-     "aiCount": 5
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "일산 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 41,
-   "businesses": [
-    {
-     "name": "일산우리들소아청소년과의원",
-     "slug": "일산우리들소아청소년과의원-gg-ilsan",
-     "mentions": 23,
-     "aiCount": 6
-    },
-    {
-     "name": "엄소아과의원",
-     "slug": "엄소아과의원-gg-ilsan",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "레이킨소아청소년의원",
-     "slug": "레이킨소아청소년의원-gg-ilsan",
-     "mentions": 11,
-     "aiCount": 4
-    }
-   ]
-  },
   "places-cafes": {
    "question": "일산 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 90,
+   "named": 93,
    "businesses": [
     {
      "name": "포레스트 아웃팅스",
      "slug": "포레스트-아웃팅스-gg-ilsan",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -200,18 +142,76 @@
      "aiCount": 3
     },
     {
-     "name": "카페 몬타나",
-     "slug": "카페-몬타나-gg-ilsan",
+     "name": "킴스델리마켓 일산점",
+     "slug": "킴스델리마켓-일산점-gg-ilsan",
      "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "일산 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 42,
+   "businesses": [
+    {
+     "name": "화이트드림치과의원 일산",
+     "slug": "화이트드림치과의원-일산-gg-ilsan",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "연세덴티프로치과",
+     "slug": "연세덴티프로치과-gg-ilsan",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "사과나무치과병원",
+     "slug": "사과나무치과병원-gg-ilsan",
+     "mentions": 14,
      "aiCount": 5
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "일산 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 44,
+   "businesses": [
+    {
+     "name": "일산우리들소아청소년과의원",
+     "slug": "일산우리들소아청소년과의원-gg-ilsan",
+     "mentions": 24,
+     "aiCount": 6
+    },
+    {
+     "name": "엄소아과의원",
+     "slug": "엄소아과의원-gg-ilsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "레이킨소아청소년의원",
+     "slug": "레이킨소아청소년의원-gg-ilsan",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   },
   "services-events-wedding": {
    "question": "일산 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 25,
@@ -219,14 +219,14 @@
     {
      "name": "웨스턴빌리프 웨딩홀 (고양 장항동)",
      "slug": "웨스턴빌리프-웨딩홀-고양-장항동-gg-ilsan",
-     "mentions": 20,
-     "aiCount": 6
+     "mentions": 19,
+     "aiCount": 5
     },
     {
      "name": "더테라스 웨딩&파티",
      "slug": "더테라스-웨딩-파티-gg-ilsan-2",
-     "mentions": 17,
-     "aiCount": 6
+     "mentions": 15,
+     "aiCount": 5
     },
     {
      "name": "CN웨딩홀 일산점",
@@ -238,12 +238,12 @@
   },
   "services-events-photography": {
    "question": "일산 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 55,
+   "named": 50,
    "businesses": [
     {
      "name": "루멘사진관",
@@ -252,24 +252,24 @@
      "aiCount": 5
     },
     {
-     "name": "우리동네사진관 일산점",
-     "slug": "우리동네사진관-일산점-gg-ilsan",
-     "mentions": 10,
+     "name": "추억사진관 일산점",
+     "slug": "추억사진관-일산점-gg-ilsan",
+     "mentions": 11,
      "aiCount": 4
     },
     {
-     "name": "추억사진관 일산점",
-     "slug": "추억사진관-일산점-gg-ilsan",
-     "mentions": 10,
+     "name": "우리동네사진관 일산점",
+     "slug": "우리동네사진관-일산점-gg-ilsan",
+     "mentions": 9,
      "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "일산 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 65,
@@ -277,14 +277,14 @@
     {
      "name": "라폿에스테틱",
      "slug": "라폿에스테틱-gg-ilsan",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 5
     },
     {
      "name": "스킨앤유 일산",
      "slug": "스킨앤유-일산-gg-ilsan",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "솔에스테틱 일산점",
@@ -294,48 +294,25 @@
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "일산 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 75,
-   "businesses": [
-    {
-     "name": "순수헤어 일산라페스타점",
-     "slug": "순수헤어-일산라페스타점-gg-ilsan",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "준오헤어 가든 원마운트점",
-     "slug": "준오헤어-가든-원마운트점-gg-ilsan",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "아이디헤어 웨스턴2호점",
-     "slug": "아이디헤어-웨스턴2호점-gg-ilsan",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "일산 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 68,
+   "named": 69,
    "businesses": [
     {
      "name": "커들플라워",
      "slug": "커들플라워-gg-ilsan",
-     "mentions": 11,
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "바이디스튜디오 밤리단길점",
+     "slug": "바이디스튜디오-밤리단길점-gg-ilsan",
+     "mentions": 9,
      "aiCount": 4
     },
     {
@@ -343,28 +320,57 @@
      "slug": "라페플라워-gg-ilsan",
      "mentions": 8,
      "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "일산 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 77,
+   "businesses": [
+    {
+     "name": "아이디헤어 웨스턴2호점",
+     "slug": "아이디헤어-웨스턴2호점-gg-ilsan",
+     "mentions": 9,
+     "aiCount": 3
     },
     {
-     "name": "플라워더스타일",
-     "slug": "플라워더스타일-gg-ilsan",
+     "name": "순수헤어 일산라페스타점",
+     "slug": "순수헤어-일산라페스타점-gg-ilsan",
      "mentions": 7,
-     "aiCount": 4
+     "aiCount": 3
+    },
+    {
+     "name": "준오헤어 가든 원마운트점",
+     "slug": "준오헤어-가든-원마운트점-gg-ilsan",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "일산 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 29,
    "businesses": [
     {
+     "name": "로앤산부인과의원 일산점",
+     "slug": "로앤산부인과의원-일산점-gg-ilsan",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
      "name": "아이산산부인과의원",
      "slug": "아이산산부인과의원-gg-ilsan",
-     "mentions": 19,
+     "mentions": 17,
      "aiCount": 6
     },
     {
@@ -372,23 +378,17 @@
      "slug": "일산차병원-gg-ilsan",
      "mentions": 16,
      "aiCount": 5
-    },
-    {
-     "name": "로앤산부인과의원 일산점",
-     "slug": "로앤산부인과의원-일산점-gg-ilsan",
-     "mentions": 15,
-     "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "일산 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 24,
+   "named": 21,
    "businesses": [
     {
      "name": "사랑애 산후조리원",
@@ -399,36 +399,36 @@
     {
      "name": "마티네차움 (일산 산후조리원)",
      "slug": "마티네차움-일산-산후조리원-gg-ilsan",
-     "mentions": 18,
+     "mentions": 16,
      "aiCount": 5
     },
     {
-     "name": "킹덤산후조리원",
-     "slug": "킹덤산후조리원-gg-ilsan",
+     "name": "퀸스파크 산후조리원 (일산 식사동)",
+     "slug": "퀸스파크-산후조리원-일산-식사동-gg-ilsan",
      "mentions": 15,
-     "aiCount": 6
+     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "일산 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 51,
    "businesses": [
     {
      "name": "일산한의원 (풍산역)",
      "slug": "일산한의원-풍산역-gg-ilsan",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "바른시선한의원",
      "slug": "바른시선한의원-gg-ilsan",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 5
     },
     {
@@ -441,9 +441,9 @@
   },
   "services-pets-vets": {
    "question": "일산 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 35,
@@ -455,56 +455,56 @@
      "aiCount": 6
     },
     {
-     "name": "일산클래식동물병원",
-     "slug": "일산클래식동물병원-gg-ilsan",
-     "mentions": 14,
-     "aiCount": 4
-    },
-    {
      "name": "24시 나음동물의료센터",
      "slug": "24시-나음동물의료센터-gg-ilsan",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 6
+    },
+    {
+     "name": "일산클래식동물병원",
+     "slug": "일산클래식동물병원-gg-ilsan",
+     "mentions": 13,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "일산 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 74,
+   "named": 64,
    "businesses": [
     {
      "name": "하나살롱",
      "slug": "하나살롱-gg-ilsan",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 5
     },
     {
      "name": "견생의하루 펫살롱 일산본점",
      "slug": "견생의하루-펫살롱-일산본점-gg-ilsan",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "버블펫",
      "slug": "버블펫-gg-ilsan",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 5
     }
    ]
   },
   "services-pets-boarding": {
    "question": "일산 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 41,
    "businesses": [
     {
      "name": "애견호텔 맘바이 일산점",
@@ -513,45 +513,45 @@
      "aiCount": 4
     },
     {
+     "name": "내 강아지의 봄 일산애견유치원 애견호텔",
+     "slug": "내-강아지의-봄-일산애견유치원-애견호텔-gg-ilsan",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
      "name": "올라도그",
      "slug": "올라도그-gg-ilsan",
      "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "내 강아지의 봄 일산애견유치원 애견호텔",
-     "slug": "내-강아지의-봄-일산애견유치원-애견호텔-gg-ilsan",
-     "mentions": 9,
-     "aiCount": 5
+     "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "일산 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 51,
    "businesses": [
     {
      "name": "치카치카 플러스",
      "slug": "치카치카-플러스-gg-ilsan",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 5
+    },
+    {
+     "name": "컴인워시 일산점",
+     "slug": "컴인워시-일산점-gg-ilsan",
+     "mentions": 12,
+     "aiCount": 4
     },
     {
      "name": "플레이워시",
      "slug": "플레이워시-gg-ilsan",
      "mentions": 10,
      "aiCount": 5
-    },
-    {
-     "name": "컴인워시 일산점",
-     "slug": "컴인워시-일산점-gg-ilsan",
-     "mentions": 9,
-     "aiCount": 3
     }
    ]
   }

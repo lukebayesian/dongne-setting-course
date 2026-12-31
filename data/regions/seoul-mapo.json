@@ -2,27 +2,27 @@
  "slug": "seoul-mapo",
  "name": "마포구",
  "fullName": "서울특별시 마포구",
- "collectedAt": "2026-12-25T10:44:30.265Z",
+ "collectedAt": "2026-12-31T00:43:49.362Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "마포 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 81,
+   "named": 77,
    "businesses": [
     {
      "name": "마복 공인중개사사무소",
      "slug": "마복-공인중개사사무소-seoul-mapo",
-     "mentions": 6,
-     "aiCount": 2
+     "mentions": 7,
+     "aiCount": 3
     },
     {
      "name": "마포박사공인중개사사무소",
      "slug": "마포박사공인중개사사무소-seoul-mapo",
-     "mentions": 4,
+     "mentions": 6,
      "aiCount": 2
     },
     {
@@ -35,17 +35,17 @@
   },
   "services-home-remodeling": {
    "question": "마포 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 69,
    "businesses": [
     {
      "name": "디자인스튜디오 안도",
      "slug": "디자인스튜디오-안도-seoul-mapo",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
     },
     {
@@ -64,12 +64,12 @@
   },
   "services-home-cleaning": {
    "question": "마포 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 47,
    "businesses": [
     {
      "name": "제이엘하우스",
@@ -78,32 +78,61 @@
      "aiCount": 3
     },
     {
-     "name": "세세클린",
-     "slug": "세세클린-seoul-mapo",
+     "name": "그린프로청소",
+     "slug": "그린프로청소-seoul-mapo",
      "mentions": 4,
      "aiCount": 2
     },
     {
-     "name": "그린프로청소",
-     "slug": "그린프로청소-seoul-mapo",
-     "mentions": 3,
+     "name": "세세클린",
+     "slug": "세세클린-seoul-mapo",
+     "mentions": 4,
+     "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "마포 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 84,
+   "businesses": [
+    {
+     "name": "프릳츠 도화점",
+     "slug": "프릳츠-도화점-seoul-mapo",
+     "mentions": 18,
+     "aiCount": 5
+    },
+    {
+     "name": "채그로",
+     "slug": "채그로-seoul-mapo",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "만월다방 한강점",
+     "slug": "만월다방-한강점-seoul-mapo",
+     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-health-dental": {
    "question": "마포 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 56,
+   "named": 55,
    "businesses": [
     {
      "name": "한그루치과병원",
      "slug": "한그루치과병원-seoul-mapo",
-     "mentions": 14,
+     "mentions": 16,
      "aiCount": 6
     },
     {
@@ -115,74 +144,45 @@
     {
      "name": "신촌다인치과병원 마포",
      "slug": "신촌다인치과병원-마포-seoul-mapo",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "마포 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 26,
+   "named": 33,
    "businesses": [
     {
      "name": "아이키소아청소년과의원",
      "slug": "아이키소아청소년과의원-seoul-mapo",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "더튼튼소아청소년과의원",
      "slug": "더튼튼소아청소년과의원-seoul-mapo",
-     "mentions": 17,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "연세뉴키즈소아청소년과의원",
      "slug": "연세뉴키즈소아청소년과의원-seoul-mapo",
-     "mentions": 12,
-     "aiCount": 5
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "마포 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 90,
-   "businesses": [
-    {
-     "name": "프릳츠 도화점",
-     "slug": "프릳츠-도화점-seoul-mapo",
-     "mentions": 18,
-     "aiCount": 5
-    },
-    {
-     "name": "채그로",
-     "slug": "채그로-seoul-mapo",
-     "mentions": 7,
+     "mentions": 11,
      "aiCount": 4
-    },
-    {
-     "name": "만월다방 한강점",
-     "slug": "만월다방-한강점-seoul-mapo",
-     "mentions": 5,
-     "aiCount": 2
     }
    ]
   },
   "services-events-wedding": {
    "question": "마포 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 20,
@@ -194,27 +194,27 @@
      "aiCount": 6
     },
     {
-     "name": "웨딩시그니처",
-     "slug": "웨딩시그니처-seoul-mapo",
+     "name": "아펠가모 공덕",
+     "slug": "아펠가모-공덕-seoul-mapo",
      "mentions": 21,
      "aiCount": 6
     },
     {
-     "name": "아펠가모 공덕",
-     "slug": "아펠가모-공덕-seoul-mapo",
-     "mentions": 19,
+     "name": "웨딩시그니처",
+     "slug": "웨딩시그니처-seoul-mapo",
+     "mentions": 21,
      "aiCount": 6
     }
    ]
   },
   "services-events-photography": {
    "question": "마포 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 81,
+   "named": 88,
    "businesses": [
     {
      "name": "홍대 증명사진 레코디드",
@@ -223,14 +223,14 @@
      "aiCount": 3
     },
     {
-     "name": "피엔스튜디오 홍대점",
-     "slug": "피엔스튜디오-홍대점-seoul-mapo",
+     "name": "오디티모드",
+     "slug": "오디티모드-seoul-mapo",
      "mentions": 6,
-     "aiCount": 2
+     "aiCount": 4
     },
     {
-     "name": "라임스튜디오",
-     "slug": "라임스튜디오-seoul-mapo",
+     "name": "피엔스튜디오 홍대점",
+     "slug": "피엔스튜디오-홍대점-seoul-mapo",
      "mentions": 5,
      "aiCount": 2
     }
@@ -238,41 +238,70 @@
   },
   "services-beauty-skincare": {
    "question": "마포 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 67,
    "businesses": [
     {
-     "name": "타임리스피부과의원 마포점",
-     "slug": "타임리스피부과의원-마포점-seoul-mapo",
-     "mentions": 6,
-     "aiCount": 2
-    },
-    {
      "name": "로이에스테틱",
      "slug": "로이에스테틱-seoul-mapo",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 3
     },
     {
      "name": "더힐피부과의원",
      "slug": "더힐피부과의원-seoul-mapo",
-     "mentions": 5,
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
+     "name": "타임리스피부과의원 마포점",
+     "slug": "타임리스피부과의원-마포점-seoul-mapo",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "마포 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 68,
+   "businesses": [
+    {
+     "name": "데일리플레르",
+     "slug": "데일리플레르-seoul-mapo",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "플로라운지 홍대점",
+     "slug": "플로라운지-홍대점-seoul-mapo",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "리틀블룸",
+     "slug": "리틀블룸-seoul-mapo",
+     "mentions": 6,
      "aiCount": 2
     }
    ]
   },
   "services-beauty-hair": {
    "question": "마포 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 75,
    "businesses": [
     {
      "name": "준오헤어 마포공덕점",
@@ -283,109 +312,80 @@
     {
      "name": "무제헤어 홍대본점",
      "slug": "무제헤어-홍대본점-seoul-mapo",
-     "mentions": 5,
-     "aiCount": 2
-    },
-    {
-     "name": "보그헤어 로윈마포공덕점",
-     "slug": "보그헤어-로윈마포공덕점-seoul-mapo",
-     "mentions": 5,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "마포 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 65,
-   "businesses": [
-    {
-     "name": "플로라운지 홍대점",
-     "slug": "플로라운지-홍대점-seoul-mapo",
-     "mentions": 7,
+     "mentions": 8,
      "aiCount": 3
     },
     {
-     "name": "데일리플레르",
-     "slug": "데일리플레르-seoul-mapo",
-     "mentions": 6,
+     "name": "차홍룸 공덕점",
+     "slug": "차홍룸-공덕점-seoul-mapo",
+     "mentions": 4,
      "aiCount": 3
-    },
-    {
-     "name": "리틀블룸",
-     "slug": "리틀블룸-seoul-mapo",
-     "mentions": 5,
-     "aiCount": 2
     }
    ]
   },
   "services-health-obgyn": {
    "question": "마포 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 26,
    "businesses": [
-    {
-     "name": "미소퀸산부인과의원",
-     "slug": "미소퀸산부인과의원-seoul-mapo",
-     "mentions": 15,
-     "aiCount": 4
-    },
     {
      "name": "서울라헬여성의원",
      "slug": "서울라헬여성의원-seoul-mapo",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "미소퀸산부인과의원",
+     "slug": "미소퀸산부인과의원-seoul-mapo",
      "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "진오비 산부인과의원",
      "slug": "진오비-산부인과의원-seoul-mapo",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-care-postpartum": {
    "question": "마포 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 14,
+   "named": 13,
    "businesses": [
     {
      "name": "레피리움시그니처 홍대점",
      "slug": "레피리움시그니처-홍대점-seoul-mapo",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "오브산후조리원 상암점",
      "slug": "오브산후조리원-상암점-seoul-mapo",
-     "mentions": 17,
+     "mentions": 16,
      "aiCount": 6
     },
     {
      "name": "아이린 산후조리원 망원점",
      "slug": "아이린-산후조리원-망원점-seoul-mapo",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "마포 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 48,
@@ -393,36 +393,36 @@
     {
      "name": "늘봄한의원 마포 본점",
      "slug": "늘봄한의원-마포-본점-seoul-mapo",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 5
     },
     {
      "name": "괜찮아요한의원",
      "slug": "괜찮아요한의원-seoul-mapo",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "견우한의원",
      "slug": "견우한의원-seoul-mapo",
-     "mentions": 10,
-     "aiCount": 5
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "마포 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 48,
    "businesses": [
     {
      "name": "로얄동물메디컬센터W",
      "slug": "로얄동물메디컬센터w-seoul-mapo",
-     "mentions": 15,
+     "mentions": 19,
      "aiCount": 6
     },
     {
@@ -432,10 +432,10 @@
      "aiCount": 5
     },
     {
-     "name": "깨비동물병원",
-     "slug": "깨비동물병원-seoul-mapo",
+     "name": "마포아이뷰안과동물병원",
+     "slug": "마포아이뷰안과동물병원-seoul-mapo",
      "mentions": 13,
-     "aiCount": 5
+     "aiCount": 6
     }
    ]
   }

@@ -2,50 +2,27 @@
  "slug": "seoul-jongno",
  "name": "종로구",
  "fullName": "서울특별시 종로구",
- "collectedAt": "2026-12-25T10:44:30.246Z",
+ "collectedAt": "2026-12-31T00:43:38.020Z",
  "leaves": {
-  "services-health-dental": {
-   "question": "종로 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 44,
-   "businesses": [
-    {
-     "name": "더스퀘어치과의원",
-     "slug": "더스퀘어치과의원-seoul-jongno",
-     "mentions": 19,
-     "aiCount": 6
-    },
-    {
-     "name": "365서울치과의원",
-     "slug": "365서울치과의원-seoul-jongno",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "서울대학교치과병원",
-     "slug": "서울대학교치과병원-seoul-jongno",
-     "mentions": 14,
-     "aiCount": 6
-    }
-   ]
-  },
   "places-cafes": {
    "question": "종로 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 105,
+   "named": 101,
    "businesses": [
+    {
+     "name": "어니언 안국점",
+     "slug": "어니언-안국점-seoul-jongno",
+     "mentions": 7,
+     "aiCount": 3
+    },
     {
      "name": "온지심",
      "slug": "온지심-seoul-jongno",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 3
     },
     {
@@ -53,139 +30,133 @@
      "slug": "청수당-베이커리-seoul-jongno",
      "mentions": 5,
      "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "종로 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 38,
+   "businesses": [
+    {
+     "name": "더스퀘어치과의원",
+     "slug": "더스퀘어치과의원-seoul-jongno",
+     "mentions": 16,
+     "aiCount": 6
     },
     {
-     "name": "서울커피 익선",
-     "slug": "서울커피-익선-seoul-jongno",
-     "mentions": 5,
-     "aiCount": 2
+     "name": "365서울치과의원",
+     "slug": "365서울치과의원-seoul-jongno",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "서울대학교치과병원",
+     "slug": "서울대학교치과병원-seoul-jongno",
+     "mentions": 13,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "종로 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 26,
    "businesses": [
     {
      "name": "SW컨벤션센터 (종로구 동묘앞역)",
      "slug": "sw컨벤션센터-종로구-동묘앞역-seoul-jongno",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "아펠가모 광화문",
      "slug": "아펠가모-광화문-seoul-jongno",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 6
     },
     {
      "name": "HW컨벤션센터 (종로구 부암동)",
      "slug": "hw컨벤션센터-종로구-부암동-seoul-jongno",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "종로 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 42,
    "businesses": [
     {
      "name": "우리동네사진관 종로점",
      "slug": "우리동네사진관-종로점-seoul-jongno",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "다시봄 사진관 종로",
      "slug": "다시봄-사진관-종로-seoul-jongno",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "종로 지스튜디오",
      "slug": "종로-지스튜디오-seoul-jongno",
-     "mentions": 13,
-     "aiCount": 5
+     "mentions": 15,
+     "aiCount": 6
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "종로 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 52,
    "businesses": [
     {
      "name": "스킨피아",
      "slug": "스킨피아-seoul-jongno",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "뷰태에스테틱",
      "slug": "뷰태에스테틱-seoul-jongno",
-     "mentions": 9,
+     "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "박정덕 뷰접시 에스테틱 (종로본점)",
-     "slug": "박정덕-뷰접시-에스테틱-종로본점-seoul-jongno",
-     "mentions": 7,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "종로 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 44,
-   "businesses": [
-    {
-     "name": "그라벨르헤어 종로점",
-     "slug": "그라벨르헤어-종로점-seoul-jongno",
-     "mentions": 20,
-     "aiCount": 6
-    },
-    {
-     "name": "아티자노헤어 종로점",
-     "slug": "아티자노헤어-종로점-seoul-jongno",
-     "mentions": 13,
-     "aiCount": 4
-    },
-    {
-     "name": "온헤어 by kimmin 종각역점",
-     "slug": "온헤어-by-kimmin-종각역점-seoul-jongno",
-     "mentions": 8,
-     "aiCount": 2
+     "name": "가인미가 광화문역점",
+     "slug": "가인미가-광화문역점-seoul-jongno",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "종로 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 61,
    "businesses": [
     {
      "name": "비엘리플라워",
@@ -202,64 +173,93 @@
     {
      "name": "인덕플라워앤와인 광화문점",
      "slug": "인덕플라워앤와인-광화문점-seoul-jongno",
-     "mentions": 7,
+     "mentions": 8,
      "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "종로 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 38,
+   "businesses": [
+    {
+     "name": "그라벨르헤어 종로점",
+     "slug": "그라벨르헤어-종로점-seoul-jongno",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "아티자노헤어 종로점",
+     "slug": "아티자노헤어-종로점-seoul-jongno",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "온헤어 by kimmin 종각역점",
+     "slug": "온헤어-by-kimmin-종각역점-seoul-jongno",
+     "mentions": 8,
+     "aiCount": 2
     }
    ]
   },
   "services-health-obgyn": {
    "question": "종로 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 27,
    "businesses": [
     {
      "name": "로앤산부인과의원",
      "slug": "로앤산부인과의원-seoul-jongno",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "위드산부인과의원",
      "slug": "위드산부인과의원-seoul-jongno",
-     "mentions": 18,
+     "mentions": 16,
      "aiCount": 6
     },
     {
      "name": "한송이산부인과의원",
      "slug": "한송이산부인과의원-seoul-jongno",
-     "mentions": 14,
+     "mentions": 16,
      "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "종로 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 40,
    "businesses": [
     {
-     "name": "이음채한의원 종로",
-     "slug": "이음채한의원-종로-seoul-jongno",
+     "name": "경희스마일한의원 종로",
+     "slug": "경희스마일한의원-종로-seoul-jongno",
      "mentions": 13,
-     "aiCount": 6
-    },
-    {
-     "name": "터한의원 광화문점",
-     "slug": "터한의원-광화문점-seoul-jongno",
-     "mentions": 11,
      "aiCount": 5
     },
     {
-     "name": "경복궁경희한의원",
-     "slug": "경복궁경희한의원-seoul-jongno",
+     "name": "이음채한의원 종로",
+     "slug": "이음채한의원-종로-seoul-jongno",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "춘원당한의원",
+     "slug": "춘원당한의원-seoul-jongno",
      "mentions": 10,
      "aiCount": 5
     }

@@ -2,13 +2,13 @@
  "slug": "seoul-gangnam",
  "name": "강남구",
  "fullName": "서울특별시 강남구",
- "collectedAt": "2026-12-25T10:44:30.208Z",
+ "collectedAt": "2026-12-31T00:43:14.015Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "강남 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 71,
@@ -20,14 +20,14 @@
      "aiCount": 3
     },
     {
-     "name": "블루핀부동산중개",
-     "slug": "블루핀부동산중개-seoul-gangnam",
+     "name": "힌트부동산중개법인",
+     "slug": "힌트부동산중개법인-seoul-gangnam",
      "mentions": 6,
      "aiCount": 2
     },
     {
-     "name": "힌트부동산중개법인",
-     "slug": "힌트부동산중개법인-seoul-gangnam",
+     "name": "블루핀부동산중개",
+     "slug": "블루핀부동산중개-seoul-gangnam",
      "mentions": 5,
      "aiCount": 2
     }
@@ -35,23 +35,23 @@
   },
   "services-home-remodeling": {
    "question": "강남 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 61,
+   "named": 60,
    "businesses": [
     {
      "name": "디자인 담결",
      "slug": "디자인-담결-seoul-gangnam",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 2
     },
     {
-     "name": "퍼스트애비뉴",
-     "slug": "퍼스트애비뉴-seoul-gangnam",
-     "mentions": 6,
+     "name": "공감디자인",
+     "slug": "공감디자인-seoul-gangnam",
+     "mentions": 5,
      "aiCount": 2
     },
     {
@@ -64,100 +64,106 @@
   },
   "services-home-cleaning": {
    "question": "강남 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 47,
    "businesses": [
     {
      "name": "제이엘하우스",
      "slug": "제이엘하우스-seoul-gangnam",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "클린벨",
-     "slug": "클린벨-seoul-gangnam",
-     "mentions": 4,
-     "aiCount": 2
-    },
-    {
-     "name": "비포에프터클린",
-     "slug": "비포에프터클린-seoul-gangnam",
-     "mentions": 3,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "강남 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 66,
-   "businesses": [
-    {
-     "name": "강남레옹치과",
-     "slug": "강남레옹치과-seoul-gangnam",
      "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "라이브치과병원",
-     "slug": "라이브치과병원-seoul-gangnam",
-     "mentions": 6,
      "aiCount": 3
     },
     {
-     "name": "원진치과의원 강남",
-     "slug": "원진치과의원-강남-seoul-gangnam",
-     "mentions": 6,
-     "aiCount": 2
+     "name": "벨리니스 가사도우미",
+     "slug": "벨리니스-가사도우미-seoul-gangnam",
+     "mentions": 3,
+     "aiCount": 1
+    },
+    {
+     "name": "샘종합청소대행",
+     "slug": "샘종합청소대행-seoul-gangnam",
+     "mentions": 3,
+     "aiCount": 1
     }
    ]
   },
   "places-cafes": {
    "question": "강남 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 64,
+   "named": 69,
    "businesses": [
-    {
-     "name": "어퍼앤언더",
-     "slug": "어퍼앤언더-seoul-gangnam",
-     "mentions": 15,
-     "aiCount": 5
-    },
     {
      "name": "셀렉티드닉스",
      "slug": "셀렉티드닉스-seoul-gangnam",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "어퍼앤언더",
+     "slug": "어퍼앤언더-seoul-gangnam",
      "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "썸띵어바웃커피",
      "slug": "썸띵어바웃커피-seoul-gangnam",
-     "mentions": 11,
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "강남 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 67,
+   "businesses": [
+    {
+     "name": "강남새로치과",
+     "slug": "강남새로치과-seoul-gangnam",
+     "mentions": 7,
      "aiCount": 5
+    },
+    {
+     "name": "라이브치과병원",
+     "slug": "라이브치과병원-seoul-gangnam",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "워싱턴치과교정과치과의원",
+     "slug": "워싱턴치과교정과치과의원-seoul-gangnam",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-events-wedding": {
    "question": "강남 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 52,
    "businesses": [
+    {
+     "name": "빌라드지디 청담",
+     "slug": "빌라드지디-청담-seoul-gangnam",
+     "mentions": 16,
+     "aiCount": 6
+    },
     {
      "name": "Grand Hill Convention 강남",
      "slug": "grand-hill-convention-강남-seoul-gangnam",
@@ -165,53 +171,47 @@
      "aiCount": 6
     },
     {
-     "name": "빌라드지디 청담",
-     "slug": "빌라드지디-청담-seoul-gangnam",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "상록아트홀",
-     "slug": "상록아트홀-seoul-gangnam",
-     "mentions": 12,
+     "name": "노블발렌티 대치점",
+     "slug": "노블발렌티-대치점-seoul-gangnam",
+     "mentions": 11,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "강남 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 50,
    "businesses": [
     {
      "name": "우리동네사진관 강남역",
      "slug": "우리동네사진관-강남역-seoul-gangnam",
-     "mentions": 16,
-     "aiCount": 5
-    },
-    {
-     "name": "피엔스튜디오 강남프리미엄점",
-     "slug": "피엔스튜디오-강남프리미엄점-seoul-gangnam",
-     "mentions": 8,
-     "aiCount": 4
+     "mentions": 17,
+     "aiCount": 6
     },
     {
      "name": "강남지스튜디오",
      "slug": "강남지스튜디오-seoul-gangnam",
      "mentions": 8,
      "aiCount": 2
+    },
+    {
+     "name": "피엔스튜디오 강남프리미엄점",
+     "slug": "피엔스튜디오-강남프리미엄점-seoul-gangnam",
+     "mentions": 7,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "강남 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 96,
@@ -219,37 +219,66 @@
     {
      "name": "에스테틱공간",
      "slug": "에스테틱공간-seoul-gangnam",
-     "mentions": 8,
+     "mentions": 7,
      "aiCount": 4
-    },
-    {
-     "name": "라벨르 에스테틱",
-     "slug": "라벨르-에스테틱-seoul-gangnam",
-     "mentions": 5,
-     "aiCount": 3
     },
     {
      "name": "나인피부과 강남점",
      "slug": "나인피부과-강남점-seoul-gangnam",
      "mentions": 4,
      "aiCount": 3
+    },
+    {
+     "name": "하이필스킨 강남선릉점",
+     "slug": "하이필스킨-강남선릉점-seoul-gangnam",
+     "mentions": 4,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "강남 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 75,
+   "businesses": [
+    {
+     "name": "보로플라워마켓",
+     "slug": "보로플라워마켓-seoul-gangnam",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "다경플라워 24시",
+     "slug": "다경플라워-24시-seoul-gangnam",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "스노우폭스 플라워 강남역점",
+     "slug": "스노우폭스-플라워-강남역점-seoul-gangnam",
+     "mentions": 8,
+     "aiCount": 3
     }
    ]
   },
   "services-beauty-hair": {
    "question": "강남 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 86,
+   "named": 88,
    "businesses": [
     {
-     "name": "헤어더뷰 강남점",
-     "slug": "헤어더뷰-강남점-seoul-gangnam",
+     "name": "준오헤어 강남역스퀘어점",
+     "slug": "준오헤어-강남역스퀘어점-seoul-gangnam",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "CHOP헤어 강남직영점",
@@ -265,43 +294,14 @@
     }
    ]
   },
-  "services-events-florists": {
-   "question": "강남 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 75,
-   "businesses": [
-    {
-     "name": "보로플라워마켓",
-     "slug": "보로플라워마켓-seoul-gangnam",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
-     "name": "다경플라워 24시",
-     "slug": "다경플라워-24시-seoul-gangnam",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "스노우폭스 플라워 강남역점",
-     "slug": "스노우폭스-플라워-강남역점-seoul-gangnam",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
   "services-health-obgyn": {
    "question": "강남 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 58,
    "businesses": [
     {
      "name": "다움산부인과의원",
@@ -318,106 +318,106 @@
     {
      "name": "나를위한산부인과의원",
      "slug": "나를위한산부인과의원-seoul-gangnam",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     }
    ]
   },
   "services-care-postpartum": {
    "question": "강남 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 49,
    "businesses": [
     {
      "name": "트리니티 산후조리원",
      "slug": "트리니티-산후조리원-seoul-gangnam",
-     "mentions": 14,
+     "mentions": 13,
      "aiCount": 6
     },
     {
      "name": "궁 산후조리원 강남본원",
      "slug": "궁-산후조리원-강남본원-seoul-gangnam-2",
-     "mentions": 14,
+     "mentions": 13,
      "aiCount": 5
     },
     {
-     "name": "헤리티지 산후조리원 센트럴점",
-     "slug": "헤리티지-산후조리원-센트럴점-seoul-gangnam",
-     "mentions": 11,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-oriental": {
-   "question": "강남 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 60,
-   "businesses": [
-    {
-     "name": "터한의원 강남점",
-     "slug": "터한의원-강남점-seoul-gangnam",
-     "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "아크로한의원",
-     "slug": "아크로한의원-seoul-gangnam",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "본큐어한의원",
-     "slug": "본큐어한의원-seoul-gangnam",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-pets-vets": {
-   "question": "강남 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 61,
-   "businesses": [
-    {
-     "name": "24시 청담우리 동물병원",
-     "slug": "24시-청담우리-동물병원-seoul-gangnam",
-     "mentions": 14,
-     "aiCount": 6
-    },
-    {
-     "name": "VIP동물의료센터 청담점",
-     "slug": "vip동물의료센터-청담점-seoul-gangnam",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "24시온숲동물의료센터",
-     "slug": "24시온숲동물의료센터-seoul-gangnam",
+     "name": "윤호산후조리원",
+     "slug": "윤호산후조리원-seoul-gangnam",
      "mentions": 10,
      "aiCount": 5
     }
    ]
   },
-  "services-pets-grooming": {
-   "question": "강남 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "services-health-oriental": {
+   "question": "강남 한의원 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 62,
+   "businesses": [
+    {
+     "name": "터한의원 강남점",
+     "slug": "터한의원-강남점-seoul-gangnam",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "아크로한의원",
+     "slug": "아크로한의원-seoul-gangnam",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "본큐어한의원",
+     "slug": "본큐어한의원-seoul-gangnam",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-pets-vets": {
+   "question": "강남 동물병원 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 52,
+   "businesses": [
+    {
+     "name": "VIP동물의료센터 청담점",
+     "slug": "vip동물의료센터-청담점-seoul-gangnam",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "24시 청담우리 동물병원",
+     "slug": "24시-청담우리-동물병원-seoul-gangnam",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "예은동물의료센터",
+     "slug": "예은동물의료센터-seoul-gangnam",
+     "mentions": 13,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-pets-grooming": {
+   "question": "강남 애견미용 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 51,
    "businesses": [
     {
      "name": "반려담",
@@ -428,25 +428,25 @@
     {
      "name": "애니살롱본점",
      "slug": "애니살롱본점-seoul-gangnam",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     },
     {
      "name": "슈몽",
      "slug": "슈몽-seoul-gangnam",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-pets-boarding": {
    "question": "강남 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 40,
    "businesses": [
     {
      "name": "편안하개 애견호텔",
@@ -461,21 +461,21 @@
      "aiCount": 3
     },
     {
-     "name": "도그인더하우스",
-     "slug": "도그인더하우스-seoul-gangnam",
+     "name": "호텔 카푸치노",
+     "slug": "호텔-카푸치노-seoul-gangnam",
      "mentions": 8,
-     "aiCount": 2
+     "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "강남 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 42,
    "businesses": [
     {
      "name": "배트케이브 대치본점",
@@ -486,8 +486,8 @@
     {
      "name": "컴인워시 강남본점",
      "slug": "컴인워시-강남본점-seoul-gangnam",
-     "mentions": 15,
-     "aiCount": 6
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "스타일카케어 대치삼성점",

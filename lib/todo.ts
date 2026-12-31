@@ -40,7 +40,7 @@ function taskOf(id: string, c: Saved, leaf: string, date: string): { label: stri
 /** 날짜를 안 정했을 때 수첩에 미리 적어 두는 날 */
 export const guessDay = (now: string) => addMonths(now, 2);
 
-/** 준비 수첩의 첫 장. guessed: 날짜를 아직 안 정해 두 달 뒤로 계산했다. next: 남은 일 가운데 가장 가까운 마감. 앞으로 올 것이 없으면 지난 것 */
+/** 준비 수첩의 첫 장. guessed: 날짜를 아직 안 정해 두 달 뒤로 계산했다. late: 기한이 지났는데 남은 일. next: 앞으로 올 가장 가까운 마감 */
 export function pageOf(id: string, c: Saved, now: string) {
   const guessed = !isDay(c.date);
   const date = isDay(c.date) ? c.date : guessDay(now);
@@ -51,7 +51,7 @@ export function pageOf(id: string, c: Saved, now: string) {
     })
     .sort((a, b) => a.day.localeCompare(b.day));
   const left = rows.filter((r) => r.task);
-  return { date, guessed, rows, next: left.find((r) => r.day >= now) ?? left.at(-1) ?? null };
+  return { date, guessed, rows, late: left.filter((r) => r.day < now), next: left.find((r) => r.day >= now) ?? null };
 }
 
 export function todoOf(courses: [id: string, course: Saved][], now: string): Todo {

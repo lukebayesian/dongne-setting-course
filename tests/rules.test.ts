@@ -4,8 +4,9 @@ import { test } from "node:test";
 import { askText } from "../lib/ask.ts";
 import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
-import { benchmark, contrast, extremes, findFacts, standout, standoutText, tally } from "../lib/facts.ts";
+import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
 import { difference } from "../lib/between.ts";
+import { nationwide, QUESTION } from "../lib/tally.ts";
 import { compareHash, readHash } from "../lib/share.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
 import { legText, pickSpot, readStops, shortestOrder } from "../lib/route.ts";
@@ -13,7 +14,7 @@ import { readEvent } from "../lib/events.ts";
 import { pageOf, todoOf } from "../lib/todo.ts";
 import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
-import { evidence, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
+import { evidence, nextWeek, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
 import { isNotAPlace } from "../lib/not-a-place.ts";
 import { displayName, groupBySido, matchesRegion, searchRegions } from "../lib/regions.ts";
 import { addDays, addMonths, calendarFile, dday, daysUntil, dueDay, dueLabel, dueText, isDay, koreanDay, lastSundays } from "../lib/schedule.ts";
@@ -217,6 +218,8 @@ test("홈의 대표 사실은 같은 주에 같은 질문을 한 두 동네만 �
   const many = Array.from({ length: 11 }, (_, i) => at(`r${i}`, "곳", 5 + i));
   assert.deepEqual([extremes(many)!.high.region, extremes(many)!.low.region], ["r10", "r0"]);
   assert.equal(extremes(many.slice(0, 5)), null);
+  const tied = [at("chuncheon", "춘천", 22), at("seoul-jongno", "종로", 22), ...many.slice(1), at("seoul-mapo", "마포", 3)].map((r, i) => (i < 2 ? { ...r, data: leaf(24, [24]) } : r));
+  assert.equal(extremes(tied)!.high.region, "seoul-jongno", "횟수가 같으면 같은 시·도의 동네끼리 견준다");
 });
 
 test("공유 그림의 비교는 다른 지역과 차이가 가장 큰 단계를 고른다", () => {
@@ -286,12 +289,34 @@ test("오늘 할 일은 안 고른 단계를 마감일로 나눈다", () => {
   assert.equal(todoOf([["gg-suwon/wedding", course("2026-01-01")]], "2027-01-05").past.length, 0, "오래 지난 코스는 알리지 않는다");
 });
 
-test("답이 갈린 동네는 기준일이 모두 같을 때만 센다", () => {
-  const some = [...Array.from({ length: 9 }, () => leaf(24, [12], "2026-12-27")), leaf(24, [11], "2026-12-27")];
-  assert.deepEqual(tally(some, "2026-12-27"), { regions: 10, split: 1 }, "절반이면 갈린 것이 아니다");
-  assert.equal(tally([...some, leaf(24, [5], "2026-12-20")], "2026-12-27"), null, "다른 날짜가 섞이면 세지 않는다");
-  assert.equal(tally(some, "2027-01-03"), null, "화면의 기준일과 달라도 세지 않는다");
-  assert.equal(tally(some.slice(1), "2026-12-27"), null, "동네가 적으면 세지 않는다");
+const town = (slug: string, top: number, week = "2026-12-27", name = slug): RegionData => ({ slug, name, fullName: `시도 ${name}`, collectedAt: "", leaves: { [QUESTION]: leaf(24, [top], week) } });
+
+test("전국 집계는 저장본의 시·구를 세고, 가장 많이 나온 곳도 절반이 안 되면 갈린 것이다", () => {
+  const towns = [...Array.from({ length: 9 }, (_, i) => town(`r${i}`, 12)), town("r9", 11)];
+  const city = { ...town("busan", 5), name: "부산광역시", fullName: "부산광역시" };
+  const none: RegionData = { ...town("r10", 3), leaves: {} };
+  const found = nationwide([...towns, city, none])!;
+  assert.deepEqual([found.regions, found.split], [10, 1], "절반이면 갈린 것이 아니다");
+  assert.deepEqual(found.withWide, { regions: 11, split: 2 }, "시·도 전체는 따로 센다");
+  assert.deepEqual(found.unmeasured, ["시도 r10"]);
+  assert.equal(nationwide(towns.slice(1)), null, "동네가 적으면 세지 않는다");
+});
+
+test("동네마다 측정 주가 달라도 세고 기간을 알려 준다", () => {
+  const towns = Array.from({ length: 10 }, (_, i) => town(`r${i}`, 5, i ? "2026-12-27" : "2026-12-20"));
+  const found = nationwide(towns)!;
+  assert.deepEqual([found.split, found.fromWeek, found.toWeek], [10, "2026-12-20", "2026-12-27"]);
+});
+
+test("공개한 집계 파일은 저장본을 다시 센 결과와 같다", () => {
+  const dir = new URL("../data/regions/", import.meta.url);
+  const all = readdirSync(dir).map((f) => JSON.parse(readFileSync(new URL(f, dir), "utf8")) as RegionData);
+  assert.deepEqual(JSON.parse(readFileSync(new URL("../data/tally.json", import.meta.url), "utf8")), nationwide(all), "npm run tally를 다시 돌리세요");
+});
+
+test("다음 측정은 한국 시간으로 다음 일요일이다", () => {
+  assert.equal(nextWeek(Date.parse("2026-12-31T09:00:00Z")), "2027-01-03");
+  assert.equal(nextWeek(Date.parse("2027-01-02T15:00:00Z")), "2027-01-10", "한국은 이미 일요일");
 });
 
 test("수첩 첫 장은 날짜를 두 달 뒤로 미리 적고 가장 가까운 마감을 고른다", () => {
@@ -300,7 +325,9 @@ test("수첩 첫 장은 날짜를 두 달 뒤로 미리 적고 가장 가까운 
   assert.deepEqual([blank.date, blank.guessed, blank.rows.length], ["2027-02-28", true, 7]);
   const page = pageOf("gg-suwon/wedding", { ...saved, date: "2027-04-10" }, "2026-12-30");
   assert.deepEqual([page.guessed, page.next?.leaf, page.next?.day], [false, "services-events-photography", "2027-01-10"]);
-  assert.equal(pageOf("gg-suwon/wedding", { ...saved, date: "2026-12-01" }, "2026-12-30").next?.leaf, "services-beauty-hair", "앞으로 올 마감이 없으면 가장 최근에 지난 일");
+  const past = pageOf("gg-suwon/wedding", { ...saved, date: "2026-12-01" }, "2026-12-30");
+  assert.deepEqual([past.late.length, past.next], [7, null], "지난 일은 따로 모으고, 앞으로 올 마감이 없으면 가장 가까운 마감도 없다");
+  assert.deepEqual(page.late.map((r) => r.leaf), ["services-events-wedding"], "기한이 지난 미완료 항목");
   const picks = Object.fromEntries(saved.steps.map((leaf) => [leaf, { slug: "a", name: "가" }]));
   const progress = Object.fromEntries(saved.steps.map((leaf) => [leaf, { slug: "a", state: "done" as const }]));
   assert.equal(pageOf("gg-suwon/wedding", { ...saved, date: "2027-04-10", savedPicks: picks, progress }, "2026-12-30").next, null);

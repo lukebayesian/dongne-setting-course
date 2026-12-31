@@ -2,22 +2,22 @@
  "slug": "gg-hanam",
  "name": "하남시",
  "fullName": "경기도 하남시",
- "collectedAt": "2026-12-25T10:44:29.871Z",
+ "collectedAt": "2026-12-31T00:41:38.946Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "하남 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 58,
    "businesses": [
     {
      "name": "하남로얄부동산공인중개사사무소",
      "slug": "하남로얄부동산공인중개사사무소-gg-hanam",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "만복부동산",
@@ -28,35 +28,35 @@
     {
      "name": "미사에이스부동산공인중개사사무소",
      "slug": "미사에이스부동산공인중개사사무소-gg-hanam",
-     "mentions": 6,
+     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-home-remodeling": {
    "question": "하남 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 69,
+   "named": 72,
    "businesses": [
-    {
-     "name": "디자인아미",
-     "slug": "디자인아미-gg-hanam",
-     "mentions": 11,
-     "aiCount": 4
-    },
     {
      "name": "유쾌한녀석들 하남 (인테리어 업체)",
      "slug": "유쾌한녀석들-하남-인테리어-업체-gg-hanam",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 4
     },
     {
-     "name": "점선면스튜디오",
-     "slug": "점선면스튜디오-gg-hanam",
+     "name": "디자인아미",
+     "slug": "디자인아미-gg-hanam",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "한샘 스타필드 하남점",
+     "slug": "한샘-스타필드-하남점-gg-hanam",
      "mentions": 9,
      "aiCount": 3
     }
@@ -64,24 +64,24 @@
   },
   "services-home-cleaning": {
    "question": "하남 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 47,
    "businesses": [
+    {
+     "name": "하남크린",
+     "slug": "하남크린-gg-hanam",
+     "mentions": 8,
+     "aiCount": 3
+    },
     {
      "name": "하남청년 입주청소",
      "slug": "하남청년-입주청소-gg-hanam",
      "mentions": 7,
-     "aiCount": 4
-    },
-    {
-     "name": "하남크린",
-     "slug": "하남크린-gg-hanam",
-     "mentions": 7,
-     "aiCount": 3
+     "aiCount": 5
     },
     {
      "name": "클린플라워",
@@ -91,50 +91,73 @@
     }
    ]
   },
-  "services-health-dental": {
-   "question": "하남 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "하남 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 52,
+   "named": 74,
    "businesses": [
     {
-     "name": "하남본치과의원",
-     "slug": "하남본치과의원-gg-hanam",
+     "name": "카페 웨더",
+     "slug": "카페-웨더-gg-hanam",
      "mentions": 14,
      "aiCount": 5
     },
     {
-     "name": "365플러스치과의원",
-     "slug": "365플러스치과의원-gg-hanam",
+     "name": "미사장",
+     "slug": "미사장-gg-hanam",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "페어링하우스",
+     "slug": "페어링하우스-gg-hanam",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "하남 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 46,
+   "businesses": [
+    {
+     "name": "하남본치과의원",
+     "slug": "하남본치과의원-gg-hanam",
      "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "올바로치과의원",
      "slug": "올바로치과의원-gg-hanam",
-     "mentions": 11,
-     "aiCount": 6
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "365플러스치과의원",
+     "slug": "365플러스치과의원-gg-hanam",
+     "mentions": 12,
+     "aiCount": 4
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "하남 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 40,
+   "named": 47,
    "businesses": [
-    {
-     "name": "서울365소아청소년과의원 (하남)",
-     "slug": "서울365소아청소년과의원-하남-gg-hanam",
-     "mentions": 13,
-     "aiCount": 6
-    },
     {
      "name": "새솔어린이병원",
      "slug": "새솔어린이병원-gg-hanam",
@@ -142,37 +165,14 @@
      "aiCount": 4
     },
     {
-     "name": "아이별소아청소년과의원 하남",
-     "slug": "아이별소아청소년과의원-하남-gg-hanam",
-     "mentions": 10,
-     "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "하남 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 83,
-   "businesses": [
-    {
-     "name": "카페 웨더",
-     "slug": "카페-웨더-gg-hanam",
+     "name": "서울365소아청소년과의원 (하남)",
+     "slug": "서울365소아청소년과의원-하남-gg-hanam",
      "mentions": 12,
-     "aiCount": 4
+     "aiCount": 5
     },
     {
-     "name": "드말리 베이커리 앤 다이닝 카페",
-     "slug": "드말리-베이커리-앤-다이닝-카페-gg-hanam",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "미사장",
-     "slug": "미사장-gg-hanam",
+     "name": "하나소아청소년과의원",
+     "slug": "하나소아청소년과의원-gg-hanam",
      "mentions": 9,
      "aiCount": 4
     }
@@ -180,12 +180,12 @@
   },
   "services-events-photography": {
    "question": "하남 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 40,
+   "named": 39,
    "businesses": [
     {
      "name": "사랑이야기스튜디오 하남점",
@@ -196,22 +196,22 @@
     {
      "name": "몽크사진관",
      "slug": "몽크사진관-gg-hanam",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     },
     {
      "name": "스튜디오 오이",
      "slug": "스튜디오-오이-gg-hanam",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "하남 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 58,
@@ -225,7 +225,7 @@
     {
      "name": "세라피아 하남본점",
      "slug": "세라피아-하남본점-gg-hanam",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     },
     {
@@ -236,69 +236,69 @@
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "하남 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 72,
-   "businesses": [
-    {
-     "name": "준오헤어 하남미사강변점",
-     "slug": "준오헤어-하남미사강변점-gg-hanam",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "CHOPHAIR 미사직영점",
-     "slug": "chophair-미사직영점-gg-hanam",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "준오헤어 하남미사역점",
-     "slug": "준오헤어-하남미사역점-gg-hanam",
-     "mentions": 8,
-     "aiCount": 3
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "하남 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 46,
    "businesses": [
     {
-     "name": "플레온느",
-     "slug": "플레온느-gg-hanam",
+     "name": "꽃한아름",
+     "slug": "꽃한아름-gg-hanam",
      "mentions": 9,
      "aiCount": 3
     },
     {
      "name": "플라움플라워 24시",
      "slug": "플라움플라워-24시-gg-hanam",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     },
     {
-     "name": "롬꽃",
-     "slug": "롬꽃-gg-hanam",
+     "name": "플레온느",
+     "slug": "플레온느-gg-hanam",
      "mentions": 8,
-     "aiCount": 2
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "하남 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 75,
+   "businesses": [
+    {
+     "name": "준오헤어 하남미사강변점",
+     "slug": "준오헤어-하남미사강변점-gg-hanam",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "CHOPHAIR 미사직영점",
+     "slug": "chophair-미사직영점-gg-hanam",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "CCONTE 샵꽁뜨 하남미사점",
+     "slug": "cconte-샵꽁뜨-하남미사점-gg-hanam",
+     "mentions": 8,
+     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "하남 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 16,
@@ -306,28 +306,28 @@
     {
      "name": "연세아란산부인과",
      "slug": "연세아란산부인과-gg-hanam",
-     "mentions": 23,
-     "aiCount": 6
-    },
-    {
-     "name": "미사좋은날에산부인과의원",
-     "slug": "미사좋은날에산부인과의원-gg-hanam",
-     "mentions": 20,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "미사린 산부인과의원",
      "slug": "미사린-산부인과의원-gg-hanam",
      "mentions": 19,
-     "aiCount": 5
+     "aiCount": 6
+    },
+    {
+     "name": "미사좋은날에산부인과의원",
+     "slug": "미사좋은날에산부인과의원-gg-hanam",
+     "mentions": 19,
+     "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "하남 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 9,
@@ -335,47 +335,47 @@
     {
      "name": "트리시아산후조리원",
      "slug": "트리시아산후조리원-gg-hanam",
-     "mentions": 22,
+     "mentions": 23,
      "aiCount": 6
     },
     {
      "name": "맘스프링산후조리원",
      "slug": "맘스프링산후조리원-gg-hanam",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
-     "name": "연세아란산후조리원",
-     "slug": "연세아란산후조리원-gg-hanam",
-     "mentions": 21,
+     "name": "미사린산후조리원",
+     "slug": "미사린산후조리원-gg-hanam",
+     "mentions": 22,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "하남 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 48,
    "businesses": [
-    {
-     "name": "미사한의원",
-     "slug": "미사한의원-gg-hanam",
-     "mentions": 11,
-     "aiCount": 4
-    },
     {
      "name": "하남미사 리아한의원",
      "slug": "하남미사-리아한의원-gg-hanam",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
-     "name": "경희예한의원",
-     "slug": "경희예한의원-gg-hanam",
+     "name": "미사한의원",
+     "slug": "미사한의원-gg-hanam",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "미라온한의원 하남",
+     "slug": "미라온한의원-하남-gg-hanam",
      "mentions": 8,
      "aiCount": 4
     }
@@ -383,9 +383,9 @@
   },
   "services-care-childcare": {
    "question": "하남 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 79,
@@ -393,90 +393,96 @@
     {
      "name": "하남어린이집",
      "slug": "하남어린이집-gg-hanam",
-     "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "명성어린이집",
-     "slug": "명성어린이집-gg-hanam",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 4
     },
     {
      "name": "성심어린이집",
      "slug": "성심어린이집-gg-hanam",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
+    },
+    {
+     "name": "시립샛별어린이집",
+     "slug": "시립샛별어린이집-gg-hanam",
+     "mentions": 8,
+     "aiCount": 2
     }
    ]
   },
   "services-pets-vets": {
    "question": "하남 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 32,
    "businesses": [
     {
      "name": "24시 와이즈 동물메디컬센터",
      "slug": "24시-와이즈-동물메디컬센터-gg-hanam",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "24시 다나을동물병원",
      "slug": "24시-다나을동물병원-gg-hanam",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 6
     },
     {
      "name": "다온동물메디컬센터",
      "slug": "다온동물메디컬센터-gg-hanam",
-     "mentions": 11,
-     "aiCount": 4
+     "mentions": 13,
+     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "하남 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 40,
    "businesses": [
-    {
-     "name": "어서오시개",
-     "slug": "어서오시개-gg-hanam",
-     "mentions": 10,
-     "aiCount": 3
-    },
     {
      "name": "블루멍멍",
      "slug": "블루멍멍-gg-hanam",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "어서오시개",
+     "slug": "어서오시개-gg-hanam",
      "mentions": 8,
      "aiCount": 3
     },
     {
-     "name": "몰리스펫샵 스타필드하남",
-     "slug": "몰리스펫샵-스타필드하남-gg-hanam",
+     "name": "툴레아살롱",
+     "slug": "툴레아살롱-gg-hanam",
      "mentions": 6,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-auto-wash": {
    "question": "하남 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 46,
    "businesses": [
+    {
+     "name": "워시플래닛 미사점",
+     "slug": "워시플래닛-미사점-gg-hanam",
+     "mentions": 9,
+     "aiCount": 4
+    },
     {
      "name": "디케이워시 하남점",
      "slug": "디케이워시-하남점-gg-hanam",
@@ -484,16 +490,10 @@
      "aiCount": 3
     },
     {
-     "name": "워시플래닛 미사점",
-     "slug": "워시플래닛-미사점-gg-hanam",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
      "name": "오토스테이 하남 미사",
      "slug": "오토스테이-하남-미사-gg-hanam",
      "mentions": 8,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   }

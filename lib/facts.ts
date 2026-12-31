@@ -175,22 +175,16 @@ export const placeOf = (question: string) => split(question)?.[0];
 /** 받침이 있으면 앞의 조사, 없으면 뒤의 조사를 붙인다. */
 export const josa = (word: string, closed: string, open: string) => word + ((word.charCodeAt(word.length - 1) - 0xac00) % 28 > 0 ? closed : open);
 
-/** 같은 질문을 한 동네 가운데 답이 갈린 곳. 갈렸다는 것은 가장 많이 나온 업체도 물은 횟수의 절반이 안 된다는 뜻이다. */
-export type Tally = { regions: number; split: number };
-
-/** 기준일이 week인 숫자만으로 센다. 다른 날짜가 하나라도 섞여 있으면 세지 않는다. */
-export function tally(leaves: LeafData[], week: string): Tally | null {
-  const measured = leaves.filter((d) => share(d) > 0);
-  if (measured.length < MIN_REGIONS || measured.some((d) => d.week !== week)) return null;
-  return { regions: measured.length, split: measured.filter((d) => !agrees(d)).length };
-}
-
 export const spreadOf = (high: LeafData, low: LeafData) => share(high) - share(low);
 
-/** 같은 질문을 한 지역들 가운데 답이 가장 모인 곳과 가장 갈린 곳. 지역이 적으면 고르지 않는다. */
+/** 같은 질문을 한 지역들 가운데 답이 가장 모인 곳과 가장 갈린 곳. 가장 모인 곳이 여럿이면 갈린 곳과 같은 시·도를 고른다. 지역이 적으면 고르지 않는다. */
 export function extremes(regions: Region[]): { high: Region; low: Region } | null {
   const measured = regions.filter((r) => share(r.data) > 0).sort((a, b) => share(b.data) - share(a.data));
-  return measured.length < MIN_REGIONS ? null : { high: measured[0], low: measured.at(-1)! };
+  if (measured.length < MIN_REGIONS) return null;
+  const low = measured.at(-1)!;
+  const top = measured.filter((r) => share(r.data) === share(measured[0].data));
+  const area = (r: Region) => r.region.split("-")[0];
+  return { high: top.find((r) => area(r) === area(low)) ?? top[0], low };
 }
 
 /** 홈의 대표 사실. 같은 주에 같은 횟수를 물은 두 동네의 차이가 뚜렷할 때만 만든다. */

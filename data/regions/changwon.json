@@ -2,13 +2,13 @@
  "slug": "changwon",
  "name": "창원시",
  "fullName": "경상남도 창원시",
- "collectedAt": "2026-12-25T10:44:29.647Z",
+ "collectedAt": "2026-12-31T00:41:26.947Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "창원 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 81,
@@ -16,13 +16,13 @@
     {
      "name": "창원부동산1번지공인중개사사무소",
      "slug": "창원부동산1번지공인중개사사무소-changwon",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 4
     },
     {
      "name": "미래부동산중개사무소",
      "slug": "미래부동산중개사무소-changwon",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 3
     },
     {
@@ -35,17 +35,17 @@
   },
   "services-home-remodeling": {
    "question": "창원 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 57,
    "businesses": [
     {
      "name": "로운인테리어",
      "slug": "로운인테리어-changwon",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -57,19 +57,19 @@
     {
      "name": "디자인어벤",
      "slug": "디자인어벤-changwon",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     }
    ]
   },
   "services-logistics-moving": {
    "question": "창원 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 49,
    "businesses": [
     {
      "name": "영구이사(영구크린)",
@@ -78,32 +78,32 @@
      "aiCount": 4
     },
     {
-     "name": "대도익스프레스",
-     "slug": "대도익스프레스-changwon",
-     "mentions": 6,
-     "aiCount": 2
+     "name": "쏘니용달",
+     "slug": "쏘니용달-changwon",
+     "mentions": 5,
+     "aiCount": 4
     },
     {
-     "name": "한마음익스프레스",
-     "slug": "한마음익스프레스-changwon",
-     "mentions": 6,
+     "name": "대도익스프레스",
+     "slug": "대도익스프레스-changwon",
+     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-home-cleaning": {
    "question": "창원 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 75,
+   "named": 68,
    "businesses": [
     {
      "name": "시원클린 창원점",
      "slug": "시원클린-창원점-changwon",
-     "mentions": 6,
+     "mentions": 5,
      "aiCount": 3
     },
     {
@@ -113,32 +113,61 @@
      "aiCount": 2
     },
     {
-     "name": "새집느낌 창원",
-     "slug": "새집느낌-창원-changwon",
-     "mentions": 4,
-     "aiCount": 1
+     "name": "희락청소",
+     "slug": "희락청소-changwon",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "창원 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 102,
+   "businesses": [
+    {
+     "name": "갱고반지하",
+     "slug": "갱고반지하-changwon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "까사부사노 창원점",
+     "slug": "까사부사노-창원점-changwon",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "1997영국집",
+     "slug": "1997영국집-changwon",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-health-dental": {
    "question": "창원 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 54,
    "businesses": [
     {
      "name": "365바른치과의원 창원 유니시티점",
      "slug": "365바른치과의원-창원-유니시티점-changwon",
      "mentions": 13,
-     "aiCount": 4
+     "aiCount": 5
     },
     {
      "name": "월드플란트치과의원 창원",
      "slug": "월드플란트치과의원-창원-changwon",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 5
     },
     {
@@ -151,70 +180,41 @@
   },
   "services-health-pediatrics": {
    "question": "창원 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 36,
+   "named": 40,
    "businesses": [
     {
      "name": "키즈웰소아청소년과병원",
      "slug": "키즈웰소아청소년과병원-changwon",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 5
     },
     {
-     "name": "양덕서울아동병원",
-     "slug": "양덕서울아동병원-changwon",
-     "mentions": 15,
+     "name": "창원튼튼i병원",
+     "slug": "창원튼튼i병원-changwon",
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "서울패밀리병원",
      "slug": "서울패밀리병원-changwon",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "창원 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 99,
-   "businesses": [
-    {
-     "name": "갱고반지하",
-     "slug": "갱고반지하-changwon",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
-     "name": "1997영국집",
-     "slug": "1997영국집-changwon",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "엘리브",
-     "slug": "엘리브-changwon",
-     "mentions": 8,
-     "aiCount": 3
     }
    ]
   },
   "services-events-wedding": {
    "question": "창원 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 29,
    "businesses": [
     {
      "name": "창원리베라컨벤션",
@@ -225,25 +225,25 @@
     {
      "name": "그랜드 머큐어 앰배서더 창원",
      "slug": "그랜드-머큐어-앰배서더-창원-changwon",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 5
     },
     {
      "name": "창원웨딩의전당",
      "slug": "창원웨딩의전당-changwon",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "창원 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 47,
    "businesses": [
     {
      "name": "가가스튜디오",
@@ -252,14 +252,14 @@
      "aiCount": 6
     },
     {
-     "name": "사랑이야기 스튜디오 창원점",
-     "slug": "사랑이야기-스튜디오-창원점-changwon",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
      "name": "유려한 스튜디오 창원점",
      "slug": "유려한-스튜디오-창원점-changwon",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "사랑이야기 스튜디오 창원점",
+     "slug": "사랑이야기-스튜디오-창원점-changwon",
      "mentions": 11,
      "aiCount": 4
     }
@@ -267,9 +267,9 @@
   },
   "services-beauty-skincare": {
    "question": "창원 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 79,
@@ -277,47 +277,18 @@
     {
      "name": "예담에스테틱 창원점",
      "slug": "예담에스테틱-창원점-changwon",
-     "mentions": 12,
+     "mentions": 14,
      "aiCount": 4
-    },
-    {
-     "name": "유앤아이의원 창원점",
-     "slug": "유앤아이의원-창원점-changwon",
-     "mentions": 6,
-     "aiCount": 3
     },
     {
      "name": "에스테틱담",
      "slug": "에스테틱담-changwon",
      "mentions": 6,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "창원 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 80,
-   "businesses": [
-    {
-     "name": "비비엔느헤어 창원상남점",
-     "slug": "비비엔느헤어-창원상남점-changwon",
-     "mentions": 8,
-     "aiCount": 4
     },
     {
-     "name": "엠브하우스 창원중동점",
-     "slug": "엠브하우스-창원중동점-changwon",
-     "mentions": 7,
-     "aiCount": 2
-    },
-    {
-     "name": "고호헤어 창원상남1호점",
-     "slug": "고호헤어-창원상남1호점-changwon",
+     "name": "블리비의원 창원점",
+     "slug": "블리비의원-창원점-changwon",
      "mentions": 5,
      "aiCount": 2
     }
@@ -325,38 +296,67 @@
   },
   "services-events-florists": {
    "question": "창원 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 69,
    "businesses": [
-    {
-     "name": "페탈옹트라쎄",
-     "slug": "페탈옹트라쎄-changwon",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "라임플라워",
-     "slug": "라임플라워-changwon",
-     "mentions": 6,
-     "aiCount": 3
-    },
     {
      "name": "꽃살랭",
      "slug": "꽃살랭-changwon",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "꽃마리",
+     "slug": "꽃마리-changwon",
      "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "꽃피움",
+     "slug": "꽃피움-changwon",
+     "mentions": 6,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "창원 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 76,
+   "businesses": [
+    {
+     "name": "비비엔느헤어 창원상남점",
+     "slug": "비비엔느헤어-창원상남점-changwon",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "고호헤어 창원상남1호점",
+     "slug": "고호헤어-창원상남1호점-changwon",
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "가꿈헤어 창원시티세븐1호점",
+     "slug": "가꿈헤어-창원시티세븐1호점-changwon",
+     "mentions": 5,
      "aiCount": 2
     }
    ]
   },
   "services-health-obgyn": {
    "question": "창원 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 39,
@@ -370,12 +370,12 @@
     {
      "name": "창원라움산부인과",
      "slug": "창원라움산부인과-changwon",
-     "mentions": 14,
-     "aiCount": 5
+     "mentions": 15,
+     "aiCount": 6
     },
     {
-     "name": "창원한마음병원",
-     "slug": "창원한마음병원-changwon",
+     "name": "미즈맘산부인과의원",
+     "slug": "미즈맘산부인과의원-changwon",
      "mentions": 12,
      "aiCount": 5
     }
@@ -383,38 +383,38 @@
   },
   "services-care-postpartum": {
    "question": "창원 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 28,
+   "named": 26,
    "businesses": [
-    {
-     "name": "라움산후조리원",
-     "slug": "라움산후조리원-changwon",
-     "mentions": 16,
-     "aiCount": 6
-    },
     {
      "name": "마미캠프 산후조리원 창원점",
      "slug": "마미캠프-산후조리원-창원점-changwon",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 6
     },
     {
      "name": "모란산후조리원",
      "slug": "모란산후조리원-changwon",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 6
+    },
+    {
+     "name": "라움산후조리원",
+     "slug": "라움산후조리원-changwon",
+     "mentions": 14,
+     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "창원 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 59,
@@ -426,14 +426,14 @@
      "aiCount": 5
     },
     {
-     "name": "창원자생한방병원",
-     "slug": "창원자생한방병원-changwon",
-     "mentions": 7,
+     "name": "고든몸한의원 창원",
+     "slug": "고든몸한의원-창원-changwon",
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "하늘마음한의원 창원점",
-     "slug": "하늘마음한의원-창원점-changwon",
+     "name": "창원자생한방병원",
+     "slug": "창원자생한방병원-changwon",
      "mentions": 7,
      "aiCount": 4
     }
@@ -441,76 +441,76 @@
   },
   "services-care-childcare": {
    "question": "창원 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 64,
    "businesses": [
+    {
+     "name": "근로복지공단 창원어린이집",
+     "slug": "근로복지공단-창원어린이집-changwon",
+     "mentions": 6,
+     "aiCount": 3
+    },
     {
      "name": "미래나무어린이집",
      "slug": "미래나무어린이집-changwon",
-     "mentions": 7,
-     "aiCount": 2
-    },
-    {
-     "name": "창원시립 내동어린이집",
-     "slug": "창원시립-내동어린이집-changwon",
      "mentions": 6,
      "aiCount": 2
     },
     {
-     "name": "근로복지공단 창원어린이집",
-     "slug": "근로복지공단-창원어린이집-changwon",
+     "name": "무지개어린이집",
+     "slug": "무지개어린이집-changwon",
      "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-pets-vets": {
    "question": "창원 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 40,
+   "named": 47,
    "businesses": [
     {
      "name": "24시 창원2차동물의료원",
      "slug": "24시-창원2차동물의료원-changwon",
-     "mentions": 21,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "온누리 동물의료센터",
      "slug": "온누리-동물의료센터-changwon",
-     "mentions": 10,
+     "mentions": 12,
      "aiCount": 5
     },
     {
-     "name": "24시 팔용feel동물병원",
-     "slug": "24시-팔용feel동물병원-changwon",
-     "mentions": 8,
-     "aiCount": 3
+     "name": "스카이동물의료센터",
+     "slug": "스카이동물의료센터-changwon",
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "창원 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 55,
    "businesses": [
     {
      "name": "몽니드",
      "slug": "몽니드-changwon",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     },
     {
      "name": "벨르시앙 창원점",
@@ -528,58 +528,58 @@
   },
   "services-pets-boarding": {
    "question": "창원 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 34,
+   "named": 35,
    "businesses": [
     {
-     "name": "맘바이 창원점",
-     "slug": "맘바이-창원점-반려동물-호텔-유치원-미용-업체-changwon",
+     "name": "디반식스",
+     "slug": "디반식스-changwon",
      "mentions": 14,
      "aiCount": 5
     },
     {
-     "name": "디반식스",
-     "slug": "디반식스-changwon",
-     "mentions": 13,
+     "name": "맘바이 창원점",
+     "slug": "맘바이-창원점-반려동물-호텔-유치원-미용-업체-changwon",
+     "mentions": 14,
      "aiCount": 4
     },
     {
-     "name": "펫하우스V",
-     "slug": "펫하우스v-changwon",
+     "name": "창원마산 아모르호텔",
+     "slug": "창원마산-아모르호텔-changwon",
      "mentions": 8,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "창원 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 61,
    "businesses": [
+    {
+     "name": "워시존개러지 창원점",
+     "slug": "워시존개러지-창원점-changwon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "카이드 창원중앙점",
+     "slug": "카이드-창원중앙점-changwon",
+     "mentions": 10,
+     "aiCount": 4
+    },
     {
      "name": "컴인워시 창원점",
      "slug": "컴인워시-창원점-changwon",
      "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "컴인워시 HD창원상남점",
-     "slug": "컴인워시-hd창원상남점-changwon",
-     "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "워시존개러지 창원점",
-     "slug": "워시존개러지-창원점-changwon",
-     "mentions": 8,
      "aiCount": 4
     }
    ]

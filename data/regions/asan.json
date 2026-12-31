@@ -2,27 +2,27 @@
  "slug": "asan",
  "name": "아산시",
  "fullName": "충청남도 아산시",
- "collectedAt": "2026-12-25T10:44:29.590Z",
+ "collectedAt": "2026-12-31T00:41:23.977Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "아산 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 76,
+   "named": 72,
    "businesses": [
-    {
-     "name": "114공인중개사사무소",
-     "slug": "114공인중개사사무소-asan",
-     "mentions": 5,
-     "aiCount": 2
-    },
     {
      "name": "근처내가찾던부동산중개",
      "slug": "근처내가찾던부동산중개-asan",
      "mentions": 5,
+     "aiCount": 2
+    },
+    {
+     "name": "114공인중개사사무소",
+     "slug": "114공인중개사사무소-asan",
+     "mentions": 4,
      "aiCount": 2
     },
     {
@@ -35,48 +35,42 @@
   },
   "services-home-remodeling": {
    "question": "아산 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 57,
    "businesses": [
+    {
+     "name": "한샘 천안아산점",
+     "slug": "한샘-천안아산점-asan",
+     "mentions": 8,
+     "aiCount": 4
+    },
     {
      "name": "수홈인테리어",
      "slug": "수홈인테리어-asan",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 3
     },
     {
      "name": "케이에스공간 도배 인테리어",
      "slug": "케이에스공간-도배-인테리어-asan",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "한샘 천안아산점",
-     "slug": "한샘-천안아산점-asan",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
     }
    ]
   },
   "services-logistics-moving": {
    "question": "아산 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 50,
    "businesses": [
-    {
-     "name": "이사플랜",
-     "slug": "이사플랜-asan",
-     "mentions": 8,
-     "aiCount": 4
-    },
     {
      "name": "대신익스프레스",
      "slug": "대신익스프레스-asan",
@@ -86,6 +80,12 @@
     {
      "name": "가람익스프레스",
      "slug": "가람익스프레스-asan",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "이사플랜",
+     "slug": "이사플랜-asan",
      "mentions": 5,
      "aiCount": 3
     }
@@ -93,17 +93,17 @@
   },
   "services-home-cleaning": {
    "question": "아산 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 46,
    "businesses": [
     {
      "name": "새집느낌",
      "slug": "새집느낌-asan",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     },
     {
@@ -113,37 +113,66 @@
      "aiCount": 4
     },
     {
-     "name": "청소구조대",
-     "slug": "청소구조대-asan",
+     "name": "유니클린텍",
+     "slug": "유니클린텍-asan",
      "mentions": 5,
      "aiCount": 2
     }
    ]
   },
-  "services-health-dental": {
-   "question": "아산 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "아산 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 82,
    "businesses": [
     {
-     "name": "포셀트치과의원",
-     "slug": "포셀트치과의원-asan",
-     "mentions": 9,
-     "aiCount": 4
+     "name": "카페 안낙",
+     "slug": "카페-안낙-asan",
+     "mentions": 12,
+     "aiCount": 6
     },
     {
-     "name": "연세더힐치과의원 아산",
-     "slug": "연세더힐치과의원-아산-asan",
+     "name": "아레피",
+     "slug": "아레피-asan",
      "mentions": 9,
+     "aiCount": 5
+    },
+    {
+     "name": "모나무르",
+     "slug": "모나무르-asan",
+     "mentions": 8,
      "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "아산 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 64,
+   "businesses": [
+    {
+     "name": "연세뉴치과의원 천안아산역KTX 본점",
+     "slug": "연세뉴치과의원-천안아산역ktx-본점-asan",
+     "mentions": 10,
+     "aiCount": 4
     },
     {
      "name": "해든치과의원",
      "slug": "해든치과의원-asan",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "포셀트치과의원",
+     "slug": "포셀트치과의원-asan",
      "mentions": 8,
      "aiCount": 4
     }
@@ -151,23 +180,23 @@
   },
   "services-health-pediatrics": {
    "question": "아산 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 26,
    "businesses": [
     {
-     "name": "청담소아청소년과의원",
-     "slug": "청담소아청소년과의원-asan",
+     "name": "신도시이진병원",
+     "slug": "신도시이진병원-asan",
      "mentions": 20,
      "aiCount": 6
     },
     {
-     "name": "신도시이진병원",
-     "slug": "신도시이진병원-asan",
-     "mentions": 17,
+     "name": "청담소아청소년과의원",
+     "slug": "청담소아청소년과의원-asan",
+     "mentions": 19,
      "aiCount": 6
     },
     {
@@ -178,40 +207,11 @@
     }
    ]
   },
-  "places-cafes": {
-   "question": "아산 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 74,
-   "businesses": [
-    {
-     "name": "카페 안낙",
-     "slug": "카페-안낙-asan",
-     "mentions": 11,
-     "aiCount": 5
-    },
-    {
-     "name": "아레피",
-     "slug": "아레피-asan",
-     "mentions": 10,
-     "aiCount": 5
-    },
-    {
-     "name": "모나무르",
-     "slug": "모나무르-asan",
-     "mentions": 8,
-     "aiCount": 2
-    }
-   ]
-  },
   "services-events-wedding": {
    "question": "아산 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 17,
@@ -229,51 +229,57 @@
      "aiCount": 6
     },
     {
-     "name": "디바인밸리",
-     "slug": "디바인밸리-asan",
-     "mentions": 11,
-     "aiCount": 4
+     "name": "나비스퀘어",
+     "slug": "나비스퀘어-asan",
+     "mentions": 10,
+     "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "아산 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 36,
    "businesses": [
-    {
-     "name": "행복을담다 스튜디오",
-     "slug": "행복을담다-스튜디오-asan",
-     "mentions": 13,
-     "aiCount": 6
-    },
-    {
-     "name": "라라스튜디오 아산점",
-     "slug": "라라스튜디오-아산점-asan",
-     "mentions": 12,
-     "aiCount": 4
-    },
     {
      "name": "벚꽃사진관 탕정점",
      "slug": "벚꽃사진관-탕정점-asan",
-     "mentions": 11,
+     "mentions": 13,
      "aiCount": 5
+    },
+    {
+     "name": "행복을담다 스튜디오",
+     "slug": "행복을담다-스튜디오-asan",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "고유사진관",
+     "slug": "고유사진관-asan",
+     "mentions": 11,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "아산 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 69,
    "businesses": [
+    {
+     "name": "수예담에스테틱 천안아산점",
+     "slug": "수예담에스테틱-천안아산점-asan",
+     "mentions": 9,
+     "aiCount": 3
+    },
     {
      "name": "얼라이브피부과의원 (천안아산점)",
      "slug": "얼라이브피부과의원-천안아산점-asan",
@@ -281,57 +287,28 @@
      "aiCount": 3
     },
     {
-     "name": "수예담에스테틱 천안아산점",
-     "slug": "수예담에스테틱-천안아산점-asan",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "초록연",
-     "slug": "초록연-asan",
-     "mentions": 7,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "아산 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 62,
-   "businesses": [
-    {
-     "name": "어울리다 아산점",
-     "slug": "어울리다-아산점-asan",
-     "mentions": 8,
-     "aiCount": 5
-    },
-    {
-     "name": "리안헤어 이마트트레이더스 천안아산점",
-     "slug": "리안헤어-이마트트레이더스-천안아산점-asan",
+     "name": "가람뷰티",
+     "slug": "가람뷰티-asan",
      "mentions": 8,
      "aiCount": 3
-    },
-    {
-     "name": "꾸라쥬헤어 아산점",
-     "slug": "꾸라쥬헤어-아산점-asan",
-     "mentions": 8,
-     "aiCount": 2
     }
    ]
   },
   "services-events-florists": {
    "question": "아산 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 52,
+   "named": 51,
    "businesses": [
+    {
+     "name": "유블룸",
+     "slug": "유블룸-asan",
+     "mentions": 11,
+     "aiCount": 4
+    },
     {
      "name": "메이블랑 플라워",
      "slug": "메이블랑-플라워-asan",
@@ -343,52 +320,75 @@
      "slug": "모어댄플라워-아산탕정점-asan",
      "mentions": 10,
      "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "아산 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 65,
+   "businesses": [
+    {
+     "name": "어울리다 아산점",
+     "slug": "어울리다-아산점-asan",
+     "mentions": 9,
+     "aiCount": 4
     },
     {
-     "name": "유블룸",
-     "slug": "유블룸-asan",
-     "mentions": 10,
-     "aiCount": 4
+     "name": "아이디헤어 아산탕정역점",
+     "slug": "아이디헤어-아산탕정역점-asan",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "리안헤어 이마트트레이더스 천안아산점",
+     "slug": "리안헤어-이마트트레이더스-천안아산점-asan",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "아산 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 26,
    "businesses": [
     {
      "name": "다온미래산부인과",
      "slug": "다온미래산부인과-asan",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "삼성미즈병원 (아산)",
      "slug": "삼성미즈병원-아산-asan",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "청아미즈산부인과",
      "slug": "청아미즈산부인과-asan",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
     }
    ]
   },
   "services-care-postpartum": {
    "question": "아산 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 17,
    "businesses": [
     {
      "name": "삼성미즈 산후조리원",
@@ -399,7 +399,7 @@
     {
      "name": "다온미래산후조리원",
      "slug": "다온미래산후조리원-asan",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
@@ -412,12 +412,12 @@
   },
   "services-health-oriental": {
    "question": "아산 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 44,
    "businesses": [
     {
      "name": "아이본한의원",
@@ -428,54 +428,54 @@
     {
      "name": "터한의원 천안아산점",
      "slug": "터한의원-천안아산점-asan",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 4
     },
     {
      "name": "연결한의원 아산탕정",
      "slug": "연결한의원-아산탕정-asan",
-     "mentions": 12,
-     "aiCount": 5
+     "mentions": 13,
+     "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "아산 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 77,
+   "named": 69,
    "businesses": [
     {
      "name": "용화어린이집",
      "slug": "용화어린이집-asan",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
      "name": "모종블랑루체어린이집",
      "slug": "모종블랑루체어린이집-asan",
-     "mentions": 5,
-     "aiCount": 3
+     "mentions": 6,
+     "aiCount": 4
     },
     {
-     "name": "물빛지웰어린이집",
-     "slug": "물빛지웰어린이집-asan",
+     "name": "이순신어린이집",
+     "slug": "이순신어린이집-asan",
      "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-pets-vets": {
    "question": "아산 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 27,
+   "named": 29,
    "businesses": [
     {
      "name": "아산아이윌24시동물메디컬센터",
@@ -492,19 +492,19 @@
     {
      "name": "아산동물의료센터",
      "slug": "아산동물의료센터-asan",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     }
    ]
   },
   "services-pets-grooming": {
    "question": "아산 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 53,
    "businesses": [
     {
      "name": "멜로우퍼피 애견미용실 호텔",
@@ -528,23 +528,23 @@
   },
   "services-pets-boarding": {
    "question": "아산 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 39,
    "businesses": [
-    {
-     "name": "오늘하루독",
-     "slug": "오늘하루독-asan",
-     "mentions": 14,
-     "aiCount": 5
-    },
     {
      "name": "리온 애견유치원애견호텔",
      "slug": "리온-애견유치원애견호텔-asan",
      "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "오늘하루독",
+     "slug": "오늘하루독-asan",
+     "mentions": 12,
      "aiCount": 5
     },
     {
@@ -557,30 +557,30 @@
   },
   "services-auto-wash": {
    "question": "아산 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 50,
    "businesses": [
     {
      "name": "올댓워시 천안아산점",
      "slug": "올댓워시-천안아산점-asan",
-     "mentions": 14,
+     "mentions": 12,
      "aiCount": 4
     },
     {
      "name": "컴인워시 아산점",
      "slug": "컴인워시-아산점-asan",
-     "mentions": 12,
-     "aiCount": 4
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "엔터카워시",
      "slug": "엔터카워시-asan",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   }

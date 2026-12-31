@@ -2,16 +2,16 @@
  "slug": "seoul-yangcheon",
  "name": "양천구",
  "fullName": "서울특별시 양천구",
- "collectedAt": "2026-12-25T10:44:30.329Z",
+ "collectedAt": "2026-12-31T00:44:18.519Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "목동 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 72,
+   "named": 70,
    "businesses": [
     {
      "name": "신목공인중개사사무소",
@@ -26,33 +26,33 @@
      "aiCount": 2
     },
     {
-     "name": "칠성공인중개사사무소",
-     "slug": "칠성공인중개사사무소-seoul-yangcheon",
+     "name": "낙천대공인중개사사무소",
+     "slug": "낙천대공인중개사사무소-seoul-yangcheon",
      "mentions": 4,
-     "aiCount": 2
+     "aiCount": 1
     }
    ]
   },
   "services-home-remodeling": {
    "question": "목동 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 49,
    "businesses": [
     {
      "name": "목동현대인테리어",
      "slug": "목동현대인테리어-seoul-yangcheon",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 4
     },
     {
      "name": "홈 루덴스",
      "slug": "홈-루덴스-seoul-yangcheon",
-     "mentions": 12,
-     "aiCount": 5
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "오늘의집인테리어 목동라운지",
@@ -64,99 +64,41 @@
   },
   "services-home-cleaning": {
    "question": "목동 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 56,
    "businesses": [
     {
      "name": "깨끗한녀석들",
      "slug": "깨끗한녀석들-seoul-yangcheon",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
      "name": "머씨클린",
      "slug": "머씨클린-seoul-yangcheon",
-     "mentions": 4,
+     "mentions": 6,
      "aiCount": 2
     },
     {
      "name": "모니카클린",
      "slug": "모니카클린-seoul-yangcheon",
-     "mentions": 3,
+     "mentions": 4,
      "aiCount": 3
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "목동 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 38,
-   "businesses": [
-    {
-     "name": "목동예치과병원",
-     "slug": "목동예치과병원-seoul-yangcheon",
-     "mentions": 20,
-     "aiCount": 6
-    },
-    {
-     "name": "더365치과의원",
-     "slug": "더365치과의원-seoul-yangcheon",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "목동수치과의원",
-     "slug": "목동수치과의원-seoul-yangcheon",
-     "mentions": 8,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "목동 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 33,
-   "businesses": [
-    {
-     "name": "목동키즈웰소아청소년과의원",
-     "slug": "목동키즈웰소아청소년과의원-seoul-yangcheon",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "열린연세소아과의원",
-     "slug": "열린연세소아과의원-seoul-yangcheon",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "정소아청소년과의원",
-     "slug": "정소아청소년과의원-seoul-yangcheon",
-     "mentions": 14,
-     "aiCount": 5
     }
    ]
   },
   "places-cafes": {
    "question": "목동 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 74,
+   "named": 70,
    "businesses": [
     {
      "name": "애틱인서울하우스",
@@ -167,25 +109,83 @@
     {
      "name": "논오프 카페",
      "slug": "논오프-카페-seoul-yangcheon",
-     "mentions": 7,
+     "mentions": 9,
      "aiCount": 3
     },
     {
-     "name": "히피스케빈",
-     "slug": "히피스케빈-seoul-yangcheon",
+     "name": "북앤브루",
+     "slug": "북앤브루-seoul-yangcheon",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "목동 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 38,
+   "businesses": [
+    {
+     "name": "목동예치과병원",
+     "slug": "목동예치과병원-seoul-yangcheon",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "더365치과의원",
+     "slug": "더365치과의원-seoul-yangcheon",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "따뜻치과의원",
+     "slug": "따뜻치과의원-seoul-yangcheon",
+     "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "목동 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 34,
+   "businesses": [
+    {
+     "name": "목동키즈웰소아청소년과의원",
+     "slug": "목동키즈웰소아청소년과의원-seoul-yangcheon",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "열린연세소아과의원",
+     "slug": "열린연세소아과의원-seoul-yangcheon",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "정소아청소년과의원",
+     "slug": "정소아청소년과의원-seoul-yangcheon",
+     "mentions": 12,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "목동 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 23,
+   "named": 21,
    "businesses": [
     {
      "name": "로프트가든344",
@@ -196,25 +196,25 @@
     {
      "name": "아르떼서울 (목동)",
      "slug": "아르떼서울-목동-seoul-yangcheon",
-     "mentions": 11,
+     "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "더베뉴지서울",
      "slug": "더베뉴지서울-seoul-yangcheon",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
     }
    ]
   },
   "services-events-photography": {
    "question": "목동 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 46,
    "businesses": [
     {
      "name": "제이스튜디오",
@@ -225,37 +225,37 @@
     {
      "name": "에이원스튜디오 목동점",
      "slug": "에이원스튜디오-목동점-seoul-yangcheon",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 5
     },
     {
-     "name": "717스튜디오",
-     "slug": "717스튜디오-seoul-yangcheon",
-     "mentions": 10,
-     "aiCount": 5
+     "name": "스톤사진관",
+     "slug": "스톤사진관-seoul-yangcheon",
+     "mentions": 11,
+     "aiCount": 3
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "목동 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 74,
    "businesses": [
     {
-     "name": "바얀스파 목동점",
-     "slug": "바얀스파-목동점-seoul-yangcheon",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
      "name": "에즈블랑 현대백화점 목동점",
      "slug": "에즈블랑-현대백화점-목동점-seoul-yangcheon",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
+    },
+    {
+     "name": "바얀스파 목동점",
+     "slug": "바얀스파-목동점-seoul-yangcheon",
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "리더스피부과 목동트라팰리스점",
@@ -265,48 +265,25 @@
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "목동 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 65,
-   "businesses": [
-    {
-     "name": "차홍룸 목동점",
-     "slug": "차홍룸-목동점-seoul-yangcheon",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "아이디헤어 목동CBS점",
-     "slug": "아이디헤어-목동cbs점-seoul-yangcheon",
-     "mentions": 12,
-     "aiCount": 5
-    },
-    {
-     "name": "디얼스 목동41타워점",
-     "slug": "디얼스-목동41타워점-seoul-yangcheon",
-     "mentions": 12,
-     "aiCount": 4
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "목동 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 33,
    "businesses": [
     {
      "name": "바움플라워 목동점",
      "slug": "바움플라워-목동점-seoul-yangcheon",
-     "mentions": 15,
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "목동플로라",
+     "slug": "목동플로라-seoul-yangcheon",
+     "mentions": 13,
      "aiCount": 5
     },
     {
@@ -314,52 +291,75 @@
      "slug": "혜담-플라워-seoul-yangcheon",
      "mentions": 12,
      "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "목동 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 65,
+   "businesses": [
+    {
+     "name": "아이디헤어 목동CBS점",
+     "slug": "아이디헤어-목동cbs점-seoul-yangcheon",
+     "mentions": 12,
+     "aiCount": 5
     },
     {
-     "name": "목동플로라",
-     "slug": "목동플로라-seoul-yangcheon",
+     "name": "차홍룸 목동점",
+     "slug": "차홍룸-목동점-seoul-yangcheon",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "준오헤어 목동41타워점",
+     "slug": "준오헤어-목동41타워점-seoul-yangcheon",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     }
    ]
   },
   "services-health-obgyn": {
    "question": "목동 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 23,
+   "named": 24,
    "businesses": [
     {
      "name": "연세더블유산부인과의원 목동",
      "slug": "연세더블유산부인과의원-목동-seoul-yangcheon",
-     "mentions": 18,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "포미즈여성병원",
      "slug": "포미즈여성병원-seoul-yangcheon",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
     },
     {
      "name": "라온여성의원",
      "slug": "라온여성의원-seoul-yangcheon",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "목동 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 23,
    "businesses": [
     {
      "name": "목동라테라",
@@ -368,130 +368,130 @@
      "aiCount": 6
     },
     {
-     "name": "레피리움시그니쳐 목동점",
-     "slug": "레피리움시그니쳐-목동점-seoul-yangcheon",
+     "name": "뉴이자르 산후조리원 목동점",
+     "slug": "뉴이자르-산후조리원-목동점-seoul-yangcheon",
      "mentions": 16,
-     "aiCount": 5
+     "aiCount": 4
     },
     {
-     "name": "목동 굿맘",
-     "slug": "목동-굿맘-seoul-yangcheon",
-     "mentions": 16,
+     "name": "레피리움시그니쳐 목동점",
+     "slug": "레피리움시그니쳐-목동점-seoul-yangcheon",
+     "mentions": 14,
      "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "목동 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 44,
+   "named": 41,
    "businesses": [
     {
      "name": "목동공감한의원",
      "slug": "목동공감한의원-seoul-yangcheon",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
     },
     {
      "name": "해움한의원",
      "slug": "해움한의원-seoul-yangcheon",
-     "mentions": 8,
-     "aiCount": 4
+     "mentions": 9,
+     "aiCount": 5
     },
     {
-     "name": "해율한의원 목동점",
-     "slug": "해율한의원-목동점-seoul-yangcheon",
-     "mentions": 8,
-     "aiCount": 3
+     "name": "동림한의원 목동본점",
+     "slug": "동림한의원-목동본점-seoul-yangcheon",
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "목동 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 45,
    "businesses": [
     {
      "name": "구립목동어린이집",
      "slug": "구립목동어린이집-seoul-yangcheon",
-     "mentions": 18,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "구립 목3동어린이집",
      "slug": "구립-목3동어린이집-seoul-yangcheon",
-     "mentions": 10,
-     "aiCount": 5
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "무궁화어린이집",
      "slug": "무궁화어린이집-seoul-yangcheon",
-     "mentions": 6,
-     "aiCount": 4
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-pets-vets": {
    "question": "목동 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 35,
+   "named": 36,
    "businesses": [
     {
      "name": "목동찬동물의료센터",
      "slug": "목동찬동물의료센터-seoul-yangcheon",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "로운동물병원",
      "slug": "로운동물병원-seoul-yangcheon",
-     "mentions": 15,
-     "aiCount": 5
+     "mentions": 16,
+     "aiCount": 6
     },
     {
-     "name": "24시 우리들동물메디컬센터",
-     "slug": "24시-우리들동물메디컬센터-seoul-yangcheon",
+     "name": "24시 월드펫동물메디컬센터",
+     "slug": "24시-월드펫동물메디컬센터-seoul-yangcheon",
      "mentions": 12,
-     "aiCount": 6
+     "aiCount": 3
     }
    ]
   },
   "services-pets-grooming": {
    "question": "목동 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 26,
+   "named": 28,
    "businesses": [
     {
      "name": "땡큐 펫 살롱",
      "slug": "땡큐-펫-살롱-seoul-yangcheon",
-     "mentions": 19,
+     "mentions": 17,
      "aiCount": 6
-    },
-    {
-     "name": "펫구름",
-     "slug": "펫구름-seoul-yangcheon",
-     "mentions": 12,
-     "aiCount": 5
     },
     {
      "name": "도그인그레이",
      "slug": "도그인그레이-seoul-yangcheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "펫이발소",
+     "slug": "펫이발소-seoul-yangcheon",
      "mentions": 11,
      "aiCount": 4
     }
@@ -499,28 +499,28 @@
   },
   "services-auto-wash": {
    "question": "목동 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 42,
    "businesses": [
     {
      "name": "샤워살롱",
      "slug": "샤워살롱-seoul-yangcheon",
-     "mentions": 16,
-     "aiCount": 6
-    },
-    {
-     "name": "루페스 빅풋 디테일링센터 목동점",
-     "slug": "루페스-빅풋-디테일링센터-목동점-seoul-yangcheon",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 13,
+     "aiCount": 5
     },
     {
      "name": "지장협스팀세차",
      "slug": "지장협스팀세차-seoul-yangcheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "루페스 빅풋 디테일링센터 목동점",
+     "slug": "루페스-빅풋-디테일링센터-목동점-seoul-yangcheon",
      "mentions": 10,
      "aiCount": 4
     }

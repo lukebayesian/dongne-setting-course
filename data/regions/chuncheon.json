@@ -2,56 +2,56 @@
  "slug": "chuncheon",
  "name": "춘천시",
  "fullName": "강원특별자치도 춘천시",
- "collectedAt": "2026-12-25T10:44:29.693Z",
+ "collectedAt": "2026-12-31T00:41:29.022Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "춘천 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 71,
    "businesses": [
     {
+     "name": "라인부동산공인중개사사무소",
+     "slug": "라인부동산공인중개사사무소-chuncheon",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
      "name": "화인부동산 공인중개사사무소",
      "slug": "화인부동산-공인중개사사무소-chuncheon",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     },
     {
-     "name": "스마일공인중개사사무소",
-     "slug": "스마일공인중개사사무소-chuncheon",
+     "name": "에센스부동산공인중개사사무소",
+     "slug": "에센스부동산공인중개사사무소-chuncheon",
      "mentions": 8,
-     "aiCount": 2
-    },
-    {
-     "name": "라인부동산공인중개사사무소",
-     "slug": "라인부동산공인중개사사무소-chuncheon",
-     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-home-remodeling": {
    "question": "춘천 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 37,
    "businesses": [
     {
      "name": "디자인리홈",
      "slug": "디자인리홈-chuncheon",
-     "mentions": 17,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "아늑디자인",
      "slug": "아늑디자인-chuncheon",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 6
     },
     {
@@ -64,12 +64,12 @@
   },
   "services-logistics-moving": {
    "question": "춘천 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 38,
    "businesses": [
     {
      "name": "춘천월드이사",
@@ -80,54 +80,83 @@
     {
      "name": "키다리이사",
      "slug": "키다리이사-chuncheon",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
     },
     {
-     "name": "영광익스프레스",
-     "slug": "영광익스프레스-chuncheon",
-     "mentions": 6,
+     "name": "청년이사",
+     "slug": "청년이사-chuncheon",
+     "mentions": 5,
      "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "춘천 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 56,
    "businesses": [
     {
-     "name": "다온클린",
-     "slug": "다온클린-chuncheon",
-     "mentions": 6,
+     "name": "깔끔하심",
+     "slug": "깔끔하심-chuncheon",
+     "mentions": 5,
      "aiCount": 3
     },
     {
-     "name": "오케이청소",
-     "slug": "오케이청소-chuncheon",
+     "name": "요술빗자루",
+     "slug": "요술빗자루-chuncheon",
      "mentions": 5,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
-     "name": "클린아이",
-     "slug": "클린아이-chuncheon",
+     "name": "다온클린",
+     "slug": "다온클린-chuncheon",
      "mentions": 5,
      "aiCount": 2
     }
    ]
   },
-  "services-health-dental": {
-   "question": "춘천 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "춘천 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 62,
+   "businesses": [
+    {
+     "name": "소울로스터리",
+     "slug": "소울로스터리-chuncheon",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "어스17",
+     "slug": "어스17-chuncheon",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "리버레인",
+     "slug": "리버레인-chuncheon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "춘천 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 39,
    "businesses": [
     {
      "name": "더봄치과의원",
@@ -138,25 +167,25 @@
     {
      "name": "춘천예치과의원",
      "slug": "춘천예치과의원-chuncheon",
-     "mentions": 14,
-     "aiCount": 6
+     "mentions": 13,
+     "aiCount": 5
     },
     {
      "name": "서울부부치과의원",
      "slug": "서울부부치과의원-chuncheon",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 4
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "춘천 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 18,
+   "named": 21,
    "businesses": [
     {
      "name": "우리소아과의원",
@@ -167,51 +196,22 @@
     {
      "name": "심소아청소년과의원",
      "slug": "심소아청소년과의원-chuncheon",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "누누베베소아과의원",
      "slug": "누누베베소아과의원-chuncheon",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "춘천 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 60,
-   "businesses": [
-    {
-     "name": "소울로스터리",
-     "slug": "소울로스터리-chuncheon",
-     "mentions": 19,
-     "aiCount": 6
-    },
-    {
-     "name": "리버레인",
-     "slug": "리버레인-chuncheon",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "어스17",
-     "slug": "어스17-chuncheon",
-     "mentions": 12,
-     "aiCount": 6
     }
    ]
   },
   "services-events-wedding": {
    "question": "춘천 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 14,
@@ -225,54 +225,54 @@
     {
      "name": "미래컨벤션웨딩홀 (춘천)",
      "slug": "미래컨벤션웨딩홀-춘천-chuncheon",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
      "name": "더테라리움 춘천",
      "slug": "더테라리움-춘천-chuncheon",
-     "mentions": 20,
-     "aiCount": 6
+     "mentions": 19,
+     "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "춘천 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 40,
    "businesses": [
     {
      "name": "티아라스튜디오",
      "slug": "티아라스튜디오-chuncheon",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "미소사진관",
      "slug": "미소사진관-chuncheon",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 4
     },
     {
      "name": "사랑이야기 춘천점",
      "slug": "사랑이야기-춘천점-chuncheon",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "춘천 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 56,
    "businesses": [
     {
      "name": "피부114",
@@ -283,80 +283,80 @@
     {
      "name": "그랜드아름다운의원",
      "slug": "그랜드아름다운의원-chuncheon",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "뷰티 오로라엘 본점",
-     "slug": "뷰티-오로라엘-본점-chuncheon",
-     "mentions": 5,
+     "name": "퓨어린의원 춘천점",
+     "slug": "퓨어린의원-춘천점-chuncheon",
+     "mentions": 7,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "춘천 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 51,
+   "businesses": [
+    {
+     "name": "이안테플라워",
+     "slug": "이안테플라워-chuncheon",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "화인꽃농원",
+     "slug": "화인꽃농원-chuncheon",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "하이꽃집",
+     "slug": "하이꽃집-chuncheon",
+     "mentions": 8,
      "aiCount": 4
     }
    ]
   },
   "services-beauty-hair": {
    "question": "춘천 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 63,
    "businesses": [
     {
      "name": "타나헤어",
      "slug": "타나헤어-chuncheon",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
-    },
-    {
-     "name": "제리바버샵 춘천점",
-     "slug": "제리바버샵-춘천점-chuncheon",
-     "mentions": 8,
-     "aiCount": 3
     },
     {
      "name": "제인헤어살롱",
      "slug": "제인헤어살롱-chuncheon",
      "mentions": 8,
      "aiCount": 3
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "춘천 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 51,
-   "businesses": [
-    {
-     "name": "하이꽃집",
-     "slug": "하이꽃집-chuncheon",
-     "mentions": 10,
-     "aiCount": 4
     },
     {
-     "name": "이안테플라워",
-     "slug": "이안테플라워-chuncheon",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "무해",
-     "slug": "무해-chuncheon",
-     "mentions": 8,
+     "name": "샵이엘",
+     "slug": "샵이엘-chuncheon",
+     "mentions": 7,
      "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "춘천 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 19,
@@ -364,7 +364,7 @@
     {
      "name": "미래산부인과의원",
      "slug": "미래산부인과의원-chuncheon",
-     "mentions": 23,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -383,17 +383,23 @@
   },
   "services-care-postpartum": {
    "question": "춘천 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 10,
+   "named": 13,
    "businesses": [
+    {
+     "name": "아름다운산후조리원",
+     "slug": "아름다운산후조리원-chuncheon",
+     "mentions": 18,
+     "aiCount": 6
+    },
     {
      "name": "호산후조리원",
      "slug": "호산후조리원-chuncheon",
-     "mentions": 19,
+     "mentions": 18,
      "aiCount": 5
     },
     {
@@ -401,49 +407,43 @@
      "slug": "미래산후조리원-chuncheon",
      "mentions": 17,
      "aiCount": 5
-    },
-    {
-     "name": "아름다운산후조리원",
-     "slug": "아름다운산후조리원-chuncheon",
-     "mentions": 17,
-     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "춘천 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 36,
+   "named": 32,
    "businesses": [
     {
      "name": "하늘체한의원",
      "slug": "하늘체한의원-chuncheon",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 5
     },
     {
      "name": "후한의원 춘천",
      "slug": "후한의원-춘천-chuncheon",
-     "mentions": 14,
+     "mentions": 16,
      "aiCount": 5
     },
     {
-     "name": "거두리한의원",
-     "slug": "거두리한의원-chuncheon",
-     "mentions": 12,
-     "aiCount": 6
+     "name": "파크경희한의원",
+     "slug": "파크경희한의원-chuncheon",
+     "mentions": 13,
+     "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "춘천 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 58,
@@ -457,22 +457,22 @@
     {
      "name": "춘천 파크푸르지오 어린이집",
      "slug": "춘천-파크푸르지오-어린이집-chuncheon",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 4
     },
     {
-     "name": "퇴계한숲어린이집",
-     "slug": "퇴계한숲어린이집-chuncheon",
-     "mentions": 6,
-     "aiCount": 3
+     "name": "호반어린이집",
+     "slug": "호반어린이집-chuncheon",
+     "mentions": 7,
+     "aiCount": 5
     }
    ]
   },
   "services-pets-vets": {
    "question": "춘천 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 26,
@@ -480,36 +480,36 @@
     {
      "name": "강원대학교 부속동물병원",
      "slug": "강원대학교-부속동물병원-chuncheon",
-     "mentions": 17,
+     "mentions": 19,
+     "aiCount": 5
+    },
+    {
+     "name": "현대동물병원",
+     "slug": "현대동물병원-chuncheon",
+     "mentions": 15,
      "aiCount": 5
     },
     {
      "name": "다온동물의료센터",
      "slug": "다온동물의료센터-chuncheon",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 6
-    },
-    {
-     "name": "더본동물의료센터",
-     "slug": "더본동물의료센터-chuncheon",
-     "mentions": 13,
-     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "춘천 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 47,
    "businesses": [
     {
      "name": "멍군애견",
      "slug": "멍군애견-chuncheon",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
     },
     {
@@ -519,21 +519,21 @@
      "aiCount": 3
     },
     {
-     "name": "다듬",
-     "slug": "다듬-chuncheon",
+     "name": "몽슈펫",
+     "slug": "몽슈펫-chuncheon",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-pets-boarding": {
    "question": "춘천 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 51,
    "businesses": [
     {
      "name": "애견펜션 도그인",
@@ -542,27 +542,27 @@
      "aiCount": 4
     },
     {
-     "name": "도그앤스테이 애견 펜션",
-     "slug": "도그앤스테이-애견-펜션-chuncheon",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
      "name": "춘천애견호텔멍",
      "slug": "춘천애견호텔멍-chuncheon",
      "mentions": 9,
      "aiCount": 4
+    },
+    {
+     "name": "도그앤스테이 애견 펜션",
+     "slug": "도그앤스테이-애견-펜션-chuncheon",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "춘천 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 44,
    "businesses": [
     {
      "name": "소낙스카케어 춘천효자점",
@@ -573,14 +573,14 @@
     {
      "name": "춘천셀프세차장",
      "slug": "춘천셀프세차장-chuncheon",
-     "mentions": 11,
-     "aiCount": 5
+     "mentions": 10,
+     "aiCount": 4
     },
     {
-     "name": "컴인워시 만천점",
-     "slug": "컴인워시-만천점-chuncheon",
-     "mentions": 9,
-     "aiCount": 3
+     "name": "컴인워시 춘천퇴계농공단지점",
+     "slug": "컴인워시-춘천퇴계농공단지점-chuncheon",
+     "mentions": 8,
+     "aiCount": 4
     }
    ]
   }

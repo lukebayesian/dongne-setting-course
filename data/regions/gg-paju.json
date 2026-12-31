@@ -2,16 +2,16 @@
  "slug": "gg-paju",
  "name": "파주시",
  "fullName": "경기도 파주시",
- "collectedAt": "2026-12-25T10:44:29.907Z",
+ "collectedAt": "2026-12-31T00:41:40.911Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "파주 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 80,
+   "named": 73,
    "businesses": [
     {
      "name": "중흥부동산공인중개사사무소",
@@ -22,7 +22,7 @@
     {
      "name": "대우센트럴푸르지오공인중개사사무소",
      "slug": "대우센트럴푸르지오공인중개사사무소-gg-paju",
-     "mentions": 7,
+     "mentions": 8,
      "aiCount": 3
     },
     {
@@ -35,41 +35,41 @@
   },
   "services-home-remodeling": {
    "question": "파주 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 55,
+   "named": 52,
    "businesses": [
     {
      "name": "모던메이크",
      "slug": "모던메이크-gg-paju",
      "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "공간만들기 인테리어 디자인",
-     "slug": "공간만들기-인테리어-디자인-gg-paju",
-     "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "인테리어 디자인 밀알",
      "slug": "인테리어-디자인-밀알-gg-paju",
      "mentions": 7,
      "aiCount": 3
+    },
+    {
+     "name": "공간만들기 인테리어 디자인",
+     "slug": "공간만들기-인테리어-디자인-gg-paju",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-logistics-moving": {
    "question": "파주 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 47,
    "businesses": [
     {
      "name": "스마트이사",
@@ -80,12 +80,12 @@
     {
      "name": "낙타익스프레스",
      "slug": "낙타익스프레스-gg-paju",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 2
     },
     {
-     "name": "다함이사",
-     "slug": "다함이사-gg-paju",
+     "name": "멀티이사",
+     "slug": "멀티이사-gg-paju",
      "mentions": 5,
      "aiCount": 2
     }
@@ -93,17 +93,17 @@
   },
   "services-home-cleaning": {
    "question": "파주 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 45,
    "businesses": [
     {
      "name": "제이엘하우스",
      "slug": "제이엘하우스-gg-paju",
-     "mentions": 11,
+     "mentions": 13,
      "aiCount": 4
     },
     {
@@ -120,14 +120,43 @@
     }
    ]
   },
-  "services-health-dental": {
-   "question": "파주 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "파주 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 59,
+   "named": 68,
+   "businesses": [
+    {
+     "name": "더티트렁크",
+     "slug": "더티트렁크-gg-paju",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "문지리535",
+     "slug": "문지리535-gg-paju",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "앤드테라스",
+     "slug": "앤드테라스-gg-paju",
+     "mentions": 12,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "파주 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 57,
    "businesses": [
     {
      "name": "서울이고운치과",
@@ -142,32 +171,32 @@
      "aiCount": 5
     },
     {
-     "name": "뷰티앤디지털치과병원",
-     "slug": "뷰티앤디지털치과병원-gg-paju",
-     "mentions": 9,
-     "aiCount": 4
+     "name": "운정세브란스치과의원",
+     "slug": "운정세브란스치과의원-gg-paju",
+     "mentions": 11,
+     "aiCount": 5
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "파주 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 26,
    "businesses": [
     {
      "name": "파주미래아동병원",
      "slug": "파주미래아동병원-gg-paju",
-     "mentions": 16,
-     "aiCount": 5
+     "mentions": 18,
+     "aiCount": 6
     },
     {
      "name": "로데오소아청소년과의원",
      "slug": "로데오소아청소년과의원-gg-paju",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 4
     },
     {
@@ -178,43 +207,14 @@
     }
    ]
   },
-  "places-cafes": {
-   "question": "파주 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 63,
-   "businesses": [
-    {
-     "name": "더티트렁크",
-     "slug": "더티트렁크-gg-paju",
-     "mentions": 15,
-     "aiCount": 5
-    },
-    {
-     "name": "문지리535",
-     "slug": "문지리535-gg-paju",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "레드파이프",
-     "slug": "레드파이프-gg-paju",
-     "mentions": 10,
-     "aiCount": 5
-    }
-   ]
-  },
   "services-events-wedding": {
    "question": "파주 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 24,
+   "named": 23,
    "businesses": [
     {
      "name": "퍼스트가든 웨딩홀",
@@ -231,107 +231,84 @@
     {
      "name": "규수당 운정점",
      "slug": "규수당-운정점-gg-paju",
-     "mentions": 16,
+     "mentions": 18,
      "aiCount": 6
     }
    ]
   },
   "services-events-photography": {
    "question": "파주 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 52,
    "businesses": [
     {
      "name": "요즘사진관 파주야당점",
      "slug": "요즘사진관-파주야당점-gg-paju",
      "mentions": 12,
-     "aiCount": 5
+     "aiCount": 4
     },
     {
      "name": "청춘여관 사진관",
      "slug": "청춘여관-사진관-gg-paju",
-     "mentions": 7,
+     "mentions": 9,
      "aiCount": 3
     },
     {
-     "name": "몽하우스 스튜디오",
-     "slug": "몽하우스-스튜디오-gg-paju",
+     "name": "오늘사진관",
+     "slug": "오늘사진관-gg-paju",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "파주 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 63,
    "businesses": [
-    {
-     "name": "피부의시간 파주운정본점",
-     "slug": "피부의시간-파주운정본점-gg-paju",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
-     "name": "리멤버피부과 파주운정점",
-     "slug": "리멤버피부과-파주운정점-gg-paju",
-     "mentions": 6,
-     "aiCount": 2
-    },
     {
      "name": "더진에스테틱",
      "slug": "더진에스테틱-gg-paju",
-     "mentions": 5,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "파주 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 85,
-   "businesses": [
-    {
-     "name": "숨헤어 야당역 포레스트점",
-     "slug": "숨헤어-야당역-포레스트점-gg-paju",
      "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "로엘 바이 아이디헤어 운정점",
-     "slug": "로엘-바이-아이디헤어-운정점-gg-paju",
+     "name": "피부의시간 파주운정본점",
+     "slug": "피부의시간-파주운정본점-gg-paju",
      "mentions": 7,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
-     "name": "숨헤어 운정 헤리티지점",
-     "slug": "숨헤어-운정-헤리티지점-gg-paju",
-     "mentions": 7,
-     "aiCount": 2
+     "name": "수피부과의원",
+     "slug": "수피부과의원-gg-paju",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "파주 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 49,
    "businesses": [
+    {
+     "name": "그랩앤고플라워 운정점",
+     "slug": "그랩앤고플라워-운정점-gg-paju",
+     "mentions": 9,
+     "aiCount": 3
+    },
     {
      "name": "연플라워",
      "slug": "연플라워-gg-paju",
@@ -343,39 +320,62 @@
      "slug": "월화원-파주-꽃집-gg-paju",
      "mentions": 8,
      "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "파주 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 87,
+   "businesses": [
+    {
+     "name": "그레이큐브 운정점",
+     "slug": "그레이큐브-운정점-gg-paju",
+     "mentions": 8,
+     "aiCount": 3
     },
     {
-     "name": "조인폴리아",
-     "slug": "조인폴리아-gg-paju",
-     "mentions": 8,
+     "name": "메이원헤어 야당점",
+     "slug": "메이원헤어-야당점-gg-paju",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "숨헤어 운정 헤리티지점",
+     "slug": "숨헤어-운정-헤리티지점-gg-paju",
+     "mentions": 7,
      "aiCount": 2
     }
    ]
   },
   "services-health-obgyn": {
    "question": "파주 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 25,
+   "named": 21,
    "businesses": [
     {
      "name": "미소래여성병원",
      "slug": "미소래여성병원-gg-paju",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
     },
     {
-     "name": "미래여성의원",
-     "slug": "미래여성의원-gg-paju",
-     "mentions": 18,
-     "aiCount": 6
+     "name": "운정와이즈병원",
+     "slug": "운정와이즈병원-gg-paju",
+     "mentions": 17,
+     "aiCount": 5
     },
     {
-     "name": "운정서울여성의원",
-     "slug": "운정서울여성의원-gg-paju",
+     "name": "장칼리혜진산부인과의원",
+     "slug": "장칼리혜진산부인과의원-gg-paju",
      "mentions": 17,
      "aiCount": 5
     }
@@ -383,12 +383,12 @@
   },
   "services-care-postpartum": {
    "question": "파주 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 17,
+   "named": 16,
    "businesses": [
     {
      "name": "쉼 산후조리원",
@@ -399,157 +399,157 @@
     {
      "name": "뉴아모르 산후조리원",
      "slug": "뉴아모르-산후조리원-gg-paju",
-     "mentions": 19,
+     "mentions": 17,
      "aiCount": 6
     },
     {
      "name": "라벨팜므 산후조리원",
      "slug": "라벨팜므-산후조리원-gg-paju",
-     "mentions": 18,
+     "mentions": 17,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "파주 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 56,
    "businesses": [
     {
      "name": "사랑인한의원 파주운정",
      "slug": "사랑인한의원-파주운정-gg-paju",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 5
-    },
-    {
-     "name": "연결한의원 파주운정",
-     "slug": "연결한의원-파주운정-gg-paju",
-     "mentions": 12,
-     "aiCount": 4
     },
     {
      "name": "일가한의원 파주문산점",
      "slug": "일가한의원-파주문산점-gg-paju",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "미올한의원 파주운정점",
+     "slug": "미올한의원-파주운정점-gg-paju",
      "mentions": 9,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "파주 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 99,
+   "named": 93,
    "businesses": [
     {
-     "name": "시립해담어린이집",
-     "slug": "시립해담어린이집-gg-paju",
-     "mentions": 6,
-     "aiCount": 2
+     "name": "금촌사임당 어린이집",
+     "slug": "금촌사임당-어린이집-gg-paju",
+     "mentions": 7,
+     "aiCount": 5
+    },
+    {
+     "name": "대방선애아이 어린이집",
+     "slug": "대방선애아이-어린이집-gg-paju",
+     "mentions": 5,
+     "aiCount": 3
     },
     {
      "name": "시립이든어린이집",
      "slug": "시립이든어린이집-gg-paju",
      "mentions": 5,
      "aiCount": 3
-    },
-    {
-     "name": "시립금촌어린이집",
-     "slug": "시립금촌어린이집-gg-paju",
-     "mentions": 4,
-     "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "파주 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 45,
    "businesses": [
     {
      "name": "24시 마이동물의료센터",
      "slug": "24시-마이동물의료센터-gg-paju",
-     "mentions": 22,
+     "mentions": 21,
      "aiCount": 6
     },
     {
-     "name": "24시 로엔동물의료센터",
-     "slug": "24시-로엔동물의료센터-gg-paju",
+     "name": "서울하이동물의료센터",
+     "slug": "서울하이동물의료센터-gg-paju",
      "mentions": 10,
-     "aiCount": 4
+     "aiCount": 3
     },
     {
-     "name": "금릉동물의료센터",
-     "slug": "금릉동물의료센터-gg-paju",
-     "mentions": 10,
-     "aiCount": 4
+     "name": "웰니스동물메디컬센터",
+     "slug": "웰니스동물메디컬센터-gg-paju",
+     "mentions": 9,
+     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "파주 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 40,
+   "named": 41,
    "businesses": [
     {
      "name": "이뻐지개",
      "slug": "이뻐지개-gg-paju",
-     "mentions": 12,
+     "mentions": 10,
      "aiCount": 4
     },
     {
      "name": "파주애견미용센터",
      "slug": "파주애견미용센터-gg-paju",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 3
     },
     {
      "name": "그루밍솔루션 운정가람점",
      "slug": "그루밍솔루션-운정가람점-gg-paju",
      "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     }
    ]
   },
   "services-pets-boarding": {
    "question": "파주 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 46,
    "businesses": [
-    {
-     "name": "파주독애견호텔",
-     "slug": "파주독애견호텔-gg-paju",
-     "mentions": 10,
-     "aiCount": 3
-    },
     {
      "name": "탑플라이트",
      "slug": "탑플라이트-gg-paju",
-     "mentions": 9,
+     "mentions": 11,
      "aiCount": 6
     },
     {
-     "name": "놀러오개",
-     "slug": "놀러오개-gg-paju",
+     "name": "파주독애견호텔",
+     "slug": "파주독애견호텔-gg-paju",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "독스테이션",
+     "slug": "독스테이션-gg-paju",
      "mentions": 9,
      "aiCount": 3
     }
@@ -557,12 +557,12 @@
   },
   "services-auto-wash": {
    "question": "파주 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 59,
    "businesses": [
     {
      "name": "골드워시",
@@ -577,10 +577,10 @@
      "aiCount": 4
     },
     {
-     "name": "올댓워시 파주점",
-     "slug": "올댓워시-파주점-gg-paju",
+     "name": "치카치카 팩토리 손세차",
+     "slug": "치카치카-팩토리-손세차-gg-paju",
      "mentions": 9,
-     "aiCount": 5
+     "aiCount": 4
     }
    ]
   }

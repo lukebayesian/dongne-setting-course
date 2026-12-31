@@ -2,119 +2,148 @@
  "slug": "gg-bundang",
  "name": "성남시 분당구",
  "fullName": "경기도 성남시 분당구",
- "collectedAt": "2026-12-25T10:44:29.799Z",
+ "collectedAt": "2026-12-31T00:41:34.957Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "분당 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 64,
-   "businesses": [
-    {
-     "name": "엘리트공인중개사사무소",
-     "slug": "엘리트공인중개사사무소-gg-bundang",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "야탑아이파크공인중개사사무소",
-     "slug": "야탑아이파크공인중개사사무소-gg-bundang",
-     "mentions": 5,
-     "aiCount": 2
-    },
-    {
-     "name": "분당공인중개사사무소",
-     "slug": "분당공인중개사사무소-gg-bundang",
-     "mentions": 4,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-home-remodeling": {
-   "question": "분당 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 59,
-   "businesses": [
-    {
-     "name": "공감디자인",
-     "slug": "공감디자인-gg-bundang",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "MID인테리어",
-     "slug": "mid인테리어-gg-bundang",
-     "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "에끌 인테리어",
-     "slug": "에끌-인테리어-gg-bundang",
-     "mentions": 5,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-home-cleaning": {
-   "question": "분당 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 61,
    "businesses": [
     {
+     "name": "엘리트공인중개사사무소",
+     "slug": "엘리트공인중개사사무소-gg-bundang",
+     "mentions": 7,
+     "aiCount": 2
+    },
+    {
+     "name": "판교다올공인중개사사무소",
+     "slug": "판교다올공인중개사사무소-gg-bundang",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "두리공인중개사사무소",
+     "slug": "두리공인중개사사무소-gg-bundang",
+     "mentions": 5,
+     "aiCount": 2
+    }
+   ]
+  },
+  "services-home-remodeling": {
+   "question": "분당 인테리어 업체 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 67,
+   "businesses": [
+    {
+     "name": "공감디자인",
+     "slug": "공감디자인-gg-bundang",
+     "mentions": 13,
+     "aiCount": 5
+    },
+    {
+     "name": "MID인테리어",
+     "slug": "mid인테리어-gg-bundang",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "에끌 인테리어",
+     "slug": "에끌-인테리어-gg-bundang",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-home-cleaning": {
+   "question": "분당 입주청소 업체 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 57,
+   "businesses": [
+    {
      "name": "온다클린",
      "slug": "온다클린-gg-bundang",
-     "mentions": 6,
+     "mentions": 9,
      "aiCount": 3
     },
     {
      "name": "대찬크린",
      "slug": "대찬크린-gg-bundang",
-     "mentions": 4,
+     "mentions": 3,
      "aiCount": 2
     },
     {
      "name": "블루케어",
      "slug": "블루케어-gg-bundang",
-     "mentions": 4,
+     "mentions": 3,
      "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "분당 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 92,
+   "businesses": [
+    {
+     "name": "K헤밍웨이카페 분당점",
+     "slug": "k헤밍웨이카페-분당점-gg-bundang",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "종화",
+     "slug": "종화-gg-bundang",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "올리떼",
+     "slug": "올리떼-gg-bundang",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-health-dental": {
    "question": "분당 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 63,
+   "named": 58,
    "businesses": [
     {
      "name": "연세위드치과의원",
      "slug": "연세위드치과의원-gg-bundang",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "연세고운미소치과의원",
      "slug": "연세고운미소치과의원-gg-bundang",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     },
     {
-     "name": "밸런스치과병원",
-     "slug": "밸런스치과병원-gg-bundang",
+     "name": "미금세브란스치과의원",
+     "slug": "미금세브란스치과의원-gg-bundang",
      "mentions": 8,
      "aiCount": 3
     }
@@ -122,67 +151,38 @@
   },
   "services-health-pediatrics": {
    "question": "분당 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 49,
    "businesses": [
     {
      "name": "서현365의원",
      "slug": "서현365의원-gg-bundang",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 4
     },
     {
      "name": "연세두리소아청소년과의원",
      "slug": "연세두리소아청소년과의원-gg-bundang",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 5
     },
     {
-     "name": "분당소아청소년과의원",
-     "slug": "분당소아청소년과의원-gg-bundang",
-     "mentions": 12,
-     "aiCount": 6
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "분당 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 91,
-   "businesses": [
-    {
-     "name": "K헤밍웨이카페 분당점",
-     "slug": "k헤밍웨이카페-분당점-gg-bundang",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "종화",
-     "slug": "종화-gg-bundang",
-     "mentions": 6,
-     "aiCount": 3
-    },
-    {
-     "name": "나무사이로 석운",
-     "slug": "나무사이로-석운-gg-bundang",
-     "mentions": 6,
-     "aiCount": 2
+     "name": "푸른숲소아청소년과의원",
+     "slug": "푸른숲소아청소년과의원-gg-bundang",
+     "mentions": 11,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "분당 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 25,
@@ -200,50 +200,50 @@
      "aiCount": 6
     },
     {
-     "name": "라온제나 분당",
-     "slug": "라온제나-분당-gg-bundang",
-     "mentions": 17,
+     "name": "더메리든 (성남 분당 웨딩홀)",
+     "slug": "더메리든-성남-분당-웨딩홀-gg-bundang",
+     "mentions": 16,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "분당 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 43,
    "businesses": [
     {
      "name": "어반사진관",
      "slug": "어반사진관-gg-bundang",
-     "mentions": 13,
-     "aiCount": 4
-    },
-    {
-     "name": "너를담다스튜디오",
-     "slug": "너를담다스튜디오-gg-bundang",
-     "mentions": 10,
+     "mentions": 14,
      "aiCount": 4
     },
     {
      "name": "분당가족사진 상상스튜디오",
      "slug": "분당가족사진-상상스튜디오-gg-bundang",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
+    },
+    {
+     "name": "너를담다스튜디오",
+     "slug": "너를담다스튜디오-gg-bundang",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "분당 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 79,
+   "named": 86,
    "businesses": [
     {
      "name": "라이온미 분당점",
@@ -252,85 +252,85 @@
      "aiCount": 3
     },
     {
+     "name": "톤즈의원 분당",
+     "slug": "톤즈의원-분당-gg-bundang",
+     "mentions": 6,
+     "aiCount": 2
+    },
+    {
      "name": "뷰태에스테틱 분당점",
      "slug": "뷰태에스테틱-분당점-gg-bundang",
-     "mentions": 6,
-     "aiCount": 3
-    },
-    {
-     "name": "스킨앤유 분당점",
-     "slug": "스킨앤유-분당점-gg-bundang",
      "mentions": 5,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "분당 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 74,
-   "businesses": [
-    {
-     "name": "아이디헤어 분당수내점",
-     "slug": "아이디헤어-분당수내점-gg-bundang",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "CHOP헤어 분당점",
-     "slug": "chop헤어-분당점-gg-bundang",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "준오헤어 서현역1호점",
-     "slug": "준오헤어-서현역1호점-gg-bundang",
-     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "분당 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 73,
+   "named": 76,
    "businesses": [
     {
      "name": "꽃블리 분당서현역점",
      "slug": "꽃블리-분당서현역점-gg-bundang",
-     "mentions": 11,
+     "mentions": 12,
+     "aiCount": 3
+    },
+    {
+     "name": "이보플라워",
+     "slug": "이보플라워-gg-bundang",
+     "mentions": 7,
      "aiCount": 3
     },
     {
      "name": "꽃피움분당",
      "slug": "꽃피움분당-gg-bundang",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "분당 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 69,
+   "businesses": [
+    {
+     "name": "아이디헤어 분당수내점",
+     "slug": "아이디헤어-분당수내점-gg-bundang",
+     "mentions": 8,
+     "aiCount": 4
     },
     {
-     "name": "블레스드 플라워마켓",
-     "slug": "블레스드-플라워마켓-gg-bundang",
-     "mentions": 6,
+     "name": "헤어다이아 분당 미금스타점",
+     "slug": "헤어다이아-분당-미금스타점-gg-bundang",
+     "mentions": 7,
+     "aiCount": 4
+    },
+    {
+     "name": "CHOP헤어 분당점",
+     "slug": "chop헤어-분당점-gg-bundang",
+     "mentions": 7,
      "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "분당 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 28,
    "businesses": [
     {
      "name": "분당제일여성병원",
@@ -348,15 +348,15 @@
      "name": "조아산부인과의원",
      "slug": "조아산부인과의원-gg-bundang",
      "mentions": 11,
-     "aiCount": 5
+     "aiCount": 4
     }
    ]
   },
   "services-care-postpartum": {
    "question": "분당 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 26,
@@ -368,61 +368,61 @@
      "aiCount": 6
     },
     {
-     "name": "분당제일 산후조리원",
-     "slug": "분당제일-산후조리원-gg-bundang",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
      "name": "분당차병원 산후조리원",
      "slug": "분당차병원-산후조리원-gg-bundang",
      "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "분당제일 산후조리원",
+     "slug": "분당제일-산후조리원-gg-bundang",
+     "mentions": 16,
      "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "분당 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 51,
    "businesses": [
     {
      "name": "분당삼성한의원",
      "slug": "분당삼성한의원-gg-bundang",
-     "mentions": 9,
+     "mentions": 7,
      "aiCount": 4
+    },
+    {
+     "name": "분당태강한의원",
+     "slug": "분당태강한의원-gg-bundang",
+     "mentions": 7,
+     "aiCount": 3
     },
     {
      "name": "누베베한의원 분당",
      "slug": "누베베한의원-분당-gg-bundang",
      "mentions": 7,
      "aiCount": 2
-    },
-    {
-     "name": "미소로한의원 분당점",
-     "slug": "미소로한의원-분당점-gg-bundang",
-     "mentions": 6,
-     "aiCount": 3
     }
    ]
   },
   "services-care-childcare": {
    "question": "분당 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 70,
+   "named": 83,
    "businesses": [
     {
      "name": "성남숲어린이집",
      "slug": "성남숲어린이집-gg-bundang",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
     },
     {
@@ -441,17 +441,17 @@
   },
   "services-pets-vets": {
    "question": "분당 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 33,
    "businesses": [
     {
      "name": "24시 분당 리더스 동물의료원",
      "slug": "24시-분당-리더스-동물의료원-gg-bundang",
-     "mentions": 20,
+     "mentions": 21,
      "aiCount": 6
     },
     {
@@ -470,9 +470,9 @@
   },
   "services-pets-grooming": {
    "question": "분당 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 36,
@@ -486,36 +486,36 @@
     {
      "name": "살랑살랑 펫미용",
      "slug": "살랑살랑-펫미용-gg-bundang",
-     "mentions": 10,
-     "aiCount": 4
+     "mentions": 9,
+     "aiCount": 5
     },
     {
      "name": "이바우펫 분당애견미용학원",
      "slug": "이바우펫-분당애견미용학원-gg-bundang",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 8,
+     "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "분당 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 57,
+   "named": 59,
    "businesses": [
     {
      "name": "유워시 분당판교센터",
      "slug": "유워시-분당판교센터-gg-bundang",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 5
     },
     {
      "name": "컴인워시 판교점 노터치세차",
      "slug": "컴인워시-판교점-노터치세차-gg-bundang",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 4
     },
     {

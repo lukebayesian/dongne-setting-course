@@ -30,7 +30,8 @@ export function Today({ saved }: { saved: Saved[] }) {
   const [last, setLast] = useState<{ id: string; text: string; before: ProgressMap | undefined; key: number } | null>(null);
   // 오래전에 끝난 코스는 첫 장에 두지 않는다. 모두 끝났으면 가장 최근 코스를 둔다.
   const [id, course] = saved.find(([, c]) => !isOver(c.date, now)) ?? saved[0];
-  const { date, guessed, rows, next } = pageOf(id, course, now);
+  const { date, guessed, rows, late, next } = pageOf(id, course, now);
+  const upcoming = rows.filter((r) => !late.includes(r));
   const dateLabel = COURSES.find((c) => c.slug === id.split("/")[1])?.dateLabel ?? "날짜";
   const rest = saved.filter(([key]) => key !== id);
   const other = todoOf(rest, now);
@@ -78,6 +79,26 @@ export function Today({ saved }: { saved: Saved[] }) {
           </button>
         </p>
       )}
+      {late.length > 0 && (
+        <div className="late">
+          <h3>기한이 지난 할 일 {late.length}가지</h3>
+          <ul className="todo">
+            {late.slice(0, MAX).map((r) => (
+              <Row key={r.leaf} row={r} now={now} onRecord={record} />
+            ))}
+          </ul>
+          {late.length > MAX && (
+            <details>
+              <summary>지난 할 일 {late.length - MAX}가지 더 보기</summary>
+              <ul className="todo">
+                {late.slice(MAX).map((r) => (
+                  <Row key={r.leaf} row={r} now={now} onRecord={record} />
+                ))}
+              </ul>
+            </details>
+          )}
+        </div>
+      )}
       {next ? (
         <p className="nearest">
           가장 가까운 마감은 <Pen>{shortDay(next.day)}</Pen>
@@ -86,7 +107,7 @@ export function Today({ saved }: { saved: Saved[] }) {
           </small>
         </p>
       ) : (
-        <p className="nearest">할 일을 다 마쳤어요.</p>
+        late.length === 0 && <p className="nearest">할 일을 다 마쳤어요.</p>
       )}
       <p className="recorded" role="status">
         {last && (
@@ -107,20 +128,12 @@ export function Today({ saved }: { saved: Saved[] }) {
           </>
         )}
       </p>
-      <h3>할 일 {rows.length}가지</h3>
+      <h3>
+        {late.length > 0 ? "남은 일정" : "할 일"} {upcoming.length}가지
+      </h3>
       <ol className="todo">
-        {rows.map((r) => (
-          <li key={r.leaf} data-late={(r.task && r.day < now) || undefined} data-done={!r.task || undefined}>
-            <b>{monthDay(r.day)}</b>
-            <span>
-              {r.task ? <TaskLink task={r.task} /> : <Link href="/my">{r.label}</Link>}
-              <small>
-                {r.task ? leftText(r.day, now) : "마쳤어요"}
-                {r.task && sinceText(r.task.since, now)}
-              </small>
-            </span>
-            {r.task?.record && <RecordButton task={r.task} onRecord={record} />}
-          </li>
+        {upcoming.map((r) => (
+          <Row key={r.leaf} row={r} now={now} onRecord={record} />
         ))}
       </ol>
       <Link className="primary" href={`/${id}`} prefetch={false}>
@@ -163,6 +176,23 @@ export function Today({ saved }: { saved: Saved[] }) {
         </Link>
       </details>
     </section>
+  );
+}
+
+/** 첫 장의 할 일 한 줄 */
+function Row({ row: r, now, onRecord }: { row: ReturnType<typeof pageOf>["rows"][number]; now: string; onRecord: (task: Task) => void }) {
+  return (
+    <li data-late={(r.task && r.day < now) || undefined} data-done={!r.task || undefined}>
+      <b>{monthDay(r.day)}</b>
+      <span>
+        {r.task ? <TaskLink task={r.task} /> : <Link href="/my">{r.label}</Link>}
+        <small>
+          {r.task ? leftText(r.day, now) : "마쳤어요"}
+          {r.task && sinceText(r.task.since, now)}
+        </small>
+      </span>
+      {r.task?.record && <RecordButton task={r.task} onRecord={onRecord} />}
+    </li>
   );
 }
 
@@ -259,7 +289,7 @@ function NewPlaces({ rows }: { rows: ReturnType<typeof useFresh> }) {
           </Link>
         </p>
       ))}
-      {compared.length + unread.length === 0 && <p>다음 측정이 나오면 알려 드려요.</p>}
+      {compared.length + unread.length === 0 && <p>다음 측정 뒤에 홈을 열면 다시 비교해요.</p>}
     </div>
   );
 }

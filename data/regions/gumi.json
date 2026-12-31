@@ -2,16 +2,16 @@
  "slug": "gumi",
  "name": "구미시",
  "fullName": "경상북도 구미시",
- "collectedAt": "2026-12-25T10:44:30.006Z",
+ "collectedAt": "2026-12-31T00:41:45.542Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "구미 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 60,
+   "named": 57,
    "businesses": [
     {
      "name": "구미JD부동산",
@@ -22,7 +22,7 @@
     {
      "name": "옥계e편한세상 부동산 공인중개사사무소",
      "slug": "옥계e편한세상-부동산-공인중개사사무소-gumi",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 2
     },
     {
@@ -35,13 +35,19 @@
   },
   "services-home-remodeling": {
    "question": "구미 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 50,
+   "named": 51,
    "businesses": [
+    {
+     "name": "지오디자인",
+     "slug": "지오디자인-gumi",
+     "mentions": 14,
+     "aiCount": 5
+    },
     {
      "name": "엠에스플레이스",
      "slug": "엠에스플레이스-gumi",
@@ -49,57 +55,57 @@
      "aiCount": 5
     },
     {
-     "name": "지오디자인",
-     "slug": "지오디자인-gumi",
-     "mentions": 11,
-     "aiCount": 5
-    },
-    {
      "name": "토마토인테리어",
      "slug": "토마토인테리어-gumi",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     }
    ]
   },
   "services-logistics-moving": {
    "question": "구미 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 32,
+   "named": 35,
    "businesses": [
     {
      "name": "다날라 익스프레스 포장이사 구미점",
      "slug": "다날라-익스프레스-포장이사-구미점-gumi",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "구미포장이사 삼성익스프레스",
-     "slug": "구미포장이사-삼성익스프레스-gumi",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 3
     },
     {
      "name": "구미포장이사 모든이사",
      "slug": "구미포장이사-모든이사-gumi",
-     "mentions": 9,
-     "aiCount": 5
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "구미포장이사 삼성익스프레스",
+     "slug": "구미포장이사-삼성익스프레스-gumi",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "구미 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 43,
    "businesses": [
+    {
+     "name": "깡클린",
+     "slug": "깡클린-gumi",
+     "mentions": 12,
+     "aiCount": 5
+    },
     {
      "name": "구미더홈케어",
      "slug": "구미더홈케어-gumi",
@@ -107,24 +113,47 @@
      "aiCount": 4
     },
     {
-     "name": "깡클린",
-     "slug": "깡클린-gumi",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
      "name": "청소랑이사랑",
      "slug": "청소랑이사랑-gumi",
-     "mentions": 6,
+     "mentions": 7,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "구미 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 77,
+   "businesses": [
+    {
+     "name": "모에누베이커리",
+     "slug": "모에누베이커리-gumi",
+     "mentions": 16,
+     "aiCount": 6
+    },
+    {
+     "name": "하스커피",
+     "slug": "하스커피-gumi",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "커피우드",
+     "slug": "커피우드-gumi",
+     "mentions": 10,
      "aiCount": 3
     }
    ]
   },
   "services-health-dental": {
    "question": "구미 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 38,
@@ -142,8 +171,8 @@
      "aiCount": 4
     },
     {
-     "name": "구미365치과의원",
-     "slug": "구미365치과의원-gumi",
+     "name": "구미이튼365치과의원",
+     "slug": "구미이튼365치과의원-gumi",
      "mentions": 12,
      "aiCount": 3
     }
@@ -151,12 +180,12 @@
   },
   "services-health-pediatrics": {
    "question": "구미 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 39,
    "businesses": [
     {
      "name": "구미연합소아청소년과의원",
@@ -167,55 +196,32 @@
     {
      "name": "형곡연합소아청소년과의원",
      "slug": "형곡연합소아청소년과의원-gumi",
-     "mentions": 17,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "옥계연합소아청소년과의원",
      "slug": "옥계연합소아청소년과의원-gumi",
-     "mentions": 14,
+     "mentions": 13,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "구미 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 76,
-   "businesses": [
-    {
-     "name": "모에누베이커리",
-     "slug": "모에누베이커리-gumi",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "커피우드",
-     "slug": "커피우드-gumi",
-     "mentions": 11,
-     "aiCount": 3
-    },
-    {
-     "name": "하스커피",
-     "slug": "하스커피-gumi",
-     "mentions": 10,
-     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "구미 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 29,
+   "named": 28,
    "businesses": [
+    {
+     "name": "BW웨딩",
+     "slug": "bw웨딩-gumi",
+     "mentions": 24,
+     "aiCount": 6
+    },
     {
      "name": "라뷰웨딩컨벤션",
      "slug": "라뷰웨딩컨벤션-gumi",
@@ -223,32 +229,26 @@
      "aiCount": 6
     },
     {
-     "name": "BW웨딩",
-     "slug": "bw웨딩-gumi",
-     "mentions": 23,
-     "aiCount": 6
-    },
-    {
      "name": "델루시아웨딩",
      "slug": "델루시아웨딩-gumi",
-     "mentions": 14,
-     "aiCount": 5
+     "mentions": 10,
+     "aiCount": 4
     }
    ]
   },
   "services-events-photography": {
    "question": "구미 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 52,
    "businesses": [
     {
      "name": "사랑이야기스튜디오 구미점",
      "slug": "사랑이야기스튜디오-구미점-gumi",
-     "mentions": 15,
+     "mentions": 16,
      "aiCount": 5
     },
     {
@@ -258,18 +258,18 @@
      "aiCount": 6
     },
     {
-     "name": "내가찾는사진관 구미점",
-     "slug": "내가찾는사진관-구미점-gumi",
-     "mentions": 8,
-     "aiCount": 3
+     "name": "인동구평사진관",
+     "slug": "인동구평사진관-gumi",
+     "mentions": 7,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "구미 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 61,
@@ -277,57 +277,28 @@
     {
      "name": "아라에스테틱 인동본점",
      "slug": "아라에스테틱-인동본점-gumi",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "오에이에스테틱",
-     "slug": "오에이에스테틱-gumi",
-     "mentions": 6,
-     "aiCount": 3
+     "mentions": 9,
+     "aiCount": 4
     },
     {
      "name": "봉곡동 마실뷰티",
      "slug": "봉곡동-마실뷰티-gumi",
      "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "에이원뷰티",
+     "slug": "에이원뷰티-gumi",
+     "mentions": 6,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "구미 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 78,
-   "businesses": [
-    {
-     "name": "투앤투헤어살롱 구미점",
-     "slug": "투앤투헤어살롱-구미점-gumi",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "오헤어 스튜디오 구미점",
-     "slug": "오헤어-스튜디오-구미점-gumi",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "화미주아티클헤어 문화로점",
-     "slug": "화미주아티클헤어-문화로점-gumi",
-     "mentions": 7,
-     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "구미 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 51,
@@ -347,19 +318,48 @@
     {
      "name": "구미꽃집 카렌",
      "slug": "구미꽃집-카렌-gumi",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 2
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "구미 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 80,
+   "businesses": [
+    {
+     "name": "투앤투헤어살롱 구미점",
+     "slug": "투앤투헤어살롱-구미점-gumi",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "오헤어 스튜디오 구미점",
+     "slug": "오헤어-스튜디오-구미점-gumi",
+     "mentions": 6,
+     "aiCount": 3
+    },
+    {
+     "name": "이비스헤어 본점",
+     "slug": "이비스헤어-본점-gumi",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-health-obgyn": {
    "question": "구미 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 32,
+   "named": 31,
    "businesses": [
     {
      "name": "미리안산부인과의원",
@@ -370,25 +370,25 @@
     {
      "name": "에바마레산부인과의원",
      "slug": "에바마레산부인과의원-gumi",
-     "mentions": 20,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "새봄산부인과의원",
      "slug": "새봄산부인과의원-gumi",
      "mentions": 14,
-     "aiCount": 5
+     "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "구미 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 13,
+   "named": 18,
    "businesses": [
     {
      "name": "그린나래산후조리원",
@@ -399,25 +399,25 @@
     {
      "name": "퀸스베이비산후조리원",
      "slug": "퀸스베이비산후조리원-gumi",
-     "mentions": 24,
+     "mentions": 23,
      "aiCount": 6
     },
     {
-     "name": "새봄산후조리원",
-     "slug": "새봄산후조리원-gumi",
-     "mentions": 20,
+     "name": "해피맘산후조리원",
+     "slug": "해피맘산후조리원-gumi",
+     "mentions": 17,
      "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "구미 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 37,
    "businesses": [
     {
      "name": "설명한의원 구미",
@@ -428,95 +428,95 @@
     {
      "name": "금탑한의원",
      "slug": "금탑한의원-gumi",
-     "mentions": 15,
-     "aiCount": 5
+     "mentions": 18,
+     "aiCount": 6
     },
     {
      "name": "구미수한의원",
      "slug": "구미수한의원-gumi",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "구미 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 64,
+   "named": 61,
    "businesses": [
     {
      "name": "시립금오어린이집",
      "slug": "시립금오어린이집-gumi",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 5
     },
     {
      "name": "숲속늘푸른어린이집",
      "slug": "숲속늘푸른어린이집-gumi",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 10,
+     "aiCount": 4
     },
     {
      "name": "국공립자이더포레어린이집",
      "slug": "국공립자이더포레어린이집-gumi",
-     "mentions": 6,
-     "aiCount": 4
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-pets-vets": {
    "question": "구미 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 27,
+   "named": 24,
    "businesses": [
     {
      "name": "구미TOP동물의료센터",
      "slug": "구미top동물의료센터-gumi",
-     "mentions": 21,
+     "mentions": 23,
      "aiCount": 6
+    },
+    {
+     "name": "구미산동아이엔동물병원",
+     "slug": "구미산동아이엔동물병원-gumi",
+     "mentions": 13,
+     "aiCount": 5
     },
     {
      "name": "라온동물메디컬센터",
      "slug": "라온동물메디컬센터-gumi",
      "mentions": 13,
-     "aiCount": 4
-    },
-    {
-     "name": "구미산동아이엔동물병원",
-     "slug": "구미산동아이엔동물병원-gumi",
-     "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "구미 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 52,
    "businesses": [
+    {
+     "name": "몽클라우드",
+     "slug": "몽클라우드-gumi",
+     "mentions": 11,
+     "aiCount": 4
+    },
     {
      "name": "멍뜰리에",
      "slug": "멍뜰리에-gumi",
      "mentions": 11,
      "aiCount": 3
-    },
-    {
-     "name": "몽클라우드",
-     "slug": "몽클라우드-gumi",
-     "mentions": 8,
-     "aiCount": 4
     },
     {
      "name": "딩동댕펫살롱",
@@ -528,51 +528,51 @@
   },
   "services-pets-boarding": {
    "question": "구미 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 37,
    "businesses": [
     {
-     "name": "쿨쿨펫",
-     "slug": "쿨쿨펫-gumi",
-     "mentions": 11,
-     "aiCount": 4
+     "name": "쿨쿨펫 구미애견호텔",
+     "slug": "쿨쿨펫-구미애견호텔-gumi",
+     "mentions": 10,
+     "aiCount": 3
     },
     {
-     "name": "뽀댕유치원 애견호텔",
-     "slug": "뽀댕유치원-애견호텔-gumi",
-     "mentions": 8,
-     "aiCount": 3
+     "name": "쿨쿨펫",
+     "slug": "쿨쿨펫-gumi",
+     "mentions": 9,
+     "aiCount": 4
     },
     {
      "name": "산동 애견호텔 강아지놀이터",
      "slug": "산동-애견호텔-강아지놀이터-gumi",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "구미 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 54,
    "businesses": [
     {
-     "name": "컴인워시 구미점",
-     "slug": "컴인워시-구미점-gumi",
-     "mentions": 9,
+     "name": "올댓워시 구미점",
+     "slug": "올댓워시-구미점-gumi",
+     "mentions": 12,
      "aiCount": 4
     },
     {
-     "name": "올댓워시 구미점",
-     "slug": "올댓워시-구미점-gumi",
+     "name": "컴인워시 구미점",
+     "slug": "컴인워시-구미점-gumi",
      "mentions": 9,
      "aiCount": 3
     },

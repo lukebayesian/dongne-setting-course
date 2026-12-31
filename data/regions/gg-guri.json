@@ -2,28 +2,28 @@
  "slug": "gg-guri",
  "name": "구리시",
  "fullName": "경기도 구리시",
- "collectedAt": "2026-12-25T10:44:29.847Z",
+ "collectedAt": "2026-12-31T00:41:37.633Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "구리 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 71,
+   "named": 68,
    "businesses": [
+    {
+     "name": "우리공인중개사사무소",
+     "slug": "우리공인중개사사무소-gg-guri",
+     "mentions": 7,
+     "aiCount": 2
+    },
     {
      "name": "구리갈매지산&금강부동산",
      "slug": "구리갈매지산-금강부동산-gg-guri",
      "mentions": 6,
-     "aiCount": 3
-    },
-    {
-     "name": "우리공인중개사사무소",
-     "slug": "우리공인중개사사무소-gg-guri",
-     "mentions": 6,
-     "aiCount": 2
+     "aiCount": 4
     },
     {
      "name": "e편한 단지내 부자 부동산",
@@ -35,86 +35,115 @@
   },
   "services-home-remodeling": {
    "question": "구리 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 64,
    "businesses": [
+    {
+     "name": "여기서해 인테리어",
+     "slug": "여기서해-인테리어-gg-guri",
+     "mentions": 6,
+     "aiCount": 3
+    },
     {
      "name": "노블인테리어",
      "slug": "노블인테리어-gg-guri",
      "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     },
     {
-     "name": "더 트리니티 종합인테리어",
-     "slug": "더-트리니티-종합인테리어-gg-guri",
+     "name": "홈데이바스 구리지점",
+     "slug": "홈데이바스-구리지점-gg-guri",
      "mentions": 5,
-     "aiCount": 3
-    },
-    {
-     "name": "여기서해 인테리어",
-     "slug": "여기서해-인테리어-gg-guri",
-     "mentions": 5,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-home-cleaning": {
    "question": "구리 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 54,
    "businesses": [
     {
-     "name": "굿모닝크린 구리점",
-     "slug": "굿모닝크린-구리점-gg-guri",
+     "name": "청소헤븐",
+     "slug": "청소헤븐-gg-guri",
      "mentions": 6,
      "aiCount": 2
     },
     {
-     "name": "청소헤븐",
-     "slug": "청소헤븐-gg-guri",
-     "mentions": 4,
+     "name": "굿모닝크린 구리점",
+     "slug": "굿모닝크린-구리점-gg-guri",
+     "mentions": 5,
      "aiCount": 2
     },
     {
-     "name": "그리다클린",
-     "slug": "그리다클린-gg-guri",
+     "name": "에코릭스",
+     "slug": "에코릭스-gg-guri",
      "mentions": 4,
      "aiCount": 1
     }
    ]
   },
-  "services-health-dental": {
-   "question": "구리 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "구리 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 65,
    "businesses": [
     {
-     "name": "서울티스치과의원 구리본원",
-     "slug": "서울티스치과의원-구리본원-gg-guri",
-     "mentions": 13,
+     "name": "마루빈",
+     "slug": "마루빈-gg-guri",
+     "mentions": 17,
+     "aiCount": 6
+    },
+    {
+     "name": "레이지데이즈",
+     "slug": "레이지데이즈-gg-guri",
+     "mentions": 12,
      "aiCount": 4
     },
     {
+     "name": "카페비니 아치울점",
+     "slug": "카페비니-아치울점-gg-guri",
+     "mentions": 10,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "구리 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 45,
+   "businesses": [
+    {
      "name": "구리 참조은치과의원",
      "slug": "구리-참조은치과의원-gg-guri",
-     "mentions": 11,
-     "aiCount": 3
+     "mentions": 14,
+     "aiCount": 5
     },
     {
-     "name": "서울에스플러스치과의원 구리",
-     "slug": "서울에스플러스치과의원-구리-gg-guri",
+     "name": "서울티스치과의원 구리본원",
+     "slug": "서울티스치과의원-구리본원-gg-guri",
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "서울이편한치과의원",
+     "slug": "서울이편한치과의원-gg-guri",
      "mentions": 9,
      "aiCount": 3
     }
@@ -122,9 +151,9 @@
   },
   "services-health-pediatrics": {
    "question": "구리 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 25,
@@ -133,12 +162,12 @@
      "name": "푸른소아청소년과의원",
      "slug": "푸른소아청소년과의원-gg-guri",
      "mentions": 19,
-     "aiCount": 6
+     "aiCount": 5
     },
     {
      "name": "갈매아이웰소아청소년과의원",
      "slug": "갈매아이웰소아청소년과의원-gg-guri",
-     "mentions": 15,
+     "mentions": 17,
      "aiCount": 6
     },
     {
@@ -149,77 +178,48 @@
     }
    ]
   },
-  "places-cafes": {
-   "question": "구리 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 61,
-   "businesses": [
-    {
-     "name": "마루빈",
-     "slug": "마루빈-gg-guri",
-     "mentions": 16,
-     "aiCount": 6
-    },
-    {
-     "name": "카페비니 아치울점",
-     "slug": "카페비니-아치울점-gg-guri",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "레이지데이즈",
-     "slug": "레이지데이즈-gg-guri",
-     "mentions": 10,
-     "aiCount": 4
-    }
-   ]
-  },
   "services-events-wedding": {
    "question": "구리 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 17,
+   "named": 21,
    "businesses": [
     {
      "name": "아르비아 웨딩홀 (구리)",
      "slug": "아르비아-웨딩홀-구리-gg-guri",
-     "mentions": 12,
+     "mentions": 18,
      "aiCount": 6
     },
     {
      "name": "아르비아웨딩홀",
      "slug": "아르비아웨딩홀-gg-guri",
-     "mentions": 11,
+     "mentions": 6,
      "aiCount": 6
     },
     {
-     "name": "파로스컨벤션",
-     "slug": "파로스컨벤션-gg-guri",
+     "name": "파로스컨벤션 (다산)",
+     "slug": "파로스컨벤션-다산-gg-guri",
      "mentions": 6,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   },
   "services-events-photography": {
    "question": "구리 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 35,
+   "named": 34,
    "businesses": [
     {
      "name": "나담스튜디오 구리인창점",
      "slug": "나담스튜디오-구리인창점-gg-guri",
-     "mentions": 19,
+     "mentions": 20,
      "aiCount": 6
     },
     {
@@ -231,16 +231,16 @@
     {
      "name": "구리이미지샷사진관",
      "slug": "구리이미지샷사진관-gg-guri",
-     "mentions": 17,
+     "mentions": 16,
      "aiCount": 6
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "구리 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 50,
@@ -252,57 +252,34 @@
      "aiCount": 4
     },
     {
-     "name": "라보떼 에스테틱 인창동",
-     "slug": "라보떼-에스테틱-인창동-gg-guri",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
      "name": "에스테틱진 구리역점",
      "slug": "에스테틱진-구리역점-gg-guri",
-     "mentions": 8,
-     "aiCount": 3
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "구리 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 56,
-   "businesses": [
-    {
-     "name": "준오헤어 모다아울렛구리남양주점",
-     "slug": "준오헤어-모다아울렛구리남양주점-gg-guri",
-     "mentions": 15,
-     "aiCount": 4
-    },
-    {
-     "name": "드로시아 구리역점",
-     "slug": "드로시아-구리역점-gg-guri",
-     "mentions": 10,
-     "aiCount": 3
-    },
-    {
-     "name": "수아하다 구리점",
-     "slug": "수아하다-구리점-gg-guri",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
+    },
+    {
+     "name": "미래앤스킨케어",
+     "slug": "미래앤스킨케어-gg-guri",
+     "mentions": 6,
+     "aiCount": 5
     }
    ]
   },
   "services-events-florists": {
    "question": "구리 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 40,
    "businesses": [
+    {
+     "name": "플라워예담",
+     "slug": "플라워예담-gg-guri",
+     "mentions": 13,
+     "aiCount": 4
+    },
     {
      "name": "플라워가든송령 롯데백화점 구리점",
      "slug": "플라워가든송령-롯데백화점-구리점-gg-guri",
@@ -310,24 +287,47 @@
      "aiCount": 5
     },
     {
-     "name": "플라워예담",
-     "slug": "플라워예담-gg-guri",
-     "mentions": 11,
-     "aiCount": 4
-    },
-    {
      "name": "이승현플라워",
      "slug": "이승현플라워-gg-guri",
      "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "구리 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 53,
+   "businesses": [
+    {
+     "name": "준오헤어 모다아울렛구리남양주점",
+     "slug": "준오헤어-모다아울렛구리남양주점-gg-guri",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "수아하다 구리점",
+     "slug": "수아하다-구리점-gg-guri",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "에이바헤어 구리토평점",
+     "slug": "에이바헤어-구리토평점-gg-guri",
+     "mentions": 9,
      "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "구리 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 14,
@@ -335,36 +335,36 @@
     {
      "name": "마리본산부인과의원",
      "slug": "마리본산부인과의원-gg-guri",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "애플산부인과의원 구리점",
      "slug": "애플산부인과의원-구리점-gg-guri",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "한양대학교구리병원",
      "slug": "한양대학교구리병원-gg-guri",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     }
    ]
   },
   "services-care-postpartum": {
    "question": "구리 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 14,
+   "named": 16,
    "businesses": [
     {
      "name": "마리본 산후조리원",
      "slug": "마리본-산후조리원-gg-guri",
-     "mentions": 21,
+     "mentions": 22,
      "aiCount": 6
     },
     {
@@ -374,18 +374,18 @@
      "aiCount": 6
     },
     {
-     "name": "마더러브산후조리원",
-     "slug": "마더러브산후조리원-gg-guri",
-     "mentions": 12,
-     "aiCount": 5
+     "name": "리베산후조리원 구리점",
+     "slug": "리베산후조리원-구리점-gg-guri",
+     "mentions": 15,
+     "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "구리 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 30,
@@ -393,28 +393,28 @@
     {
      "name": "구리 든든한의원",
      "slug": "구리-든든한의원-gg-guri",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 6
+    },
+    {
+     "name": "온나래한의원",
+     "slug": "온나래한의원-gg-guri",
+     "mentions": 13,
+     "aiCount": 5
     },
     {
      "name": "구리 올바디한의원",
      "slug": "구리-올바디한의원-gg-guri",
      "mentions": 12,
      "aiCount": 5
-    },
-    {
-     "name": "온나래한의원",
-     "slug": "온나래한의원-gg-guri",
-     "mentions": 11,
-     "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "구리 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 24,
@@ -428,25 +428,25 @@
     {
      "name": "래플즈동물병원",
      "slug": "래플즈동물병원-gg-guri",
-     "mentions": 15,
+     "mentions": 14,
      "aiCount": 5
     },
     {
      "name": "안심동물의료센터",
      "slug": "안심동물의료센터-gg-guri",
      "mentions": 12,
-     "aiCount": 5
+     "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "구리 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 47,
    "businesses": [
     {
      "name": "모락 애견미용실",
@@ -457,43 +457,43 @@
     {
      "name": "갈매 다드멍",
      "slug": "갈매-다드멍-gg-guri",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "라앤도그",
-     "slug": "라앤도그-gg-guri",
-     "mentions": 9,
+     "name": "부티나개",
+     "slug": "부티나개-gg-guri",
+     "mentions": 8,
      "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "구리 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 37,
    "businesses": [
     {
      "name": "유워시 셀프세차 구리점",
      "slug": "유워시-셀프세차-구리점-gg-guri",
-     "mentions": 14,
+     "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "워시존 구리인창점",
      "slug": "워시존-구리인창점-gg-guri",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 4
     },
     {
-     "name": "컴인워시 구리토평점",
-     "slug": "컴인워시-구리토평점-gg-guri",
+     "name": "88손세차",
+     "slug": "88손세차-gg-guri",
      "mentions": 9,
-     "aiCount": 4
+     "aiCount": 3
     }
    ]
   }

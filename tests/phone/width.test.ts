@@ -138,8 +138,11 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
 
       await page.goto(base, { waitUntil: "networkidle" });
       assert.equal(await page.locator(".when input").inputValue(), date, "저장한 날짜");
-      assert.equal(await page.locator(".notebook > .todo > li").count(), 7, "할 일 7가지");
-      for (const selector of [".when", ".nearest"]) await inFirstScreen(page, selector);
+      assert.equal(await page.locator(".notebook > .todo > li, .late li").count(), 7, "할 일 7가지");
+      // 기한이 지난 일이 있으면 그것이 가장 가까운 마감보다 위에 온다.
+      const late = await page.locator(".late li").count();
+      for (const selector of [".when", late > 0 ? ".late li" : ".nearest"]) await inFirstScreen(page, selector);
+      if (late > 0) assert.ok((await page.locator(".late").boundingBox())!.y < (await page.locator(".nearest").boundingBox())!.y);
       assert.ok(!(await page.locator(".saved-list").isVisible()), "저장한 코스는 한 줄로 접혀 있다");
       await page.locator(".shelf summary").click();
       assert.deepEqual(await tooWide(page), [], "펼친 수첩");
@@ -149,7 +152,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
     // 가장 작은 휴대폰에서는 버튼까지 담으면 글자가 너무 작아져, 제목과 핵심 결과까지만 확인한다.
     test(`${phone.name} ${phone.width}px: 첫 화면에 제목, 핵심 결과${phone.width > 320 ? ", 버튼이" : "가"} 함께 보인다`, async () => {
       const page = await open(phone, "/");
-      for (const selector of ["h1", ".duo", ...(phone.width > 320 ? [".fact .primary"] : [])]) await inFirstScreen(page, selector);
+      for (const selector of [".nationwide h1", ".duo", ...(phone.width > 320 ? [".fact .primary"] : [])]) await inFirstScreen(page, selector);
       await page.context().close();
     });
   }

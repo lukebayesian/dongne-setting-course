@@ -2,45 +2,74 @@
  "slug": "seoul-gwanak",
  "name": "관악구",
  "fullName": "서울특별시 관악구",
- "collectedAt": "2026-12-25T10:44:30.233Z",
+ "collectedAt": "2026-12-31T00:43:30.136Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "신림 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 45,
+   "named": 50,
    "businesses": [
     {
      "name": "집공략TV공인중개사사무소",
      "slug": "집공략tv공인중개사사무소-seoul-gwanak",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 3
     },
     {
      "name": "따뜻한공인중개사사무소",
      "slug": "따뜻한공인중개사사무소-seoul-gwanak",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     },
     {
      "name": "체크부동산공인중개사사무소",
      "slug": "체크부동산공인중개사사무소-seoul-gwanak",
-     "mentions": 9,
-     "aiCount": 3
+     "mentions": 8,
+     "aiCount": 2
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "신림 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 64,
+   "businesses": [
+    {
+     "name": "디자이너리 카페",
+     "slug": "디자이너리-카페-seoul-gwanak",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "폼앤노말",
+     "slug": "폼앤노말-seoul-gwanak",
+     "mentions": 14,
+     "aiCount": 6
+    },
+    {
+     "name": "블러커피",
+     "slug": "블러커피-seoul-gwanak",
+     "mentions": 11,
+     "aiCount": 5
     }
    ]
   },
   "services-health-dental": {
    "question": "신림 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 33,
+   "named": 32,
    "businesses": [
     {
      "name": "서울열린치과",
@@ -51,54 +80,25 @@
     {
      "name": "연세미래치과의원",
      "slug": "연세미래치과의원-seoul-gwanak",
-     "mentions": 16,
+     "mentions": 18,
      "aiCount": 5
     },
     {
      "name": "서울오늘플란트치과의원",
      "slug": "서울오늘플란트치과의원-seoul-gwanak",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "신림 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 66,
-   "businesses": [
-    {
-     "name": "디자이너리 카페",
-     "slug": "디자이너리-카페-seoul-gwanak",
-     "mentions": 19,
-     "aiCount": 6
-    },
-    {
-     "name": "폼앤노말",
-     "slug": "폼앤노말-seoul-gwanak",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "블러커피",
-     "slug": "블러커피-seoul-gwanak",
-     "mentions": 9,
-     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "신림 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 24,
+   "named": 27,
    "businesses": [
     {
      "name": "그레이스파티",
@@ -109,7 +109,7 @@
     {
      "name": "런던웨딩프라자",
      "slug": "런던웨딩프라자-seoul-gwanak",
-     "mentions": 10,
+     "mentions": 12,
      "aiCount": 5
     },
     {
@@ -122,23 +122,23 @@
   },
   "services-events-photography": {
    "question": "신림 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 37,
+   "named": 36,
    "businesses": [
-    {
-     "name": "시안사진관 신림점",
-     "slug": "시안사진관-신림점-seoul-gwanak",
-     "mentions": 11,
-     "aiCount": 5
-    },
     {
      "name": "본스튜디오",
      "slug": "본스튜디오-seoul-gwanak",
-     "mentions": 11,
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "시안사진관 신림점",
+     "slug": "시안사진관-신림점-seoul-gwanak",
+     "mentions": 10,
      "aiCount": 4
     },
     {
@@ -151,17 +151,17 @@
   },
   "services-beauty-skincare": {
    "question": "신림 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 39,
    "businesses": [
     {
      "name": "장지영코스메틱",
      "slug": "장지영코스메틱-seoul-gwanak",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 4
     },
     {
@@ -178,48 +178,25 @@
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "신림 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 45,
-   "businesses": [
-    {
-     "name": "이철헤어커커 신림점",
-     "slug": "이철헤어커커-신림점-seoul-gwanak",
-     "mentions": 11,
-     "aiCount": 5
-    },
-    {
-     "name": "준오헤어 신림역1호점",
-     "slug": "준오헤어-신림역1호점-seoul-gwanak",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "박승철헤어스투디오 신림점",
-     "slug": "박승철헤어스투디오-신림점-seoul-gwanak",
-     "mentions": 8,
-     "aiCount": 4
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "신림 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 41,
    "businesses": [
     {
      "name": "두두플라워",
      "slug": "두두플라워-seoul-gwanak",
-     "mentions": 11,
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "꽃서림",
+     "slug": "꽃서림-seoul-gwanak",
+     "mentions": 9,
      "aiCount": 4
     },
     {
@@ -227,10 +204,33 @@
      "slug": "아뜰리에다다-seoul-gwanak",
      "mentions": 9,
      "aiCount": 4
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "신림 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 48,
+   "businesses": [
+    {
+     "name": "이철헤어커커 신림점",
+     "slug": "이철헤어커커-신림점-seoul-gwanak",
+     "mentions": 12,
+     "aiCount": 5
     },
     {
-     "name": "꽃서림",
-     "slug": "꽃서림-seoul-gwanak",
+     "name": "에이바헤어 신림역점",
+     "slug": "에이바헤어-신림역점-seoul-gwanak",
+     "mentions": 8,
+     "aiCount": 5
+    },
+    {
+     "name": "헤어더뷰 신림점",
+     "slug": "헤어더뷰-신림점-seoul-gwanak",
      "mentions": 8,
      "aiCount": 4
     }
@@ -238,12 +238,12 @@
   },
   "services-health-obgyn": {
    "question": "신림 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 19,
+   "named": 18,
    "businesses": [
     {
      "name": "애플산부인과의원 신림점",
@@ -254,25 +254,25 @@
     {
      "name": "신림라움산부인과의원",
      "slug": "신림라움산부인과의원-seoul-gwanak",
-     "mentions": 13,
-     "aiCount": 6
+     "mentions": 12,
+     "aiCount": 5
     },
     {
      "name": "리즈산부인과의원",
      "slug": "리즈산부인과의원-seoul-gwanak",
-     "mentions": 11,
+     "mentions": 12,
      "aiCount": 4
     }
    ]
   },
   "services-health-oriental": {
    "question": "신림 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 23,
+   "named": 25,
    "businesses": [
     {
      "name": "자연과한의원 신림점",
@@ -283,7 +283,7 @@
     {
      "name": "청구경희한의원 신림점",
      "slug": "청구경희한의원-신림점-seoul-gwanak",
-     "mentions": 14,
+     "mentions": 15,
      "aiCount": 6
     },
     {
@@ -296,13 +296,19 @@
   },
   "services-pets-vets": {
    "question": "신림 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 18,
+   "named": 17,
    "businesses": [
+    {
+     "name": "신림종합동물병원",
+     "slug": "신림종합동물병원-seoul-gwanak",
+     "mentions": 17,
+     "aiCount": 6
+    },
     {
      "name": "이로동물의료센터 (신림)",
      "slug": "이로동물의료센터-신림-seoul-gwanak",
@@ -312,25 +318,19 @@
     {
      "name": "세계로동물의료센터 (신림)",
      "slug": "세계로동물의료센터-신림-seoul-gwanak",
-     "mentions": 16,
-     "aiCount": 5
-    },
-    {
-     "name": "신림종합동물병원",
-     "slug": "신림종합동물병원-seoul-gwanak",
      "mentions": 15,
-     "aiCount": 6
+     "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "신림 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 37,
+   "named": 38,
    "businesses": [
     {
      "name": "아름다울개",
@@ -341,8 +341,8 @@
     {
      "name": "이바우펫 신림 애견미용학원",
      "slug": "이바우펫-신림-애견미용학원-seoul-gwanak",
-     "mentions": 12,
-     "aiCount": 4
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "도그넷애견미용실",

@@ -4,12 +4,13 @@ import { join } from "node:path";
 import { cache } from "react";
 import { COURSES, planSteps, type CourseDef, type StepDef } from "./courses";
 import { difference, placeNames, type Between } from "./between";
-import { benchmark, contrast, extremes, findFacts, spreadOf, standout, tally, type Benchmark, type Fact, type Standout } from "./facts";
+import { benchmark, contrast, extremes, findFacts, spreadOf, standout, type Benchmark, type Fact, type Standout } from "./facts";
 import type { Business, LeafData, RegionData } from "./genrank";
 import type { Comparable } from "./changes";
 import { peekLeaves, peekRecent, readLeaves } from "./live";
 import { displayName } from "./regions";
 import { compareHash, placePath } from "./share";
+import { nationwide } from "./tally";
 
 const DIR = join(process.cwd(), "data", "regions");
 
@@ -155,10 +156,13 @@ export async function getBetween(courseSlug: string, fromSlug: string, toSlug: s
 
 /** 저장본에서 고른 뒤 이번 측정으로 다시 견줄 질문의 수. 질문마다 두 동네를 읽는다. */
 const CONTENDERS = 3;
+/** 홈의 대표 질문. 두 동네를 견줄 수 있으면 이것을, 아니면 차이가 가장 큰 질문을 보여 준다. */
+const LEAD = "services-events-photography";
+const leadFirst = (a: { leaf: string }, b: { leaf: string }) => Number(b.leaf === LEAD) - Number(a.leaf === LEAD);
 type Pair = { leaf: string; high: { region: string; data: LeafData }; low: { region: string; data: LeafData } };
 let pairs: Pair[] | undefined;
 
-/** 동네 사이의 차이가 큰 질문부터. 부산 전체처럼 넓은 지역은 답이 갈리기 쉬워 빼고, 시·구끼리만 견준다. */
+/** 대표 질문, 그다음 동네 사이의 차이가 큰 질문부터. 부산 전체처럼 넓은 지역은 답이 갈리기 쉬워 빼고, 시·구끼리만 견준다. */
 function getPairs(): Pair[] {
   if (pairs) return pairs;
   const byLeaf = new Map<string, { region: string; data: LeafData }[]>();
@@ -171,7 +175,7 @@ function getPairs(): Pair[] {
     const e = extremes(regions);
     return e ? [{ leaf, ...e }] : [];
   });
-  found.sort((a, b) => spreadOf(b.high.data, b.low.data) - spreadOf(a.high.data, a.low.data));
+  found.sort((a, b) => leadFirst(a, b) || spreadOf(b.high.data, b.low.data) - spreadOf(a.high.data, a.low.data));
   if (process.env.NODE_ENV === "production") pairs = found;
   return found;
 }
@@ -179,23 +183,25 @@ function getPairs(): Pair[] {
 function pickContrast(list: Pair[]) {
   const [best] = list
     .flatMap((p) => contrast(p.leaf, p.high, p.low, othersOf(p.high.region, p.leaf)) ?? [])
-    .sort((a, b) => b.high.top.mentions / b.high.asked - b.low.top.mentions / b.low.asked - (a.high.top.mentions / a.high.asked - a.low.top.mentions / a.low.asked));
+    .sort((a, b) => leadFirst(a, b) || b.high.top.mentions / b.high.asked - b.low.top.mentions / b.low.asked - (a.high.top.mentions / a.high.asked - a.low.top.mentions / a.low.asked));
   if (!best) return null;
   // 답이 모인 동네는 그 업체를 확인하고, 갈린 동네는 후보를 나란히 비교하게 한다.
   const course = getRegions().find((r) => r.region.slug === best.low.region)?.courses.find((c) => c.steps.some((s) => s.leaf === best.leaf));
   const count = list.find((p) => p.leaf === best.leaf)!.low.data.businesses.length;
   return {
     data: best,
-    tally: tally(getRegions().flatMap((r) => r.region.leaves[best.leaf] ?? []), best.high.week),
     check: placePath(best.high.top.slug, best.leaf),
     compare: course && count > 1 ? { href: `/${best.low.region}/${course.slug}${compareHash(best.leaf)}`, count } : null,
   };
 }
 
+/** 첫 화면 맨 위의 전국 집계. 저장본만 세므로 이번 측정을 기다리지 않는다. */
+export const getNationwide = () => nationwide(getRegions().map((r) => r.region));
+
 /** 홈의 대표 사실, 저장본만으로 고른 것 */
 export const getStoredContrast = () => pickContrast(getPairs());
 
-/** 홈의 대표 사실. 저장본에서 차이가 큰 질문 몇 개를 이번 측정으로 다시 읽고, 그 가운데 차이가 가장 큰 것을 고른다. */
+/** 홈의 대표 사실. 대표 질문과 저장본에서 차이가 큰 질문 몇 개를 이번 측정으로 다시 읽고, 대표 질문을 견줄 수 없으면 차이가 가장 큰 것을 고른다. */
 export async function getContrast() {
   const now = await Promise.all(
     getPairs().slice(0, CONTENDERS).map(async ({ leaf, high, low }) => {

@@ -2,74 +2,74 @@
  "slug": "gangneung",
  "name": "강릉시",
  "fullName": "강원특별자치도 강릉시",
- "collectedAt": "2026-12-25T10:44:29.752Z",
+ "collectedAt": "2026-12-31T00:41:32.326Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "강릉 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 75,
+   "named": 71,
    "businesses": [
     {
      "name": "강릉 믿음가부동산 공인중개사사무소",
      "slug": "강릉-믿음가부동산-공인중개사사무소-gangneung",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "으뜸공인중개사사무소",
-     "slug": "으뜸공인중개사사무소-gangneung",
+     "name": "일타부동산공인중개사사무소",
+     "slug": "일타부동산공인중개사사무소-gangneung",
      "mentions": 5,
-     "aiCount": 2
+     "aiCount": 3
     },
     {
-     "name": "강릉롯데캐슬시그니처단지 부동산",
-     "slug": "강릉롯데캐슬시그니처단지-부동산-gangneung",
+     "name": "강릉더키움공인중개사사무소",
+     "slug": "강릉더키움공인중개사사무소-gangneung",
      "mentions": 4,
-     "aiCount": 3
+     "aiCount": 2
     }
    ]
   },
   "services-home-remodeling": {
    "question": "강릉 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 59,
    "businesses": [
     {
      "name": "이엔아이건축인테리어",
      "slug": "이엔아이건축인테리어-gangneung",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 6
     },
     {
      "name": "디자인다다",
      "slug": "디자인다다-gangneung",
-     "mentions": 12,
+     "mentions": 10,
      "aiCount": 5
     },
     {
-     "name": "한샘리하우스 건디자인대리점",
-     "slug": "한샘리하우스-건디자인대리점-gangneung",
-     "mentions": 8,
-     "aiCount": 3
+     "name": "디자인26 강릉점",
+     "slug": "디자인26-강릉점-gangneung",
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-logistics-moving": {
    "question": "강릉 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 42,
    "businesses": [
     {
      "name": "골드익스프레스",
@@ -80,142 +80,148 @@
     {
      "name": "강릉이사박사",
      "slug": "강릉이사박사-gangneung",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 4
     },
     {
      "name": "강릉율곡이사",
      "slug": "강릉율곡이사-gangneung",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "강릉 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 65,
+   "named": 54,
    "businesses": [
-    {
-     "name": "황금빗자루 (강릉점)",
-     "slug": "황금빗자루-강릉점-gangneung",
-     "mentions": 7,
-     "aiCount": 4
-    },
     {
      "name": "모두클린",
      "slug": "모두클린-gangneung",
-     "mentions": 4,
+     "mentions": 6,
      "aiCount": 2
     },
     {
      "name": "크리크린",
      "slug": "크리크린-gangneung",
-     "mentions": 4,
+     "mentions": 6,
      "aiCount": 2
+    },
+    {
+     "name": "황금빗자루 (강릉점)",
+     "slug": "황금빗자루-강릉점-gangneung",
+     "mentions": 5,
+     "aiCount": 3
+    }
+   ]
+  },
+  "places-cafes": {
+   "question": "강릉 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 59,
+   "businesses": [
+    {
+     "name": "보사노바 커피로스터스 강릉점",
+     "slug": "보사노바-커피로스터스-강릉점-gangneung",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "테라로사 커피공장",
+     "slug": "테라로사-커피공장-gangneung",
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "카페 툇마루",
+     "slug": "카페-툇마루-gangneung",
+     "mentions": 13,
+     "aiCount": 6
     }
    ]
   },
   "services-health-dental": {
    "question": "강릉 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 43,
+   "named": 42,
    "businesses": [
     {
      "name": "그랜드치과의원",
      "slug": "그랜드치과의원-gangneung",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 5
-    },
-    {
-     "name": "강원대학교 치과병원",
-     "slug": "강원대학교-치과병원-gangneung",
-     "mentions": 11,
-     "aiCount": 4
     },
     {
      "name": "로이스치과의원",
      "slug": "로이스치과의원-gangneung",
-     "mentions": 10,
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "아라치과의원",
+     "slug": "아라치과의원-gangneung",
+     "mentions": 11,
      "aiCount": 5
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "강릉 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 20,
+   "named": 19,
    "businesses": [
     {
      "name": "아이앤맘소아청소년과의원",
      "slug": "아이앤맘소아청소년과의원-gangneung",
-     "mentions": 24,
+     "mentions": 23,
      "aiCount": 6
     },
     {
      "name": "도담도담소아과의원",
      "slug": "도담도담소아과의원-gangneung",
-     "mentions": 19,
+     "mentions": 22,
      "aiCount": 6
     },
     {
      "name": "파란소아청소년과의원",
      "slug": "파란소아청소년과의원-gangneung",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "강릉 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 62,
-   "businesses": [
-    {
-     "name": "보사노바 커피로스터스 강릉점",
-     "slug": "보사노바-커피로스터스-강릉점-gangneung",
-     "mentions": 19,
-     "aiCount": 6
-    },
-    {
-     "name": "테라로사 커피공장",
-     "slug": "테라로사-커피공장-gangneung",
-     "mentions": 15,
-     "aiCount": 6
-    },
-    {
-     "name": "카페 툇마루",
-     "slug": "카페-툇마루-gangneung",
-     "mentions": 12,
-     "aiCount": 6
     }
    ]
   },
   "services-events-wedding": {
    "question": "강릉 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 22,
    "businesses": [
+    {
+     "name": "세인트컨벤션웨딩 (강릉)",
+     "slug": "세인트컨벤션웨딩-강릉-gangneung",
+     "mentions": 21,
+     "aiCount": 6
+    },
     {
      "name": "벨리시모웨딩컨벤션 (강릉)",
      "slug": "벨리시모웨딩컨벤션-강릉-gangneung",
@@ -223,38 +229,32 @@
      "aiCount": 5
     },
     {
-     "name": "세인트컨벤션웨딩 (강릉)",
-     "slug": "세인트컨벤션웨딩-강릉-gangneung",
-     "mentions": 20,
-     "aiCount": 5
-    },
-    {
-     "name": "세인트존스호텔",
-     "slug": "세인트존스호텔-gangneung",
-     "mentions": 11,
-     "aiCount": 4
+     "name": "씨마크 호텔 (강릉의 호텔)",
+     "slug": "씨마크-호텔-강릉의-호텔-gangneung",
+     "mentions": 10,
+     "aiCount": 3
     }
    ]
   },
   "services-events-photography": {
    "question": "강릉 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 37,
+   "named": 41,
    "businesses": [
     {
      "name": "충만한사진관",
      "slug": "충만한사진관-gangneung",
-     "mentions": 19,
+     "mentions": 17,
      "aiCount": 6
     },
     {
      "name": "강릉이작가야사진관",
      "slug": "강릉이작가야사진관-gangneung",
-     "mentions": 12,
+     "mentions": 11,
      "aiCount": 5
     },
     {
@@ -267,67 +267,38 @@
   },
   "services-beauty-skincare": {
    "question": "강릉 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 51,
    "businesses": [
     {
      "name": "고율에스테틱",
      "slug": "고율에스테틱-gangneung",
-     "mentions": 10,
+     "mentions": 14,
      "aiCount": 5
-    },
-    {
-     "name": "화사한뷰티어겐",
-     "slug": "화사한뷰티어겐-gangneung",
-     "mentions": 8,
-     "aiCount": 3
     },
     {
      "name": "타토아의원 강릉점",
      "slug": "타토아의원-강릉점-gangneung",
-     "mentions": 8,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "강릉 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 65,
-   "businesses": [
-    {
-     "name": "에코레비헤어앤스파 강릉점",
-     "slug": "에코레비헤어앤스파-강릉점-gangneung",
-     "mentions": 17,
-     "aiCount": 6
+     "mentions": 9,
+     "aiCount": 3
     },
     {
-     "name": "살롱에이 강릉점",
-     "slug": "살롱에이-강릉점-gangneung",
-     "mentions": 13,
-     "aiCount": 6
-    },
-    {
-     "name": "그로잉살롱",
-     "slug": "그로잉살롱-gangneung",
-     "mentions": 7,
-     "aiCount": 4
+     "name": "화사한뷰티어겐",
+     "slug": "화사한뷰티어겐-gangneung",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   },
   "services-events-florists": {
    "question": "강릉 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 35,
@@ -341,22 +312,51 @@
     {
      "name": "꽃생각",
      "slug": "꽃생각-gangneung",
-     "mentions": 16,
+     "mentions": 17,
      "aiCount": 5
     },
     {
      "name": "모카트리",
      "slug": "모카트리-gangneung",
-     "mentions": 15,
+     "mentions": 14,
      "aiCount": 5
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "강릉 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 62,
+   "businesses": [
+    {
+     "name": "에코레비헤어앤스파 강릉점",
+     "slug": "에코레비헤어앤스파-강릉점-gangneung",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "살롱에이 강릉점",
+     "slug": "살롱에이-강릉점-gangneung",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "그로잉살롱",
+     "slug": "그로잉살롱-gangneung",
+     "mentions": 7,
+     "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "강릉 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 16,
@@ -368,38 +368,32 @@
      "aiCount": 6
     },
     {
-     "name": "아이앤맘산부인과의원",
-     "slug": "아이앤맘산부인과의원-gangneung",
-     "mentions": 18,
+     "name": "행복누리산부인과의원",
+     "slug": "행복누리산부인과의원-gangneung",
+     "mentions": 16,
      "aiCount": 6
     },
     {
-     "name": "행복누리산부인과의원",
-     "slug": "행복누리산부인과의원-gangneung",
+     "name": "아이앤맘산부인과의원",
+     "slug": "아이앤맘산부인과의원-gangneung",
      "mentions": 15,
-     "aiCount": 5
+     "aiCount": 6
     }
    ]
   },
   "services-care-postpartum": {
    "question": "강릉 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 10,
+   "named": 12,
    "businesses": [
     {
      "name": "세가온산후조리원",
      "slug": "세가온산후조리원-gangneung",
-     "mentions": 21,
-     "aiCount": 6
-    },
-    {
-     "name": "행복누리산후조리원",
-     "slug": "행복누리산후조리원-gangneung",
-     "mentions": 17,
+     "mentions": 20,
      "aiCount": 5
     },
     {
@@ -407,17 +401,23 @@
      "slug": "아이앤맘산후조리원-gangneung",
      "mentions": 16,
      "aiCount": 5
+    },
+    {
+     "name": "행복누리산후조리원",
+     "slug": "행복누리산후조리원-gangneung",
+     "mentions": 16,
+     "aiCount": 5
     }
    ]
   },
   "services-health-oriental": {
    "question": "강릉 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 31,
+   "named": 24,
    "businesses": [
     {
      "name": "하슬라한의원 강릉",
@@ -434,45 +434,45 @@
     {
      "name": "심석인한의원",
      "slug": "심석인한의원-gangneung",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 5
     }
    ]
   },
   "services-care-childcare": {
    "question": "강릉 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 62,
+   "named": 55,
    "businesses": [
     {
      "name": "강릉삼성어린이집",
      "slug": "강릉삼성어린이집-gangneung",
-     "mentions": 10,
+     "mentions": 9,
      "aiCount": 5
     },
     {
-     "name": "상아몬테소리어린이집",
-     "slug": "상아몬테소리어린이집-gangneung",
-     "mentions": 8,
+     "name": "동부어린이집",
+     "slug": "동부어린이집-gangneung",
+     "mentions": 6,
      "aiCount": 4
     },
     {
-     "name": "강릉공동육아 산들바람어린이집",
-     "slug": "강릉공동육아-산들바람어린이집-gangneung",
-     "mentions": 7,
-     "aiCount": 4
+     "name": "강릉어린이집",
+     "slug": "강릉어린이집-gangneung",
+     "mentions": 6,
+     "aiCount": 3
     }
    ]
   },
   "services-pets-vets": {
    "question": "강릉 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 23,
@@ -484,56 +484,56 @@
      "aiCount": 6
     },
     {
-     "name": "하슬라동물병원",
-     "slug": "하슬라동물병원-gangneung",
-     "mentions": 18,
-     "aiCount": 6
-    },
-    {
      "name": "나은동물병원",
      "slug": "나은동물병원-gangneung",
      "mentions": 16,
      "aiCount": 5
+    },
+    {
+     "name": "하슬라동물병원",
+     "slug": "하슬라동물병원-gangneung",
+     "mentions": 15,
+     "aiCount": 4
     }
    ]
   },
   "services-pets-grooming": {
    "question": "강릉 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 50,
    "businesses": [
     {
      "name": "또왕또왕 Dog Salon",
      "slug": "또왕또왕-dog-salon-gangneung",
-     "mentions": 14,
+     "mentions": 13,
      "aiCount": 5
     },
     {
      "name": "룰루랄라애견미용실",
      "slug": "룰루랄라애견미용실-gangneung",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 4
     },
     {
      "name": "댕그루밍",
      "slug": "댕그루밍-gangneung",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 5
     }
    ]
   },
   "services-pets-boarding": {
    "question": "강릉 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 48,
    "businesses": [
     {
      "name": "세인트존스호텔",
@@ -542,14 +542,14 @@
      "aiCount": 6
     },
     {
-     "name": "파인독",
-     "slug": "파인독-gangneung",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
      "name": "파인아트라벨 호텔",
      "slug": "파인아트라벨-호텔-gangneung",
+     "mentions": 10,
+     "aiCount": 3
+    },
+    {
+     "name": "파인독",
+     "slug": "파인독-gangneung",
      "mentions": 8,
      "aiCount": 3
     }
@@ -557,29 +557,29 @@
   },
   "services-auto-wash": {
    "question": "강릉 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 61,
+   "named": 57,
    "businesses": [
     {
      "name": "워시플래닛 강릉점",
      "slug": "워시플래닛-강릉점-gangneung",
-     "mentions": 13,
+     "mentions": 11,
      "aiCount": 4
     },
     {
      "name": "워시돔 유워시 강릉센터",
      "slug": "워시돔-유워시-강릉센터-gangneung",
      "mentions": 8,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
-     "name": "컴인워시 강릉점",
-     "slug": "컴인워시-강릉점-gangneung",
-     "mentions": 8,
+     "name": "딱꺼손세차",
+     "slug": "딱꺼손세차-gangneung",
+     "mentions": 7,
      "aiCount": 3
     }
    ]

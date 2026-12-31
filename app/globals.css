@@ -91,18 +91,29 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .pen { position: relative; display: inline-block; margin: 0 -.1em; padding: 0 .45em; white-space: nowrap; }
 .pen svg { position: absolute; inset: -.12em -.1em; width: calc(100% + .2em); height: calc(100% + .24em); overflow: visible; fill: none; stroke: var(--brick); stroke-width: 2.5; stroke-linecap: round; pointer-events: none; }
 /* 수첩이 있으면 그 아래 발견에는 동그라미를 치지 않는다. */
+.notebook ~ .picker .pen { margin: 0; padding: 0; }
 .notebook ~ .picker .pen svg { display: none; }
 
 /* 수첩 한 장. 왼쪽 여백선과 줄마다의 줄눈 */
-.headline, .notebook { position: relative; padding-left: 1rem; }
-.headline::before, .notebook::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 1px; background: var(--brick-line); }
+.nationwide, .headline, .notebook { position: relative; padding-left: 1rem; }
+.nationwide::before, .headline::before, .notebook::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 1px; background: var(--brick-line); }
 .headline summary, .shelf summary { padding: .6rem 0; border: 0; background: none; color: var(--green); font-size: .92rem; text-decoration: underline; text-underline-offset: 3px; }
 
 /* 처음 온 사람의 첫 화면 */
 .headline details { margin: 0; }
-.headline h1 { text-wrap: balance; }
+.nationwide { margin-bottom: .45rem; }
+.nationwide h1 { text-wrap: balance; }
+.nationwide .as-of { margin-top: .2rem; }
+.next-week { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+/* 저장한 사람은 수첩이 먼저라, 전국 집계는 작게 두고 동그라미를 치지 않는다. */
+.home:has(.notebook) .nationwide { margin-bottom: 1rem; }
+.home:has(.notebook) .nationwide h1 { font-size: 1.05rem; }
+.home:has(.notebook) .nationwide .pen { margin: 0; padding: 0; }
+.home:has(.notebook) .nationwide :is(.pen svg, .rule) { display: none; }
 .rule { margin-top: .4rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
 .duo { margin: .6rem 0 .3rem; }
+.topic { display: none; color: var(--muted); font-size: .9rem; }
+.home:has(.notebook) .topic { display: block; }
 .duo li { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: center; gap: 0 .5rem; padding: .4rem 0; border-top: 1px solid var(--beige-line); }
 .duo li:last-child { border-bottom: 1px solid var(--beige-line); }
 .duo strong { font-size: 1.1rem; font-weight: 600; white-space: nowrap; }
@@ -152,6 +163,8 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .todo small { display: block; }
 .todo .chip { flex: none; min-height: 2.75rem; }
 .todo [data-late] b { color: var(--brick); }
+.late h3 { color: var(--brick); }
+.late summary { padding: .6rem 0; color: var(--green); }
 .todo [data-done] b, .todo [data-done] a { color: var(--muted); text-decoration: line-through; }
 .notebook > .primary { margin-top: 1rem; }
 .news a { display: inline-block; padding: .3rem 0; }
@@ -456,6 +469,8 @@ summary::-webkit-details-marker { display: none; }
   .home { padding-top: 2.5rem; }
   .home .logo { margin: 0; }
   .fact .primary { width: 22rem; margin-top: 1rem; }
+  .nationwide { padding-left: 2rem; }
+  .topic { display: block; }
   .headline { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: .3rem 3.5rem; margin-top: 1.2rem; padding-left: 2rem; }
   .headline > * { grid-column: 1; }
   .headline > .duo { grid-column: 2; grid-row: 1 / 7; margin: 0; }

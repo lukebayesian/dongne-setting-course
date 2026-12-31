@@ -2,27 +2,27 @@
  "slug": "cheonan",
  "name": "천안시",
  "fullName": "충청남도 천안시",
- "collectedAt": "2026-12-25T10:44:29.664Z",
+ "collectedAt": "2026-12-31T00:41:27.635Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "천안 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 80,
+   "named": 71,
    "businesses": [
-    {
-     "name": "드래곤부동산중개(불당플러스)",
-     "slug": "드래곤부동산중개-불당플러스-cheonan",
-     "mentions": 7,
-     "aiCount": 3
-    },
     {
      "name": "전혜숙공인중개사사무소",
      "slug": "전혜숙공인중개사사무소-cheonan",
      "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "클릭공인중개사사무소",
+     "slug": "클릭공인중개사사무소-cheonan",
+     "mentions": 6,
      "aiCount": 3
     },
     {
@@ -35,24 +35,24 @@
   },
   "services-home-remodeling": {
    "question": "천안 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 77,
+   "named": 82,
    "businesses": [
-    {
-     "name": "디자인드림",
-     "slug": "디자인드림-cheonan",
-     "mentions": 7,
-     "aiCount": 3
-    },
     {
      "name": "준인테리어",
      "slug": "준인테리어-cheonan",
-     "mentions": 7,
-     "aiCount": 2
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
+     "name": "디자인드림",
+     "slug": "디자인드림-cheonan",
+     "mentions": 8,
+     "aiCount": 3
     },
     {
      "name": "스토리온인테리어",
@@ -64,133 +64,75 @@
   },
   "services-logistics-moving": {
    "question": "천안 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 54,
+   "named": 57,
    "businesses": [
     {
      "name": "스마일익스프레스",
      "slug": "스마일익스프레스-cheonan",
-     "mentions": 6,
-     "aiCount": 2
+     "mentions": 7,
+     "aiCount": 3
     },
     {
      "name": "코팩익스프레스",
      "slug": "코팩익스프레스-cheonan",
-     "mentions": 4,
+     "mentions": 5,
      "aiCount": 3
     },
     {
-     "name": "영구이사",
-     "slug": "영구이사-cheonan",
+     "name": "이사명장&국민트랜스 천안점",
+     "slug": "이사명장-국민트랜스-천안점-cheonan",
      "mentions": 4,
-     "aiCount": 2
+     "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "천안 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 71,
    "businesses": [
     {
      "name": "새집느낌",
      "slug": "새집느낌-cheonan",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 5
     },
     {
      "name": "제이엘하우스",
      "slug": "제이엘하우스-cheonan",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
-     "name": "청소브라더스",
-     "slug": "청소브라더스-cheonan",
-     "mentions": 4,
+     "name": "한결청소",
+     "slug": "한결청소-cheonan",
+     "mentions": 5,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "천안 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 60,
-   "businesses": [
-    {
-     "name": "35스마트플란트치과의원",
-     "slug": "35스마트플란트치과의원-cheonan",
-     "mentions": 9,
-     "aiCount": 3
-    },
-    {
-     "name": "더보스톤치과병원 천안 불당",
-     "slug": "더보스톤치과병원-천안-불당-cheonan",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
-     "name": "문치과병원",
-     "slug": "문치과병원-cheonan",
-     "mentions": 8,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "천안 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 35,
-   "businesses": [
-    {
-     "name": "김종인소아청소년과의원",
-     "slug": "김종인소아청소년과의원-cheonan",
-     "mentions": 22,
-     "aiCount": 6
-    },
-    {
-     "name": "두정이진병원",
-     "slug": "두정이진병원-cheonan",
-     "mentions": 18,
-     "aiCount": 6
-    },
-    {
-     "name": "아이힐소아청소년과의원",
-     "slug": "아이힐소아청소년과의원-cheonan",
-     "mentions": 14,
-     "aiCount": 6
     }
    ]
   },
   "places-cafes": {
    "question": "천안 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 92,
+   "named": 97,
    "businesses": [
     {
      "name": "랜드마크195",
      "slug": "랜드마크195-cheonan",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
     },
     {
@@ -200,32 +142,90 @@
      "aiCount": 3
     },
     {
-     "name": "시유당",
-     "slug": "시유당-cheonan",
-     "mentions": 7,
+     "name": "노트밀",
+     "slug": "노트밀-cheonan",
+     "mentions": 5,
      "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "천안 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 55,
+   "businesses": [
+    {
+     "name": "더보스톤치과병원 천안 불당",
+     "slug": "더보스톤치과병원-천안-불당-cheonan",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "35스마트플란트치과의원",
+     "slug": "35스마트플란트치과의원-cheonan",
+     "mentions": 11,
+     "aiCount": 3
+    },
+    {
+     "name": "단국대학교치과대학병원",
+     "slug": "단국대학교치과대학병원-cheonan",
+     "mentions": 9,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-pediatrics": {
+   "question": "천안 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 35,
+   "businesses": [
+    {
+     "name": "김종인소아청소년과의원",
+     "slug": "김종인소아청소년과의원-cheonan",
+     "mentions": 21,
+     "aiCount": 6
+    },
+    {
+     "name": "두정이진병원",
+     "slug": "두정이진병원-cheonan",
+     "mentions": 19,
+     "aiCount": 6
+    },
+    {
+     "name": "아이힐소아청소년과의원",
+     "slug": "아이힐소아청소년과의원-cheonan",
+     "mentions": 14,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "천안 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 17,
    "businesses": [
     {
      "name": "비렌티 웨딩홀&뷔페",
      "slug": "비렌티-웨딩홀-뷔페-cheonan",
-     "mentions": 22,
+     "mentions": 23,
      "aiCount": 6
     },
     {
      "name": "웨딩베리컨벤션",
      "slug": "웨딩베리컨벤션-cheonan",
-     "mentions": 18,
+     "mentions": 19,
      "aiCount": 6
     },
     {
@@ -238,23 +238,17 @@
   },
   "services-events-photography": {
    "question": "천안 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 52,
+   "named": 53,
    "businesses": [
-    {
-     "name": "레드셔터 천안불당점",
-     "slug": "레드셔터-천안불당점-cheonan",
-     "mentions": 10,
-     "aiCount": 5
-    },
     {
      "name": "천안시청사진관",
      "slug": "천안시청사진관-cheonan",
-     "mentions": 10,
+     "mentions": 13,
      "aiCount": 4
     },
     {
@@ -262,75 +256,52 @@
      "slug": "라라스튜디오-천안사진관점-cheonan",
      "mentions": 9,
      "aiCount": 4
+    },
+    {
+     "name": "사랑이야기 천안점",
+     "slug": "사랑이야기-천안점-cheonan",
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "천안 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 58,
+   "named": 59,
    "businesses": [
-    {
-     "name": "스토리에스테틱",
-     "slug": "스토리에스테틱-cheonan",
-     "mentions": 8,
-     "aiCount": 4
-    },
-    {
-     "name": "비스킨랩 천안본점",
-     "slug": "비스킨랩-천안본점-cheonan",
-     "mentions": 7,
-     "aiCount": 3
-    },
     {
      "name": "결이고은 천안점",
      "slug": "결이고은-천안점-cheonan",
-     "mentions": 7,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "천안 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 88,
-   "businesses": [
-    {
-     "name": "하이유헤어 두정점",
-     "slug": "하이유헤어-두정점-cheonan",
      "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "스토리에스테틱",
+     "slug": "스토리에스테틱-cheonan",
+     "mentions": 6,
      "aiCount": 3
     },
     {
-     "name": "레어스헤어 천안신부점",
-     "slug": "레어스헤어-천안신부점-cheonan",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "로이드밤 천안쌍용점",
-     "slug": "로이드밤-천안쌍용점-cheonan",
-     "mentions": 7,
-     "aiCount": 3
+     "name": "에이블메디스킨 천안불당점",
+     "slug": "에이블메디스킨-천안불당점-cheonan",
+     "mentions": 6,
+     "aiCount": 2
     }
    ]
   },
   "services-events-florists": {
    "question": "천안 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 52,
    "businesses": [
     {
      "name": "메리골드플라워",
@@ -341,22 +312,51 @@
     {
      "name": "블루블룸 천안불당본점",
      "slug": "블루블룸-천안불당본점-cheonan",
-     "mentions": 12,
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "아름다운",
+     "slug": "아름다운-cheonan",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "천안 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 87,
+   "businesses": [
+    {
+     "name": "하이유헤어 두정점",
+     "slug": "하이유헤어-두정점-cheonan",
+     "mentions": 9,
      "aiCount": 4
     },
     {
-     "name": "천안역꽃집 너를보다플라워",
-     "slug": "천안역꽃집-너를보다플라워-cheonan",
+     "name": "로이드밤 천안쌍용점",
+     "slug": "로이드밤-천안쌍용점-cheonan",
      "mentions": 8,
-     "aiCount": 2
+     "aiCount": 3
+    },
+    {
+     "name": "레어스헤어 천안신부점",
+     "slug": "레어스헤어-천안신부점-cheonan",
+     "mentions": 6,
+     "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "천안 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 30,
@@ -364,28 +364,28 @@
     {
      "name": "퀸스산부인과의원",
      "slug": "퀸스산부인과의원-cheonan",
-     "mentions": 22,
+     "mentions": 23,
      "aiCount": 6
     },
     {
      "name": "연세하임산부인과의원",
      "slug": "연세하임산부인과의원-cheonan",
-     "mentions": 18,
+     "mentions": 20,
      "aiCount": 6
     },
     {
      "name": "혜성산부인과병원",
      "slug": "혜성산부인과병원-cheonan",
-     "mentions": 13,
+     "mentions": 16,
      "aiCount": 5
     }
    ]
   },
   "services-care-postpartum": {
    "question": "천안 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 18,
@@ -393,7 +393,7 @@
     {
      "name": "앙즈로산후조리원",
      "slug": "앙즈로산후조리원-cheonan",
-     "mentions": 23,
+     "mentions": 22,
      "aiCount": 6
     },
     {
@@ -412,74 +412,80 @@
   },
   "services-health-oriental": {
    "question": "천안 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 55,
+   "named": 53,
    "businesses": [
     {
      "name": "청담한의원",
      "slug": "청담한의원-cheonan",
-     "mentions": 13,
+     "mentions": 15,
      "aiCount": 6
     },
     {
      "name": "연이재한의원",
      "slug": "연이재한의원-cheonan",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
      "name": "천안사랑인한의원",
      "slug": "천안사랑인한의원-cheonan",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 9,
+     "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "천안 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 86,
+   "named": 92,
    "businesses": [
     {
      "name": "천안다온어린이집",
      "slug": "천안다온어린이집-cheonan",
-     "mentions": 7,
-     "aiCount": 4
+     "mentions": 5,
+     "aiCount": 3
+    },
+    {
+     "name": "온세상어린이집",
+     "slug": "온세상어린이집-cheonan",
+     "mentions": 5,
+     "aiCount": 2
     },
     {
      "name": "성성나래어린이집",
      "slug": "성성나래어린이집-cheonan",
-     "mentions": 6,
+     "mentions": 4,
      "aiCount": 3
-    },
-    {
-     "name": "아이행복어린이집",
-     "slug": "아이행복어린이집-cheonan",
-     "mentions": 5,
-     "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "천안 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 26,
+   "named": 27,
    "businesses": [
     {
      "name": "24시 스카이동물메디컬센터",
      "slug": "24시-스카이동물메디컬센터-cheonan",
+     "mentions": 18,
+     "aiCount": 6
+    },
+    {
+     "name": "24시 나우동물메디컬센터",
+     "slug": "24시-나우동물메디컬센터-cheonan",
      "mentions": 17,
      "aiCount": 6
     },
@@ -488,59 +494,47 @@
      "slug": "24시-천안동물의료센터-cheonan",
      "mentions": 17,
      "aiCount": 5
-    },
-    {
-     "name": "24시 나우동물메디컬센터",
-     "slug": "24시-나우동물메디컬센터-cheonan",
-     "mentions": 14,
-     "aiCount": 6
     }
    ]
   },
   "services-pets-grooming": {
    "question": "천안 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 53,
+   "named": 51,
    "businesses": [
     {
      "name": "퍼피썬",
      "slug": "퍼피썬-cheonan",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 4
-    },
-    {
-     "name": "도그미",
-     "slug": "도그미-cheonan",
-     "mentions": 6,
-     "aiCount": 2
     },
     {
      "name": "멍냥살롱 천안불당점",
      "slug": "멍냥살롱-천안불당점-cheonan",
-     "mentions": 6,
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "테디펫애견미용실",
+     "slug": "테디펫애견미용실-cheonan",
+     "mentions": 7,
      "aiCount": 2
     }
    ]
   },
   "services-pets-boarding": {
    "question": "천안 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 40,
+   "named": 41,
    "businesses": [
-    {
-     "name": "쉬다가개 애견호텔유치원",
-     "slug": "쉬다가개-애견호텔유치원-cheonan",
-     "mentions": 10,
-     "aiCount": 4
-    },
     {
      "name": "오엔스마트호텔",
      "slug": "오엔스마트호텔-cheonan",
@@ -552,33 +546,39 @@
      "slug": "천안-애견호텔-딩굴댕굴-cheonan",
      "mentions": 9,
      "aiCount": 3
+    },
+    {
+     "name": "쉬다가개 애견호텔유치원",
+     "slug": "쉬다가개-애견호텔유치원-cheonan",
+     "mentions": 8,
+     "aiCount": 4
     }
    ]
   },
   "services-auto-wash": {
    "question": "천안 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 66,
+   "named": 64,
    "businesses": [
     {
      "name": "오토스테이 천안아산",
      "slug": "오토스테이-천안아산-cheonan",
-     "mentions": 20,
+     "mentions": 19,
      "aiCount": 6
-    },
-    {
-     "name": "원디테일링",
-     "slug": "원디테일링-cheonan",
-     "mentions": 7,
-     "aiCount": 4
     },
     {
      "name": "워시존개러지 천안점",
      "slug": "워시존개러지-천안점-cheonan",
+     "mentions": 8,
+     "aiCount": 3
+    },
+    {
+     "name": "원디테일링",
+     "slug": "원디테일링-cheonan",
      "mentions": 6,
      "aiCount": 3
     }

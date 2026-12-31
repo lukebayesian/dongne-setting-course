@@ -2,13 +2,13 @@
  "slug": "seoul-seongdong",
  "name": "성동구",
  "fullName": "서울특별시 성동구",
- "collectedAt": "2026-12-25T10:44:30.307Z",
+ "collectedAt": "2026-12-31T00:44:09.359Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "성수 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 55,
@@ -20,14 +20,14 @@
      "aiCount": 2
     },
     {
-     "name": "신한부동산공인중개사사무소",
-     "slug": "신한부동산공인중개사사무소-seoul-seongdong",
-     "mentions": 6,
+     "name": "더성수공인중개사사무소",
+     "slug": "더성수공인중개사사무소-seoul-seongdong",
+     "mentions": 5,
      "aiCount": 2
     },
     {
-     "name": "더성수공인중개사사무소",
-     "slug": "더성수공인중개사사무소-seoul-seongdong",
+     "name": "신한부동산공인중개사사무소",
+     "slug": "신한부동산공인중개사사무소-seoul-seongdong",
      "mentions": 5,
      "aiCount": 2
     }
@@ -35,77 +35,42 @@
   },
   "services-home-remodeling": {
    "question": "성수 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 73,
+   "named": 69,
    "businesses": [
     {
      "name": "디자인앰비",
      "slug": "디자인앰비-seoul-seongdong",
-     "mentions": 11,
-     "aiCount": 4
+     "mentions": 14,
+     "aiCount": 5
+    },
+    {
+     "name": "집다움",
+     "slug": "집다움-seoul-seongdong",
+     "mentions": 4,
+     "aiCount": 2
     },
     {
      "name": "메이드바이 성수",
      "slug": "메이드바이-성수-seoul-seongdong",
-     "mentions": 4,
+     "mentions": 3,
      "aiCount": 2
-    },
-    {
-     "name": "메이드파니",
-     "slug": "메이드파니-seoul-seongdong",
-     "mentions": 4,
-     "aiCount": 2
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "성수 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 25,
-   "businesses": [
-    {
-     "name": "루나치과보존과치과의원",
-     "slug": "루나치과보존과치과의원-seoul-seongdong",
-     "mentions": 14,
-     "aiCount": 6
-    },
-    {
-     "name": "서울스마트치과의원",
-     "slug": "서울스마트치과의원-seoul-seongdong",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "에스보스톤치과교정과치과의원",
-     "slug": "에스보스톤치과교정과치과의원-seoul-seongdong",
-     "mentions": 13,
-     "aiCount": 4
     }
    ]
   },
   "places-cafes": {
    "question": "성수 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 95,
+   "named": 90,
    "businesses": [
-    {
-     "name": "Daelim Changgo (대림창고)",
-     "slug": "daelim-changgo-대림창고-seoul-seongdong",
-     "mentions": 13,
-     "aiCount": 4
-    },
     {
      "name": "어니언 성수",
      "slug": "어니언-성수-seoul-seongdong",
@@ -113,18 +78,53 @@
      "aiCount": 4
     },
     {
-     "name": "브루크 성수",
-     "slug": "브루크-성수-seoul-seongdong",
+     "name": "Daelim Changgo (대림창고)",
+     "slug": "daelim-changgo-대림창고-seoul-seongdong",
+     "mentions": 12,
+     "aiCount": 4
+    },
+    {
+     "name": "베통 성수 플래그십",
+     "slug": "베통-성수-플래그십-seoul-seongdong",
      "mentions": 8,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "성수 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 25,
+   "businesses": [
+    {
+     "name": "루나치과보존과치과의원",
+     "slug": "루나치과보존과치과의원-seoul-seongdong",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
+     "name": "서울스마트치과의원",
+     "slug": "서울스마트치과의원-seoul-seongdong",
+     "mentions": 12,
+     "aiCount": 6
+    },
+    {
+     "name": "에스보스톤치과교정과치과의원",
+     "slug": "에스보스톤치과교정과치과의원-seoul-seongdong",
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-events-wedding": {
    "question": "성수 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 16,
@@ -136,91 +136,62 @@
      "aiCount": 6
     },
     {
+     "name": "H스퀘어웨딩홀 (성동구 행당동)",
+     "slug": "h스퀘어웨딩홀-성동구-행당동-seoul-seongdong",
+     "mentions": 13,
+     "aiCount": 6
+    },
+    {
      "name": "디노체컨벤션 (왕십리)",
      "slug": "디노체컨벤션-왕십리-seoul-seongdong",
      "mentions": 13,
      "aiCount": 4
-    },
-    {
-     "name": "H스퀘어웨딩홀 (성동구 행당동)",
-     "slug": "h스퀘어웨딩홀-성동구-행당동-seoul-seongdong",
-     "mentions": 12,
-     "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "성수 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 43,
    "businesses": [
     {
      "name": "아나나사진관",
      "slug": "아나나사진관-seoul-seongdong",
-     "mentions": 17,
-     "aiCount": 6
+     "mentions": 16,
+     "aiCount": 5
+    },
+    {
+     "name": "포토그래피 셀프사진관 성수점",
+     "slug": "포토그래피-셀프사진관-성수점-seoul-seongdong",
+     "mentions": 15,
+     "aiCount": 5
     },
     {
      "name": "커스텀필름",
      "slug": "커스텀필름-seoul-seongdong",
      "mentions": 13,
      "aiCount": 5
-    },
-    {
-     "name": "포토그래피 셀프사진관 성수점",
-     "slug": "포토그래피-셀프사진관-성수점-seoul-seongdong",
-     "mentions": 13,
-     "aiCount": 5
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "성수 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 53,
-   "businesses": [
-    {
-     "name": "어낵",
-     "slug": "어낵-seoul-seongdong",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
-     "name": "온야드 성수점",
-     "slug": "온야드-성수점-seoul-seongdong",
-     "mentions": 9,
-     "aiCount": 4
-    },
-    {
-     "name": "준오헤어 성수역점",
-     "slug": "준오헤어-성수역점-seoul-seongdong",
-     "mentions": 9,
-     "aiCount": 4
     }
    ]
   },
   "services-events-florists": {
    "question": "성수 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 47,
    "businesses": [
     {
      "name": "꽃향기플라워",
      "slug": "꽃향기플라워-seoul-seongdong",
-     "mentions": 18,
-     "aiCount": 6
+     "mentions": 15,
+     "aiCount": 4
     },
     {
      "name": "필로시코스 플라워 포레앙쥬",
@@ -229,21 +200,50 @@
      "aiCount": 3
     },
     {
-     "name": "목로정원",
-     "slug": "목로정원-seoul-seongdong",
-     "mentions": 5,
-     "aiCount": 2
+     "name": "비브레플라워",
+     "slug": "비브레플라워-seoul-seongdong",
+     "mentions": 6,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "성수 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 53,
+   "businesses": [
+    {
+     "name": "어낵",
+     "slug": "어낵-seoul-seongdong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "온야드 성수점",
+     "slug": "온야드-성수점-seoul-seongdong",
+     "mentions": 8,
+     "aiCount": 4
+    },
+    {
+     "name": "준오헤어 성수역점",
+     "slug": "준오헤어-성수역점-seoul-seongdong",
+     "mentions": 8,
+     "aiCount": 4
     }
    ]
   },
   "services-health-obgyn": {
    "question": "성수 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 16,
+   "named": 18,
    "businesses": [
     {
      "name": "유니스산부인과",
@@ -254,7 +254,7 @@
     {
      "name": "피어라산부인과의원",
      "slug": "피어라산부인과의원-seoul-seongdong",
-     "mentions": 19,
+     "mentions": 17,
      "aiCount": 6
     },
     {
@@ -267,24 +267,24 @@
   },
   "services-health-oriental": {
    "question": "성수 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 18,
+   "named": 20,
    "businesses": [
-    {
-     "name": "성수샤인한의원",
-     "slug": "성수샤인한의원-seoul-seongdong",
-     "mentions": 19,
-     "aiCount": 5
-    },
     {
      "name": "신사임당한의원",
      "slug": "신사임당한의원-seoul-seongdong",
      "mentions": 18,
      "aiCount": 6
+    },
+    {
+     "name": "성수샤인한의원",
+     "slug": "성수샤인한의원-seoul-seongdong",
+     "mentions": 18,
+     "aiCount": 5
     },
     {
      "name": "두나한의원",

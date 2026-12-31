@@ -2,13 +2,13 @@
  "slug": "mokpo",
  "name": "목포시",
  "fullName": "전라남도 목포시",
- "collectedAt": "2026-12-25T10:44:30.132Z",
+ "collectedAt": "2026-12-31T00:42:36.858Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "목포 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 54,
@@ -22,7 +22,7 @@
     {
      "name": "웰공인중개사유혜선사무소",
      "slug": "웰공인중개사유혜선사무소-mokpo",
-     "mentions": 6,
+     "mentions": 7,
      "aiCount": 3
     },
     {
@@ -35,18 +35,18 @@
   },
   "services-home-remodeling": {
    "question": "목포 인테리어 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 82,
+   "named": 89,
    "businesses": [
     {
      "name": "예창실내건축",
      "slug": "예창실내건축-mokpo",
-     "mentions": 8,
-     "aiCount": 3
+     "mentions": 7,
+     "aiCount": 4
     },
     {
      "name": "삼성인테리어필름 목포점",
@@ -55,50 +55,50 @@
      "aiCount": 2
     },
     {
-     "name": "공간인테리어",
-     "slug": "공간인테리어-mokpo",
-     "mentions": 5,
+     "name": "행복 장식 인테리어",
+     "slug": "행복-장식-인테리어-mokpo",
+     "mentions": 6,
      "aiCount": 2
     }
    ]
   },
   "services-logistics-moving": {
    "question": "목포 이삿짐센터 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 35,
    "businesses": [
     {
      "name": "현대익스프레스",
      "slug": "현대익스프레스-mokpo",
-     "mentions": 13,
-     "aiCount": 5
+     "mentions": 10,
+     "aiCount": 4
     },
     {
-     "name": "전국익스프레스",
-     "slug": "전국익스프레스-mokpo",
+     "name": "넘버원익스프레스",
+     "slug": "넘버원익스프레스-mokpo",
      "mentions": 7,
-     "aiCount": 4
+     "aiCount": 2
     },
     {
      "name": "삼익익스프레스",
      "slug": "삼익익스프레스-mokpo",
-     "mentions": 7,
+     "mentions": 5,
      "aiCount": 3
     }
    ]
   },
   "services-home-cleaning": {
    "question": "목포 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 49,
    "businesses": [
     {
      "name": "목포청소마을",
@@ -115,82 +115,24 @@
     {
      "name": "청소구조대 (목포점)",
      "slug": "청소구조대-목포점-mokpo",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 2
-    }
-   ]
-  },
-  "services-health-dental": {
-   "question": "목포 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 40,
-   "businesses": [
-    {
-     "name": "예닮치과병원",
-     "slug": "예닮치과병원-mokpo",
-     "mentions": 14,
-     "aiCount": 5
-    },
-    {
-     "name": "목포예치과의원",
-     "slug": "목포예치과의원-mokpo",
-     "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "모두플란트치과의원",
-     "slug": "모두플란트치과의원-mokpo",
-     "mentions": 11,
-     "aiCount": 4
-    }
-   ]
-  },
-  "services-health-pediatrics": {
-   "question": "목포 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 22,
-   "businesses": [
-    {
-     "name": "목포아동병원",
-     "slug": "목포아동병원-mokpo",
-     "mentions": 24,
-     "aiCount": 6
-    },
-    {
-     "name": "그린소아청소년과의원",
-     "slug": "그린소아청소년과의원-mokpo",
-     "mentions": 22,
-     "aiCount": 6
-    },
-    {
-     "name": "목포미즈아이병원",
-     "slug": "목포미즈아이병원-mokpo",
-     "mentions": 22,
-     "aiCount": 6
     }
    ]
   },
   "places-cafes": {
    "question": "목포 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 67,
+   "named": 68,
    "businesses": [
     {
      "name": "SUKSAN",
      "slug": "suksan-mokpo",
-     "mentions": 16,
+     "mentions": 19,
      "aiCount": 6
     },
     {
@@ -202,19 +144,77 @@
     {
      "name": "커피창고로",
      "slug": "커피창고로-mokpo",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "목포 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 38,
+   "businesses": [
+    {
+     "name": "예닮치과병원",
+     "slug": "예닮치과병원-mokpo",
+     "mentions": 15,
+     "aiCount": 6
+    },
+    {
+     "name": "목포예치과의원",
+     "slug": "목포예치과의원-mokpo",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "미르치과병원 (목포 상동)",
+     "slug": "미르치과병원-목포-상동-mokpo",
      "mentions": 12,
      "aiCount": 5
     }
    ]
   },
-  "services-events-wedding": {
-   "question": "목포 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "services-health-pediatrics": {
+   "question": "목포 소아과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 8,
+   "named": 18,
+   "businesses": [
+    {
+     "name": "그린소아청소년과의원",
+     "slug": "그린소아청소년과의원-mokpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "목포미즈아이병원",
+     "slug": "목포미즈아이병원-mokpo",
+     "mentions": 22,
+     "aiCount": 6
+    },
+    {
+     "name": "목포아동병원",
+     "slug": "목포아동병원-mokpo",
+     "mentions": 22,
+     "aiCount": 6
+    }
+   ]
+  },
+  "services-events-wedding": {
+   "question": "목포 웨딩홀 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 7,
    "businesses": [
     {
      "name": "예술웨딩컨벤션",
@@ -238,51 +238,45 @@
   },
   "services-events-photography": {
    "question": "목포 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 48,
    "businesses": [
     {
      "name": "유달동 사진관",
      "slug": "유달동-사진관-mokpo",
-     "mentions": 13,
+     "mentions": 12,
      "aiCount": 5
+    },
+    {
+     "name": "씨엘스튜디오",
+     "slug": "씨엘스튜디오-mokpo",
+     "mentions": 11,
+     "aiCount": 4
     },
     {
      "name": "유후스튜디오",
      "slug": "유후스튜디오-mokpo",
      "mentions": 10,
      "aiCount": 5
-    },
-    {
-     "name": "기찻길사진관",
-     "slug": "기찻길사진관-mokpo",
-     "mentions": 10,
-     "aiCount": 4
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "목포 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 47,
+   "named": 42,
    "businesses": [
     {
      "name": "온미에스테틱",
      "slug": "온미에스테틱-mokpo",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "웨디아 목포점",
-     "slug": "웨디아-목포점-mokpo",
      "mentions": 11,
      "aiCount": 4
     },
@@ -291,62 +285,68 @@
      "slug": "벨라미-mokpo",
      "mentions": 10,
      "aiCount": 4
-    }
-   ]
-  },
-  "services-beauty-hair": {
-   "question": "목포 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 54,
-   "businesses": [
-    {
-     "name": "오민헤어룸",
-     "slug": "오민헤어룸-mokpo",
-     "mentions": 11,
-     "aiCount": 5
     },
     {
-     "name": "217헤어살롱 목포하당점",
-     "slug": "217헤어살롱-목포하당점-mokpo",
-     "mentions": 11,
+     "name": "웨디아 목포점",
+     "slug": "웨디아-목포점-mokpo",
+     "mentions": 10,
      "aiCount": 4
-    },
-    {
-     "name": "217헤어살롱 목포평화광장점",
-     "slug": "217헤어살롱-목포평화광장점-mokpo",
-     "mentions": 8,
-     "aiCount": 5
     }
    ]
   },
   "services-events-florists": {
    "question": "목포 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 39,
+   "named": 43,
    "businesses": [
     {
      "name": "연플로르",
      "slug": "연플로르-mokpo",
      "mentions": 13,
-     "aiCount": 5
-    },
-    {
-     "name": "플라포",
-     "slug": "플라포-mokpo",
-     "mentions": 10,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "토브플라워",
      "slug": "토브플라워-mokpo",
+     "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "플라포",
+     "slug": "플라포-mokpo",
+     "mentions": 9,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-beauty-hair": {
+   "question": "목포 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 59,
+   "businesses": [
+    {
+     "name": "오민헤어룸",
+     "slug": "오민헤어룸-mokpo",
+     "mentions": 10,
+     "aiCount": 6
+    },
+    {
+     "name": "217헤어살롱 목포하당점",
+     "slug": "217헤어살롱-목포하당점-mokpo",
+     "mentions": 9,
+     "aiCount": 4
+    },
+    {
+     "name": "홀슈맨즈헤어 (목포 하당점)",
+     "slug": "홀슈맨즈헤어-목포-하당점-mokpo",
      "mentions": 9,
      "aiCount": 3
     }
@@ -354,13 +354,19 @@
   },
   "services-health-obgyn": {
    "question": "목포 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 16,
+   "named": 17,
    "businesses": [
+    {
+     "name": "이화산부인과의원",
+     "slug": "이화산부인과의원-mokpo",
+     "mentions": 21,
+     "aiCount": 6
+    },
     {
      "name": "한사랑병원",
      "slug": "한사랑병원-mokpo",
@@ -372,35 +378,29 @@
      "slug": "목포미즈아이병원-mokpo",
      "mentions": 20,
      "aiCount": 6
-    },
-    {
-     "name": "이화산부인과의원",
-     "slug": "이화산부인과의원-mokpo",
-     "mentions": 20,
-     "aiCount": 6
     }
    ]
   },
   "services-health-oriental": {
    "question": "목포 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 38,
+   "named": 39,
    "businesses": [
+    {
+     "name": "부부한의원",
+     "slug": "부부한의원-mokpo",
+     "mentions": 17,
+     "aiCount": 5
+    },
     {
      "name": "경희약손한의원",
      "slug": "경희약손한의원-mokpo",
      "mentions": 14,
      "aiCount": 6
-    },
-    {
-     "name": "부부한의원",
-     "slug": "부부한의원-mokpo",
-     "mentions": 14,
-     "aiCount": 5
     },
     {
      "name": "대나무한의원",
@@ -412,46 +412,46 @@
   },
   "services-care-childcare": {
    "question": "목포 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 57,
    "businesses": [
     {
      "name": "새꿈담는우리어린이집",
      "slug": "새꿈담는우리어린이집-mokpo",
-     "mentions": 9,
-     "aiCount": 4
+     "mentions": 11,
+     "aiCount": 5
     },
     {
      "name": "포미타운4단지어린이집",
      "slug": "포미타운4단지어린이집-mokpo",
-     "mentions": 7,
-     "aiCount": 4
+     "mentions": 9,
+     "aiCount": 5
     },
     {
-     "name": "라송5차어린이집",
-     "slug": "라송5차어린이집-mokpo",
-     "mentions": 6,
-     "aiCount": 4
+     "name": "국공립용해5단지어린이집",
+     "slug": "국공립용해5단지어린이집-mokpo",
+     "mentions": 8,
+     "aiCount": 3
     }
    ]
   },
   "services-pets-vets": {
    "question": "목포 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 13,
+   "named": 12,
    "businesses": [
     {
      "name": "한사랑동물의료센터",
      "slug": "한사랑동물의료센터-mokpo",
-     "mentions": 22,
+     "mentions": 23,
      "aiCount": 6
     },
     {
@@ -461,51 +461,57 @@
      "aiCount": 6
     },
     {
-     "name": "목포동물병원",
-     "slug": "목포동물병원-mokpo",
-     "mentions": 18,
+     "name": "PET119동물병원",
+     "slug": "pet119동물병원-mokpo",
+     "mentions": 19,
      "aiCount": 6
     }
    ]
   },
   "services-pets-grooming": {
    "question": "목포 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 35,
+   "named": 37,
    "businesses": [
     {
      "name": "댕구르르",
      "slug": "댕구르르-mokpo",
-     "mentions": 11,
+     "mentions": 10,
      "aiCount": 3
+    },
+    {
+     "name": "베베펫살롱",
+     "slug": "베베펫살롱-mokpo",
+     "mentions": 8,
+     "aiCount": 4
     },
     {
      "name": "몽글몽글",
      "slug": "몽글몽글-mokpo",
-     "mentions": 9,
-     "aiCount": 5
-    },
-    {
-     "name": "오구오구펫살롱",
-     "slug": "오구오구펫살롱-mokpo",
-     "mentions": 8,
+     "mentions": 7,
      "aiCount": 5
     }
    ]
   },
   "services-pets-boarding": {
    "question": "목포 애견호텔 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 41,
+   "named": 45,
    "businesses": [
+    {
+     "name": "목포 어반 호텔",
+     "slug": "목포-어반-호텔-mokpo",
+     "mentions": 12,
+     "aiCount": 4
+    },
     {
      "name": "목포시티호텔 평화광장점",
      "slug": "목포시티호텔-평화광장점-mokpo",
@@ -513,27 +519,21 @@
      "aiCount": 4
     },
     {
-     "name": "목포 어반 호텔",
-     "slug": "목포-어반-호텔-mokpo",
-     "mentions": 10,
-     "aiCount": 4
-    },
-    {
      "name": "목포 뉴에버그린 호텔",
      "slug": "목포-뉴에버그린-호텔-mokpo",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 3
     }
    ]
   },
   "services-auto-wash": {
    "question": "목포 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 42,
+   "named": 46,
    "businesses": [
     {
      "name": "유워시 목포센터",
@@ -544,14 +544,14 @@
     {
      "name": "SM WASH TOWN",
      "slug": "sm-wash-town-mokpo",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 5
     },
     {
-     "name": "고고디테일링손세차",
-     "slug": "고고디테일링손세차-mokpo",
-     "mentions": 8,
-     "aiCount": 4
+     "name": "와이퍼 목포남악점",
+     "slug": "와이퍼-목포남악점-mokpo",
+     "mentions": 9,
+     "aiCount": 3
     }
    ]
   }

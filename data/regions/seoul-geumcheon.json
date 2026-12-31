@@ -2,45 +2,16 @@
  "slug": "seoul-geumcheon",
  "name": "금천구",
  "fullName": "서울특별시 금천구",
- "collectedAt": "2026-12-25T10:44:30.219Z",
+ "collectedAt": "2026-12-31T00:43:22.224Z",
  "leaves": {
-  "services-health-dental": {
-   "question": "가산 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 25,
-   "businesses": [
-    {
-     "name": "더라인치과의원",
-     "slug": "더라인치과의원-seoul-geumcheon",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
-     "name": "디지털치과의원",
-     "slug": "디지털치과의원-seoul-geumcheon",
-     "mentions": 17,
-     "aiCount": 6
-    },
-    {
-     "name": "큐프라임가산치과의원 가산디지털단지역",
-     "slug": "큐프라임가산치과의원-가산디지털단지역-seoul-geumcheon",
-     "mentions": 13,
-     "aiCount": 5
-    }
-   ]
-  },
   "places-cafes": {
    "question": "가산 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 47,
    "businesses": [
     {
      "name": "인크커피 가산점",
@@ -51,36 +22,88 @@
     {
      "name": "원두서점",
      "slug": "원두서점-seoul-geumcheon",
-     "mentions": 12,
+     "mentions": 13,
      "aiCount": 4
     },
     {
-     "name": "5TO7&구욱희씨 가산점",
-     "slug": "5to7-구욱희씨-가산점-seoul-geumcheon",
-     "mentions": 9,
+     "name": "5TO7",
+     "slug": "5to7-seoul-geumcheon",
+     "mentions": 10,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "가산 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 24,
+   "businesses": [
+    {
+     "name": "더라인치과의원",
+     "slug": "더라인치과의원-seoul-geumcheon",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "디지털치과의원",
+     "slug": "디지털치과의원-seoul-geumcheon",
+     "mentions": 17,
+     "aiCount": 5
+    },
+    {
+     "name": "큐프라임가산치과의원 가산디지털단지역",
+     "slug": "큐프라임가산치과의원-가산디지털단지역-seoul-geumcheon",
+     "mentions": 13,
+     "aiCount": 5
+    }
+   ]
+  },
+  "services-events-florists": {
+   "question": "가산 꽃집 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 31,
+   "businesses": [
+    {
+     "name": "블로썸가든",
+     "slug": "블로썸가든-seoul-geumcheon",
+     "mentions": 15,
+     "aiCount": 5
+    },
+    {
+     "name": "별꽃플라워",
+     "slug": "별꽃플라워-seoul-geumcheon",
+     "mentions": 11,
+     "aiCount": 4
+    },
+    {
+     "name": "플루비아 (가산동)",
+     "slug": "플루비아-가산동-seoul-geumcheon",
+     "mentions": 11,
      "aiCount": 4
     }
    ]
   },
   "services-beauty-hair": {
    "question": "가산 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 24,
+   "named": 29,
    "businesses": [
     {
      "name": "가온힐조헤어 가산역점",
      "slug": "가온힐조헤어-가산역점-seoul-geumcheon",
-     "mentions": 15,
-     "aiCount": 5
-    },
-    {
-     "name": "준오헤어 가산마리오아울렛점",
-     "slug": "준오헤어-가산마리오아울렛점-seoul-geumcheon",
-     "mentions": 15,
+     "mentions": 17,
      "aiCount": 5
     },
     {
@@ -88,33 +111,10 @@
      "slug": "리안헤어-가산디지털단지역점-seoul-geumcheon",
      "mentions": 13,
      "aiCount": 4
-    }
-   ]
-  },
-  "services-events-florists": {
-   "question": "가산 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 34,
-   "businesses": [
-    {
-     "name": "더로즈",
-     "slug": "더로즈-seoul-geumcheon",
-     "mentions": 13,
-     "aiCount": 4
     },
     {
-     "name": "블로썸가든",
-     "slug": "블로썸가든-seoul-geumcheon",
-     "mentions": 12,
-     "aiCount": 4
-    },
-    {
-     "name": "플루비아 (가산동)",
-     "slug": "플루비아-가산동-seoul-geumcheon",
+     "name": "준오헤어 가산마리오아울렛점",
+     "slug": "준오헤어-가산마리오아울렛점-seoul-geumcheon",
      "mentions": 12,
      "aiCount": 4
     }
@@ -122,12 +122,12 @@
   },
   "services-health-obgyn": {
    "question": "가산 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 21,
+   "named": 23,
    "businesses": [
     {
      "name": "웨일산부인과의원",
@@ -144,19 +144,19 @@
     {
      "name": "이든여성의원",
      "slug": "이든여성의원-seoul-geumcheon",
-     "mentions": 5,
+     "mentions": 6,
      "aiCount": 4
     }
    ]
   },
   "services-health-oriental": {
    "question": "가산 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 20,
+   "named": 19,
    "businesses": [
     {
      "name": "보담한의원",
@@ -173,8 +173,8 @@
     {
      "name": "편한몸한의원",
      "slug": "편한몸한의원-seoul-geumcheon",
-     "mentions": 17,
-     "aiCount": 5
+     "mentions": 16,
+     "aiCount": 6
     }
    ]
   }

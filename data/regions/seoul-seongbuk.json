@@ -2,23 +2,17 @@
  "slug": "seoul-seongbuk",
  "name": "성북구",
  "fullName": "서울특별시 성북구",
- "collectedAt": "2026-12-25T10:44:30.300Z",
+ "collectedAt": "2026-12-31T00:44:05.620Z",
  "leaves": {
   "places-cafes": {
    "question": "성북 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 94,
+   "named": 91,
    "businesses": [
-    {
-     "name": "수연산방",
-     "slug": "수연산방-seoul-seongbuk",
-     "mentions": 12,
-     "aiCount": 5
-    },
     {
      "name": "해로커피",
      "slug": "해로커피-seoul-seongbuk",
@@ -26,50 +20,56 @@
      "aiCount": 6
     },
     {
+     "name": "수연산방",
+     "slug": "수연산방-seoul-seongbuk",
+     "mentions": 10,
+     "aiCount": 4
+    },
+    {
      "name": "죠셉의 커피나무",
      "slug": "죠셉의-커피나무-seoul-seongbuk",
-     "mentions": 8,
+     "mentions": 9,
      "aiCount": 5
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "성북 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 49,
    "businesses": [
     {
      "name": "리온에스테틱",
      "slug": "리온에스테틱-seoul-seongbuk",
      "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "스파태",
-     "slug": "스파태-seoul-seongbuk",
-     "mentions": 7,
-     "aiCount": 3
-    },
-    {
-     "name": "이지은 에스테틱",
-     "slug": "이지은-에스테틱-seoul-seongbuk",
-     "mentions": 7,
      "aiCount": 2
+    },
+    {
+     "name": "갤러리아피부과의원 성북점",
+     "slug": "갤러리아피부과의원-성북점-seoul-seongbuk",
+     "mentions": 7,
+     "aiCount": 3
+    },
+    {
+     "name": "메이저피부과의원",
+     "slug": "메이저피부과의원-seoul-seongbuk",
+     "mentions": 7,
+     "aiCount": 3
     }
    ]
   },
   "services-health-oriental": {
    "question": "성북 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 63,
+   "named": 69,
    "businesses": [
     {
      "name": "성북미올한방병원",
@@ -78,15 +78,15 @@
      "aiCount": 4
     },
     {
-     "name": "장위365경희한의원",
-     "slug": "장위365경희한의원-seoul-seongbuk",
-     "mentions": 7,
+     "name": "365본맥한의원",
+     "slug": "365본맥한의원-seoul-seongbuk",
+     "mentions": 6,
      "aiCount": 3
     },
     {
      "name": "오다한의원 장위",
      "slug": "오다한의원-장위-seoul-seongbuk",
-     "mentions": 7,
+     "mentions": 6,
      "aiCount": 2
     }
    ]

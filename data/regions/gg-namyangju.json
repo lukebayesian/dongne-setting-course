@@ -2,21 +2,21 @@
  "slug": "gg-namyangju",
  "name": "남양주시",
  "fullName": "경기도 남양주시",
- "collectedAt": "2026-12-25T10:44:29.894Z",
+ "collectedAt": "2026-12-31T00:41:40.270Z",
  "leaves": {
   "services-realestate-agents": {
    "question": "다산 부동산 중개업소 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 58,
+   "named": 59,
    "businesses": [
     {
      "name": "지킴공인중개사사무소",
      "slug": "지킴공인중개사사무소-gg-namyangju",
-     "mentions": 9,
+     "mentions": 8,
      "aiCount": 3
     },
     {
@@ -35,12 +35,12 @@
   },
   "services-home-cleaning": {
    "question": "다산 입주청소 업체 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 49,
+   "named": 52,
    "businesses": [
     {
      "name": "치움클린",
@@ -49,56 +49,85 @@
      "aiCount": 3
     },
     {
-     "name": "오케이크린",
-     "slug": "오케이크린-gg-namyangju",
-     "mentions": 4,
+     "name": "결벽녀클린져스",
+     "slug": "결벽녀클린져스-gg-namyangju",
+     "mentions": 3,
      "aiCount": 2
     },
     {
-     "name": "결벽녀클린져스",
-     "slug": "결벽녀클린져스-gg-namyangju",
+     "name": "클린앤고",
+     "slug": "클린앤고-gg-namyangju",
      "mentions": 3,
      "aiCount": 2
     }
    ]
   },
-  "services-health-dental": {
-   "question": "다산 치과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "places-cafes": {
+   "question": "다산 카페 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 30,
+   "named": 62,
+   "businesses": [
+    {
+     "name": "인크커피 다산점",
+     "slug": "인크커피-다산점-gg-namyangju",
+     "mentions": 20,
+     "aiCount": 6
+    },
+    {
+     "name": "테르타스",
+     "slug": "테르타스-gg-namyangju",
+     "mentions": 8,
+     "aiCount": 2
+    },
+    {
+     "name": "그로브나인 다산",
+     "slug": "그로브나인-다산-gg-namyangju",
+     "mentions": 7,
+     "aiCount": 4
+    }
+   ]
+  },
+  "services-health-dental": {
+   "question": "다산 치과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 27,
    "businesses": [
     {
      "name": "다산센트럴치과",
      "slug": "다산센트럴치과-gg-namyangju",
-     "mentions": 14,
-     "aiCount": 5
+     "mentions": 15,
+     "aiCount": 6
     },
     {
      "name": "다모아치과의원 다산",
      "slug": "다모아치과의원-다산-gg-namyangju",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 5
     },
     {
-     "name": "연세고마운치과의원 다산점",
-     "slug": "연세고마운치과의원-다산점-gg-namyangju",
-     "mentions": 9,
-     "aiCount": 4
+     "name": "다산리더스치과",
+     "slug": "다산리더스치과-gg-namyangju",
+     "mentions": 10,
+     "aiCount": 3
     }
    ]
   },
   "services-health-pediatrics": {
    "question": "다산 소아과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 25,
+   "named": 30,
    "businesses": [
     {
      "name": "삼성키즈소아청소년과의원",
@@ -107,56 +136,27 @@
      "aiCount": 4
     },
     {
-     "name": "다산진소아청소년과의원",
-     "slug": "다산진소아청소년과의원-gg-namyangju",
-     "mentions": 13,
-     "aiCount": 6
-    },
-    {
      "name": "다산청아람어린이병원",
      "slug": "다산청아람어린이병원-gg-namyangju",
      "mentions": 13,
      "aiCount": 5
-    }
-   ]
-  },
-  "places-cafes": {
-   "question": "다산 카페 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 64,
-   "businesses": [
-    {
-     "name": "인크커피 다산점",
-     "slug": "인크커피-다산점-gg-namyangju",
-     "mentions": 22,
-     "aiCount": 6
     },
     {
-     "name": "그란스 다산",
-     "slug": "그란스-다산-gg-namyangju",
-     "mentions": 8,
-     "aiCount": 3
-    },
-    {
-     "name": "테르타스",
-     "slug": "테르타스-gg-namyangju",
-     "mentions": 8,
-     "aiCount": 2
+     "name": "아이맘어린이병원",
+     "slug": "아이맘어린이병원-gg-namyangju",
+     "mentions": 12,
+     "aiCount": 5
     }
    ]
   },
   "services-events-wedding": {
    "question": "다산 웨딩홀 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 13,
+   "named": 12,
    "businesses": [
     {
      "name": "파로스컨벤션 (남양주 다산신도시 웨딩홀)",
@@ -173,45 +173,45 @@
     {
      "name": "웨딩라포엠 (남양주 다산동 웨딩홀)",
      "slug": "웨딩라포엠-남양주-다산동-웨딩홀-gg-namyangju",
-     "mentions": 10,
+     "mentions": 11,
      "aiCount": 5
     }
    ]
   },
   "services-events-photography": {
    "question": "다산 사진관 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 36,
+   "named": 38,
    "businesses": [
     {
      "name": "메리스튜디오",
      "slug": "메리스튜디오-gg-namyangju",
-     "mentions": 13,
-     "aiCount": 6
-    },
-    {
-     "name": "심상소 다산점",
-     "slug": "심상소-다산점-gg-namyangju",
      "mentions": 12,
      "aiCount": 5
     },
     {
      "name": "증명사진관 플로우픽",
      "slug": "증명사진관-플로우픽-gg-namyangju",
+     "mentions": 12,
+     "aiCount": 5
+    },
+    {
+     "name": "심상소 다산점",
+     "slug": "심상소-다산점-gg-namyangju",
      "mentions": 11,
-     "aiCount": 4
+     "aiCount": 5
     }
    ]
   },
   "services-beauty-skincare": {
    "question": "다산 피부관리실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 43,
@@ -223,10 +223,10 @@
      "aiCount": 4
     },
     {
-     "name": "수율에스테틱",
-     "slug": "수율에스테틱-gg-namyangju",
+     "name": "웰빙앤스파 다산점",
+     "slug": "웰빙앤스파-다산점-gg-namyangju",
      "mentions": 8,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "더블제이뷰티",
@@ -236,40 +236,11 @@
     }
    ]
   },
-  "services-beauty-hair": {
-   "question": "다산 미용실 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
-   "asked": 24,
-   "panel": 6,
-   "named": 54,
-   "businesses": [
-    {
-     "name": "로드윗헤어 다산점",
-     "slug": "로드윗헤어-다산점-gg-namyangju",
-     "mentions": 11,
-     "aiCount": 5
-    },
-    {
-     "name": "UNG헤어 다산점",
-     "slug": "ung헤어-다산점-gg-namyangju",
-     "mentions": 10,
-     "aiCount": 5
-    },
-    {
-     "name": "드로시아 다산점",
-     "slug": "드로시아-다산점-gg-namyangju",
-     "mentions": 9,
-     "aiCount": 4
-    }
-   ]
-  },
   "services-events-florists": {
    "question": "다산 꽃집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
    "named": 34,
@@ -294,14 +265,43 @@
     }
    ]
   },
-  "services-health-obgyn": {
-   "question": "다산 산부인과 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+  "services-beauty-hair": {
+   "question": "다산 미용실 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 12,
+   "named": 57,
+   "businesses": [
+    {
+     "name": "로드윗헤어 다산점",
+     "slug": "로드윗헤어-다산점-gg-namyangju",
+     "mentions": 11,
+     "aiCount": 5
+    },
+    {
+     "name": "드로시아 다산점",
+     "slug": "드로시아-다산점-gg-namyangju",
+     "mentions": 10,
+     "aiCount": 5
+    },
+    {
+     "name": "아스테리헤어",
+     "slug": "아스테리헤어-gg-namyangju",
+     "mentions": 10,
+     "aiCount": 3
+    }
+   ]
+  },
+  "services-health-obgyn": {
+   "question": "다산 산부인과 추천해 줘",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
+   "asked": 24,
+   "panel": 6,
+   "named": 13,
    "businesses": [
     {
      "name": "다산소연산부인과의원",
@@ -318,19 +318,19 @@
     {
      "name": "성모온산부인과의원",
      "slug": "성모온산부인과의원-gg-namyangju",
-     "mentions": 12,
-     "aiCount": 4
+     "mentions": 10,
+     "aiCount": 3
     }
    ]
   },
   "services-care-postpartum": {
    "question": "다산 산후조리원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 19,
+   "named": 20,
    "businesses": [
     {
      "name": "레피리움시그니처 다산점",
@@ -341,7 +341,7 @@
     {
      "name": "더퍼스트 산후조리원",
      "slug": "더퍼스트-산후조리원-gg-namyangju",
-     "mentions": 13,
+     "mentions": 14,
      "aiCount": 6
     },
     {
@@ -354,17 +354,17 @@
   },
   "services-health-oriental": {
    "question": "다산 한의원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 31,
+   "named": 34,
    "businesses": [
     {
      "name": "다산경희한의원",
      "slug": "다산경희한의원-gg-namyangju",
-     "mentions": 15,
+     "mentions": 14,
      "aiCount": 5
     },
     {
@@ -376,88 +376,88 @@
     {
      "name": "다인한의원",
      "slug": "다인한의원-gg-namyangju",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 4
     }
    ]
   },
   "services-care-childcare": {
    "question": "다산 어린이집 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 48,
+   "named": 51,
    "businesses": [
     {
      "name": "시립다산자이어린이집",
      "slug": "시립다산자이어린이집-gg-namyangju",
-     "mentions": 9,
+     "mentions": 10,
      "aiCount": 5
     },
     {
      "name": "그림마을어린이집",
      "slug": "그림마을어린이집-gg-namyangju",
-     "mentions": 7,
+     "mentions": 8,
      "aiCount": 4
     },
     {
-     "name": "시립남양주어린이집",
-     "slug": "시립남양주어린이집-gg-namyangju",
-     "mentions": 6,
+     "name": "시립다산어린이집",
+     "slug": "시립다산어린이집-gg-namyangju",
+     "mentions": 7,
      "aiCount": 4
     }
    ]
   },
   "services-pets-vets": {
    "question": "다산 동물병원 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 20,
+   "named": 18,
    "businesses": [
     {
      "name": "24시 다산 원동물의료센터",
      "slug": "24시-다산-원동물의료센터-gg-namyangju",
-     "mentions": 22,
+     "mentions": 23,
      "aiCount": 6
     },
     {
      "name": "24시 하랑동물의료센터",
      "slug": "24시-하랑동물의료센터-gg-namyangju",
-     "mentions": 19,
+     "mentions": 16,
      "aiCount": 6
     },
     {
      "name": "다산마리동물병원",
      "slug": "다산마리동물병원-gg-namyangju",
-     "mentions": 16,
+     "mentions": 15,
      "aiCount": 5
     }
    ]
   },
   "services-pets-grooming": {
    "question": "다산 애견미용 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 46,
+   "named": 41,
    "businesses": [
-    {
-     "name": "쌀강아지",
-     "slug": "쌀강아지-gg-namyangju",
-     "mentions": 9,
-     "aiCount": 4
-    },
     {
      "name": "리드펫",
      "slug": "리드펫-gg-namyangju",
      "mentions": 9,
+     "aiCount": 3
+    },
+    {
+     "name": "쌀강아지 다산애견미용실",
+     "slug": "쌀강아지-다산애견미용실-gg-namyangju",
+     "mentions": 7,
      "aiCount": 3
     },
     {
@@ -470,30 +470,30 @@
   },
   "services-auto-wash": {
    "question": "다산 세차장 추천해 줘",
-   "week": "2026-12-20",
-   "fromWeek": "2026-11-29",
-   "toWeek": "2026-12-20",
+   "week": "2026-12-27",
+   "fromWeek": "2026-12-06",
+   "toWeek": "2026-12-27",
    "asked": 24,
    "panel": 6,
-   "named": 51,
+   "named": 45,
    "businesses": [
     {
      "name": "워시나인 다산지금점",
      "slug": "워시나인-다산지금점-gg-namyangju",
      "mentions": 9,
-     "aiCount": 5
-    },
-    {
-     "name": "다산셀프게러지",
-     "slug": "다산셀프게러지-gg-namyangju",
-     "mentions": 7,
-     "aiCount": 3
+     "aiCount": 4
     },
     {
      "name": "온카케어 디테일링 세차 광택",
      "slug": "온카케어-디테일링-세차-광택-gg-namyangju",
      "mentions": 7,
      "aiCount": 3
+    },
+    {
+     "name": "워시크러쉬 기온쿼츠 다산",
+     "slug": "워시크러쉬-기온쿼츠-다산-gg-namyangju",
+     "mentions": 7,
+     "aiCount": 2
     }
    ]
   }
