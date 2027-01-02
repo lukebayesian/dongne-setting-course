@@ -77,11 +77,17 @@ export function Planner({ region }: { region: PickerRegion }) {
       <p role="status" className="only">{!course && `${onlyText(region)}. 다른 코스를 고르거나 동네를 바꿔 주세요.`}</p>
       {course && (
         <>
-      <label htmlFor={input}>{dateLabel}</label>
       <div className="date">
+        <label htmlFor={input}>{dateLabel}</label>
         <input id={input} type="date" value={value} min="2020-01-01" max="2099-12-31" disabled={!ready} onChange={(e) => setTyped(e.target.value)} />
       </div>
       {guessed && date && <p className="hint">두 달 뒤로 적어 뒀어요. 내 날짜로 바꿔 보세요.</p>}
+      {date && (
+        <button type="button" className="primary" disabled={!ready || going} onClick={save}>
+          {going ? "코스를 열고 있어요" : "저장하고 업체 보러 가기"}
+        </button>
+      )}
+      {failed && <p className="hint">이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요.</p>}
       <div aria-live="polite">
         {date ? (
           <ol className="timeline">
@@ -104,15 +110,7 @@ export function Planner({ region }: { region: PickerRegion }) {
         )}
       </div>
       {date && (
-        <>
-          <button type="button" className="primary" disabled={!ready || going} onClick={save}>
-            {going ? "코스를 열고 있어요" : "저장하고 업체 보러 가기"}
-          </button>
-          <p className="hint">
-            {failed ? "이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요. " : "업체는 나중에 골라도 돼요. 이 기기에만 저장해요. "}
-            날짜 간격은 저희가 정한 권장값이에요. GenRank 데이터가 아니에요.
-          </p>
-        </>
+        <p className="hint">업체는 나중에 골라도 돼요. 이 기기에만 저장해요. 날짜 간격은 저희가 정한 권장값이에요. GenRank 데이터가 아니에요.</p>
       )}
         </>
       )}

@@ -6,7 +6,7 @@ import { COURSES } from "@/lib/courses";
 import { monthDay } from "@/lib/genrank";
 import { countDone, type ProgressMap } from "@/lib/progress";
 import { useSavedCourses, type SavedCourse } from "@/lib/saved";
-import { daysUntil, isDay, koreanDay, today } from "@/lib/schedule";
+import { daysUntil, dday, isDay, koreanDay, today } from "@/lib/schedule";
 import { isOver, pageOf, SOON_DAYS, todoOf, type Task } from "@/lib/todo";
 import { DeleteCourse } from "./DeleteCourse";
 import { Pen } from "./Pen";
@@ -22,7 +22,7 @@ const leftText = (day: string, now: string) => {
 };
 const sinceText = (since: string | undefined, now: string) => since && (since === now ? ", 오늘 문의했어요" : `, 문의한 지 ${daysUntil(now, since)}일`);
 
-/** 준비 수첩의 첫 장. 최근에 저장한 코스의 날짜, 할 일, 가장 가까운 마감을 먼저 보이고, 나머지 저장 코스는 한 줄로 접는다. */
+/** 준비 수첩의 첫 장. 최근에 저장한 코스의 남은 날과 다음 할 일 하나를 먼저 보이고, 나머지 저장 코스는 한 줄로 접는다. */
 export function Today({ saved }: { saved: Saved[] }) {
   const now = today();
   const field = useId();
@@ -31,7 +31,8 @@ export function Today({ saved }: { saved: Saved[] }) {
   // 오래전에 끝난 코스는 첫 장에 두지 않는다. 모두 끝났으면 가장 최근 코스를 둔다.
   const [id, course] = saved.find(([, c]) => !isOver(c.date, now)) ?? saved[0];
   const { date, guessed, rows, late, next } = pageOf(id, course, now);
-  const upcoming = rows.filter((r) => !late.includes(r));
+  /** 지난 일이 있으면 그것부터, 없으면 가장 가까운 마감 */
+  const first = late[0] ?? next;
   const dateLabel = COURSES.find((c) => c.slug === id.split("/")[1])?.dateLabel ?? "날짜";
   const rest = saved.filter(([key]) => key !== id);
   const other = todoOf(rest, now);
@@ -58,6 +59,7 @@ export function Today({ saved }: { saved: Saved[] }) {
         {course.regionName} {course.courseName} 수첩
       </h2>
       <div className="when">
+        <b className="dday">{dday(daysUntil(now, date))}</b>
         <label htmlFor={field}>{dateLabel}</label>
         <input
           id={field}
@@ -71,6 +73,21 @@ export function Today({ saved }: { saved: Saved[] }) {
           }}
         />
       </div>
+      {first?.task ? (
+        <div className="focus">
+          <h3>다음 할 일</h3>
+          <p className="what">{first.task.text}</p>
+          <p className="until">
+            <Pen>{shortDay(first.day)}</Pen> {leftText(first.day, now)}
+          </p>
+          <Link className="primary" href={`/${id}`} prefetch={false}>
+            {first.task.record ? "전화와 질문 준비하기" : "업체 보고 고르기"}
+            <Pending />
+          </Link>
+        </div>
+      ) : (
+        <p className="nearest">할 일을 다 마쳤어요.</p>
+      )}
       {guessed && (
         <p className="guess">
           아직 안 정해서 두 달 뒤로 적어 뒀어요.{" "}
@@ -79,35 +96,13 @@ export function Today({ saved }: { saved: Saved[] }) {
           </button>
         </p>
       )}
-      {late.length > 0 && (
-        <div className="late">
-          <h3>기한이 지난 할 일 {late.length}가지</h3>
-          <ul className="todo">
-            {late.slice(0, MAX).map((r) => (
-              <Row key={r.leaf} row={r} now={now} onRecord={record} />
-            ))}
-          </ul>
-          {late.length > MAX && (
-            <details>
-              <summary>지난 할 일 {late.length - MAX}가지 더 보기</summary>
-              <ul className="todo">
-                {late.slice(MAX).map((r) => (
-                  <Row key={r.leaf} row={r} now={now} onRecord={record} />
-                ))}
-              </ul>
-            </details>
-          )}
-        </div>
-      )}
-      {next ? (
+      {late.length > 0 && next && (
         <p className="nearest">
-          가장 가까운 마감은 <Pen>{shortDay(next.day)}</Pen>
+          가장 가까운 마감은 {shortDay(next.day)}
           <small>
             {next.label}, {leftText(next.day, now)}
           </small>
         </p>
-      ) : (
-        late.length === 0 && <p className="nearest">할 일을 다 마쳤어요.</p>
       )}
       <p className="recorded" role="status">
         {last && (
@@ -129,17 +124,20 @@ export function Today({ saved }: { saved: Saved[] }) {
         )}
       </p>
       <h3>
-        {late.length > 0 ? "남은 일정" : "할 일"} {upcoming.length}가지
+        할 일 {rows.length}가지
+        {late.length > 0 && <small>, 기한이 지난 일 {late.length}가지</small>}
       </h3>
       <ol className="todo">
-        {upcoming.map((r) => (
+        {rows.map((r) => (
           <Row key={r.leaf} row={r} now={now} onRecord={record} />
         ))}
       </ol>
-      <Link className="primary" href={`/${id}`} prefetch={false}>
-        코스 열기
-        <Pending />
-      </Link>
+      {!first && (
+        <Link className="primary" href={`/${id}`} prefetch={false}>
+          코스 열기
+          <Pending />
+        </Link>
+      )}
 
       <details className="shelf">
         <summary>

@@ -21,7 +21,7 @@ export type PickerRegion = {
 };
 
 /** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 홈의 대표 사실과 시작 버튼 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 전국 집계와 두 동네의 사례 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
 
 /** 다른 동네의 예시는 저장본이다. 첫 화면의 다른 숫자와 기준일이 같을 때만 업체를 보여 준다. */
 function OtherPreview({ region, course, week }: { region: PickerRegion; course: PreviewCourse; week: Promise<string> }) {
@@ -75,12 +75,9 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
 
   return (
     <div className="picker">
-      <div className="fact">
-        {fact}
-      </div>
-
-      <section className="block" id="start">
-        <h2>어느 동네인가요?</h2>
+      <h1>동네와 날짜만 고르면, 할 일을 적어 드려요</h1>
+      <div>
+      <section id="start" aria-label="동네 고르기">
         <div className="place">
           <PinIcon />
           <strong>{region.fullName}</strong>
@@ -128,7 +125,9 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
       </section>
 
       <Planner region={region} />
+      </div>
 
+      <div>
       <section className="block">
         <h2>날짜는 아직 몰라요</h2>
         <p className="hint">누르면 {region.label} 코스가 바로 열려요.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>
@@ -147,9 +146,12 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
         </div>
       </section>
 
+      <div className="fact">{fact}</div>
+
       <section className="block" aria-live="polite">
         {region.slug === initialRegion ? example : <Suspense fallback={null}><OtherPreview region={region} course={course} week={week} /></Suspense>}
       </section>
+      </div>
     </div>
   );
 }

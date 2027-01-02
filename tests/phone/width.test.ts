@@ -129,7 +129,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       await page.context().close();
     });
 
-    test(`${phone.name} ${phone.width}px: 저장하고 다시 오면 수첩 첫 장이 먼저 보인다`, async () => {
+    test(`${phone.name} ${phone.width}px: 저장하고 다시 오면 남은 날과 다음 할 일이 먼저 보인다`, async () => {
       const page = await open(phone, "/");
       const field = page.locator(".planner input[type=date]");
       const date = await field.inputValue();
@@ -139,21 +139,43 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
 
       await page.goto(base, { waitUntil: "networkidle" });
       assert.equal(await page.locator(".when input").inputValue(), date, "저장한 날짜");
-      assert.equal(await page.locator(".notebook > .todo > li, .late li").count(), 7, "할 일 7가지");
-      // 기한이 지난 일이 있으면 그것이 가장 가까운 마감보다 위에 온다.
-      const late = await page.locator(".late li").count();
-      for (const selector of [".when", late > 0 ? ".late li" : ".nearest"]) await inFirstScreen(page, selector);
-      if (late > 0) assert.ok((await page.locator(".late").boundingBox())!.y < (await page.locator(".nearest").boundingBox())!.y);
+      assert.equal(await page.locator(".notebook > .todo > li").count(), 7, "할 일 7가지");
+      assert.match(await page.locator(".dday").innerText(), /^D-\d+$/);
+      for (const selector of [".dday", ".focus .what", ".focus .primary"]) await inFirstScreen(page, selector);
       assert.ok(!(await page.locator(".saved-list").isVisible()), "저장한 코스는 한 줄로 접혀 있다");
       await page.locator(".shelf summary").click();
       assert.deepEqual(await tooWide(page), [], "펼친 수첩");
       await page.context().close();
     });
 
-    // 가장 작은 휴대폰에서는 버튼까지 담으면 글자가 너무 작아져, 제목과 핵심 결과까지만 확인한다.
-    test(`${phone.name} ${phone.width}px: 첫 화면에 제목, 핵심 결과${phone.width > 320 ? ", 버튼이" : "가"} 함께 보인다`, async () => {
+    test(`${phone.name} ${phone.width}px: 첫 화면에 동네, 날짜, 버튼이 함께 보이고 통계는 아래에 있다`, async () => {
       const page = await open(phone, "/");
-      for (const selector of [".nationwide h1", ".duo", ...(phone.width > 320 ? [".fact .primary"] : [])]) await inFirstScreen(page, selector);
+      for (const selector of ["h1", ".place", ".planner .kinds", ".planner input[type=date]", ".planner .primary"]) await inFirstScreen(page, selector);
+      assert.ok((await page.locator(".nationwide").boundingBox())!.y > (await page.locator(".planner .primary").boundingBox())!.y);
+      await page.context().close();
+    });
+
+    test(`${phone.name} ${phone.width}px: 코스 맨 위의 지금 할 일로 전화, 지도, 질문 복사를 바로 쓴다`, async () => {
+      const page = await open(phone, COURSE);
+      const now = page.locator(".now");
+      assert.match((await now.locator("a.primary").getAttribute("href"))!, /^https:\/\/map\.naver\.com\/p\/search\//);
+      assert.match((await now.locator("a.chip").getAttribute("href"))!, /^https:\/\/map\.kakao\.com\//);
+      for (const button of await now.locator(".row > *, a.primary").all()) assert.ok((await button.boundingBox())!.height >= 44, "손가락으로 누를 만한 높이");
+      await inFirstScreen(page, ".now .what");
+      await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+      await now.getByText("질문 복사").click();
+      await now.getByText("복사 완료").waitFor();
+      assert.match(await page.evaluate(() => navigator.clipboard.readText()), /^안녕하세요\. .+에 문의드립니다\./);
+      // 고르고, 문의하고, 예약하면 다음 단계로 넘어간다.
+      const first = await now.locator(".what").innerText();
+      await now.getByText("여기로 고르기").click();
+      assert.match(await now.locator(".what").innerText(), /문의하기$/);
+      await now.getByText("문의했어요").click();
+      assert.match(await now.locator(".what").innerText(), /예약하기$/);
+      await now.getByText("예약했어요").click();
+      await now.getByText("여기로 고르기").waitFor();
+      assert.notEqual(await now.locator(".what").innerText(), first);
+      assert.deepEqual(await tooWide(page), [], "지금 할 일");
       await page.context().close();
     });
   }

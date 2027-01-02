@@ -4,10 +4,10 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { findChanges, type Seen } from "@/lib/changes";
 import type { Standout } from "@/lib/facts";
 import { evidence, monthDay, NEW_WEEK, type Business } from "@/lib/genrank";
-import { progressOf, stateLabel } from "@/lib/progress";
+import { nextAction, progressOf, stateLabel } from "@/lib/progress";
 import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { findStep } from "@/lib/courses";
-import { dueDay, dueLabel, dueText, isDay, type Due } from "@/lib/schedule";
+import { dueDay, dueLabel, dueText, isDay, today, type Due } from "@/lib/schedule";
 import { courseText, placePath, readHash } from "@/lib/share";
 import { MAX_COMPARE, type Shared } from "@/lib/together";
 import { EventPhoto } from "./EventPhoto";
@@ -22,7 +22,7 @@ import { LeaveGuard } from "./LeaveGuard";
 import { MapLinks } from "./MapLinks";
 import { buzz } from "./motion";
 import { Page, Shared as SharedPhoto } from "./Page";
-import { Pen } from "./Pen";
+import { NowCard } from "./NowCard";
 import { Pending } from "./Pending";
 import { Reward } from "./Reward";
 import { Schedule } from "./Schedule";
@@ -92,8 +92,9 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
   const date = isDay(entry?.date) ? entry.date : undefined;
   const changes = saved && entry.seen ? findChanges(steps, entry.seen) : null;
   const isNew = (leaf: string, slug: string) => changes?.added.some((a) => a.leaf === leaf && a.slug === slug);
-  /** 다음에 고를 단계. 빨간 펜으로 표시한다. */
-  const now = steps.find((s) => !picks[s.leaf]);
+  const stateOf = (leaf: string) => progressOf(entry?.progress, leaf, picks[leaf]?.slug)?.state;
+  /** 지금 할 일이 남은 첫 단계. 단계는 마감이 이른 순서다. */
+  const now = steps.find((s) => (picks[s.leaf] ? nextAction(findStep(courseSlug, s.leaf), picks[s.leaf].name, stateOf(s.leaf)) : s.businesses.length > 0));
   const open = opened === undefined ? (leaves.find((leaf) => !picks[leaf]) ?? null) : opened;
 
   useEffect(() => {
@@ -202,8 +203,8 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     moveTo.current = leaf;
   }
 
-  /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. */
-  function pick(step: Step, b: Business) {
+  /** 처음 고르면 카드를 접고 다음 안 고른 단계를 연다. 다른 곳으로 바꾸면 그대로 펼쳐 둔다. stay: 맨 위의 지금 할 일에서 고르면 화면을 옮기지 않는다. */
+  function pick(step: Step, b: Business, stay = false) {
     const { [step.leaf]: before, ...rest } = picks;
     if (before?.slug === b.slug) return;
     const next: Picks = { ...rest, [step.leaf]: { slug: b.slug, name: b.name, label: step.label } };
@@ -222,7 +223,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
     const target = [...leaves.slice(at + 1), ...leaves.slice(0, at)].find((leaf) => !next[leaf]) ?? null;
     setShowAll(false);
     setOpened(target);
-    moveTo.current = target ?? "reward";
+    if (!stay) moveTo.current = target ?? "reward";
   }
 
   async function share() {
@@ -288,6 +289,22 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
             </SharedPhoto>
           </div>
         </section>
+
+        {now && (
+          <NowCard
+            key={now.leaf}
+            regionName={regionName}
+            courseSlug={courseSlug}
+            step={now}
+            picked={picks[now.leaf]}
+            state={stateOf(now.leaf)}
+            date={date}
+            ready={ready}
+            onPick={(b) => pick(now, b, true)}
+            onRecord={(state, message) => write({ progress: { ...entry?.progress, [now.leaf]: { slug: picks[now.leaf].slug, note: progressOf(entry?.progress, now.leaf, picks[now.leaf].slug)?.note, state, at: today() } } }, message)}
+            onOthers={() => repick(now.leaf)}
+          />
+        )}
 
         {top}
 
@@ -360,7 +377,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
                 <h2>
                   <button type="button" aria-expanded={isOpen} aria-controls={`${step.leaf}-body`} onClick={() => toggle(step.leaf)}>
                     <span>
-                      <b>{step === now ? <Pen>{i + 1}</Pen> : i + 1}</b> {step.label}
+                      <b>{i + 1}</b> {step.label}
                     </span>
                     {picked && <span className="badge">{stateLabel(findStep(courseSlug, step.leaf), progressOf(entry?.progress, step.leaf, picked.slug)?.state) ?? "골랐어요"}</span>}
                     <span className="due">

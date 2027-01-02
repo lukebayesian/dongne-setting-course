@@ -15,17 +15,15 @@ type Props = {
   shownWeek?: string;
   /** 이번 측정을 기다리는 동안 저장본을 먼저 보여 준다. */
   loading?: boolean;
-  /** 숫자 바로 아래에 둘 시작 버튼 */
-  children: ReactNode;
 };
 
 /** 전국 집계 아래에 두는 두 동네의 사례. 답이 모인 곳과 갈린 곳을 바로 할 일로 잇는다. */
-export function Contrast({ data, check, compare, shownWeek, loading, children }: Props) {
+export function Contrast({ data, check, compare, shownWeek, loading }: Props) {
   const { high, low, usual, topic } = data;
   const purpose = purposeOf("wedding", data.leaf);
   return (
     <section id="contrast" className="headline">
-      {/* 저장한 사람에게는 위의 집계 설명을 접으므로, 무엇을 물었는지 여기에 적는다. */}
+      {/* 위에 집계가 없을 때만 보인다. */}
       <p className="topic">“{data.topic} 추천해 줘”를 {high.asked}번 물었어요.</p>
       <ul className="duo">
         <Row side={high} text="같은 곳이 나왔어요">
@@ -54,12 +52,10 @@ export function Contrast({ data, check, compare, shownWeek, loading, children }:
         {!purpose && <span>언급률은 품질이 아니에요.</span>}
       </p>
       {loading && <LoadingNote>저장해 둔 결과예요. 새 측정을 불러오고 있어요.</LoadingNote>}
-      {children}
-      <p className="next-week">다음 측정은 {monthDay(nextWeek())}(일)에 시작해요.</p>
       <details>
         <summary>숫자의 근거 보기</summary>
         <small className="evidence">
-          가장 많이 나온 업체가 {high.asked}번 중 몇 번 나왔는지 센 숫자예요. 언급률은 품질이 아니에요.
+          가장 많이 나온 업체가 {high.asked}번 중 몇 번 나왔는지 센 숫자예요. 언급률은 품질이 아니에요. 다음 측정은 {monthDay(nextWeek())}(일)에 시작해요.
           {usual && ` 다른 지역 ${usual.regions}곳의 중간값은 ${usual.mentions}번이에요.`}
           {[high, low].map((s) => (
             <span key={s.region}>

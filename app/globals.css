@@ -102,27 +102,20 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 /* 처음 온 사람의 첫 화면 */
 .headline details { margin: 0; }
 .nationwide { margin-bottom: .45rem; }
-.nationwide h1 { text-wrap: balance; }
+.nationwide h2 { color: var(--green); font-size: 1.25rem; text-wrap: balance; }
 .nationwide .as-of { margin-top: .2rem; }
-.next-week { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
-/* 저장한 사람은 수첩이 먼저라, 전국 집계는 작게 두고 동그라미를 치지 않는다. */
-.home:has(.notebook) .nationwide { margin-bottom: 1rem; }
-.home:has(.notebook) .nationwide h1 { font-size: 1.05rem; }
-.home:has(.notebook) .nationwide .pen { margin: 0; padding: 0; }
-.home:has(.notebook) .nationwide :is(.pen svg, .rule) { display: none; }
 .rule { margin-top: .4rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
 .duo { margin: .6rem 0 .3rem; }
 .verdict { margin-top: .35rem; font-weight: 600; line-height: 1.45; }
 .verdict small { font-weight: 400; color: var(--muted); white-space: nowrap; }
-.verdict ~ .promise { display: none; }
 /* 업체마다 붙는 공식 안내 확인 결과 */
 .check { grid-column: 1 / -1; font-size: .9rem; }
 .check p a { margin-left: .5rem; }
 .check p small { margin-left: .5rem; color: var(--muted); white-space: nowrap; }
 .check .note { color: var(--muted); }
 .check summary { display: flex; align-items: center; min-height: 2.75rem; color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
-.topic { display: none; color: var(--muted); font-size: .9rem; }
-.home:has(.notebook) .topic { display: block; }
+.topic { color: var(--muted); font-size: .9rem; }
+.nationwide + .headline .topic { display: none; }
 .duo li { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: center; gap: 0 .5rem; padding: .4rem 0; border-top: 1px solid var(--beige-line); }
 .duo li:last-child { border-bottom: 1px solid var(--beige-line); }
 .duo strong { font-size: 1.1rem; font-weight: 600; white-space: nowrap; }
@@ -131,22 +124,23 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .duo li + li b { color: var(--brick); }
 .duo .chip { grid-column: 3; grid-row: 1 / 3; min-height: 2.75rem; font-weight: 600; }
 .duo .said { grid-column: 2; font-size: .92rem; line-height: 1.4; }
-.promise { margin-top: .3rem; font-weight: 600; }
-.fact .primary { margin-top: .4rem; padding-block: .75rem; }
-#start { scroll-margin-top: -7rem; }
+.fact { margin-top: 2.25rem; }
+.picker h1 { font-size: clamp(1.35rem, 6.2vw, 2rem); text-wrap: balance; }
 
 /* 첫 화면에서 날짜만으로 할 일 보기 */
-.planner { margin-top: 2.25rem; }
-.planner .kinds { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; margin: .7rem 0 1rem; }
+.planner { margin-top: .9rem; }
+.planner h2 { font-size: 1rem; }
+.planner .kinds { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; margin: .4rem 0 .7rem; }
 .planner .kinds .chip { justify-content: center; min-height: 2.75rem; padding: 0 .2rem; white-space: nowrap; }
 .planner .kinds .chip[aria-pressed="true"] { border-color: var(--green-fill); background: var(--green-fill); color: var(--on-fill); }
 .planner .kinds .chip[data-off] { border-style: dashed; color: var(--muted); }
 .planner .kinds .chip[data-off][aria-pressed="true"] { border-color: var(--brick); background: none; color: var(--brick); }
 .planner .only:not(:empty) { color: var(--brick); }
 .planner label { font-weight: 600; }
-.planner .date { margin-top: .4rem; }
-.planner .primary { margin-top: 1rem; }
-.planner .hint { margin: .6rem 0 0; font-size: .92rem; }
+.planner .date { margin-top: 0; gap: .25rem .8rem; }
+.planner .date input { min-width: 9.5rem; }
+.planner .primary { margin-top: .6rem; }
+.planner .hint { margin: .3rem 0 0; font-size: .92rem; }
 
 /* 저장한 사람의 첫 화면: 준비 수첩 */
 .notebook { margin-bottom: 3rem; }
@@ -158,8 +152,30 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .guess { padding-top: .5rem; color: var(--muted); font-size: .92rem; }
 .guess .quiet { min-height: 2.75rem; margin: 0; }
 .nearest { margin-top: .9rem; font-size: 1.1rem; font-weight: 600; }
-.nearest .pen { margin-left: .25rem; }
-.step h2 .pen { margin-right: .3rem; }
+/* 지금 할 일 하나. 홈의 수첩과 코스 맨 위에서 가장 크게 둔다. */
+.dday { color: var(--brick); font-size: 1.7rem; line-height: 1.2; }
+.focus { padding: .2rem 0 1rem; border-bottom: 1px solid var(--beige-line); }
+.what { margin-top: .25rem; font-size: clamp(1.3rem, 5.8vw, 1.6rem); font-weight: 600; line-height: 1.35; word-break: keep-all; }
+.until { margin-top: .35rem; }
+.until .pen { margin-right: .3rem; }
+.focus .primary { margin-top: .8rem; }
+.notebook h3 small { font-weight: 400; color: var(--brick); }
+.now { margin-top: 1.1rem; padding: .9rem 0 .4rem; border-block: 1px solid var(--green); }
+.now h2 { font-size: 1rem; }
+.now h2 .pen { margin-right: .25rem; }
+.now .until b { margin-left: .5rem; color: var(--green); white-space: nowrap; }
+.now .until b[data-late] { color: var(--brick); }
+.now > small { display: block; margin-top: .2rem; }
+.now .primary { margin-top: .7rem; }
+.now .row { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; margin-top: .45rem; }
+.now .row .chip { justify-content: center; min-height: 2.75rem; padding: 0 .2rem; font-weight: 600; white-space: nowrap; }
+.now .hint { margin: .4rem 0 0; color: var(--green); }
+.now .hint:empty { display: none; }
+.now .more { display: flex; flex-wrap: wrap; align-items: start; gap: 0 1.2rem; }
+.now .more details { margin: 0; }
+.now .more details[open] { width: 100%; }
+.now .more .quiet { margin: 0; }
+.now .ask { white-space: pre-line; }
 .nearest small { display: block; margin-top: .35rem; font-weight: 400; }
 .recorded { color: var(--green); }
 .recorded:empty { display: none; }
@@ -172,8 +188,6 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .todo small { display: block; }
 .todo .chip { flex: none; min-height: 2.75rem; }
 .todo [data-late] b { color: var(--brick); }
-.late h3 { color: var(--brick); }
-.late summary { padding: .6rem 0; color: var(--green); }
 .todo [data-done] b, .todo [data-done] a { color: var(--muted); text-decoration: line-through; }
 .notebook > .primary { margin-top: 1rem; }
 .news a { display: inline-block; padding: .3rem 0; }
@@ -202,8 +216,8 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .place svg { color: var(--brick); flex: none; }
 .place button { margin-left: auto; min-height: 2.75rem; padding: 0 .6rem; border: 0; background: none; color: var(--green); white-space: nowrap; }
 .finder { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
-.finder input { flex: 1 1 11rem; min-width: 0; min-height: 2.9rem; padding: .3rem .9rem; border: 1.5px solid var(--green); border-radius: .7rem; background: var(--card); }
-.finder .chip { flex: 1 0 auto; justify-content: center; gap: .3rem; min-height: 2.9rem; border-radius: .7rem; font: inherit; }
+.finder input { flex: 1 1 8rem; min-width: 0; min-height: 2.9rem; padding: .3rem .9rem; border: 1.5px solid var(--green); border-radius: .7rem; background: var(--card); }
+.finder .chip { flex: 0 0 auto; justify-content: center; gap: .3rem; min-height: 2.9rem; border-radius: .7rem; font: inherit; }
 .finder .chip svg { width: 1.1rem; color: var(--brick); }
 .found { margin-top: .5rem; color: var(--green); font-size: .92rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -477,18 +491,10 @@ summary::-webkit-details-marker { display: none; }
   .lead { max-width: none; font-size: 1.1rem; }
   .home { padding-top: 2.5rem; }
   .home .logo { margin: 0; }
-  .fact .primary { width: 22rem; margin-top: 1rem; }
-  .nationwide { padding-left: 2rem; }
-  .topic { display: block; }
-  .headline { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: .3rem 3.5rem; margin-top: 1.2rem; padding-left: 2rem; }
-  .headline > * { grid-column: 1; }
-  .headline > .duo { grid-column: 2; grid-row: 1 / 7; margin: 0; }
-  .duo li { grid-template-columns: 4rem minmax(0, 1fr) auto; padding: 1.1rem 0; }
-  .duo b { font-size: 3rem; }
-  .promise { margin-top: 1.2rem; }
-  .picker { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto 1fr; gap: 0 3.5rem; }
-  .picker > .fact { grid-column: 1 / -1; grid-row: 1; }
-  .picker > :last-child { grid-column: 2; grid-row: 2 / 5; }
+  .nationwide, .headline { padding-left: 2rem; }
+  .picker { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.2rem 3.5rem; }
+  .picker > h1 { grid-column: 1 / -1; }
+  .picker > div > .block:first-child { margin-top: 0; }
   .event { min-height: 10rem; }
   .all-courses { display: grid; grid-template-columns: repeat(4, 1fr); align-items: start; gap: .6rem; }
   .all-courses h2 { grid-column: 1 / -1; }

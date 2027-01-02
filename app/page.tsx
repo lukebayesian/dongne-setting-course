@@ -64,17 +64,8 @@ function countedWeek() {
 
 async function ContrastView({ reading }: { reading: Promise<Shown> }) {
   const { top } = await reading;
-  return top ? <Contrast {...top} shownWeek={countedWeek()}>{START}</Contrast> : START;
+  return top ? <Contrast {...top} shownWeek={countedWeek()} /> : null;
 }
-
-const START = (
-  <>
-    <p className="promise">날짜만 정하면, 할 일을 적어 드려요.</p>
-    <a className="primary" href="#start">
-      내 동네와 날짜 고르기
-    </a>
-  </>
-);
 
 export default async function Home() {
   await connection();
@@ -104,7 +95,6 @@ export default async function Home() {
           {SITE_NAME}
           <ThemeToggle />
         </p>
-        {counted && <Nationwide data={counted} />}
         <SavedCards available={regions.flatMap((r) => r.courses.map((c) => `${r.slug}/${c.slug}`))} />
         {regions.length > 0 ? (
           <>
@@ -114,7 +104,12 @@ export default async function Home() {
               exampleCourse={EXAMPLE.course}
               week={week}
               example={ready ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>}
-              fact={ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast ? <Contrast {...storedContrast} shownWeek={countedWeek()} loading>{START}</Contrast> : START}><ContrastView reading={reading} /></Suspense>}
+              fact={
+                <>
+                  {counted && <Nationwide data={counted} />}
+                  {ready ? <ContrastView reading={reading} /> : <Suspense fallback={storedContrast && <Contrast {...storedContrast} shownWeek={countedWeek()} loading />}><ContrastView reading={reading} /></Suspense>}
+                </>
+              }
             />
             <nav className="all-courses" aria-label="전체 코스">
               <h2>전체 코스</h2>
