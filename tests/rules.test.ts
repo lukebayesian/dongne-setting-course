@@ -12,7 +12,7 @@ import { compareHash, readHash } from "../lib/share.ts";
 import { CENTERS, nearest } from "../lib/nearest.ts";
 import { legText, pickSpot, readStops, shortestOrder } from "../lib/route.ts";
 import { readEvent } from "../lib/events.ts";
-import { pageOf, todoOf } from "../lib/todo.ts";
+import { guessDay, pageOf, todoOf } from "../lib/todo.ts";
 import { countDone, nextAction, progressOf, type Progress } from "../lib/progress.ts";
 import { guidesFor, thumbnailUrl, youtubeSearchUrl } from "../lib/guides.ts";
 import { evidence, nextWeek, questionUrl, summarize, type Business, type ApiResult, type LeafData, type RegionData } from "../lib/genrank.ts";
@@ -320,10 +320,20 @@ test("다음 측정은 한국 시간으로 다음 일요일이다", () => {
   assert.equal(nextWeek(Date.parse("2027-01-02T15:00:00Z")), "2027-01-10", "한국은 이미 일요일");
 });
 
-test("수첩 첫 장은 날짜를 두 달 뒤로 미리 적고 가장 가까운 마감을 고른다", () => {
+test("미리 적어 두는 날짜는 어느 이벤트에서도 지난 일을 만들지 않는다", () => {
+  for (const now of ["2026-12-30", "2027-01-02", "2027-01-31", "2027-08-31"])
+    for (const c of COURSES) {
+      const steps = c.steps.map((s) => s.leaf);
+      const date = guessDay(c.slug, steps, now);
+      const first = steps.map((leaf) => dueDay(date, findStep(c.slug, leaf)!.due)).sort()[0];
+      assert.ok(daysUntil(first, now) >= 10 && daysUntil(first, now) <= 17, `${c.name} ${now}: 첫 할 일 ${first}`);
+    }
+});
+
+test("수첩 첫 장은 여유 있는 날짜를 미리 적고 가장 가까운 마감을 고른다", () => {
   const saved = { regionName: "수원시", courseName: "결혼", steps: course("wedding").steps.map((s) => s.leaf) };
   const blank = pageOf("gg-suwon/wedding", saved, "2026-12-30");
-  assert.deepEqual([blank.date, blank.guessed, blank.rows.length], ["2027-02-28", true, 7]);
+  assert.deepEqual([blank.date, blank.guessed, blank.rows.length], ["2027-07-13", true, 7]);
   const page = pageOf("gg-suwon/wedding", { ...saved, date: "2027-04-10" }, "2026-12-30");
   assert.deepEqual([page.guessed, page.next?.leaf, page.next?.day], [false, "services-events-photography", "2027-01-10"]);
   const past = pageOf("gg-suwon/wedding", { ...saved, date: "2026-12-01" }, "2026-12-30");

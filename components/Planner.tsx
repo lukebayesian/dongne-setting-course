@@ -2,7 +2,7 @@
 import { useRouter } from "next/navigation";
 import { useId, useState, useTransition } from "react";
 import { COURSES, findStep } from "@/lib/courses";
-import { useSavedCourses } from "@/lib/saved";
+import { NOT_KEPT, useSavedCourses } from "@/lib/saved";
 import { dueDay, dueLabel, dueText, isDay, today } from "@/lib/schedule";
 import { josa } from "@/lib/facts";
 import { guessDay } from "@/lib/todo";
@@ -26,10 +26,11 @@ export function Planner({ region }: { region: PickerRegion }) {
   const id = `${region.slug}/${kind}`;
   const entry = courses[id];
   const now = today();
-  // 빈칸으로 시작하지 않게 두 달 뒤를 미리 적어 둔다. 서버와 기기의 오늘이 다를 수 있어 저장 내용을 읽은 뒤에 넣는다.
-  const value = typed ?? entry?.date ?? (ready ? guessDay(now) : "");
+  // 빈칸으로 시작하지 않게 첫 할 일까지 여유 있는 날을 미리 적어 둔다. 서버와 기기의 오늘이 다를 수 있어 저장 내용을 읽은 뒤에 넣는다.
+  const value = typed ?? entry?.date ?? (ready ? guessDay(kind, steps, now) : "");
   const guessed = typed === undefined && !entry?.date;
   const date = isDay(value) && value >= "2020-01-01" ? value : undefined;
+  const over = !!date && date < now;
   const rows = date
     ? steps
         .flatMap((leaf) => findStep(kind, leaf) ?? [])
@@ -39,6 +40,7 @@ export function Planner({ region }: { region: PickerRegion }) {
 
   function save() {
     if (!date || !course) return;
+    // 업체 화면이 열릴 때까지 이 화면이 수첩으로 바뀌지 않게 조용히 저장한다.
     const kept = update(id, {
       ...entry,
       regionName: region.label,
@@ -49,7 +51,7 @@ export function Planner({ region }: { region: PickerRegion }) {
       savedAt: Date.now(),
       date,
       saved: true,
-    });
+    }, true);
     setFailed(!kept);
     go(() => router.push(`/${id}`));
   }
@@ -81,13 +83,13 @@ export function Planner({ region }: { region: PickerRegion }) {
         <label htmlFor={input}>{dateLabel}</label>
         <input id={input} type="date" value={value} min="2020-01-01" max="2099-12-31" disabled={!ready} onChange={(e) => setTyped(e.target.value)} />
       </div>
-      {guessed && date && <p className="hint">두 달 뒤로 적어 뒀어요. 내 날짜로 바꿔 보세요.</p>}
+      <p className="hint" role="status">{over ? "이미 지난 날짜예요. 날짜를 확인해 주세요." : guessed && date && "여유 있는 날로 적어 뒀어요. 내 날짜로 바꿔 보세요."}</p>
       {date && (
         <button type="button" className="primary" disabled={!ready || going} onClick={save}>
           {going ? "코스를 열고 있어요" : "저장하고 업체 보러 가기"}
         </button>
       )}
-      {failed && <p className="hint">이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요.</p>}
+      {failed && <p className="hint">{NOT_KEPT}</p>}
       <div aria-live="polite">
         {date ? (
           <ol className="timeline">
@@ -99,7 +101,7 @@ export function Planner({ region }: { region: PickerRegion }) {
                   <small>{r.task}</small>
                   <small>
                     {dueText(date, r.due)}
-                    {r.day < now && ", 지났으니 먼저 챙기세요"}
+                    {r.day < now && (over ? ", 지났어요" : ", 지났으니 먼저 챙기세요")}
                   </small>
                 </span>
               </li>

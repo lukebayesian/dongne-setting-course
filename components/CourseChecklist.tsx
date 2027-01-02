@@ -5,7 +5,7 @@ import { findChanges, type Seen } from "@/lib/changes";
 import type { Standout } from "@/lib/facts";
 import { evidence, monthDay, NEW_WEEK, type Business } from "@/lib/genrank";
 import { nextAction, progressOf, stateLabel } from "@/lib/progress";
-import { useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
+import { NOT_KEPT, useSavedCourses, type Picks, type SavedCourse } from "@/lib/saved";
 import { findStep } from "@/lib/courses";
 import { dueDay, dueLabel, dueText, isDay, today, type Due } from "@/lib/schedule";
 import { courseText, placePath, readHash } from "@/lib/share";
@@ -64,7 +64,7 @@ type Props = {
 
 export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName, intro, dateLabel, standout, canMeasure, steps, top, children }: Props) {
   const id = `${regionSlug}/${courseSlug}`;
-  const { ready, courses, update, remove } = useSavedCourses();
+  const { ready, courses, unkept, update, remove } = useSavedCourses();
   const [notice, setNotice] = useState("");
   // undefined: 아직 손대지 않아 첫 번째 안 고른 단계를 연다. null: 모두 접혀 있다.
   const [opened, setOpened] = useState<string | null | undefined>();
@@ -149,7 +149,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
 
   function write(change: Partial<SavedCourse>, message = "") {
     const persisted = update(id, { regionName, courseName, steps: leaves, labels, picks, savedPicks, saved, savedAt: entry?.savedAt, date, compare: basket, seen: entry?.seen, standout: entry?.standout, progress: entry?.progress, addresses: entry?.addresses, ...change });
-    setNotice(persisted ? message : "이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요.");
+    setNotice(persisted ? message : NOT_KEPT);
   }
 
   const seenNow = () => Object.fromEntries(steps.map((s) => [s.leaf, { week: s.week, slugs: s.businesses.map((b) => b.slug) }]));
@@ -475,7 +475,7 @@ export function CourseChecklist({ regionSlug, regionName, courseSlug, courseName
       <div role="status">{party && <Celebrate steps={steps.length} />}</div>
 
       <div className="savebar" hidden={count === 0 && !date && !notice}>
-        <p role="status">{notice}</p>
+        <p role="status">{notice || (unkept && (count > 0 || date) ? NOT_KEPT : "")}</p>
         {(count > 0 || date) && upToDate ? (
           <div className="pair">
             <Link id="go-my" className="primary" href="/my">

@@ -40,6 +40,9 @@ const KEY = "neighborhood-course:v1";
 const listeners = new Set<() => void>();
 // 저장 공간이 막힌 브라우저에서도 화면이 열려 있는 동안은 동작하게 한다.
 let memory: string | null = null;
+/** 마지막으로 저장할 때 저장 공간이 막혀 있었는지 */
+let blocked = false;
+export const NOT_KEPT = "이 브라우저에는 저장할 수 없어요. 화면을 닫으면 사라져요.";
 
 function read(): string {
   try {
@@ -74,17 +77,18 @@ function subscribe(notify: () => void) {
 export function useSavedCourses() {
   const raw = useSyncExternalStore<string | null>(subscribe, read, () => null);
   const courses = useMemo(() => parse(raw ?? "{}"), [raw]);
-  /** 저장 공간에 남겼으면 true, 이 화면에만 남았으면 false */
-  const update = useCallback((id: string, next: SavedCourse): boolean => {
+  const unkept = useSyncExternalStore(subscribe, () => blocked, () => false);
+  /** 저장 공간에 남겼으면 true, 이 화면에만 남았으면 false. quiet: 곧 다른 화면으로 가므로 지금 화면은 바꾸지 않는다. */
+  const update = useCallback((id: string, next: SavedCourse, quiet = false): boolean => {
     memory = JSON.stringify({ ...parse(read()), [id]: next });
-    let persisted = true;
     try {
       localStorage.setItem(KEY, memory);
+      blocked = false;
     } catch {
-      persisted = false;
+      blocked = true;
     }
-    listeners.forEach((notify) => notify());
-    return persisted;
+    if (!quiet) listeners.forEach((notify) => notify());
+    return !blocked;
   }, []);
   /** 고른 업체까지 모두 지운다. */
   const remove = useCallback((id: string) => {
@@ -97,5 +101,5 @@ export function useSavedCourses() {
     }
     listeners.forEach((notify) => notify());
   }, []);
-  return { ready: raw !== null, courses, update, remove };
+  return { ready: raw !== null, courses, unkept, update, remove };
 }

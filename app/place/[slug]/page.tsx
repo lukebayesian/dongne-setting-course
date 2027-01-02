@@ -40,7 +40,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const asked = await parse(props);
   // 저장본에 있는 업체는 저장본으로 제목을 만들어, 제목이 API 응답을 기다리지 않게 한다.
   const found = asked && (await getPlace(asked.name, getPlaces().has(asked.name) ? undefined : asked.step));
-  if (!found) return {};
+  if (!found) return { title: "업체를 찾을 수 없습니다" };
   const { place, records } = found;
   const labels = [...new Set(place.spots.map((s) => s.label))].join(", ");
   const title = `${place.name}, ${place.region.label} ${labels}`;

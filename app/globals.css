@@ -141,6 +141,7 @@ a.primary { display: flex; align-items: center; justify-content: center; }
 .planner .date input { min-width: 9.5rem; }
 .planner .primary { margin-top: .6rem; }
 .planner .hint { margin: .3rem 0 0; font-size: .92rem; }
+.planner .hint:empty { display: none; }
 
 /* 저장한 사람의 첫 화면: 준비 수첩 */
 .notebook { margin-bottom: 3rem; }

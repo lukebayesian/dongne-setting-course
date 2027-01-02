@@ -90,7 +90,7 @@ export function Today({ saved }: { saved: Saved[] }) {
       )}
       {guessed && (
         <p className="guess">
-          아직 안 정해서 두 달 뒤로 적어 뒀어요.{" "}
+          아직 안 정해서 여유 있는 날로 적어 뒀어요.{" "}
           <button type="button" className="quiet" onClick={() => update(id, { ...course, date })}>
             이 날짜로 정하기
           </button>

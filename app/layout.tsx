@@ -11,8 +11,8 @@ const sans = IBM_Plex_Sans_KR({ weight: ["400", "600"], preload: false, variable
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `${SITE_NAME} | 새 동네, 어디부터 가야 할지 모르겠다면`, template: `%s | ${SITE_NAME}` },
-  description: "이사, 결혼, 출산, 반려동물. 동네를 고르면 AI가 자주 언급하는 업체를 단계별 코스로 보여 줍니다.",
+  title: { default: `이사, 결혼, 출산 준비할 일과 동네 업체 | ${SITE_NAME}`, template: `%s | ${SITE_NAME}` },
+  description: "동네와 날짜를 고르면 이사, 결혼, 출산, 반려동물 준비할 일을 날짜순으로 적어 드리고, AI가 자주 언급한 동네 업체를 단계마다 보여 줍니다.",
   openGraph: { siteName: SITE_NAME, locale: "ko_KR", type: "website", images: [HOME_IMAGE] },
   twitter: { card: "summary_large_image" },
   // 구글과 네이버에 사이트 소유자임을 알리는 태그. 누구나 볼 수 있는 값이라 비밀이 아니다.

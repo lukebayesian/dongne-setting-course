@@ -24,9 +24,10 @@ type Props = { params: Promise<{ region: string; course: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await params;
   const found = findCourse(p.region, p.course);
-  if (!found) return {};
+  if (!found) return { title: "코스를 찾을 수 없습니다" };
   const { region, course } = found;
-  const title = `${region.label} ${course.name} 코스 ${course.steps.length}단계`;
+  // "웨딩홀 · 플래너"처럼 둘을 묶은 첫 단계는 앞의 말만 쓴다.
+  const title = `${region.label} ${course.name} 준비 ${course.steps.length}단계, ${course.steps[0].label.split(" · ")[0]}부터 ${course.steps.at(-1)!.label}까지`;
   const description = `${region.fullName}에서 ${course.name} 준비하기. ${course.steps.map((s) => s.label).join(", ")} 순서로, 최근 4주 AI 답변에 자주 언급된 업체를 확인하세요.`;
   const url = `/${region.slug}/${course.slug}`;
   // 측정 주가 바뀌면 주소도 바뀌어, 메신저가 예전 그림을 계속 쓰지 않는다.

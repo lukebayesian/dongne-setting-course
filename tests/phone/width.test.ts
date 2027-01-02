@@ -90,6 +90,56 @@ async function inFirstScreen(page: Page, selector: string) {
 const dates = (page: Page) => page.evaluate(() => [...new Set(document.body.innerText.match(/\d+월 \d+일 기준/g) ?? [])]);
 
 describe("휴대폰 폭", { concurrency: 4 }, () => {
+  const phone = PHONES[3];
+
+  test("저장하고 업체 화면이 열릴 때까지 첫 화면이 바뀌지 않는다", async () => {
+    const page = await open(phone, "/");
+    let release = () => {};
+    const held = new Promise<void>((done) => (release = done));
+    await page.route("**/gg-suwon/moving**", async (route) => {
+      await held;
+      await route.continue();
+    });
+    await page.locator(".planner .primary").click();
+    await page.getByText("코스를 열고 있어요").waitFor();
+    await page.waitForTimeout(500);
+    assert.equal(await page.locator(".notebook").count(), 0, "수첩으로 바뀌지 않는다");
+    await inFirstScreen(page, ".planner .primary");
+    release();
+    await page.waitForURL("**/gg-suwon/moving");
+    await page.locator("#go-my").waitFor();
+    await page.goBack();
+    await page.locator(".notebook").waitFor();
+    await page.context().close();
+  });
+
+  test("어느 이벤트를 눌러도 처음부터 지난 일이 없고, 지난 날짜를 넣으면 알린다", async () => {
+    const page = await open(phone, "/");
+    for (const kind of await page.locator(".planner .kinds button").all()) {
+      await kind.click();
+      assert.equal(await page.locator(".timeline [data-past]").count(), 0, await kind.innerText());
+    }
+    await page.locator(".planner input[type=date]").fill("2026-12-01");
+    await page.getByText("이미 지난 날짜예요").waitFor();
+    await inFirstScreen(page, ".planner .primary");
+    await page.context().close();
+  });
+
+  test("저장이 막힌 브라우저에서는 업체 화면에서도 저장되지 않았다고 알린다", async () => {
+    const page = await open(phone, "/");
+    await page.evaluate(() => {
+      Storage.prototype.setItem = () => {
+        throw new DOMException("막힘", "QuotaExceededError");
+      };
+    });
+    await page.locator(".planner .primary").click();
+    await page.waitForURL("**/gg-suwon/moving");
+    await page.locator(".savebar").getByText("저장할 수 없어요").waitFor();
+    await page.waitForTimeout(4000);
+    assert.ok(await page.locator(".savebar").getByText("저장할 수 없어요").isVisible(), "안내가 사라지지 않는다");
+    await page.context().close();
+  });
+
   for (const phone of PHONES) {
     test(`${phone.name} ${phone.width}px: 어느 화면도 옆으로 넘치지 않는다`, async () => {
       for (const path of ["/", COURSE, "/my"]) {
