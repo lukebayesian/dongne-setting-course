@@ -27,6 +27,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "벚꽃사진관 탕정점",
+   "topSlug": "벚꽃사진관-탕정점-asan",
    "mentions": 13,
    "split": false
   },
@@ -37,6 +38,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "물빛색 스튜디오",
+   "topSlug": "물빛색-스튜디오-busan",
    "mentions": 7,
    "split": true
   },
@@ -47,6 +49,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "해리단사진관",
+   "topSlug": "해리단사진관-busan-haeundae",
    "mentions": 14,
    "split": false
   },
@@ -57,6 +60,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "스폿라이트 부산 서면점",
+   "topSlug": "스폿라이트-부산-서면점-busan-seomyeon",
    "mentions": 14,
    "split": false
   },
@@ -67,6 +71,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "가가스튜디오",
+   "topSlug": "가가스튜디오-changwon",
    "mentions": 13,
    "split": false
   },
@@ -77,6 +82,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "천안시청사진관",
+   "topSlug": "천안시청사진관-cheonan",
    "mentions": 13,
    "split": false
   },
@@ -87,6 +93,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "명화사진관 청주점",
+   "topSlug": "명화사진관-청주점-cheongju",
    "mentions": 17,
    "split": false
   },
@@ -97,6 +104,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "티아라스튜디오",
+   "topSlug": "티아라스튜디오-chuncheon",
    "mentions": 22,
    "split": false
   },
@@ -107,6 +115,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "스폿라이트 동성로",
+   "topSlug": "스폿라이트-동성로-daegu",
    "mentions": 11,
    "split": true
   },
@@ -117,6 +126,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "몬탁스튜디오",
+   "topSlug": "몬탁스튜디오-daegu-suseong",
    "mentions": 14,
    "split": false
   },
@@ -127,6 +137,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "고민사진관",
+   "topSlug": "고민사진관-daejeon",
    "mentions": 8,
    "split": true
   },
@@ -137,6 +148,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "충만한사진관",
+   "topSlug": "충만한사진관-gangneung",
    "mentions": 17,
    "split": false
   },
@@ -147,6 +159,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "휴 스튜디오 사진관",
+   "topSlug": "휴-스튜디오-사진관-gg-ansan",
    "mentions": 14,
    "split": false
   },
@@ -157,6 +170,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "첫인상 스튜디오",
+   "topSlug": "첫인상-스튜디오-gg-anyang",
    "mentions": 14,
    "split": false
   },
@@ -167,6 +181,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사랑이야기스튜디오 부천점",
+   "topSlug": "사랑이야기스튜디오-부천점-gg-bucheon",
    "mentions": 15,
    "split": false
   },
@@ -177,6 +192,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "어반사진관",
+   "topSlug": "어반사진관-gg-bundang",
    "mentions": 14,
    "split": false
   },
@@ -187,6 +203,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "시안사진관 동탄점",
+   "topSlug": "시안사진관-동탄점-gg-dongtan",
    "mentions": 12,
    "split": false
   },
@@ -197,6 +214,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "그날스튜디오",
+   "topSlug": "그날스튜디오-gg-gimpo",
    "mentions": 9,
    "split": true
   },
@@ -207,6 +225,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "김감독사진관",
+   "topSlug": "김감독사진관-gg-gunpo",
    "mentions": 16,
    "split": false
   },
@@ -217,6 +236,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "나담스튜디오 구리인창점",
+   "topSlug": "나담스튜디오-구리인창점-gg-guri",
    "mentions": 20,
    "split": false
   },
@@ -227,6 +247,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "감동사진관",
+   "topSlug": "감동사진관-gg-gwangmyeong",
    "mentions": 19,
    "split": false
   },
@@ -237,6 +258,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사랑이야기스튜디오 하남점",
+   "topSlug": "사랑이야기스튜디오-하남점-gg-hanam",
    "mentions": 13,
    "split": false
   },
@@ -247,6 +269,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "루멘사진관",
+   "topSlug": "루멘사진관-gg-ilsan",
    "mentions": 11,
    "split": true
   },
@@ -257,6 +280,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "메리스튜디오",
+   "topSlug": "메리스튜디오-gg-namyangju",
    "mentions": 12,
    "split": false
   },
@@ -267,6 +291,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "요즘사진관 파주야당점",
+   "topSlug": "요즘사진관-파주야당점-gg-paju",
    "mentions": 12,
    "split": false
   },
@@ -277,6 +302,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "헬로포토 사진관 평택 본점",
+   "topSlug": "헬로포토-사진관-평택-본점-gg-pyeongtaek",
    "mentions": 13,
    "split": false
   },
@@ -287,6 +313,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "우리동네사진관 시흥배곧점",
+   "topSlug": "우리동네사진관-시흥배곧점-gg-siheung",
    "mentions": 18,
    "split": false
   },
@@ -297,6 +324,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "새로나스튜디오",
+   "topSlug": "새로나스튜디오-gg-suwon",
    "mentions": 13,
    "split": false
   },
@@ -307,6 +335,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "뉴페이스스튜디오 의정부점",
+   "topSlug": "뉴페이스스튜디오-의정부점-gg-uijeongbu",
    "mentions": 17,
    "split": false
   },
@@ -317,6 +346,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "버드903스튜디오",
+   "topSlug": "버드903스튜디오-gg-yongin",
    "mentions": 13,
    "split": false
   },
@@ -327,6 +357,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "보다사진관",
+   "topSlug": "보다사진관-gimhae",
    "mentions": 16,
    "split": false
   },
@@ -337,6 +368,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사랑이야기스튜디오 구미점",
+   "topSlug": "사랑이야기스튜디오-구미점-gumi",
    "mentions": 16,
    "split": false
   },
@@ -347,6 +379,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "수도사진관",
+   "topSlug": "수도사진관-gwangju",
    "mentions": 10,
    "split": true
   },
@@ -357,6 +390,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "위트 셀프사진관 상무지구점",
+   "topSlug": "위트-셀프사진관-상무지구점-gwangju-sangmu",
    "mentions": 19,
    "split": false
   },
@@ -367,6 +401,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "스튜디오 나인",
+   "topSlug": "스튜디오-나인-iksan",
    "mentions": 17,
    "split": false
   },
@@ -377,6 +412,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "바리스냅",
+   "topSlug": "바리스냅-incheon",
    "mentions": 8,
    "split": true
   },
@@ -387,6 +423,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "엔제이스튜디오",
+   "topSlug": "엔제이스튜디오-incheon-bupyeong",
    "mentions": 13,
    "split": false
   },
@@ -397,6 +434,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "바리스냅",
+   "topSlug": "바리스냅-incheon-songdo",
    "mentions": 19,
    "split": false
   },
@@ -407,6 +445,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "시와 스튜디오",
+   "topSlug": "시와-스튜디오-jeju",
    "mentions": 10,
    "split": true
   },
@@ -417,6 +456,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "스타일무비 스튜디오",
+   "topSlug": "스타일무비-스튜디오-jeonju",
    "mentions": 16,
    "split": false
   },
@@ -427,6 +467,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "우리동네사진관 진주점",
+   "topSlug": "우리동네사진관-진주점-jinju",
    "mentions": 22,
    "split": false
   },
@@ -437,6 +478,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "유달동 사진관",
+   "topSlug": "유달동-사진관-mokpo",
    "mentions": 12,
    "split": false
   },
@@ -447,6 +489,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사랑이야기 스튜디오 포항점",
+   "topSlug": "사랑이야기-스튜디오-포항점-pohang",
    "mentions": 17,
    "split": false
   },
@@ -457,6 +500,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "꽃구름스튜디오",
+   "topSlug": "꽃구름스튜디오-sejong",
    "mentions": 9,
    "split": true
   },
@@ -467,6 +511,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "스튜디오 사계",
+   "topSlug": "스튜디오-사계-seoul-dongdaemun",
    "mentions": 12,
    "split": false
   },
@@ -477,6 +522,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사진예술원",
+   "topSlug": "사진예술원-seoul-dongjak",
    "mentions": 11,
    "split": true
   },
@@ -487,6 +533,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "수유역사진관 캔디팝",
+   "topSlug": "수유역사진관-캔디팝-seoul-gangbuk",
    "mentions": 15,
    "split": false
   },
@@ -497,6 +544,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "리더스사진관",
+   "topSlug": "리더스사진관-seoul-gangdong",
    "mentions": 12,
    "split": false
   },
@@ -507,6 +555,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "우리동네사진관 강남역",
+   "topSlug": "우리동네사진관-강남역-seoul-gangnam",
    "mentions": 17,
    "split": false
   },
@@ -517,6 +566,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "복숭사진관",
+   "topSlug": "복숭사진관-seoul-guro",
    "mentions": 19,
    "split": false
   },
@@ -527,6 +577,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "본스튜디오",
+   "topSlug": "본스튜디오-seoul-gwanak",
    "mentions": 10,
    "split": true
   },
@@ -537,6 +588,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "토담쓰담 스튜디오 건대점",
+   "topSlug": "토담쓰담-스튜디오-건대점-seoul-gwangjin",
    "mentions": 14,
    "split": false
   },
@@ -547,6 +599,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "우리동네사진관 종로점",
+   "topSlug": "우리동네사진관-종로점-seoul-jongno",
    "mentions": 22,
    "split": false
   },
@@ -557,6 +610,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "망우삼림 (을지로점)",
+   "topSlug": "망우삼림-을지로점-seoul-jung",
    "mentions": 14,
    "split": false
   },
@@ -567,6 +621,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "홍대 증명사진 레코디드",
+   "topSlug": "홍대-증명사진-레코디드-seoul-mapo",
    "mentions": 7,
    "split": true
   },
@@ -577,6 +632,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "소금스튜디오",
+   "topSlug": "소금스튜디오-seoul-nowon",
    "mentions": 12,
    "split": false
   },
@@ -587,6 +643,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "포크스튜디오 이대점",
+   "topSlug": "포크스튜디오-이대점-seoul-seodaemun",
    "mentions": 10,
    "split": true
   },
@@ -597,6 +654,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "아나나사진관",
+   "topSlug": "아나나사진관-seoul-seongdong",
    "mentions": 16,
    "split": false
   },
@@ -607,6 +665,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "써니사진관 잠실사진관",
+   "topSlug": "써니사진관-잠실사진관-seoul-songpa",
    "mentions": 11,
    "split": true
   },
@@ -617,6 +676,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "제이스튜디오",
+   "topSlug": "제이스튜디오-seoul-yangcheon",
    "mentions": 15,
    "split": false
   },
@@ -627,6 +687,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "더쿠사진관",
+   "topSlug": "더쿠사진관-seoul-yeongdeungpo",
    "mentions": 14,
    "split": false
   },
@@ -637,6 +698,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "감나무 사진관",
+   "topSlug": "감나무-사진관-seoul-yongsan",
    "mentions": 19,
    "split": false
   },
@@ -647,6 +709,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "순천청춘사진관",
+   "topSlug": "순천청춘사진관-suncheon",
    "mentions": 18,
    "split": false
   },
@@ -657,6 +720,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "코베스튜디오",
+   "topSlug": "코베스튜디오-ulsan",
    "mentions": 9,
    "split": true
   },
@@ -667,6 +731,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "원주사진관 포토라임",
+   "topSlug": "원주사진관-포토라임-wonju",
    "mentions": 16,
    "split": false
   },
@@ -677,6 +742,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "사진관 너울",
+   "topSlug": "사진관-너울-yangsan",
    "mentions": 14,
    "split": false
   },
@@ -687,6 +753,7 @@
    "week": "2026-12-27",
    "asked": 24,
    "top": "낭만여수사진관",
+   "topSlug": "낭만여수사진관-yeosu",
    "mentions": 15,
    "split": false
   }

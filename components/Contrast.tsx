@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { CHECKED_AT, checkOf, purposeOf } from "@/lib/checks";
+import { checkOf, purposeOf } from "@/lib/checks";
 import type { Contrast as Data, Side } from "@/lib/facts";
 import { asOf, businessUrl, monthDay, nextWeek, questionUrl } from "@/lib/genrank";
 import { LoadingNote } from "./Loading";
@@ -81,7 +81,7 @@ const SAID = {
 
 /** 답이 모인 동네의 1위 업체가 그 일을 하는지, 공식 안내로 확인한 결과 */
 function Checked({ side, leaf, purpose }: { side: Side; leaf: string; purpose: string }) {
-  const { status, sources, looked } = checkOf(side.top.slug, leaf);
+  const { status, sources, checkedAt } = checkOf(side.top.slug, leaf);
   return (
     <p className="verdict">
       AI가 {side.asked}번 중 {side.top.mentions}번 추천한 {side.place} 사진관, {SAID[status](purpose)}.{" "}
@@ -91,7 +91,7 @@ function Checked({ side, leaf, purpose }: { side: Side; leaf: string; purpose: s
             {sources[0].label}
           </a>
         )}
-        {looked && ` ${monthDay(CHECKED_AT)} 확인`}
+        {checkedAt && ` ${monthDay(checkedAt)} 확인`}
       </small>
     </p>
   );

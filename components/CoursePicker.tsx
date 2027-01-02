@@ -11,6 +11,8 @@ import { josa } from "@/lib/facts";
 import { nearest } from "@/lib/nearest";
 import { groupBySido, searchRegions, sidoOf } from "@/lib/regions";
 import { Preview, PreviewLink, type PreviewCourse } from "./Preview";
+import { TopStudio } from "./TopStudio";
+import type { TallyRow } from "@/lib/tally";
 
 export type PickerRegion = {
   slug: string;
@@ -21,7 +23,7 @@ export type PickerRegion = {
 };
 
 /** example: 처음 고른 동네의 예시. 이번 측정을 기다릴 수 있어 서버에서 만들어 넘긴다. */
-type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 전국 집계와 두 동네의 사례 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string> };
+type Props = { regions: PickerRegion[]; initialRegion: string; exampleCourse: string; example: ReactNode; /** 전국 집계와 두 동네의 사례 */ fact: ReactNode; /** 첫 화면에 보이는 측정 주 */ week: Promise<string>; /** 시·구별 1위 사진관 */ studios: TallyRow[]; /** 그중 웨딩 촬영이 확인된 곳의 수 */ confirmed: number };
 
 /** 다른 동네의 예시는 저장본이다. 첫 화면의 다른 숫자와 기준일이 같을 때만 업체를 보여 준다. */
 function OtherPreview({ region, course, week }: { region: PickerRegion; course: PreviewCourse; week: Promise<string> }) {
@@ -29,7 +31,7 @@ function OtherPreview({ region, course, week }: { region: PickerRegion; course: 
   return course.week === shown ? <Preview region={region} course={course} /> : <PreviewLink region={region} course={course} week={shown} />;
 }
 
-export function CoursePicker({ regions, initialRegion, exampleCourse, example, fact, week }: Props) {
+export function CoursePicker({ regions, initialRegion, exampleCourse, example, fact, week, studios, confirmed }: Props) {
   const [regionSlug, setRegionSlug] = useState(initialRegion);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
@@ -75,7 +77,12 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
 
   return (
     <div className="picker">
-      <h1>동네와 날짜만 고르면, 할 일을 적어 드려요</h1>
+      <h1>“사진관 추천해 줘” 1위, 웨딩 촬영도 될까요?</h1>
+      {studios.length > 0 && (
+        <p className="score">
+          시·구 {studios.length}곳 중 확인된 곳은 <b>{confirmed}곳</b> · <a href="#studio">우리 동네</a>
+        </p>
+      )}
       <div>
       <section id="start" aria-label="동네 고르기">
         <div className="place">
@@ -128,6 +135,9 @@ export function CoursePicker({ regions, initialRegion, exampleCourse, example, f
       </div>
 
       <div>
+      <div id="studio" aria-live="polite">
+        <TopStudio label={region.label} row={studios.find((r) => r.slug === region.slug)} />
+      </div>
       <section className="block">
         <h2>날짜는 아직 몰라요</h2>
         <p className="hint">누르면 {region.label} 코스가 바로 열려요.{region.courses.length < COURSES.length && ` ${onlyText(region)}.`}</p>

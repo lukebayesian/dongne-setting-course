@@ -17,7 +17,7 @@ export function Planner({ region }: { region: PickerRegion }) {
   const router = useRouter();
   const [going, go] = useTransition();
   const { ready, courses, update } = useSavedCourses();
-  const [kind, setKind] = useState("moving");
+  const [kind, setKind] = useState("wedding");
   const [typed, setTyped] = useState<string>();
   const [failed, setFailed] = useState(false);
   const course = region.courses.find((c) => c.slug === kind);

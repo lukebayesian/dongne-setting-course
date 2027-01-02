@@ -7,7 +7,7 @@ export const QUESTION = "services-events-photography";
 const MIN_REGIONS = 10;
 
 /** wide: 부산광역시처럼 시·도 전체를 물은 것. 동네가 아니라서 세지 않는다. */
-export type TallyRow = { slug: string; name: string; wide: boolean; week: string; asked: number; top: string; mentions: number; split: boolean };
+export type TallyRow = { slug: string; name: string; wide: boolean; week: string; asked: number; top: string; topSlug: string; mentions: number; split: boolean };
 export type Nationwide = {
   question: string;
   fromWeek: string;
@@ -33,7 +33,7 @@ export function nationwide(all: RegionData[]): Nationwide | null {
       continue;
     }
     const [top] = data.businesses;
-    rows.push({ slug: region.slug, name: region.fullName, wide: region.name === region.fullName, week: data.week, asked: data.asked, top: top.name, mentions: top.mentions, split: !agrees(data) });
+    rows.push({ slug: region.slug, name: region.fullName, wide: region.name === region.fullName, week: data.week, asked: data.asked, top: top.name, topSlug: top.slug, mentions: top.mentions, split: !agrees(data) });
   }
   const towns = rows.filter((r) => !r.wide);
   if (towns.length < MIN_REGIONS) return null;

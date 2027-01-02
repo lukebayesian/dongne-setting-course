@@ -11,15 +11,17 @@ import { Preview, type PreviewCourse } from "@/components/Preview";
 import { SavedCards } from "@/components/SavedCards";
 import { TabBar } from "@/components/TabBar";
 import { ThemeToggle } from "@/components/Theme";
+import { countChecks } from "@/lib/checks";
 import { getContrast, getCourse, getNationwide, getRegions, getStoredContrast, quickly, within, type Course } from "@/lib/data";
 import { evidence, questionUrl } from "@/lib/genrank";
 import { groupBySido } from "@/lib/regions";
 import { SITE_NAME } from "@/lib/site";
+import { QUESTION } from "@/lib/tally";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 /** 첫 화면의 예시. 이 코스만 이번 측정을 API에서 읽고, 다른 동네의 예시는 저장본을 쓴다. */
-const EXAMPLE = { region: "gg-suwon", course: "wedding" };
+const EXAMPLE = { region: "chuncheon", course: "wedding" };
 const PATIENCE = 4_000;
 
 function previewOf(region: string, c: Course): PreviewCourse {
@@ -83,6 +85,7 @@ export default async function Home() {
   const firstCourse = first?.courses.find((c) => c.slug === EXAMPLE.course) ?? first?.courses[0];
   const storedContrast = getStoredContrast();
   const counted = getNationwide();
+  const studios = counted?.rows.filter((r) => !r.wide) ?? [];
   const exampleView = first && firstCourse && <Example region={first} stored={firstCourse} reading={reading} />;
   const week = reading.then((r) => r.course?.steps[0].data.week ?? firstCourse?.week ?? "");
 
@@ -103,6 +106,8 @@ export default async function Home() {
               initialRegion={EXAMPLE.region}
               exampleCourse={EXAMPLE.course}
               week={week}
+              studios={studios}
+              confirmed={countChecks(studios.map((r) => r.topSlug), QUESTION).confirmed}
               example={ready ? exampleView : first && firstCourse && <Suspense fallback={<Preview region={first} course={firstCourse} loading />}>{exampleView}</Suspense>}
               fact={
                 <>

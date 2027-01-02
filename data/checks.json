@@ -409,6 +409,708 @@
     }
    ],
    "note": "아파트 인테리어를 안내해요."
+  },
+  {
+   "slug": "벚꽃사진관-탕정점-asan",
+   "leaf": "services-events-photography",
+   "name": "벚꽃사진관 탕정점",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://cherryb-studio.imweb.me/product",
+     "label": "공식 사이트"
+    }
+   ],
+   "note": "브랜드 안내에는 웨딩 브랜드가 있어요. 탕정점에서 되는지는 확인하지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "해리단사진관-busan-haeundae",
+   "leaf": "services-events-photography",
+   "name": "해리단사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1295028383/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "스폿라이트-부산-서면점-busan-seomyeon",
+   "leaf": "services-events-photography",
+   "name": "스폿라이트 부산 서면점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/33451926/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "가가스튜디오-changwon",
+   "leaf": "services-events-photography",
+   "name": "가가스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/11699097/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "천안시청사진관-cheonan",
+   "leaf": "services-events-photography",
+   "name": "천안시청사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1324747129/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "명화사진관-청주점-cheongju",
+   "leaf": "services-events-photography",
+   "name": "명화사진관 청주점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1383420988/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "몬탁스튜디오-daegu-suseong",
+   "leaf": "services-events-photography",
+   "name": "몬탁스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1622501227/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "충만한사진관-gangneung",
+   "leaf": "services-events-photography",
+   "name": "충만한사진관",
+   "status": "unchecked",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1427371332/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "가격표가 그림이라 읽지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "휴-스튜디오-사진관-gg-ansan",
+   "leaf": "services-events-photography",
+   "name": "휴 스튜디오 사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/35387124/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "첫인상-스튜디오-gg-anyang",
+   "leaf": "services-events-photography",
+   "name": "첫인상 스튜디오",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/37525864/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "사랑이야기스튜디오-부천점-gg-bucheon",
+   "leaf": "services-events-photography",
+   "name": "사랑이야기스튜디오 부천점",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/13005335/price",
+     "label": "네이버 가게 정보"
+    },
+    {
+     "url": "https://www.lovestorybucheon.com/",
+     "label": "공식 사이트"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "어반사진관-gg-bundang",
+   "leaf": "services-events-photography",
+   "name": "어반사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1363320677/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "시안사진관-동탄점-gg-dongtan",
+   "leaf": "services-events-photography",
+   "name": "시안사진관 동탄점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1008521486/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "그날스튜디오-gg-gimpo",
+   "leaf": "services-events-photography",
+   "name": "그날스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1272489723/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "김감독사진관-gg-gunpo",
+   "leaf": "services-events-photography",
+   "name": "김감독사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/12904831/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "나담스튜디오-구리인창점-gg-guri",
+   "leaf": "services-events-photography",
+   "name": "나담스튜디오 구리인창점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1282252875/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "감동사진관-gg-gwangmyeong",
+   "leaf": "services-events-photography",
+   "name": "감동사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1628863251/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "사랑이야기스튜디오-하남점-gg-hanam",
+   "leaf": "services-events-photography",
+   "name": "사랑이야기스튜디오 하남점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/13007913/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "루멘사진관-gg-ilsan",
+   "leaf": "services-events-photography",
+   "name": "루멘사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1288098043/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "메리스튜디오-gg-namyangju",
+   "leaf": "services-events-photography",
+   "name": "메리스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1783975842/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "요즘사진관-파주야당점-gg-paju",
+   "leaf": "services-events-photography",
+   "name": "요즘사진관 파주야당점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1082535000/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "헬로포토-사진관-평택-본점-gg-pyeongtaek",
+   "leaf": "services-events-photography",
+   "name": "헬로포토 사진관 평택 본점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/34033909/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "우리동네사진관-시흥배곧점-gg-siheung",
+   "leaf": "services-events-photography",
+   "name": "우리동네사진관 시흥배곧점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/21530508/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "뉴페이스스튜디오-의정부점-gg-uijeongbu",
+   "leaf": "services-events-photography",
+   "name": "뉴페이스스튜디오 의정부점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1739068591/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "버드903스튜디오-gg-yongin",
+   "leaf": "services-events-photography",
+   "name": "버드903스튜디오",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.bird903.com/artists/joey",
+     "label": "공식 사이트"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "보다사진관-gimhae",
+   "leaf": "services-events-photography",
+   "name": "보다사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1186469882/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "사랑이야기스튜디오-구미점-gumi",
+   "leaf": "services-events-photography",
+   "name": "사랑이야기스튜디오 구미점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/12029069/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "위트-셀프사진관-상무지구점-gwangju-sangmu",
+   "leaf": "services-events-photography",
+   "name": "위트 셀프사진관 상무지구점",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1070698516/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "셀프 웨딩사진으로 안내돼 있어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "스튜디오-나인-iksan",
+   "leaf": "services-events-photography",
+   "name": "스튜디오 나인",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 적은 상품이나 소개를 찾지 못했어요."
+  },
+  {
+   "slug": "엔제이스튜디오-incheon-bupyeong",
+   "leaf": "services-events-photography",
+   "name": "엔제이스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1068062225/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "바리스냅-incheon-songdo",
+   "leaf": "services-events-photography",
+   "name": "바리스냅",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/36717813/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "스타일무비-스튜디오-jeonju",
+   "leaf": "services-events-photography",
+   "name": "스타일무비 스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/37322471/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "유달동-사진관-mokpo",
+   "leaf": "services-events-photography",
+   "name": "유달동 사진관",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 적은 소개를 찾지 못했어요."
+  },
+  {
+   "slug": "사랑이야기-스튜디오-포항점-pohang",
+   "leaf": "services-events-photography",
+   "name": "사랑이야기 스튜디오 포항점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1377095401/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "스튜디오-사계-seoul-dongdaemun",
+   "leaf": "services-events-photography",
+   "name": "스튜디오 사계",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1229655993/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "본식 서브 스냅 상품이 있어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "사진예술원-seoul-dongjak",
+   "leaf": "services-events-photography",
+   "name": "사진예술원",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1025252740/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "수유역사진관-캔디팝-seoul-gangbuk",
+   "leaf": "services-events-photography",
+   "name": "수유역사진관 캔디팝",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.candypopstudio.co.kr/index.cgi?page_code=otherpage&code=267n2txk",
+     "label": "공식 사이트"
+    }
+   ],
+   "note": "공식 사이트 메뉴에 가족/웨딩 사진이 있어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "리더스사진관-seoul-gangdong",
+   "leaf": "services-events-photography",
+   "name": "리더스사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/33238708/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "note": "부모님·부부 리마인드 웨딩은 안내돼 있어요. 예식용 촬영 안내는 찾지 못했어요.",
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "우리동네사진관-강남역-seoul-gangnam",
+   "leaf": "services-events-photography",
+   "name": "우리동네사진관 강남역",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/31949675/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "복숭사진관-seoul-guro",
+   "leaf": "services-events-photography",
+   "name": "복숭사진관",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/2044768345/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "본스튜디오-seoul-gwanak",
+   "leaf": "services-events-photography",
+   "name": "본스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/34907104/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "토담쓰담-스튜디오-건대점-seoul-gwangjin",
+   "leaf": "services-events-photography",
+   "name": "토담쓰담 스튜디오 건대점",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1335023115/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "망우삼림-을지로점-seoul-jung",
+   "leaf": "services-events-photography",
+   "name": "망우삼림 (을지로점)",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1401520542/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "소금스튜디오-seoul-nowon",
+   "leaf": "services-events-photography",
+   "name": "소금스튜디오",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1085655900/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "포크스튜디오-이대점-seoul-seodaemun",
+   "leaf": "services-events-photography",
+   "name": "포크스튜디오 이대점",
+   "status": "unchecked",
+   "sources": [],
+   "note": "업체가 적은 상품 안내를 찾지 못했어요."
+  },
+  {
+   "slug": "아나나사진관-seoul-seongdong",
+   "leaf": "services-events-photography",
+   "name": "아나나사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/2072848563/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "써니사진관-잠실사진관-seoul-songpa",
+   "leaf": "services-events-photography",
+   "name": "써니사진관 잠실사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1428618667/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "제이스튜디오-seoul-yangcheon",
+   "leaf": "services-events-photography",
+   "name": "제이스튜디오",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.jstudio360.com/studio.html",
+     "label": "공식 사이트"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "더쿠사진관-seoul-yeongdeungpo",
+   "leaf": "services-events-photography",
+   "name": "더쿠사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1589538975/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "감나무-사진관-seoul-yongsan",
+   "leaf": "services-events-photography",
+   "name": "감나무 사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1608070700/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "순천청춘사진관-suncheon",
+   "leaf": "services-events-photography",
+   "name": "순천청춘사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/221748851/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "원주사진관-포토라임-wonju",
+   "leaf": "services-events-photography",
+   "name": "원주사진관 포토라임",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/2062174855/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "사진관-너울-yangsan",
+   "leaf": "services-events-photography",
+   "name": "사진관 너울",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1246194568/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "slug": "낭만여수사진관-yeosu",
+   "leaf": "services-events-photography",
+   "name": "낭만여수사진관",
+   "status": "not_found",
+   "sources": [
+    {
+     "url": "https://m.place.naver.com/place/1331125764/price",
+     "label": "네이버 가게 정보"
+    }
+   ],
+   "checkedAt": "2027-01-02"
   }
  ]
 }

@@ -96,7 +96,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
     const page = await open(phone, "/");
     let release = () => {};
     const held = new Promise<void>((done) => (release = done));
-    await page.route("**/gg-suwon/moving**", async (route) => {
+    await page.route("**/chuncheon/wedding**", async (route) => {
       await held;
       await route.continue();
     });
@@ -106,7 +106,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
     assert.equal(await page.locator(".notebook").count(), 0, "수첩으로 바뀌지 않는다");
     await inFirstScreen(page, ".planner .primary");
     release();
-    await page.waitForURL("**/gg-suwon/moving");
+    await page.waitForURL("**/chuncheon/wedding");
     await page.locator("#go-my").waitFor();
     await page.goBack();
     await page.locator(".notebook").waitFor();
@@ -133,7 +133,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       };
     });
     await page.locator(".planner .primary").click();
-    await page.waitForURL("**/gg-suwon/moving");
+    await page.waitForURL("**/chuncheon/wedding");
     await page.locator(".savebar").getByText("저장할 수 없어요").waitFor();
     await page.waitForTimeout(4000);
     assert.ok(await page.locator(".savebar").getByText("저장할 수 없어요").isVisible(), "안내가 사라지지 않는다");
@@ -185,7 +185,7 @@ describe("휴대폰 폭", { concurrency: 4 }, () => {
       const date = await field.inputValue();
       assert.match(date, /^\d{4}-\d{2}-\d{2}$/, "날짜가 미리 적혀 있다");
       await page.locator(".planner .primary").click();
-      await page.waitForURL("**/gg-suwon/moving");
+      await page.waitForURL("**/chuncheon/wedding");
 
       await page.goto(base, { waitUntil: "networkidle" });
       assert.equal(await page.locator(".when input").inputValue(), date, "저장한 날짜");

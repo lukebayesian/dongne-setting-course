@@ -1,9 +1,9 @@
-import { CHECKED_AT, checkOf, phoneQuestion, STATUS_TEXT } from "@/lib/checks";
+import { checkOf, phoneQuestion, STATUS_TEXT } from "@/lib/checks";
 import { monthDay } from "@/lib/genrank";
 
 /** 업체 한 곳의 공식 안내 확인 결과와, 결과에 맞는 전화 질문 */
 export function CheckNote({ slug, name, leaf, purpose }: { slug: string; name: string; leaf: string; purpose: string }) {
-  const { status, sources, note, looked } = checkOf(slug, leaf);
+  const { status, sources, note, checkedAt } = checkOf(slug, leaf);
   return (
     <div className="check" data-status={status}>
       <p>
@@ -13,7 +13,7 @@ export function CheckNote({ slug, name, leaf, purpose }: { slug: string; name: s
             {s.label}
           </a>
         ))}
-        {looked && <small>{monthDay(CHECKED_AT)} 확인</small>}
+        {checkedAt && <small>{monthDay(checkedAt)} 확인</small>}
       </p>
       {note && <p className="note">{note}</p>}
       <details>

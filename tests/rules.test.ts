@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { askText } from "../lib/ask.ts";
-import { CHECKS, checkOf, purposeOf } from "../lib/checks.ts";
+import { CHECKS, checkOf, countChecks, purposeOf } from "../lib/checks.ts";
 import { findChanges } from "../lib/changes.ts";
 import { ALL_LEAVES, COMMON_STEPS, COURSES, findStep, inOrder, planSteps } from "../lib/courses.ts";
 import { benchmark, contrast, extremes, findFacts, standout, standoutText } from "../lib/facts.ts";
@@ -523,4 +523,14 @@ test("홈의 비교하기 주소는 그 단계를 열고 비교 창을 띄운다
   assert.deepEqual(readHash(compareHash("photo")), { leaf: "photo", compare: true });
   assert.deepEqual(readHash("#photo"), { leaf: "photo", compare: false }, "단계만 적은 예전 주소는 단계만 연다");
   assert.deepEqual(readHash(""), { leaf: "", compare: false });
+});
+
+test("시·구 1위 사진관은 모두 웨딩 촬영 확인 결과가 있고, 확인일은 항목의 것을 쓴다", () => {
+  const dir = new URL("../data/regions/", import.meta.url);
+  const all = readdirSync(dir).map((f) => JSON.parse(readFileSync(new URL(f, dir), "utf8")) as RegionData);
+  const towns = nationwide(all)!.rows.filter((r) => !r.wide);
+  for (const r of towns) assert.ok(checkOf(r.topSlug, QUESTION).looked, `${r.name} ${r.top}의 확인이 없습니다`);
+  assert.deepEqual(countChecks(towns.map((r) => r.topSlug), QUESTION), { confirmed: 9, not_found: 43, unchecked: 7 });
+  assert.equal(checkOf("벚꽃사진관-탕정점-asan", QUESTION).checkedAt, "2027-01-02");
+  assert.equal(checkOf("아모르아트웨딩컨벤션-cheongju", "services-events-wedding").checkedAt, "2026-12-31");
 });
