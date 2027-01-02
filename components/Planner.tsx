@@ -89,6 +89,7 @@ export function Planner({ region }: { region: PickerRegion }) {
           {going ? "코스를 열고 있어요" : "저장하고 업체 보러 가기"}
         </button>
       )}
+      {date && <p className="hint">저장하면 다음에 열 때 남은 날과 할 일 하나가 먼저 보여요.</p>}
       {failed && <p className="hint">{NOT_KEPT}</p>}
       <div aria-live="polite">
         {date ? (

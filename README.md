@@ -4,25 +4,66 @@
 
 - **열어 보기:** https://dongne-setting-course.vercel.app
 - **업체가 나오는 화면 바로 열기:** https://dongne-setting-course.vercel.app/gg-suwon/wedding#services-events-wedding
-- **시연 영상:** https://youtube.com/shorts/ptwoU4GQb28
+- **시연 영상:** https://youtube.com/shorts/9u3xck1Xufg
 - **출처:** GenRank.com ([API 문서](https://www.genrank.com/data/api))
+
+## 실행 방법
+
+Node.js 22.18 이상이 필요합니다.
+
+`.env`에 `GENRANK_API_KEY`를 넣으면 코스를 열 때 GenRank.com API를 부릅니다. 키가 없어도 `data/regions`의 저장본으로 실행되고, 화면에 "저장해 둔 측정이에요"라고 표시합니다.
+
+```bash
+git clone https://github.com/lukebayesian/dongne-setting-course.git
+cd dongne-setting-course
+npm install
+npm run build
+npm start
+```
+
+http://localhost:3000 에서 열립니다. 개발할 때는 `npm run dev`를 씁니다.
+
+키를 넣으려면 프로젝트 폴더에 `.env` 파일을 만들고 [GenRank에서 받은 키](https://www.genrank.com/api-key)를 적습니다.
+
+```
+GENRANK_API_KEY=받은_키
+```
+
+## API 경로
+
+**GenRank API.** 기본 주소는 `https://www.genrank.com/api/v2`이고, 서버에서만 부릅니다.
+
+| 경로 | 받는 것 | 부르는 곳 |
+| --- | --- | --- |
+| `GET /runs?language=ko&scope=regional` | 끝난 측정 주. 화면의 "12월 27일 기준"이 여기서 나옵니다. | `lib/live.ts` |
+| `GET /questions/results?slugs={업종}--{지역}&language=ko&region_id={지역}` | 질문별 업체 이름과 최근 4주 언급 기록. 업체 카드가 여기서 나옵니다. | `lib/live.ts`, `scripts/collect.ts` |
+| `GET /regions?language=ko` | 지역 이름과 공개된 업종 | `scripts/collect.ts` |
+
+예를 들어 아래 [업체 카드](#업체-카드)의 웨딩홀 업체 3곳은 `/questions/results?slugs=services-events-wedding--gg-suwon&language=ko&region_id=gg-suwon`의 결과입니다.
+
+**이 서비스의 경로.** 화면이 부르는 서버 경로입니다. 모두 GenRank API를 새로 부르지 않습니다.
+
+| 경로 | 하는 일 |
+| --- | --- |
+| `GET /api/between?course=wedding&from=seoul-songpa&to=gg-suwon` | 지금 사는 동네와 새 동네의 차이 |
+| `GET /api/fresh?courses=gg-suwon/wedding` | 저장한 코스에 새로 들어온 업체 확인 |
+| `POST /api/route-plan` | 고른 업체 사이의 거리와 시간(네이버 지도) |
+| `POST /api/event` | 익명 사용 통계 |
+
+**GenRank.com 링크.** 업체는 `https://www.genrank.com/ko-kr/e/{업체}`, 질문은 `https://www.genrank.com/ko-kr/q/{업종}--{지역}`으로 잇습니다. 언제 부르고 얼마나 캐시하는지는 아래 [화면이 API를 부르는 방식](#화면이-api를-부르는-방식)에 있습니다.
+
+## 휴대폰 화면
+
+320, 360, 375, 390, 430px 폭의 실제 브라우저에서 28개 시험이 모두 통과합니다(`npm run test:phone`, [`tests/phone/width.test.ts`](tests/phone/width.test.ts), 컴퓨터의 브라우저로 실행).
+
+- 첫 화면: 위에서부터 질문, 확인 숫자, 동네, 이벤트 4개, 날짜, 시작 버튼이 320×568px에서도 한 화면에 보입니다.
+- 어느 화면도 옆으로 넘치지 않고, 주요 버튼은 높이 44px 이상입니다.
+- 코스 화면 맨 위에는 지금 할 일 하나와 전화번호 찾기, 지도 보기, 질문 복사 버튼이 있습니다.
+- 아래 [390px 화면](#390px-화면)에 캡처가 있습니다.
 
 ## “사진관 추천해 줘” 1위, 웨딩 촬영도 될까요?
 
-결혼을 앞두고 AI에게 동네 사진관을 물었을 때, 가장 많이 나온 곳에 웨딩 촬영을 맡길 수 있는지는 답에 없습니다. 그래서 시·구 59곳의 1위 사진관을 업체가 직접 적은 안내에서 하나씩 확인했습니다.
-
-| 결과 | 곳 |
-| --- | --- |
-| 웨딩 촬영 확인됨 | 9 |
-| 공식 안내에서 확인 안 됨 | 43 |
-| 미확인 | 7 |
-
-- 춘천시의 1위 “티아라스튜디오”는 24번 중 22번 나왔습니다. 공식 상품 목록에 부모님·부부 리마인드 웨딩은 있지만 예식용 촬영 안내는 찾지 못했습니다.
-- “확인 안 됨” 43곳 중 6곳은 부모님 리마인드 웨딩이나 웨딩 가족사진만 안내합니다.
-- AI에게 물은 것은 웨딩 사진관이 아니라 “사진관”입니다. AI의 답이 틀렸다는 뜻이 아니라, 전화하기 전에 확인할 것이 남는다는 뜻입니다.
-- “확인 안 됨”은 업체가 안 한다는 뜻이 아닙니다. 가격표 그림 속 글자는 읽지 않았습니다.
-
-홈에서 동네를 고르면 그 동네의 1위 사진관, 확인 결과와 출처, 전화로 물어볼 질문이 나옵니다.
+시·구 59곳의 1위 사진관을 업체가 직접 적은 안내로 확인했습니다. **웨딩 촬영 확인됨 9곳, 확인 안 됨 43곳, 미확인 7곳**입니다. 춘천시 1위는 24번 중 22번 나왔지만 예식용 촬영 안내를 찾지 못했습니다. AI에게 물은 것은 웨딩이 아닌 “사진관”이고, “확인 안 됨”은 업체가 안 한다는 뜻이 아닙니다([확인 기준](docs/checks.md), [결과와 출처](data/checks.json)).
 
 ## 심사에서 확인할 곳
 
@@ -112,53 +153,6 @@ GenRank 데이터에는 업체가 무엇을 하는지가 없어, 결혼 코스�
 | 파티움하우스 수원 | 23번 | 6종 중 6종 | [GenRank.com에서 보기](https://www.genrank.com/ko-kr/e/%ED%8C%8C%ED%8B%B0%EC%9B%80%ED%95%98%EC%9A%B0%EC%8A%A4-%EC%88%98%EC%9B%90-gg-suwon) |
 | 메리빌리아 더프레스티지 | 15번 | 6종 중 5종 | [GenRank.com에서 보기](https://www.genrank.com/ko-kr/e/%EB%A9%94%EB%A6%AC%EB%B9%8C%EB%A6%AC%EC%95%84-%EB%8D%94%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80-gg-suwon) |
 | 수원파티웨딩유 | 14번 | 6종 중 4종 | [GenRank.com에서 보기](https://www.genrank.com/ko-kr/e/%EC%88%98%EC%9B%90%ED%8C%8C%ED%8B%B0%EC%9B%A8%EB%94%A9%EC%9C%A0-gg-suwon) |
-
-## 실행 방법
-
-휴대폰 시험: 320, 360, 375, 390, 430px 폭에서 가로 넘침 없이 28개를 모두 통과했습니다(`npm run test:phone`, 저장본으로 실행).
-
-Node.js 22.18 이상이 필요합니다.
-
-`.env`에 `GENRANK_API_KEY`를 넣으면 코스를 열 때 GenRank.com API를 부릅니다. 키가 없어도 `data/regions`의 저장본으로 실행되고, 화면에 "저장해 둔 측정이에요"라고 표시합니다.
-
-```bash
-git clone https://github.com/lukebayesian/dongne-setting-course.git
-cd dongne-setting-course
-npm install
-npm run build
-npm start
-```
-
-http://localhost:3000 에서 열립니다. 개발할 때는 `npm run dev`를 씁니다.
-
-키를 넣으려면 프로젝트 폴더에 `.env` 파일을 만들고 [GenRank에서 받은 키](https://www.genrank.com/api-key)를 적습니다.
-
-```
-GENRANK_API_KEY=받은_키
-```
-
-## API 경로
-
-**GenRank API.** 기본 주소는 `https://www.genrank.com/api/v2`이고, 서버에서만 부릅니다.
-
-| 경로 | 받는 것 | 부르는 곳 |
-| --- | --- | --- |
-| `GET /runs?language=ko&scope=regional` | 끝난 측정 주. 화면의 "12월 27일 기준"이 여기서 나옵니다. | `lib/live.ts` |
-| `GET /questions/results?slugs={업종}--{지역}&language=ko&region_id={지역}` | 질문별 업체 이름과 최근 4주 언급 기록. 업체 카드가 여기서 나옵니다. | `lib/live.ts`, `scripts/collect.ts` |
-| `GET /regions?language=ko` | 지역 이름과 공개된 업종 | `scripts/collect.ts` |
-
-예를 들어 위의 웨딩홀 업체 3곳은 `/questions/results?slugs=services-events-wedding--gg-suwon&language=ko&region_id=gg-suwon`의 결과입니다.
-
-**이 서비스의 경로.** 화면이 부르는 서버 경로입니다. 모두 GenRank API를 새로 부르지 않습니다.
-
-| 경로 | 하는 일 |
-| --- | --- |
-| `GET /api/between?course=wedding&from=seoul-songpa&to=gg-suwon` | 지금 사는 동네와 새 동네의 차이 |
-| `GET /api/fresh?courses=gg-suwon/wedding` | 저장한 코스에 새로 들어온 업체 확인 |
-| `POST /api/route-plan` | 고른 업체 사이의 거리와 시간(네이버 지도) |
-| `POST /api/event` | 익명 사용 통계 |
-
-**GenRank.com 링크.** 업체는 `https://www.genrank.com/ko-kr/e/{업체}`, 질문은 `https://www.genrank.com/ko-kr/q/{업종}--{지역}`으로 잇습니다. 언제 부르고 얼마나 캐시하는지는 아래 [화면이 API를 부르는 방식](#화면이-api를-부르는-방식)에 있습니다.
 
 ## 화면
 
